@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "research_pilots": 1,
+  "experiments": 1,
+  "engineering_receipts": 2,
+  "human_studies": 0,
+  "forecast_studies": 0,
+  "workflow_studies": 0,
+  "experiment_decision": "evaluated",
+  "reimport_created_records": 0,
+  "backend_tests_passed": 10,
+  "ui_tests_passed": 5,
+  "clean_runtime_build": "passed"
+}

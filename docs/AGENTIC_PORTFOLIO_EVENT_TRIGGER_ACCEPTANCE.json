@@ -1,0 +1,75 @@
+{
+  "schedule_id": "schedule_8e8a356b9fc64fac",
+  "inactive": true,
+  "periodic_tick_started": false,
+  "dispatch": "Actual existing native scheduler/worker and configured supervisor",
+  "snapshot_id": "psn_d5edac1efeaf426f",
+  "no_event_run": {
+    "run_id": "dfce0120-a3d0-479f-95b7-5175bda1f380",
+    "schedule_id": "schedule_8e8a356b9fc64fac",
+    "status": "succeeded",
+    "started_at": "2026-11-17T22:30:10.084179Z",
+    "finished_at": "2026-11-17T22:30:10.584195Z",
+    "cost_usd": 0.0,
+    "result": {
+      "skipped": true,
+      "summary": "No new permitted events for the selected fund",
+      "cost_usd": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "trigger_event_ids": []
+    },
+    "error": null,
+    "workflow_run_id": null
+  },
+  "event_run": {
+    "run_id": "7a56ac8b-0977-4e13-8289-e00d77635d35",
+    "schedule_id": "schedule_8e8a356b9fc64fac",
+    "status": "succeeded",
+    "started_at": "2026-11-17T22:30:11.364428Z",
+    "finished_at": "2026-11-17T22:30:25.991208Z",
+    "cost_usd": 0.005682974800000001,
+    "result": {
+      "summary": "Portfolio review response retained",
+      "cost_usd": 0.005682974800000001,
+      "abstained": false,
+      "artifacts": [
+        {
+          "url": "/intel/ask/chat_schedule_af3b2593127f287c28629592",
+          "kind": "conversation"
+        }
+      ],
+      "tokens_in": 88407,
+      "tokens_out": 972,
+      "agent_run_id": "agr_f58f65bb318a",
+      "conversation_id": "chat_schedule_af3b2593127f287c28629592",
+      "awaiting_approval": false,
+      "trigger_event_ids": [
+        "iev_c4edf444d69c4e22"
+      ]
+    },
+    "error": null,
+    "workflow_run_id": null
+  },
+  "deduplicated_next_run": {
+    "run_id": "c2c580be-1072-480b-b08e-4b3d80b1c5c0",
+    "schedule_id": "schedule_8e8a356b9fc64fac",
+    "status": "succeeded",
+    "started_at": "2026-11-17T22:30:26.623457Z",
+    "finished_at": "2026-11-17T22:30:26.663131Z",
+    "cost_usd": 0.0,
+    "result": {
+      "skipped": true,
+      "summary": "No new permitted events for the selected fund",
+      "cost_usd": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "trigger_event_ids": []
+    },
+    "error": null,
+    "workflow_run_id": null
+  },
+  "cap_eur_minor": 1000,
+  "liability_eur_minor": 329,
+  "data": "Labelled synthetic only; original public BIT report unchanged."
+}

@@ -1,0 +1,12 @@
+.........................................F                               [100%]
+=================================== FAILURES ===================================
+____________________ test_number_badges_quoted_and_computed ____________________
+packs/frontier/tests/test_pipeline_gaps.py:421: in test_number_badges_quoted_and_computed
+    assert [b["badge"] for b in out] == ["computed", "quoted", "unsupported"]
+E   AssertionError: assert ['unsupported...'unsupported'] == ['computed', ...'unsupported']
+E
+E     At index 0 diff: 'unsupported' != 'computed'
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED packs/frontier/tests/test_pipeline_gaps.py::test_number_badges_quoted_and_computed
+1 failed, 41 passed in 135.72s (0:02:15)

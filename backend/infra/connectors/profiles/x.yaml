@@ -1,0 +1,54 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: x
+auth: bearer (app-only token, secret bearer_token)
+host: api.x.com
+rate_limits:
+  - scope: GET /2/users/:id/tweets
+    limit: "per-endpoint 15-minute windows (e.g. ~900 req / 15 min per app)"
+    tag: U
+    note: Values differ by plan and have changed repeatedly; never the binding limit here.
+  - scope: GET /2/users/by
+    limit: "up to 100 usernames per request"
+    tag: C
+  - scope: max_results on user timeline
+    limit: "5..100 per page"
+    tag: C
+  - scope: GET /2/tweets/search/recent (opt-in)
+    limit: "max_results 10..100 per page; last 7 days only"
+    tag: C
+cost:
+  model: pay-per-use, billed per resource (post / user) returned
+  cost_per_read_usd: 0.005
+  cost_tag: U
+  note: Check the X developer console billing page; set cost_per_read_usd to match. Used only for estimates.
+budget:
+  monthly_read_cap: 5000 posts + user lookups per UTC calendar month (default, configurable)
+  enforcement: >
+    before each request reads + page_size > cap -> BudgetExceeded; batches already read are kept.
+    Searches reserve 2 x search_max_results (posts + expanded authors) against the same cap and spend
+    what is returned.
+  tag: A
+cursor: >
+  since_id per user id, cached user ids + bios (refreshed weekly), monthly usage counter,
+  and (only when queries are set) search_since_ids per query hash
+backfill: >
+  none by design; first run per user reads only the 5 latest posts (max_results=5). With a backfill
+  window (since) that first read asks start_time=since so posts before the window are not billed, posts
+  older than since are dropped, and a full page (or next_token) still newer than since is reported as
+  window_covered: false (window_uncovered lists @user) in connector_runs.stats.
+search: >
+  off by default. When config queries [{name, query}] is set, each sync reads one
+  /2/tweets/search/recent page per query (search_max_results 10..100, expansions=author_id) after
+  timelines, since_id per query afterwards. Recent search reaches back 7 days only: an older window is
+  reported as not covered. Meant as a narrow follow-up check (e.g. an exact model ID), not a topic stream.
+gaps: if a user posts more than max_results posts between runs, older ones are skipped (one page per run)
+terms: >
+  X Developer Agreement: store post IDs and derived data (signals, scores, links);
+  do not redistribute full post text. Rehydrate by ID if text is needed for display.
+  Delete content X reports as deleted when asked.
+failure_modes:
+  - 401/403 -> auth error, needs a new token
+  - 429 -> retried with x-rate-limit-reset
+  - suspended / renamed account -> lookup error logged, user skipped
+  - budget cap -> BudgetExceeded (rate_limited), resumes next month or after cap raise

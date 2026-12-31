@@ -1,0 +1,11 @@
+{"id": "scoring", "version": 1,
+ "description": "Insight score from LLM-rated inputs (0-3 rubric, scaled to 0-1) and deterministic features. score = sum(w_i * x_i) / sum(w_i over present inputs), with M = materiality/3; N = blend of novelty/3 and embedding novelty; R = max(investment_relevance/3, ai_team_relevance/3, exposure weight); A = authority by source tier; C = min(corroboration, cap)/cap. The score moves the materiality tier by at most max_steps: up when score >= promote_at and materiality >= promote_min_materiality (never above promote_max_tier), down when score < demote_below and materiality <= demote_max_materiality. Without ratings the materiality tier is unchanged.",
+ "table": {
+  "weights": {"materiality": 0.35, "novelty": 0.2, "relevance": 0.25, "authority": 0.1, "corroboration": 0.1},
+  "authority": {"filing": 1.0, "official": 0.9, "staff": 0.6, "press": 0.5, "social": 0.3},
+  "exposure": {"holding": 1.0, "theme": 0.67},
+  "novelty_blend": {"rated": 0.5, "embedding": 0.5},
+  "corroboration_cap": 3,
+  "promote_at": 0.75, "promote_min_materiality": 2, "promote_max_tier": "high",
+  "demote_below": 0.3, "demote_max_materiality": 1,
+  "max_steps": 1}}

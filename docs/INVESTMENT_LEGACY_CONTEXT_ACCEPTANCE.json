@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-17",
+  "scope": "Preserve saved query/fragment context across existing workspace-qualified aliases",
+  "defect_before": "/admin/quality?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#selected-forecast redirected to /admin/evals with the query and fragment dropped.",
+  "change": [
+    "Shared context-preserving redirect for root landing, Overview alias, console landing, Quality alias and four legacy Library section aliases.",
+    "Legacy /intel/system redirect now preserves the fragment as well as the query.",
+    "Existing Directory and /system redirects retain their current behavior."
+  ],
+  "browser_cases": [
+    {
+      "source": "/admin/quality?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#selected-forecast",
+      "before": "http://127.0.0.1:5186/w/frontier/admin/evals",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/evals?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#selected-forecast"
+    },
+    {
+      "source": "/intel/system/quality?tab=research&research_protocol=rep_1cc46aa7deb94865#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/evals?tab=research&research_protocol=rep_1cc46aa7deb94865#main",
+      "expected": "/admin/evals?tab=research&research_protocol=rep_1cc46aa7deb94865#main"
+    },
+    {
+      "source": "/system/quality?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/evals?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#main",
+      "expected": "/admin/evals?tab=score&forecast_protocol=fep_5df4a69e25ad41d2#main"
+    },
+    {
+      "source": "/admin/documents?q=sample#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/library/documents?q=sample#main",
+      "expected": "/admin/library/documents?q=sample#main"
+    },
+    {
+      "source": "/admin/wiki?q=sample#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/library/wiki?q=sample#main",
+      "expected": "/admin/library/wiki?q=sample#main"
+    },
+    {
+      "source": "/admin/files?q=sample#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/library/files?q=sample#main",
+      "expected": "/admin/library/files?q=sample#main"
+    },
+    {
+      "source": "/admin/quick-prompts?q=sample#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/library/quick-prompts?q=sample#main",
+      "expected": "/admin/library/quick-prompts?q=sample#main"
+    },
+    {
+      "source": "/intel/today?fund=fund%3Abit_global_technology_leaders_r_i&review_priority=high#main",
+      "after": "http://127.0.0.1:5186/w/frontier/intel?fund=fund%3Abit_global_technology_leaders_r_i&review_priority=high#main",
+      "expected": "/intel?fund=fund%3Abit_global_technology_leaders_r_i&review_priority=high#main"
+    },
+    {
+      "source": "/admin?period=week#main",
+      "after": "http://127.0.0.1:5186/w/frontier/admin/ops?period=week#main",
+      "expected": "/admin/ops?period=week#main"
+    },
+    {
+      "source": "/?fund=fund%3Abit_global_technology_leaders_r_i#main",
+      "after": "http://127.0.0.1:5186/w/frontier/intel?fund=fund%3Abit_global_technology_leaders_r_i#main",
+      "expected": "/intel?fund=fund%3Abit_global_technology_leaders_r_i#main"
+    },
+    {
+      "source": "/intel/labs/lab%3Aopenai?q=OpenAI#main",
+      "after": "http://127.0.0.1:5186/w/frontier/intel/entities/lab%3Aopenai?q=OpenAI#main",
+      "expected": "/intel/entities/lab%3Aopenai?q=OpenAI#main"
+    },
+    {
+      "source": "/intel/people?q=sample#main",
+      "after": "http://127.0.0.1:5186/w/frontier/intel/entities?q=sample#main",
+      "expected": "/intel/entities?q=sample#main"
+    }
+  ],
+  "selected_context_verified": "Forecast outcomes selected and exact synthetic frozen forecast protocol selected after the old Quality link redirects.",
+  "production_build": "passed",
+  "unit_tests": false,
+  "financial_writes": false,
+  "source_sha256": "c436934c3c1a48bc09c8e65c08d0fd44643c373b777c98e4e1cb5e7753efdc72",
+  "screenshot": "/private/tmp/fundthesia-legacy-context-forecast.png",
+  "limits": [
+    "12 known aliases exercised in the configured Frontier workspace; this does not claim every possible custom workspace/data combination.",
+    "Library query/fragment transport is verified; this does not introduce new query-driven Library behavior."
+  ]
+}

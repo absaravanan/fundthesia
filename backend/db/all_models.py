@@ -1,0 +1,33 @@
+"""Import every models module so ``Base.metadata`` is complete (Alembic, tests)."""
+
+import db.auth_models  # noqa: F401
+import db.agent_goal_models  # noqa: F401
+import db.background_models  # noqa: F401
+import db.chat_models  # noqa: F401
+import db.config_models  # noqa: F401
+import db.data_models  # noqa: F401
+import db.eval_models  # noqa: F401
+import db.research_evaluation_models  # noqa: F401
+import db.forecast_evaluation_models  # noqa: F401
+import db.workflow_measurement_models  # noqa: F401
+import db.insight_models  # noqa: F401
+import db.investment_assumption_models  # noqa: F401
+import db.investment_metric_models  # noqa: F401
+import db.investment_models  # noqa: F401
+import db.investment_monitor_models  # noqa: F401
+import db.investment_relevance_models  # noqa: F401
+import db.investment_report_models  # noqa: F401
+import db.investment_performance_models  # noqa: F401
+import db.investment_risk_models  # noqa: F401
+import db.investment_scenario_models  # noqa: F401
+import db.investment_valuation_models  # noqa: F401
+import db.investment_review_models  # noqa: F401
+import db.kg_models  # noqa: F401
+import db.knowledge_models  # noqa: F401
+import db.llm_models  # noqa: F401
+import db.platform_models  # noqa: F401
+import db.publication_models  # noqa: F401
+import db.session_models  # noqa: F401
+import db.workflow_models  # noqa: F401
+import db.workspace_models  # noqa: F401
+import packs.funds13f.models  # noqa: F401

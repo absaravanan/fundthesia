@@ -1,0 +1,23 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: youtube
+auth: none (channel RSS feed)
+rate_limits:
+  - scope: per IP
+    limit: "no published limit"
+    tag: A
+    note: Polite 1 req/s. Heavy polling can trigger 404/429 from youtube.com.
+  - scope: feed size
+    limit: "latest ~15 videos per channel"
+    tag: O
+cursor: per channel ETag + last 200 video ids
+backfill: none (feed holds only recent uploads)
+cost: free
+transcripts:
+  source: optional youtube_transcript_api package (not a dependency)
+  tag: U
+  note: Unofficial endpoint, often blocked from cloud IPs; failures are silent and set meta.transcript=unavailable.
+terms: YouTube ToS; store ids, metadata and derived signals. Transcripts for internal analysis only.
+failure_modes:
+  - wrong channel id -> 404
+  - shorts and premieres appear as normal entries

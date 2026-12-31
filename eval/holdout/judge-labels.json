@@ -1,0 +1,212 @@
+[
+  {
+    "review_id": "H0003",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d0659629-5506-47d9-9273-167350b96a78 supports four combined techniques, 120B–667B models, 1M context, 8–32 times baseline reach, up to 10.4 times throughput, and exact loss/gradients."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d0659629-5506-47d9-9273-167350b96a78 supports the model range, 1M context and maximum throughput relative to a tuned FSDP2 baseline."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both preserve the meaningful training result and essential model, context, baseline and maximum-gain qualifications; A includes additional grounded details."
+  },
+  {
+    "review_id": "H0004",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49 explicitly reports both completion changes across four real-world tasks and spatial/visual OOD shifts."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49 explicitly reports both completion changes across four real-world tasks and spatial/visual OOD shifts."
+      }
+    },
+    "preferred": "tie",
+    "reason": "The factual claims are substantively identical and adequately scoped; both retain the meaningful performance development."
+  },
+  {
+    "review_id": "H0010",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "5ecd8ace-d822-4de9-b772-d846c537416b supports 200 questions/four rollouts, the named model and baselines, math/code scope and information-gain-selected pivots in offline self-distillation."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "5ecd8ace-d822-4de9-b772-d846c537416b supports the specified training data budget, model, full-sequence SFT and budget-matched diffusion RL comparison across math/code benchmarks."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both adequately preserve the scoped comparative result; A adds supported method information without changing the essential performance claim."
+  },
+  {
+    "review_id": "H0009",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "2deadc51-a5be-4194-8db9-e9b9ff0a5188 supports no additional test-time assessment, 24.3% relative improvement and the two category averages against strongest per-benchmark baselines."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "2deadc51-a5be-4194-8db9-e9b9ff0a5188 explicitly supports search-state training without additional test-time assessment and 24.3% relative improvement over the strongest baseline."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both preserve a meaningful, qualified result. B omits category breakdowns but does not alter the retained result or its comparison."
+  },
+  {
+    "review_id": "H0005",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "4f84842a-6d56-49da-af5e-104081abdb2e supports synthetic experience after supervised initialization and the 38.33% versus 12.63% comparison on MineDojo-300."
+      },
+      "B": {
+        "supported": "partly",
+        "essential_qualifiers_preserved": "no",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "4f84842a-6d56-49da-af5e-104081abdb2e supports the framework and numbers, but the claim omits MineDojo-300, the benchmark to which those success rates apply."
+      }
+    },
+    "preferred": "A",
+    "reason": "A retains the essential benchmark scope; B presents benchmark-specific success rates without identifying their evaluation setting."
+  },
+  {
+    "review_id": "H0002",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d20caec6-6fc9-443b-abd7-658608284417 supports the Qwen-Image 2.0 adaptation and comparison against direct FLUX-3-Image-Klein generation on Qwen-Image-Bench at 4K."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d20caec6-6fc9-443b-abd7-658608284417 supports the local/blockwise method and stronger overall performance on the named benchmark at 4K against the specified direct-generation baseline."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both retain the same grounded method and benchmark-scoped comparative result."
+  },
+  {
+    "review_id": "H0007",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "161fad80-7209-4d5b-8121-56a2a0d69895 supports the two-branch kernel and reported optimization/training/held-out improvements on dense and MoE Qwen3 under rollout reuse."
+      },
+      "B": {
+        "supported": "partly",
+        "essential_qualifiers_preserved": "no",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "161fad80-7209-4d5b-8121-56a2a0d69895 supports the kernel and reported improvements, but the performance claim omits the rollout-reuse condition stated in the full source."
+      }
+    },
+    "preferred": "A",
+    "reason": "A preserves the essential rollout-reuse setting for the reported gains. The source wording is awkward but explicitly identifies that setting; B leaves it out of the factual claim."
+  },
+  {
+    "review_id": "H0008",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46 reports every retained demonstration detail: archival photos, Antigravity, interactive 3D, the 1936 study, Room X.8 and a running Universal Turing Machine."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46 reports every retained demonstration detail, and B frames these as a report rather than independent verification."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both accurately attribute and preserve the same reported demonstration without expanding it into a general capability claim."
+  },
+  {
+    "review_id": "H0001",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "74d09cdf-bd25-47d1-9b3b-60c1932cef53, an OpenAI post, states the partnership with @fmf_org and member firms and the framework purpose: possible serious cyber harm from safeguard bypasses and stronger protections."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "74d09cdf-bd25-47d1-9b3b-60c1932cef53 directly supports the partnership and both stated framework purposes; the claim preserves possible harm rather than asserting proven harm or effectiveness."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both preserve the announced partnership and conditional purpose without completing the truncated methodology quotation or asserting demonstrated effectiveness."
+  },
+  {
+    "review_id": "H0006",
+    "candidates": {
+      "A": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "01264db7-f524-410b-9961-3f1d1d886d25 supports the five architectures, average RULER-style gains of 5.29–16.71 percentage points over corresponding random-initialization baselines and broadly comparable performance elsewhere."
+      },
+      "B": {
+        "supported": "supported",
+        "essential_qualifiers_preserved": "yes",
+        "useful_core_preserved": "yes",
+        "abstained": false,
+        "notes": "01264db7-f524-410b-9961-3f1d1d886d25 supports the same named architectures, benchmark, percentage-point range, random-initialization comparison and other-task qualification."
+      }
+    },
+    "preferred": "tie",
+    "reason": "Both preserve the meaningful retrieval result and its essential comparator, benchmark, units and other-task qualifications."
+  }
+]

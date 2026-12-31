@@ -1,0 +1,83 @@
+{
+  "database": "fundthesia_investment_launcher_20261117",
+  "template_database": "fundthesia_investment_restore_20261117_r2",
+  "assets": "/private/tmp/fundthesia-investment-launcher-assets-20261117",
+  "checks": [
+    "Graceful launcher stop exits all three owned process groups and frees both ports",
+    "While API/UI/worker are stopped, preview remains queued in PostgreSQL with its native job ID",
+    "Restart consumes the original offline queued task and preserves the earlier completed preview",
+    "A fresh actual API launch stores its native job ID and completes successfully",
+    "Only three dedicated bg.run jobs exist beyond the restored baseline; no scheduler, collector or delivery jobs dispatched",
+    "No financial report was automatically saved",
+    "Actual CLI rejects missing/mismatched/nonlocal database, missing store, global queue, occupied/privileged ports and stale migration head without exposing connection URLs",
+    "Stopping the idle rehearsal worker makes the launcher exit nonzero and clean up its own API/UI; both rehearsal ports are free",
+    "Original local pilot API stays healthy throughout the rehearsal"
+  ],
+  "task_id": "bg_97d3180f8376440b",
+  "queued_while_stopped": "bg_4c109d591f034052",
+  "linked_job_id": 6,
+  "financial_report_count": 19,
+  "api_linked_task": "bg_586552346eca4181",
+  "api_linked_job": 7,
+  "queue": "investment-local-d7d737ea2bfc",
+  "new_jobs": [
+    {
+      "id": 5,
+      "task_name": "bg.run",
+      "queue_name": "investment-local-d7d737ea2bfc",
+      "status": "succeeded"
+    },
+    {
+      "id": 6,
+      "task_name": "bg.run",
+      "queue_name": "investment-local-d7d737ea2bfc",
+      "status": "succeeded"
+    },
+    {
+      "id": 7,
+      "task_name": "bg.run",
+      "queue_name": "investment-local-d7d737ea2bfc",
+      "status": "succeeded"
+    }
+  ],
+  "old_result_readable_after_restart": true,
+  "offline_task_completed_after_restart": true,
+  "no_automatic_report_save": true,
+  "fixture_corrections": [
+    "Acceptance query corrected to the installed queue_name column",
+    "Initial preview exposed missing job_id linkage without a request key; fixed runner and verified new native/API launches",
+    "Report-count comparison corrected to the same owner-or-shared visibility as the scoped baseline"
+  ],
+  "startup_guards": [
+    "missing database",
+    "mismatched expected database",
+    "missing store",
+    "nonlocal database",
+    "global queue",
+    "occupied port",
+    "privileged port",
+    "wrong migration head"
+  ],
+  "schema": "investment-local-runtime-acceptance/v1",
+  "verified_at": "2026-11-17T15:38:36.007794+00:00",
+  "status": "passed_local_rehearsal",
+  "migration_head": "0057_workflow_measurements",
+  "rehearsal_processes_stopped": true,
+  "original_pilot_replaced": false,
+  "validation": [
+    "Targeted Ruff/Python compilation passed",
+    "Actual native queue launch, stop, queued persistence, restart, API task/job linking and worker-exit cleanup passed",
+    "Eight actual startup guard rejections passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Foreground local process supervisor; no boot service or unattended auto-restart installed",
+    "Original BIT preview remains on its existing processes; rehearsal uses a separate database copy and stores",
+    "No global scheduler, collector or delivery worker; automations require their explicitly configured operational deployment",
+    "Running-task crash recovery still follows retained owner/operator recovery controls; launcher restart does not resume old running checkpoints"
+  ],
+  "source_fingerprints": {
+    "scripts/investment-local.py": "6f0557b7412c20a2295dcbf3e9828603dd43661314404b5339dc28fae23e4ec0",
+    "backend/services/background/runner.py": "7184c628c98ae80f042d4b0e7816cd809bfa6776592a7213df5d8943d28acd41"
+  }
+}

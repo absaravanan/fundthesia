@@ -1,0 +1,188 @@
+{
+  "tag": "a4c32762",
+  "fund_id": "fund:sample_performance_pages_a4c32762",
+  "records": [
+    {
+      "id": "pfr_ca8eabd92f664542",
+      "content_hash": "77196e47a4bd0e57a61e1fffcbf498a83b17b384664660d98d16c6255cb7791a"
+    },
+    {
+      "id": "pfr_a21f4ef976e84764",
+      "content_hash": "b2b1114243928841ff3f5579a4dc490898a752aa6d0460e7762ddce2f83a5589"
+    },
+    {
+      "id": "pfr_37c2910190cc4054",
+      "content_hash": "cd2de1476addab571b1632b95410f0339b93f25bce795b3dccfb92b200b13d49"
+    },
+    {
+      "id": "pfr_1a9f11abbd9d4971",
+      "content_hash": "343db254bde8092d14f7efd1d84d08127a9497ee06c1808a8dc108bb7519eabf"
+    },
+    {
+      "id": "pfr_2023fb7c7fda4e62",
+      "content_hash": "1b45b6c63432d9148357852fe8846b9a8a7569999afea75693ea00dbb950e74e"
+    },
+    {
+      "id": "pfr_79226f1b38b24a7f",
+      "content_hash": "b5f439e11988dc34b4e42749e355eb43fd7df15fd9d7058c9a91541983c0929e"
+    },
+    {
+      "id": "pfr_08d5213a22ac44d7",
+      "content_hash": "87be134f9ebbf3dddefee416360ab173d3a5edda601ae0647304ed16a85f4227"
+    },
+    {
+      "id": "pfr_82b0f266de124678",
+      "content_hash": "cf1b3ec551d8eaad74164aa0d574f03cc0c99cecfd651ef6640936487f4a549f"
+    },
+    {
+      "id": "pfr_c55aba2e6d8d4e93",
+      "content_hash": "ea5cc564d2fef61c025dee55d6ac296b532d2b507761420fa9e580870d414085"
+    },
+    {
+      "id": "pfr_2e2cf1a615e147cd",
+      "content_hash": "0a6ec7bd30ace88e00f4770134d74945569d9aca58943a8dd352cb1188e1bbb0"
+    },
+    {
+      "id": "pfr_530beab4affd472f",
+      "content_hash": "78c1427ad3eb0881a18bb524259984464c589b1d331571558bfca4d9252d8f7d"
+    },
+    {
+      "id": "pfr_24959e5a89bb4698",
+      "content_hash": "6149b4e4e1b8402f315f878b43e8bac37f5bf9a24bbfe44b936584c6dcc6ab5c"
+    },
+    {
+      "id": "pfr_0b15823432b84597",
+      "content_hash": "b4aa819961b95c16c1ead3e4caa88d30c2336ddb49a5bc4cad6fb96ff4c4474c"
+    },
+    {
+      "id": "pfr_d3fd6a7664f54523",
+      "content_hash": "44936a66c5be59e9b191966f3fea2bb86aa2153f2f6c29acf83ed11ae4994fac"
+    },
+    {
+      "id": "pfr_288fb499d8a8448f",
+      "content_hash": "0cff10d3bcd58e68aa17d18580da38637d7c1b537d3520f87d87e02460851356"
+    },
+    {
+      "id": "pfr_85ab5757c62048ab",
+      "content_hash": "cff76b65e799efa12383817eca6b6e2c044a95c2326c0d4e10a642bfb0fc354d"
+    },
+    {
+      "id": "pfr_6ba8aed7a20445c5",
+      "content_hash": "772cfdc1a873e21b746f0e823057169972320413aaf23a81439aae4045164fb9"
+    },
+    {
+      "id": "pfr_21ead3e11c8d4181",
+      "content_hash": "3554f140e3d0a6107177b76eb0c558b1921d473b6e8bb9c5113b2aca4e541b58"
+    },
+    {
+      "id": "pfr_c56a011b407149ec",
+      "content_hash": "6fa6d541c1cfab278941783f3a6eb06b30bb2aa0f33f118323543d23e2820bd1"
+    },
+    {
+      "id": "pfr_8655098ec2eb48e0",
+      "content_hash": "6c0c3d1f920d0e988a290e1f356d3c4b3352499edae89735db6e9b1ab4c8df51"
+    },
+    {
+      "id": "pfr_ec624ba2b5e34361",
+      "content_hash": "1ffd43cdb66145b17841643f62142be6f337499c57af7cf83dbb9f43ea8b1793"
+    },
+    {
+      "id": "pfr_0982626034c84d4d",
+      "content_hash": "5a8c85f45f2f9339f6de5cedcc5ec1a78f5b47f07bc2ea2f70e61ea010587e84"
+    },
+    {
+      "id": "pfr_4c2749c02c924f55",
+      "content_hash": "fc977169d3fa04db85be913f70ad772b99439883f8ab2704989cb85e83f4de7d"
+    },
+    {
+      "id": "pfr_7b6fd00c671545e2",
+      "content_hash": "1c2c0661535d5079d28f2d0ca940e7e4b75ea06052b62c45f02886f34f3ef2c2"
+    },
+    {
+      "id": "pfr_95e2fd7963d34859",
+      "content_hash": "b821a6edf395a0da01803d1192d3d6e80093a33eccea2ef11d3f18f5eed96cfa"
+    },
+    {
+      "id": "pfr_ae3dc10645f74b03",
+      "content_hash": "2759ff9612aa7fb3b14ecf984e3fe7ba38b5b687857b6ec511412a14f35bec5c"
+    },
+    {
+      "id": "pfr_1407f1fdee714256",
+      "content_hash": "5f84e4fe8d62ea1ecb462582a90cce9b2ab75c46e362e7f54a73d76c96f31066"
+    }
+  ],
+  "imports": [
+    "pfi_e7884ae3c1a04abc",
+    "pfi_eb9ba17a07fb40b8",
+    "pfi_25eff0b2043743ad",
+    "pfi_e06b8613ee4e49ce",
+    "pfi_3dd9687b411243fb",
+    "pfi_daf30602d8e74973",
+    "pfi_6577667ba406489e",
+    "pfi_eba60b461edf433e",
+    "pfi_463d47935e9e47f0",
+    "pfi_a9dc24cddbe94c70",
+    "pfi_0529dacd35f34453",
+    "pfi_3d34296e9b614cef",
+    "pfi_b7bc6f19617842fe",
+    "pfi_c825fc5c7d9946b2",
+    "pfi_cb3de9b3fc1d46e6",
+    "pfi_11e88c4dae3f42af",
+    "pfi_7c4de85e81bf4c71",
+    "pfi_88e0ca2c1a444a6d",
+    "pfi_54fe0b039e8d49e7",
+    "pfi_eddddd35c4044b41",
+    "pfi_504b01def46a4635",
+    "pfi_f8cc5f0526d346d5",
+    "pfi_099e8e38924e455c",
+    "pfi_1f18705c3be943d9",
+    "pfi_6194a4d6b8f24449",
+    "pfi_2a0e67584a0e4d04",
+    "pfi_c3539a1ab5004873"
+  ],
+  "checks": [
+    "All 27 accepted records reachable through disjoint 13/13/1 pages with pinned cutoff",
+    "Fund/user cursor changes rejected; legacy arrays remain supported",
+    "Source-console imports traverse 25/2 pages and remain operator-only",
+    "Exact record/source endpoints reject wrong fund context",
+    "Revoked source hides all 25 newest records with raw cursor preserved, including replay; two older eligible records remain reachable",
+    "Restored dedicated sample provider grant preserves original accepted record hash",
+    "Provider code filter runs before paging and spans retained policy revisions; cursor cannot be reused for another provider"
+  ],
+  "benchmark_id": "fbr_b03b61d70fef42cc",
+  "provider_ids": {
+    "eligible": "ppr_6fb6a063afde44ee",
+    "withdraw": "ppr_59e9d8acc2994cd3"
+  },
+  "revoked_provider_id": "ppr_04edd397c6d04da0",
+  "restored_provider_id": "ppr_0603fbbb11504143",
+  "page_sizes": [
+    13,
+    13,
+    1
+  ],
+  "cutoff": "2026-11-17T14:25:13.362539+00:00",
+  "status": "passed",
+  "browser": {
+    "older_record_page_reached": true,
+    "selected_record_kept_when_returning_newest": true,
+    "sample_label_and_5_0600_percent_return_visible": true,
+    "fund_switch_clears_selected_record": true,
+    "real_bit_fund_still_has_no_claimed_official_performance": true,
+    "screenshot": "/private/tmp/fundthesia-performance-history-browser.jpg",
+    "source_console": "Controls implemented and production-built; available analyst identity cannot independently exercise operator-only source history.",
+    "return_labels_and_values_separated": true,
+    "screenshot_note": "Latest sample record 26 shown for the layout check; older-record paging and fund-switch behavior were verified separately in the same session."
+  },
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "production_ui_build": "passed",
+    "unit_tests": "not run per user instruction"
+  },
+  "limits": [
+    "Record/source-file catalogue paging only; selected record period/contribution arrays remain full bounded legacy payloads. Larger contribution rendering and read-cost work remain separate.",
+    "Dedicated fictional fund, providers and 27 sample records only. Sample provider access was revoked and restored through new revisions; accepted input hashes were unchanged.",
+    "No real BIT holdings/performance import, generic workspace settings, migration or deployment changed."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-17",
+  "artifact": "docs/INVESTMENT_DELIVERY_REPORT.html",
+  "observations": [
+    {
+      "documentWidth": 1280,
+      "featureRows": 12,
+      "headings": [
+        "1. Manager value and the selected fund",
+        "2. Product features and implementation",
+        "3. Architecture and backend responsibilities",
+        "4. Frontend behavior",
+        "5. Local runtime and operations",
+        "6. Verification and its scope",
+        "7. What remains",
+        "8. Review path"
+      ],
+      "viewport": 1280
+    },
+    {
+      "documentWidth": 390,
+      "featureRows": 12,
+      "tableViewport": 346,
+      "tableWidth": 850,
+      "viewport": 390
+    }
+  ],
+  "verification": [
+    "Actual desktop browser rendering inspected for title, status, fund coverage and report typography.",
+    "All eight report sections and all twelve feature rows appear in the accessible document.",
+    "At 390px a long permission label initially caused a 397px document; scoped text wrapping corrected document width to exactly 390px.",
+    "The 850px feature table stays inside a 346px region; actual Tab entry and ArrowRight scroll verified the named region (40px horizontal offset).",
+    "Temporary viewport override reset and agent-created browser tab closed."
+  ],
+  "screenshots": [
+    "/private/tmp/fundthesia-delivery-report-desktop.png",
+    "/private/tmp/fundthesia-delivery-report-mobile.png"
+  ],
+  "application_or_financial_changes": false,
+  "unit_tests": false
+}

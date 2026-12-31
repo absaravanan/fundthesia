@@ -1,0 +1,25 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: page_diff
+auth: none
+rate_limits:
+  - scope: per connection
+    limit: "1 req/s"
+    tag: A
+    note: Polite default; one request per watched URL per run (every 6h by default).
+  - scope: openrouter.ai /api/v1/models
+    limit: "no documented limit for the public models list"
+    tag: U
+    note: Unauthenticated endpoint; polled 4x/day.
+cursor: per-URL ETag + Last-Modified + content hash; previous content kept as a Snapshot per URL
+backfill: none (change detection starts at the first run)
+first_run: silent baseline - snapshot stored, no records emitted
+cost: free
+outputs:
+  - page_change (text mode; unified diff truncated to ~4000 chars, added/removed line counts)
+  - entity_added / entity_removed / entity_changed (json mode; changed top-level fields with before/after)
+terms: Respect robots.txt and the publisher's terms.
+failure_modes:
+  - dynamic content (timestamps, rotating banners) -> noisy page_change records; prefer json mode or a narrower URL
+  - JS-rendered pages -> extracted text is empty / boilerplate
+  - json_items_path not a list -> record dead-lettered as INVALID

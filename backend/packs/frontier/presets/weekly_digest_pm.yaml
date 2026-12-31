@@ -1,0 +1,8 @@
+name: frontier.weekly_digest_pm
+description: PM weekly digest (Monday) — footnoted memo in BIT house format, English plus the German rendering.
+clock: {mode: live, window_days: 7}
+schedule: "0 7 * * 1"
+caps: {budget_usd: 0.6}
+steps:
+  - {id: pm_en, block: products.digest, params: {audience: investment, days: 7, language: en}}
+  - {id: pm_de, block: products.digest, params: {audience: investment, days: 7, language: de}}

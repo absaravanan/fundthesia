@@ -1,0 +1,3 @@
+entity: ev:albemarle
+edges:
+  - {ticker: ALB, direction: long, weight: 1.0, disclosed: true}

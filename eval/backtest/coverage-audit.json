@@ -1,0 +1,326 @@
+{
+  "format": "forecast-backtest-readiness-audit/v1",
+  "audited_at": "2026-11-29T11:57:41.867732+00:00",
+  "workspace": "frontier",
+  "method": "Read-only PostgreSQL transactions against demo and assignment databases; no model calls, source fetches, price imputation or database mutations.",
+  "queries": {
+    "insight_forecast_types": "select namespace,jsonb_typeof(forecast) as json_type,count(*) as count from insights where workspace_id='frontier' group by 1,2 order by 1,2",
+    "forecast_objects": "select count(*) as count from insights where workspace_id='frontier' and jsonb_typeof(forecast)='object'",
+    "captured_forecasts": "select count(*) as count,min(frozen_at) as earliest_capture,max(frozen_at) as latest_capture from decision_log where workspace_id='frontier'",
+    "price_bars": "select count(*) as count,min(date) as earliest_session,max(date) as latest_session from price_bars where workspace_id='frontier'",
+    "retained_prices": "select count(*) as count,min(date) as earliest_session,max(date) as latest_session,min(recorded_at) as first_retained,max(recorded_at) as last_retained from retained_price_observations where workspace_id='frontier'",
+    "source_kinds": "select kind,count(*) as count from items where workspace_id='frontier' group by kind order by count(*)desc,kind",
+    "price_source_candidates": "select item_id,kind,title from items where workspace_id='frontier' and (kind ilike '%price%' or std_kind ilike '%price%' or title ilike '%price history%' or title ilike '%historical prices%') order by item_id limit 100",
+    "historical_timing": "select count(*) as total,count(*)filter(where available_at<created_at) as retrospective_available_before_generated,min(created_at) as first_generated,max(created_at) as last_generated,min(available_at) as earliest_event,max(available_at) as latest_event from insights where workspace_id='frontier' and namespace='replay:frontier:history-assignment90'",
+    "chronology_examples": "select i.id,i.claim,i.created_at,i.available_at,array_agg(si.item_id order by si.item_id) as source_ids from insights i left join story_items si on si.story_id=i.story_id and si.workspace_id=i.workspace_id where i.workspace_id='frontier' and i.id in ('ins_e2e13d15dac34149','ins_d5c47d81508141e5','ins_9368ac14431e4a29') group by i.id order by i.id"
+  },
+  "databases": {
+    "frontier": {
+      "port": 5435,
+      "observations": {
+        "insight_forecast_types": [
+          {
+            "namespace": "live:frontier",
+            "json_type": "null",
+            "count": 72
+          },
+          {
+            "namespace": "live:frontier",
+            "json_type": null,
+            "count": 29
+          },
+          {
+            "namespace": "replay:frontier:history-assignment90",
+            "json_type": "null",
+            "count": 1936
+          }
+        ],
+        "forecast_objects": [
+          {
+            "count": 0
+          }
+        ],
+        "captured_forecasts": [
+          {
+            "count": 0,
+            "earliest_capture": null,
+            "latest_capture": null
+          }
+        ],
+        "price_bars": [
+          {
+            "count": 0,
+            "earliest_session": null,
+            "latest_session": null
+          }
+        ],
+        "retained_prices": [
+          {
+            "count": 0,
+            "earliest_session": null,
+            "latest_session": null,
+            "first_retained": null,
+            "last_retained": null
+          }
+        ],
+        "source_kinds": [
+          {
+            "kind": "paper",
+            "count": 2742
+          },
+          {
+            "kind": "job_posted",
+            "count": 1265
+          },
+          {
+            "kind": "release",
+            "count": 1150
+          },
+          {
+            "kind": "repo_stats",
+            "count": 677
+          },
+          {
+            "kind": "tweet",
+            "count": 382
+          },
+          {
+            "kind": "model",
+            "count": 303
+          },
+          {
+            "kind": "contributor_stats",
+            "count": 163
+          },
+          {
+            "kind": "post",
+            "count": 162
+          },
+          {
+            "kind": "repo",
+            "count": 131
+          },
+          {
+            "kind": "dataset",
+            "count": 97
+          },
+          {
+            "kind": "article",
+            "count": 51
+          },
+          {
+            "kind": "filing",
+            "count": 6
+          }
+        ],
+        "price_source_candidates": [],
+        "historical_timing": [
+          {
+            "total": 1936,
+            "retrospective_available_before_generated": 1936,
+            "first_generated": "2026-11-28 11:11:27.779349+00:00",
+            "last_generated": "2026-11-29 03:40:36.707531+00:00",
+            "earliest_event": "2026-08-30 00:00:00+00:00",
+            "latest_event": "2026-11-26 05:51:04+00:00"
+          }
+        ],
+        "chronology_examples": [
+          {
+            "id": "ins_9368ac14431e4a29",
+            "claim": "A Hugging Face paper proposes Influence-Directed Adaptive On-Policy Distillation (IDA-OPD), which improves pass@k in reasoning-oriented distillation by preserving entropy-expanding updates and shrinking entropy-contracting ones using only sampled-token teacher log-probabilities.",
+            "created_at": "2026-11-28 11:14:55.649129+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "4c1f4eaa-528a-4f80-be93-c2dcf5760162"
+            ]
+          },
+          {
+            "id": "ins_d5c47d81508141e5",
+            "claim": "The cited passages describe a proposed unified geometry-aware memory framework whose patch-memory and tiled-PRoPE components introduce no additional learnable parameters, and a two-stage progressive real-time distillation framework converting a bidirectional diffusion model into a few-step causal generator, which the authors state enables minute-long real-time interactive generation.",
+            "created_at": "2026-11-28 11:49:50.612293+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "8e6aea69-ba12-42b7-839b-037fbb20278e"
+            ]
+          },
+          {
+            "id": "ins_e2e13d15dac34149",
+            "claim": "A Hugging Face-hosted paper builds a bandwidth-free spatial interaction field from firms' language-model article embedding distributions using target-anchored Wasserstein barycentric reconstruction, reporting a 2023-2026 peer-misalignment penalty ratio of 3.46 for 52 firms.",
+            "created_at": "2026-11-28 11:11:27.779349+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "0677104d-a954-4fc6-8046-89791a5ba026"
+            ]
+          }
+        ]
+      }
+    },
+    "frontier_assignment_20261128": {
+      "port": 5434,
+      "observations": {
+        "insight_forecast_types": [
+          {
+            "namespace": "live:frontier",
+            "json_type": "null",
+            "count": 72
+          },
+          {
+            "namespace": "live:frontier",
+            "json_type": null,
+            "count": 29
+          },
+          {
+            "namespace": "replay:frontier:history-assignment90",
+            "json_type": "null",
+            "count": 1936
+          }
+        ],
+        "forecast_objects": [
+          {
+            "count": 0
+          }
+        ],
+        "captured_forecasts": [
+          {
+            "count": 0,
+            "earliest_capture": null,
+            "latest_capture": null
+          }
+        ],
+        "price_bars": [
+          {
+            "count": 0,
+            "earliest_session": null,
+            "latest_session": null
+          }
+        ],
+        "retained_prices": [
+          {
+            "count": 0,
+            "earliest_session": null,
+            "latest_session": null,
+            "first_retained": null,
+            "last_retained": null
+          }
+        ],
+        "source_kinds": [
+          {
+            "kind": "paper",
+            "count": 2742
+          },
+          {
+            "kind": "job_posted",
+            "count": 1265
+          },
+          {
+            "kind": "release",
+            "count": 1150
+          },
+          {
+            "kind": "repo_stats",
+            "count": 677
+          },
+          {
+            "kind": "tweet",
+            "count": 382
+          },
+          {
+            "kind": "model",
+            "count": 303
+          },
+          {
+            "kind": "contributor_stats",
+            "count": 163
+          },
+          {
+            "kind": "post",
+            "count": 162
+          },
+          {
+            "kind": "repo",
+            "count": 131
+          },
+          {
+            "kind": "dataset",
+            "count": 97
+          },
+          {
+            "kind": "article",
+            "count": 51
+          },
+          {
+            "kind": "filing",
+            "count": 6
+          }
+        ],
+        "price_source_candidates": [],
+        "historical_timing": [
+          {
+            "total": 1936,
+            "retrospective_available_before_generated": 1936,
+            "first_generated": "2026-11-28 11:11:27.779349+00:00",
+            "last_generated": "2026-11-29 03:40:36.707531+00:00",
+            "earliest_event": "2026-08-30 00:00:00+00:00",
+            "latest_event": "2026-11-26 05:51:04+00:00"
+          }
+        ],
+        "chronology_examples": [
+          {
+            "id": "ins_9368ac14431e4a29",
+            "claim": "A Hugging Face paper proposes Influence-Directed Adaptive On-Policy Distillation (IDA-OPD), which improves pass@k in reasoning-oriented distillation by preserving entropy-expanding updates and shrinking entropy-contracting ones using only sampled-token teacher log-probabilities.",
+            "created_at": "2026-11-28 11:14:55.649129+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "4c1f4eaa-528a-4f80-be93-c2dcf5760162"
+            ]
+          },
+          {
+            "id": "ins_d5c47d81508141e5",
+            "claim": "The cited passages describe a proposed unified geometry-aware memory framework whose patch-memory and tiled-PRoPE components introduce no additional learnable parameters, and a two-stage progressive real-time distillation framework converting a bidirectional diffusion model into a few-step causal generator, which the authors state enables minute-long real-time interactive generation.",
+            "created_at": "2026-11-28 11:49:50.612293+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "8e6aea69-ba12-42b7-839b-037fbb20278e"
+            ]
+          },
+          {
+            "id": "ins_e2e13d15dac34149",
+            "claim": "A Hugging Face-hosted paper builds a bandwidth-free spatial interaction field from firms' language-model article embedding distributions using target-anchored Wasserstein barycentric reconstruction, reporting a 2023-2026 peer-misalignment penalty ratio of 3.46 for 52 firms.",
+            "created_at": "2026-11-28 11:11:27.779349+00:00",
+            "available_at": "2026-08-30 00:00:00+00:00",
+            "source_ids": [
+              "0677104d-a954-4fc6-8046-89791a5ba026"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "conclusion": {
+    "status": "blocked_missing_data",
+    "eligible_captured_forecasts": 0,
+    "eligible_matured_forecasts": 0,
+    "retained_market_observations": 0,
+    "directional_forecast_objects": 0,
+    "descriptive_price_event_study_possible_with_existing_data": false,
+    "return_metrics": null,
+    "calibration_metrics": null,
+    "investment_alpha": "not_evaluated",
+    "reason": "Neither database contains a forecast capture, a forecast object, a price bar or a retained adjusted market observation. JSON null forecasts must not be counted as populated forecasts.",
+    "what_can_be_done_now": "A retrospective research-quality replay and AI-only decision-readiness review, not forecast accuracy or price-performance backtesting.",
+    "required_for_backtest": [
+      "Freeze ticker, direction, horizon, probability/event definition, signal timestamp and source revision before observing the outcome.",
+      "Retain verified adjusted or total-return stock and benchmark series, explicitly declaring corporate-action/dividend treatment and sample/provenance classification; the existing market-model estimator also requires pre-event estimation observations.",
+      "Declare historical selection, rebalance/execution timing, costs and benchmark before inspecting returns; disclose retrospective signal generation and model knowledge leakage.",
+      "For genuinely prospective validation, start forward recording now and wait for declared horizons to mature."
+    ],
+    "limitations": [
+      "An AI reviewer cannot manufacture missing prices, pre-event forecast timestamps or realized returns.",
+      "Historical research insights generated on November 28\u201329 are not predictions emitted on their earlier source event dates.",
+      "No conclusion about predictive skill, investment returns or actual analyst time savings follows from this coverage audit.",
+      "Fetching historical prices alone cannot create genuine historical forecasts; forecasts reconstructed now would be a retrospective simulation with model-knowledge leakage risk."
+    ],
+    "audit_status": "complete",
+    "backtest_status": "not_run"
+  }
+}

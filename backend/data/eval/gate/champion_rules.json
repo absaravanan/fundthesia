@@ -1,0 +1,156 @@
+{
+ "id": "materiality",
+ "version": 1,
+ "description": "Tier = type x source tier x exposure x novelty. One-line rationale per row.",
+ "table": {
+  "hit": "first",
+  "inputs": [
+   "type",
+   "source_tier",
+   "exposure",
+   "novelty",
+   "corroboration",
+   "person_tier",
+   "lab_tier"
+  ],
+  "outputs": [
+   "tier",
+   "rationale"
+  ],
+  "rows": [
+   {
+    "id": "m1",
+    "when": {
+     "type": "\"compute_deal\",\"financing\"",
+     "source_tier": "\"filing\",\"official\"",
+     "exposure": "\"holding\""
+    },
+    "then": {
+     "tier": "critical",
+     "rationale": "Direct revenue line or financing signal for a held name, from a filing or the lab"
+    }
+   },
+   {
+    "id": "m2",
+    "when": {
+     "type": "\"talent_move\"",
+     "person_tier": "<= 2",
+     "exposure": "\"holding\",\"theme\""
+    },
+    "then": {
+     "tier": "critical",
+     "rationale": "Key-person risk or a new competitor; BIT reacts to these within days"
+    }
+   },
+   {
+    "id": "m3",
+    "when": {
+     "type": "\"safety_event\"",
+     "lab_tier": "<= 1"
+    },
+    "then": {
+     "tier": "critical",
+     "rationale": "Safety events shift the infrastructure mix (T7) and can shock the AI trade"
+    }
+   },
+   {
+    "id": "m4",
+    "when": {
+     "type": "\"compute_deal\",\"financing\"",
+     "corroboration": ">= 2"
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Corroborated deal or financing news touching the exposure map"
+    }
+   },
+   {
+    "id": "m5",
+    "when": {
+     "type": "\"compute_deal\",\"financing\"",
+     "exposure": "\"holding\",\"theme\""
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Deal or financing news on the exposure map, single source"
+    }
+   },
+   {
+    "id": "m6",
+    "when": {
+     "type": "\"capability\",\"release\"",
+     "source_tier": "\"official\"",
+     "exposure": "\"holding\",\"theme\"",
+     "novelty": ">= 0.4"
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Capability jump can threaten a moat or confirm a thesis"
+    }
+   },
+   {
+    "id": "m7",
+    "when": {
+     "type": "\"open_model\"",
+     "novelty": ">= 0.4"
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Open-weight model may beat the price-performance frontier: adopt or trial candidate"
+    }
+   },
+   {
+    "id": "m8",
+    "when": {
+     "type": "\"pricing\"",
+     "source_tier": "\"official\",\"filing\""
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Pricing change moves token demand (T2) and margins"
+    }
+   },
+   {
+    "id": "m9",
+    "when": {
+     "type": "\"strategy\"",
+     "exposure": "\"holding\""
+    },
+    "then": {
+     "tier": "high",
+     "rationale": "Strategic move touches a held name (including vertical-agent moat threats)"
+    }
+   },
+   {
+    "id": "m10",
+    "when": {
+     "exposure": "\"holding\",\"theme\"",
+     "novelty": ">= 0.3"
+    },
+    "then": {
+     "tier": "medium",
+     "rationale": "New development on the exposure map"
+    }
+   },
+   {
+    "id": "m11",
+    "when": {
+     "type": "\"research\"",
+     "source_tier": "\"staff\",\"press\",\"social\""
+    },
+    "then": {
+     "tier": "low",
+     "rationale": "Kept for the trend radar, not for alerts"
+    }
+   },
+   {
+    "id": "m99",
+    "when": {},
+    "then": {
+     "tier": "low",
+     "rationale": "Default: no rule matched"
+    }
+   }
+  ]
+ }
+}

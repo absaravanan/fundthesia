@@ -1,0 +1,94 @@
+........................................                                 [100%]error ignored in rollback on <psycopg.AsyncConnection [ACTIVE, pipeline=ON] (host=127.0.0.1 port=5548 user=ather_test database=ather_workspace_test) at 0x10e859c70>: 'NoneType' object has no attribute 'create_future'
+Task was destroyed but it is pending!
+task: <Task pending name='Task-341' coro=<AsyncPregelLoop._checkpointer_put_after_previous() running at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2017> wait_for=<Future finished result=None> cb=[AsyncBackgroundExecutor.done(), Task.task_wakeup()]>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-345' coro=<AsyncPregelLoop._checkpointer_put_after_previous() running at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2016> wait_for=<Task pending name='Task-341' coro=<AsyncPregelLoop._checkpointer_put_after_previous() done, defined at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2004> wait_for=<Future finished result=None> cb=[AsyncBackgroundExecutor.done(), Task.task_wakeup()]> cb=[AsyncBackgroundExecutor.done(), Task.task_wakeup()]>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-349' coro=<AsyncPregelLoop._checkpointer_put_after_previous() running at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2016> wait_for=<Task pending name='Task-345' coro=<AsyncPregelLoop._checkpointer_put_after_previous() running at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2016> wait_for=<Task pending name='Task-341' coro=<AsyncPregelLoop._checkpointer_put_after_previous() done, defined at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py:2004> wait_for=<Future finished result=None> cb=[AsyncBackgroundExecutor.done(), Task.task_wakeup()]> cb=[AsyncBackgroundExecutor.done(), Task.task_wakeup()]> cb=[AsyncBackgroundExecutor.done()]>
+Task exception was never retrieved
+future: <Task finished name='Task-350' coro=<RunnableCallable.ainvoke() done, defined at /private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py:484> exception=AssertionError('readers and triage are tool-less')>
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 554, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1605, in amodel_node
+    result = await awrap_model_call_handler(request, _execute_model_async)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 451, in composed
+    outer_result = await outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/agents_v2/middleware/__init__.py", line 192, in awrap_model_call
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 441, in inner_handler
+    inner_result = await inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/deepagents/middleware/filesystem.py", line 3604, in awrap_model_call
+    response = await handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1568, in _execute_model_async
+    output = await model_.ainvoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 552, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1931, in agenerate_prompt
+    return await self.agenerate(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1889, in agenerate
+    raise exceptions[0]
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2222, in _agenerate_with_cache
+    result = await self._agenerate(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/llm/lc.py", line 70, in _agenerate
+    res = await gateway.chat(self.profile, to_openai_messages(messages), prompt_ref=self.prompt_ref,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/llm/gateway.py", line 396, in chat
+    return await execute(CallRequest(profile=s.profile, prompt_ref=prompt_ref, messages=messages, tools=tools,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/llm/gateway.py", line 315, in execute
+    resp, model = await _provider_call(req, settings, messages)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/llm/gateway.py", line 213, in _provider_call
+    resp = await provider.complete(ProviderRequest(settings=settings, model=model, messages=messages,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/services/llm/providers.py", line 154, in complete
+    out = self.script(req)
+          ^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/frontier-intel/backend/packs/frontier/tests/fixtures.py", line 94, in reply
+    assert req.tools is None, "readers and triage are tool-less"
+           ^^^^^^^^^^^^^^^^^
+AssertionError: readers and triage are tool-less
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/_pytest/unraisableexception.py:63: PytestUnraisableExceptionWarning: Exception ignored in: <coroutine object arun_with_retry at 0x10e22ec20>
+
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 836, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 758, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 845, in ainvoke
+    await run_manager.on_chain_error(e)
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/langchain_core/callbacks/manager.py", line 252, in wrapped
+    task = asyncio.create_task(coro, context=ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 417, in create_task
+    loop = events.get_running_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no running event loop
+During task with name 'model' and id '9e56eb2a-1b10-0c9e-6d8f-7a0a7c63ec1a'
+
+Enable tracemalloc to get traceback where the object was allocated.
+See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+  warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/_pytest/unraisableexception.py:79: RuntimeWarning: coroutine 'AsyncCallbackManagerForChainRun.on_chain_error' was never awaited
+  del errors, meta, hook_error
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+
+40 passed in 11.73s

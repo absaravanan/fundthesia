@@ -1,0 +1,162 @@
+{
+  "deployed_at": "2026-11-16T22:15:48.895370+00:00",
+  "preview_url": "http://localhost:4173/admin/mcp",
+  "backend_image": "sha256:cefa2ea3c72cb13eefd2402e7ba07d3e9ca53a56f99f63c24cef1e292fac454c",
+  "ui_release": "data/preview-ui/integrations-20261116",
+  "rollback_image": "fundthesia-backend:before-integrations-20261116",
+  "rollback_ui": "management-20261116",
+  "database_backup": "data/backups/integrations-20261116/frontier-before.dump",
+  "changes": [
+    {
+      "area": "MCP servers",
+      "controls": [
+        "Create",
+        "Edit endpoint and transport",
+        "Categories",
+        "Encrypted bearer token and headers",
+        "Clear stored credentials",
+        "Optional environment fallback",
+        "Read-only agent access",
+        "Enable/disable",
+        "Archive/restore",
+        "Per-server tool discovery, including before enabling"
+      ],
+      "entry": "/admin/mcp",
+      "source": [
+        "backend/api/management.py",
+        "ui/src/components/admin/McpServers.tsx"
+      ]
+    },
+    {
+      "area": "Source connections",
+      "controls": [
+        "Provider schema fields",
+        "Encrypted credential replacement/removal",
+        "Visible stored-credential status",
+        "Enable/disable in manager",
+        "Archived-source filtering",
+        "Disabled sources can clear required credentials; re-enabling validates provider requirements"
+      ],
+      "entry": "/admin/connectors",
+      "source": [
+        "ui/src/components/admin/ConnectionSettings.tsx",
+        "backend/api/management.py"
+      ]
+    },
+    {
+      "area": "Agents",
+      "controls": [
+        "MCP categories",
+        "Permission tier",
+        "Preserved draft activation",
+        "Multiline tool and model inputs"
+      ],
+      "entry": "/admin/agents",
+      "source": [
+        "ui/src/components/admin/ConfigurationEditor.tsx"
+      ]
+    },
+    {
+      "area": "Automations",
+      "controls": [
+        "Workflow/source picker",
+        "Schema-based inputs",
+        "Concurrency",
+        "Retry policy",
+        "Notification policy"
+      ],
+      "entry": "/admin/schedules",
+      "source": [
+        "backend/api/management.py",
+        "ui/src/components/ResourceManager.tsx"
+      ]
+    },
+    {
+      "area": "Quality",
+      "controls": [
+        "Manage rules from Rules tab",
+        "Manage experiments from Experiments tab",
+        "Archived experiments hidden",
+        "Explain retained evaluation history"
+      ],
+      "entry": "/admin/evals",
+      "source": [
+        "ui/src/pages/system/Quality.tsx",
+        "backend/api/system/quality.py"
+      ]
+    },
+    {
+      "area": "Personal research",
+      "controls": [
+        "Edit followed records and tickers",
+        "Unmute",
+        "Generic record mutes",
+        "Legacy preference compatibility"
+      ],
+      "entry": "/intel/preferences",
+      "source": [
+        "backend/api/intel/preferences.py",
+        "ui/src/components/intel/FollowingPreferences.tsx",
+        "backend/services/insights/products/signals.py"
+      ]
+    },
+    {
+      "area": "Workflow activity",
+      "controls": [
+        "Launch active workflows with inputs",
+        "Configure workflow link",
+        "Retain historical run records"
+      ],
+      "entry": "/admin/runs",
+      "source": [
+        "backend/api/system/runs.py",
+        "ui/src/components/admin/WorkflowLauncher.tsx"
+      ]
+    },
+    {
+      "area": "Derived research history",
+      "controls": [
+        "Explain why settled lessons are retained",
+        "Link to corrections and editable shared notes",
+        "Explain research-task creation and cancellation"
+      ],
+      "source": [
+        "ui/src/pages/admin/Memory.tsx",
+        "ui/src/pages/system/Tasks.tsx"
+      ]
+    }
+  ],
+  "preserved_management": [
+    "Directory entities",
+    "Portfolio holdings",
+    "Theses",
+    "Report draft revisions",
+    "Monitoring",
+    "Personal chats",
+    "Personal drafts",
+    "Knowledge library",
+    "Workspace catalog and delivery",
+    "Members/access",
+    "Usage/budgets",
+    "Coverage register"
+  ],
+  "permissions": "Shared source/MCP/configuration actions require Operator or Admin. Personal settings are owner-scoped. Existing roles were not changed.",
+  "verification": {
+    "frontend_production_build": "passed",
+    "backend_source_compilation": "passed",
+    "served_index_matches_release": "passed",
+    "api_health": "ok",
+    "api_worker": "running",
+    "deployed_route_inventory": [
+      "/api/admin/mcp/servers/{identifier}/tools",
+      "/api/system/runs/launch-options",
+      "/api/intel/preferences/following",
+      "/api/manage/{resource}",
+      "/api/manage/{resource}/{identifier}",
+      "/api/manage/{resource}/{identifier}/{action}"
+    ],
+    "test_suites": "deferred at user request",
+    "browser_behavior": "deferred at user request",
+    "remote_server_connections": "Only checked on explicit Browse tools by the user; no external tools invoked during rollout"
+  }
+}

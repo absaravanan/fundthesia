@@ -1,0 +1,913 @@
+{
+  "conversation_id": "chat_076eae992d1e4efda109f1c576e39ca0",
+  "supervisor_run_id": "agr_d31ef6730947",
+  "initial_prompt_count": 1,
+  "approval_count": 1,
+  "specialist_attempts": [
+    {
+      "agent": "thesis_analyst",
+      "run_id": "agr_d31ef6730947:thesis_analyst:0c4316f6",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "incomplete",
+        "summary": "The specialist did not return valid structured findings. Do not treat its answer as a completed analysis; revise the assignment or report the blocker.",
+        "findings": [],
+        "subjects": [],
+        "contradictions": [],
+        "missing_inputs": [],
+        "proposed_actions": [],
+        "calculation_result_ids": []
+      }
+    },
+    {
+      "agent": "exposure_analyst",
+      "run_id": "agr_d31ef6730947:exposure_analyst:b704ac01",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Read the accepted snapshot psn_58a4735938144a63 (fund:synthetic_agentic_039e2132) once at limit 50. Scope is complete_snapshot, base currency USD, long_only, effective 2026-11-17T20:01:18.676496Z, recorded 2026-11-17T20:02:18.741581Z, accepted by demo-user under import pim_355fb05c0553408a, input_hash 63984906881fbabba3535e468deb44ab230468e9734b34b081b7c5acd7cd266e. It contains 2 positions, both equity/USD, returned in a single page (offset 0, next_offset null): instrument:SYNTH_A_039e2132 (SYNTHA) at weight 0.600000000000 and instrument:SYNTH_B_039e2132 (SYNTHB) at weight 0.400000000000. Weights are fully known (known_weight_fraction 1.000000000000, undisclosed 0, gross and net exposure both 1.000000000000), but the snapshot is flagged sample_inputs=true with freshness_status current and two limitations: sample portfolio inputs, and price/FX coverage not reconciled. Critically, nav is null, and every position has quantity null and market_value null; priced_weight_fraction and unpriced_weight_fraction are both null. So weight-based exposure arithmetic is possible, but no dollar valuation, NAV-based sizing, per-position market value, or price/FX-reconciled risk work can be computed from this snapshot alone. No numbers were imputed. All figures are labelled synthetic acceptance data.",
+        "findings": [
+          {
+            "claim": "Snapshot psn_58a4735938144a63 belongs to fund:synthetic_agentic_039e2132, source_name \"[Sample data] Fictional complete portfolio\", scope complete_snapshot, exposure_basis long_only, base_currency USD, effective_at 2026-11-17T20:01:18.676496Z, recorded_at 2026-11-17T20:02:18.741581Z, accepted_by demo-user, import_id pim_355fb05c0553408a, input_hash 63984906881fbabba3535e468deb44ab230468e9734b34b081b7c5acd7cd266e.",
+            "relevance": "Establishes snapshot identity, scope and provenance for all downstream claims.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "position_count is 2 and both positions were returned in the single page (offset 0, next_offset null, positions_included false at the envelope level).",
+            "relevance": "Confirms the read was complete and no further paging is required.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Position 1: instrument_id instrument:SYNTH_A_039e2132, name \"[Sample data] Fictional Company Alpha\", ticker SYNTHA, asset_class equity, currency USD, weight 0.600000000000; quantity null and market_value null.",
+            "relevance": "Largest position by weight; weight is the only usable sizing figure.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Position 2: instrument_id instrument:SYNTH_B_039e2132, name \"[Sample data] Fictional Company Beta\", ticker SYNTHB, asset_class equity, currency USD, weight 0.400000000000; quantity null and market_value null.",
+            "relevance": "Second position; weight is the only usable sizing figure.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Coverage fields verbatim: holdings_scope \"complete_snapshot\"; known_weight_fraction \"1.000000000000\"; priced_weight_fraction null; unpriced_weight_fraction null; undisclosed_weight_fraction \"0\"; gross_exposure \"1.000000000000\"; net_exposure \"1.000000000000\"; sample_inputs true; freshness_status \"current\".",
+            "relevance": "Verbatim coverage record; shows weights fully known but price coverage unreported.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Limitations list verbatim, two entries: \"Contains sample portfolio inputs\" and \"Price and FX coverage has not been reconciled for this snapshot\".",
+            "relevance": "The snapshot itself disclaims price/FX reconciliation, which is the binding constraint on valuation and risk work.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Snapshot-level nav is null, so no fund net asset value is available from this record.",
+            "relevance": "Blocks any dollar-denominated valuation, NAV-based sizing or cash-weight derivation.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Both positions carry quantity null and market_value null, so no share counts or dollar holdings exist at position level.",
+            "relevance": "Blocks per-position market value, share-count and price-implied calculations.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "priced_weight_fraction and unpriced_weight_fraction are both null even though known_weight_fraction is 1.000000000000, so the split between priced and unpriced weight is unreported rather than zero.",
+            "relevance": "Price coverage cannot be inferred; must not be treated as 100% priced.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "The record is labelled synthetic acceptance data: source_name begins \"[Sample data]\", position names begin \"[Sample data]\", and sample_inputs is true.",
+            "relevance": "Any downstream use must carry the synthetic-data label.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          }
+        ],
+        "subjects": [
+          "fund:synthetic_agentic_039e2132",
+          "psn_58a4735938144a63",
+          "pim_355fb05c0553408a",
+          "instrument:SYNTH_A_039e2132",
+          "SYNTHA",
+          "instrument:SYNTH_B_039e2132",
+          "SYNTHB"
+        ],
+        "contradictions": [
+          {
+            "claim": "Internal inconsistency: the envelope reports positions_included false while simultaneously returning a positions array of 2 entries and position_count 2. The position data is present and self-consistent (weights 0.6 + 0.4 = 1.0 matching gross/net exposure 1.0), so this reads as a flag/serialisation inconsistency rather than missing holdings, but it is unresolved from this single read.",
+            "relevance": "Affects confidence in the positions_included flag; does not change the reported weights.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Tension between coverage and limitations: known_weight_fraction is 1.000000000000 and undisclosed_weight_fraction is \"0\", yet priced_weight_fraction is null and the limitations state price and FX coverage has not been reconciled. Full weight knowledge therefore does not imply full price knowledge.",
+            "relevance": "Prevents reading known_weight_fraction as a valuation-readiness signal.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "nav",
+            "blocks": [
+              "dollar valuation of the book",
+              "NAV-based position sizing",
+              "cash/residual weight derivation"
+            ],
+            "reason": "Snapshot nav is null; no fund net asset value is recorded, so dollar-level fund size cannot be established."
+          },
+          {
+            "field": "quantity (per position)",
+            "blocks": [
+              "share-count based exposure",
+              "price-implied market value",
+              "per-position P&L"
+            ],
+            "reason": "quantity is null for both instrument:SYNTH_A_039e2132 and instrument:SYNTH_B_039e2132."
+          },
+          {
+            "field": "market_value (per position)",
+            "blocks": [
+              "position-level contribution in currency",
+              "book attribution in dollars",
+              "market-value-weighted risk aggregation"
+            ],
+            "reason": "market_value is null for both positions, and nav is null, so no dollar holdings exist at any level."
+          },
+          {
+            "field": "priced_weight_fraction / unpriced_weight_fraction",
+            "blocks": [
+              "price coverage assessment",
+              "confidence statement on mark-to-market",
+              "unpriced-residual reporting"
+            ],
+            "reason": "Both are null; the priced versus unpriced split of the 1.000000000000 known weight is unreported."
+          },
+          {
+            "field": "price and FX reconciliation",
+            "blocks": [
+              "mark-to-market valuation",
+              "FX translation (both positions are USD, but no reconciliation evidence exists)",
+              "volatility, correlation and factor-exposure computation requiring a price series"
+            ],
+            "reason": "The snapshot limitation states \"Price and FX coverage has not been reconciled for this snapshot\"; no price observations or FX rates are included in the record."
+          },
+          {
+            "field": "valuation model / scenario revision and risk dataset",
+            "blocks": [
+              "run_valuation",
+              "run_portfolio_scenario",
+              "risk decomposition"
+            ],
+            "reason": "The snapshot contains only holdings and weights; no valuation model revision, scenario revision, expectation set or covariance/risk dataset is present in this record."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": []
+      }
+    },
+    {
+      "agent": "thesis_analyst",
+      "run_id": "agr_d31ef6730947:thesis_analyst:86e51815",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Read both synthetic acceptance records and the thesis assumption projection. Record A states a planned operating margin of 20 percent with an expected range of 18 to 22 percent for fictional Q3 2026 (July\u2013September 2026); record B reports an operating margin of 16 percent for the same fictional quarter. Qualitatively, the reported figure sits below the bottom of the planned range, i.e. a downside surprise. The thesis assumption projection returned assumption_count 0 with an empty assumptions list and empty funds list, so no thesis-level pillars, falsifiers, human conviction or source coverage exist at this cutoff and none of them can be assessed. All data is labelled synthetic acceptance data; no financial figures were computed.",
+        "findings": [
+          {
+            "claim": "Record A states: \"[Sample data] For the fictional quarter July to September 2026, the planned operating margin for Fictional Company Alpha is 20 percent, with an expected range of 18 to 22 percent.\" So the planned operating margin is 20 percent and the stated expected range is 18 to 22 percent, for the fictional Q3 2026 quarter (July to September 2026).",
+            "relevance": "Establishes the expectation baseline (plan and range) against which the reported result is judged.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c"
+            ]
+          },
+          {
+            "claim": "Record B states: \"[Sample data] For the fictional quarter July to September 2026, Fictional Company Alpha reports operating margin of 16 percent. This is synthetic acceptance data, not a real company result.\" The reported operating margin is therefore 16 percent for the same fictional Q3 2026 quarter.",
+            "relevance": "Provides the reported outcome for the same period and entity as record A.",
+            "evidence_ids": [
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          },
+          {
+            "claim": "B's reported figure falls outside A's stated range, on the low side: the reported operating margin is below the bottom of the planned 18 to 22 percent range. The direction of the surprise is therefore negative (downside) relative to plan \u2014 qualitative only, no magnitude computed.",
+            "relevance": "Determines whether the reported result validates or challenges the planned margin expectation.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          },
+          {
+            "claim": "The thesis assumption projection for thesis:synthetic_agentic_039e2132 returned assumption_count 0, with an empty assumptions list and an empty funds list at the cutoff 2026-11-17T21:32:46.818151+00:00. This means no approved thesis-level inputs are present: no pillars, no falsifiers, no human conviction and no source coverage. Consequently none of these can be assessed, and the reported-versus-planned margin gap cannot be mapped to any pillar, falsifier or conviction state.",
+            "relevance": "Defines the limit of what can be concluded: the event can be described but not scored against the thesis.",
+            "evidence_ids": [
+              "ev-12824461ce5623b06203f7015e2cdd77d5413112c1d4dd3f8773a7ebb08b95f4"
+            ]
+          }
+        ],
+        "subjects": [
+          "thesis:synthetic_agentic_039e2132",
+          "fund:synthetic_agentic_039e2132",
+          "Fictional Company Alpha"
+        ],
+        "contradictions": [
+          {
+            "claim": "Expectation-versus-reported tension: record A sets a planned operating margin of 20 percent with an expected range of 18 to 22 percent for fictional Q3 2026, while record B reports an operating margin of 16 percent for the same fictional quarter \u2014 below the stated range. The reported outcome contradicts the planned expectation on the downside.",
+            "relevance": "The core tension the assignment asks to surface; unresolved as to cause because no thesis assumptions exist.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "thesis pillars",
+            "blocks": [
+              "pillar-level assessment of the reported margin",
+              "mapping the surprise to a thesis driver"
+            ],
+            "reason": "The assumption projection returned assumption_count 0 and an empty assumptions list, so no thesis pillars are available to attribute the margin shortfall to."
+          },
+          {
+            "field": "thesis falsifiers",
+            "blocks": [
+              "falsifier proximity assessment"
+            ],
+            "reason": "No falsifiers are present in the projection (assumption_count 0), so it cannot be determined whether the reported figure moves any falsifier closer to triggering."
+          },
+          {
+            "field": "human conviction",
+            "blocks": [
+              "conviction impact assessment"
+            ],
+            "reason": "The projection exposes no human conviction or approved assumption records (empty assumptions and funds lists), so conviction cannot be read or compared with the reported result."
+          },
+          {
+            "field": "source coverage",
+            "blocks": [
+              "coverage adequacy assessment",
+              "confidence in the expectation baseline"
+            ],
+            "reason": "No source coverage is reported for the thesis at this cutoff; the projection's qualification notes that activity and source counts do not set conviction, and in any case no counts were returned."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": []
+      }
+    }
+  ],
+  "specialists": [
+    {
+      "agent": "thesis_analyst",
+      "run_id": "agr_d31ef6730947:thesis_analyst:86e51815",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Read both synthetic acceptance records and the thesis assumption projection. Record A states a planned operating margin of 20 percent with an expected range of 18 to 22 percent for fictional Q3 2026 (July\u2013September 2026); record B reports an operating margin of 16 percent for the same fictional quarter. Qualitatively, the reported figure sits below the bottom of the planned range, i.e. a downside surprise. The thesis assumption projection returned assumption_count 0 with an empty assumptions list and empty funds list, so no thesis-level pillars, falsifiers, human conviction or source coverage exist at this cutoff and none of them can be assessed. All data is labelled synthetic acceptance data; no financial figures were computed.",
+        "findings": [
+          {
+            "claim": "Record A states: \"[Sample data] For the fictional quarter July to September 2026, the planned operating margin for Fictional Company Alpha is 20 percent, with an expected range of 18 to 22 percent.\" So the planned operating margin is 20 percent and the stated expected range is 18 to 22 percent, for the fictional Q3 2026 quarter (July to September 2026).",
+            "relevance": "Establishes the expectation baseline (plan and range) against which the reported result is judged.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c"
+            ]
+          },
+          {
+            "claim": "Record B states: \"[Sample data] For the fictional quarter July to September 2026, Fictional Company Alpha reports operating margin of 16 percent. This is synthetic acceptance data, not a real company result.\" The reported operating margin is therefore 16 percent for the same fictional Q3 2026 quarter.",
+            "relevance": "Provides the reported outcome for the same period and entity as record A.",
+            "evidence_ids": [
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          },
+          {
+            "claim": "B's reported figure falls outside A's stated range, on the low side: the reported operating margin is below the bottom of the planned 18 to 22 percent range. The direction of the surprise is therefore negative (downside) relative to plan \u2014 qualitative only, no magnitude computed.",
+            "relevance": "Determines whether the reported result validates or challenges the planned margin expectation.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          },
+          {
+            "claim": "The thesis assumption projection for thesis:synthetic_agentic_039e2132 returned assumption_count 0, with an empty assumptions list and an empty funds list at the cutoff 2026-11-17T21:32:46.818151+00:00. This means no approved thesis-level inputs are present: no pillars, no falsifiers, no human conviction and no source coverage. Consequently none of these can be assessed, and the reported-versus-planned margin gap cannot be mapped to any pillar, falsifier or conviction state.",
+            "relevance": "Defines the limit of what can be concluded: the event can be described but not scored against the thesis.",
+            "evidence_ids": [
+              "ev-12824461ce5623b06203f7015e2cdd77d5413112c1d4dd3f8773a7ebb08b95f4"
+            ]
+          }
+        ],
+        "subjects": [
+          "thesis:synthetic_agentic_039e2132",
+          "fund:synthetic_agentic_039e2132",
+          "Fictional Company Alpha"
+        ],
+        "contradictions": [
+          {
+            "claim": "Expectation-versus-reported tension: record A sets a planned operating margin of 20 percent with an expected range of 18 to 22 percent for fictional Q3 2026, while record B reports an operating margin of 16 percent for the same fictional quarter \u2014 below the stated range. The reported outcome contradicts the planned expectation on the downside.",
+            "relevance": "The core tension the assignment asks to surface; unresolved as to cause because no thesis assumptions exist.",
+            "evidence_ids": [
+              "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+              "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "thesis pillars",
+            "blocks": [
+              "pillar-level assessment of the reported margin",
+              "mapping the surprise to a thesis driver"
+            ],
+            "reason": "The assumption projection returned assumption_count 0 and an empty assumptions list, so no thesis pillars are available to attribute the margin shortfall to."
+          },
+          {
+            "field": "thesis falsifiers",
+            "blocks": [
+              "falsifier proximity assessment"
+            ],
+            "reason": "No falsifiers are present in the projection (assumption_count 0), so it cannot be determined whether the reported figure moves any falsifier closer to triggering."
+          },
+          {
+            "field": "human conviction",
+            "blocks": [
+              "conviction impact assessment"
+            ],
+            "reason": "The projection exposes no human conviction or approved assumption records (empty assumptions and funds lists), so conviction cannot be read or compared with the reported result."
+          },
+          {
+            "field": "source coverage",
+            "blocks": [
+              "coverage adequacy assessment",
+              "confidence in the expectation baseline"
+            ],
+            "reason": "No source coverage is reported for the thesis at this cutoff; the projection's qualification notes that activity and source counts do not set conviction, and in any case no counts were returned."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": []
+      }
+    },
+    {
+      "agent": "exposure_analyst",
+      "run_id": "agr_d31ef6730947:exposure_analyst:b704ac01",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Read the accepted snapshot psn_58a4735938144a63 (fund:synthetic_agentic_039e2132) once at limit 50. Scope is complete_snapshot, base currency USD, long_only, effective 2026-11-17T20:01:18.676496Z, recorded 2026-11-17T20:02:18.741581Z, accepted by demo-user under import pim_355fb05c0553408a, input_hash 63984906881fbabba3535e468deb44ab230468e9734b34b081b7c5acd7cd266e. It contains 2 positions, both equity/USD, returned in a single page (offset 0, next_offset null): instrument:SYNTH_A_039e2132 (SYNTHA) at weight 0.600000000000 and instrument:SYNTH_B_039e2132 (SYNTHB) at weight 0.400000000000. Weights are fully known (known_weight_fraction 1.000000000000, undisclosed 0, gross and net exposure both 1.000000000000), but the snapshot is flagged sample_inputs=true with freshness_status current and two limitations: sample portfolio inputs, and price/FX coverage not reconciled. Critically, nav is null, and every position has quantity null and market_value null; priced_weight_fraction and unpriced_weight_fraction are both null. So weight-based exposure arithmetic is possible, but no dollar valuation, NAV-based sizing, per-position market value, or price/FX-reconciled risk work can be computed from this snapshot alone. No numbers were imputed. All figures are labelled synthetic acceptance data.",
+        "findings": [
+          {
+            "claim": "Snapshot psn_58a4735938144a63 belongs to fund:synthetic_agentic_039e2132, source_name \"[Sample data] Fictional complete portfolio\", scope complete_snapshot, exposure_basis long_only, base_currency USD, effective_at 2026-11-17T20:01:18.676496Z, recorded_at 2026-11-17T20:02:18.741581Z, accepted_by demo-user, import_id pim_355fb05c0553408a, input_hash 63984906881fbabba3535e468deb44ab230468e9734b34b081b7c5acd7cd266e.",
+            "relevance": "Establishes snapshot identity, scope and provenance for all downstream claims.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "position_count is 2 and both positions were returned in the single page (offset 0, next_offset null, positions_included false at the envelope level).",
+            "relevance": "Confirms the read was complete and no further paging is required.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Position 1: instrument_id instrument:SYNTH_A_039e2132, name \"[Sample data] Fictional Company Alpha\", ticker SYNTHA, asset_class equity, currency USD, weight 0.600000000000; quantity null and market_value null.",
+            "relevance": "Largest position by weight; weight is the only usable sizing figure.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Position 2: instrument_id instrument:SYNTH_B_039e2132, name \"[Sample data] Fictional Company Beta\", ticker SYNTHB, asset_class equity, currency USD, weight 0.400000000000; quantity null and market_value null.",
+            "relevance": "Second position; weight is the only usable sizing figure.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Coverage fields verbatim: holdings_scope \"complete_snapshot\"; known_weight_fraction \"1.000000000000\"; priced_weight_fraction null; unpriced_weight_fraction null; undisclosed_weight_fraction \"0\"; gross_exposure \"1.000000000000\"; net_exposure \"1.000000000000\"; sample_inputs true; freshness_status \"current\".",
+            "relevance": "Verbatim coverage record; shows weights fully known but price coverage unreported.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Limitations list verbatim, two entries: \"Contains sample portfolio inputs\" and \"Price and FX coverage has not been reconciled for this snapshot\".",
+            "relevance": "The snapshot itself disclaims price/FX reconciliation, which is the binding constraint on valuation and risk work.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Snapshot-level nav is null, so no fund net asset value is available from this record.",
+            "relevance": "Blocks any dollar-denominated valuation, NAV-based sizing or cash-weight derivation.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Both positions carry quantity null and market_value null, so no share counts or dollar holdings exist at position level.",
+            "relevance": "Blocks per-position market value, share-count and price-implied calculations.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "priced_weight_fraction and unpriced_weight_fraction are both null even though known_weight_fraction is 1.000000000000, so the split between priced and unpriced weight is unreported rather than zero.",
+            "relevance": "Price coverage cannot be inferred; must not be treated as 100% priced.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "The record is labelled synthetic acceptance data: source_name begins \"[Sample data]\", position names begin \"[Sample data]\", and sample_inputs is true.",
+            "relevance": "Any downstream use must carry the synthetic-data label.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          }
+        ],
+        "subjects": [
+          "fund:synthetic_agentic_039e2132",
+          "psn_58a4735938144a63",
+          "pim_355fb05c0553408a",
+          "instrument:SYNTH_A_039e2132",
+          "SYNTHA",
+          "instrument:SYNTH_B_039e2132",
+          "SYNTHB"
+        ],
+        "contradictions": [
+          {
+            "claim": "Internal inconsistency: the envelope reports positions_included false while simultaneously returning a positions array of 2 entries and position_count 2. The position data is present and self-consistent (weights 0.6 + 0.4 = 1.0 matching gross/net exposure 1.0), so this reads as a flag/serialisation inconsistency rather than missing holdings, but it is unresolved from this single read.",
+            "relevance": "Affects confidence in the positions_included flag; does not change the reported weights.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          },
+          {
+            "claim": "Tension between coverage and limitations: known_weight_fraction is 1.000000000000 and undisclosed_weight_fraction is \"0\", yet priced_weight_fraction is null and the limitations state price and FX coverage has not been reconciled. Full weight knowledge therefore does not imply full price knowledge.",
+            "relevance": "Prevents reading known_weight_fraction as a valuation-readiness signal.",
+            "evidence_ids": [
+              "ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "nav",
+            "blocks": [
+              "dollar valuation of the book",
+              "NAV-based position sizing",
+              "cash/residual weight derivation"
+            ],
+            "reason": "Snapshot nav is null; no fund net asset value is recorded, so dollar-level fund size cannot be established."
+          },
+          {
+            "field": "quantity (per position)",
+            "blocks": [
+              "share-count based exposure",
+              "price-implied market value",
+              "per-position P&L"
+            ],
+            "reason": "quantity is null for both instrument:SYNTH_A_039e2132 and instrument:SYNTH_B_039e2132."
+          },
+          {
+            "field": "market_value (per position)",
+            "blocks": [
+              "position-level contribution in currency",
+              "book attribution in dollars",
+              "market-value-weighted risk aggregation"
+            ],
+            "reason": "market_value is null for both positions, and nav is null, so no dollar holdings exist at any level."
+          },
+          {
+            "field": "priced_weight_fraction / unpriced_weight_fraction",
+            "blocks": [
+              "price coverage assessment",
+              "confidence statement on mark-to-market",
+              "unpriced-residual reporting"
+            ],
+            "reason": "Both are null; the priced versus unpriced split of the 1.000000000000 known weight is unreported."
+          },
+          {
+            "field": "price and FX reconciliation",
+            "blocks": [
+              "mark-to-market valuation",
+              "FX translation (both positions are USD, but no reconciliation evidence exists)",
+              "volatility, correlation and factor-exposure computation requiring a price series"
+            ],
+            "reason": "The snapshot limitation states \"Price and FX coverage has not been reconciled for this snapshot\"; no price observations or FX rates are included in the record."
+          },
+          {
+            "field": "valuation model / scenario revision and risk dataset",
+            "blocks": [
+              "run_valuation",
+              "run_portfolio_scenario",
+              "risk decomposition"
+            ],
+            "reason": "The snapshot contains only holdings and weights; no valuation model revision, scenario revision, expectation set or covariance/risk dataset is present in this record."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": []
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "persisted": false,
+      "comparison": {
+        "actual": "0.160000000000",
+        "method": "actual_minus_expected_relative_to_absolute_expected",
+        "fund_id": "fund:synthetic_agentic_039e2132",
+        "expected": "0.200000000000",
+        "favorable": false,
+        "compatible": true,
+        "visibility": "private",
+        "sample_inputs": true,
+        "absolute_delta": "-0.040000000000",
+        "expectation_id": "exp_1d6c64577933467f",
+        "expected_range": {
+          "lower": "0.18",
+          "upper": "0.22"
+        },
+        "interpretation": "below",
+        "observation_id": "obs_576cffa4cc7b41d1",
+        "range_position": "below",
+        "relative_delta": "-0.200000000000",
+        "incompatibilities": [],
+        "is_prior_expectation": true
+      },
+      "expectation": {
+        "id": "exp_1d6c64577933467f",
+        "value": {
+          "unit": "fraction",
+          "value": "0.200000000000",
+          "currency": null
+        },
+        "period": {
+          "end": "2026-09-30",
+          "kind": "quarter",
+          "start": "2026-07-01",
+          "fiscal_year": 2026,
+          "fiscal_quarter": 3
+        },
+        "fund_id": "fund:synthetic_agentic_039e2132",
+        "owner_id": "demo-user",
+        "entity_id": "instrument:SYNTH_A_039e2132",
+        "metric_id": "synthetic_agentic_margin_039e2132",
+        "rationale": "[Sample data] Fictional prior operating margin assumption for acceptance only.",
+        "thesis_id": null,
+        "visibility": "private",
+        "previous_id": null,
+        "recorded_at": "2026-11-17T20:02:18.938378+00:00",
+        "evidence_ids": [
+          "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c"
+        ],
+        "expected_range": {
+          "lower": "0.18",
+          "upper": "0.22"
+        },
+        "accounting_basis": "sample_operating_margin",
+        "consolidation_scope": "sample_consolidated"
+      },
+      "observation": {
+        "id": "obs_576cffa4cc7b41d1",
+        "value": {
+          "unit": "fraction",
+          "value": "0.160000000000",
+          "currency": null
+        },
+        "period": {
+          "end": "2026-09-30",
+          "kind": "quarter",
+          "start": "2026-07-01",
+          "fiscal_year": 2026,
+          "fiscal_quarter": 3
+        },
+        "owner_id": "demo-user",
+        "entity_id": "instrument:SYNTH_A_039e2132",
+        "metric_id": "synthetic_agentic_margin_039e2132",
+        "visibility": "workspace",
+        "evidence_id": "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1",
+        "recorded_at": "2026-11-17T20:02:18.986680+00:00",
+        "source_kind": "reported",
+        "available_at": "2026-11-17T20:02:18.957889+00:00",
+        "source_scale": "unit",
+        "sample_inputs": true,
+        "supersedes_id": null,
+        "accounting_basis": "sample_operating_margin",
+        "consolidation_scope": "sample_consolidated",
+        "verification_status": "analyst_entered"
+      },
+      "evidence_ids": [
+        "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1",
+        "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c"
+      ],
+      "knowledge_cutoff": "2026-11-17T21:32:46.818151+00:00"
+    }
+  ],
+  "report": {
+    "id": "ibr_4167779b9a774bae",
+    "title": "[Sample data] Fresh supervisor and specialist review",
+    "content_hash": "74d2ffc1a07b36de8fdaacf4e78da608f102b48e470af91c6dfd6d2ff1c490aa",
+    "visibility": "private",
+    "inputs": {
+      "fund": {
+        "id": "fund:synthetic_agentic_039e2132",
+        "name": "[Sample data] Synthetic agentic fund"
+      },
+      "title": "[Sample data] Fresh supervisor and specialist review",
+      "actions": [
+        {
+          "kind": "review_item",
+          "rationale": "[Sample data] Links the already approved accountable private review item to the verified margin-miss finding; the item remains open for human review and this report does not resolve it.",
+          "record_id": "rri_6d59783bfdbf42cc",
+          "finding_id": "ins_490d5b06e90e4cf3"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rri_6d59783bfdbf42cc",
+          "title": "[Sample data] Review fictional margin miss",
+          "due_at": "2026-11-19T20:29:09.805810+00:00",
+          "quotes": [
+            {
+              "id": "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+              "unit": null,
+              "value": "[Sample data] For the fictional quarter July to September 2026, the planned operating margin for Fictional Company Alpha is 20 percent, with an expected range of 18 to 22 percent.",
+              "source_url": null,
+              "available_at": "2026-11-17T20:02:18.848692+00:00",
+              "source_title": "[Sample data] Synthetic prior",
+              "sample_inputs": true
+            },
+            {
+              "id": "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1",
+              "unit": null,
+              "value": "[Sample data] For the fictional quarter July to September 2026, Fictional Company Alpha reports operating margin of 16 percent. This is synthetic acceptance data, not a real company result.",
+              "source_url": null,
+              "available_at": "2026-11-17T20:02:18.957889+00:00",
+              "source_title": "[Sample data] Synthetic reported",
+              "sample_inputs": true
+            }
+          ],
+          "status": "open",
+          "fund_id": "fund:synthetic_agentic_039e2132",
+          "history": [],
+          "overdue": false,
+          "owner_id": "demo-user",
+          "priority": "medium",
+          "revision": "ba0b448464641c68dfde906b43434ee6007abcff46289590164b0d42b436dab1",
+          "fund_name": "[Sample data] Synthetic agentic fund",
+          "finding_id": "ins_490d5b06e90e4cf3",
+          "monitor_id": null,
+          "resolution": null,
+          "visibility": "private",
+          "assignee_id": "demo-user",
+          "description": "[Sample data] Investigate the synthetic operating-margin miss. Keep missing NAV, price, FX and approved thesis pillars explicit. This is a private rehearsal task and does not authorize trading.",
+          "recorded_at": "2026-11-17T20:30:20.051032+00:00",
+          "source_kind": "finding",
+          "evidence_ids": [
+            "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+            "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+          ],
+          "assignee_name": "demo-user",
+          "occurrence_id": null,
+          "resolution_id": null,
+          "initial_due_at": "2026-11-19T20:29:09.805810+00:00",
+          "assignee_active": true,
+          "initial_priority": "medium",
+          "legacy_follow_up": null,
+          "resolution_reason": null,
+          "initial_assignee_id": "demo-user",
+          "published_review_id": null,
+          "observation_check_id": null
+        }
+      ],
+      "audience": "general",
+      "findings": [
+        {
+          "id": "ins_490d5b06e90e4cf3",
+          "claim": "[Sample data] Fictional Company Alpha reported 16 percent operating margin; investigate the difference from the recorded prior expectation.",
+          "quotes": [
+            {
+              "id": "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1",
+              "unit": null,
+              "value": "[Sample data] For the fictional quarter July to September 2026, Fictional Company Alpha reports operating margin of 16 percent. This is synthetic acceptance data, not a real company result.",
+              "source_url": null,
+              "available_at": "2026-11-17T20:02:18.957889+00:00",
+              "source_title": "[Sample data] Synthetic reported",
+              "sample_inputs": true
+            }
+          ],
+          "status": "verified",
+          "revision": 1,
+          "story_id": "sty_66f8930939d741a6",
+          "relevance": {
+            "policy": {
+              "id": null,
+              "rationale": "Baseline review rules; thresholds have not been calibrated against pilot labels.",
+              "urgent_days": 30,
+              "rule_version": "fund-relevance/v1",
+              "material_weight": "0.03",
+              "significant_relative_change": "0.10"
+            },
+            "reason": "A known holding is connected to this development.",
+            "status": "known_exposure",
+            "finding": {
+              "id": "ins_490d5b06e90e4cf3",
+              "claim": "[Sample data] Fictional Company Alpha reported 16 percent operating margin; investigate the difference from the recorded prior expectation.",
+              "status": "verified",
+              "revision": 1,
+              "story_id": "sty_66f8930939d741a6",
+              "available_at": "2026-11-17T20:02:19.004888+00:00"
+            },
+            "fund_id": "fund:synthetic_agentic_039e2132",
+            "novelty": "unknown",
+            "coverage": {
+              "limitations": [
+                "Contains sample portfolio inputs",
+                "Price and FX coverage has not been reconciled for this snapshot"
+              ],
+              "net_exposure": "1.000000000000",
+              "sample_inputs": true,
+              "gross_exposure": "1.000000000000",
+              "holdings_scope": "complete_snapshot",
+              "freshness_status": "current",
+              "known_weight_fraction": "1.000000000000",
+              "priced_weight_fraction": null,
+              "unpriced_weight_fraction": null,
+              "undisclosed_weight_fraction": "0"
+            },
+            "direction": "unknown",
+            "exposures": [
+              {
+                "weight": "0.600000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:SYNTH_A_039e2132",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "[Sample data] Fictional Company Alpha",
+                "review_priority": "medium"
+              }
+            ],
+            "fund_name": "[Sample data] Synthetic agentic fund",
+            "finding_id": "ins_490d5b06e90e4cf3",
+            "input_hash": "5a802b070edca83e60214c0cff530a0dba43d8dd0ec7bd69db32f48cad33e4b6",
+            "visibility": "private",
+            "limitations": [
+              "Review priority is a deterministic workflow rule, separate from evidence verification and predictive confidence.",
+              "Economic links and assessments are attributable analyst judgments; numerical sensitivities are not converted into return forecasts.",
+              "Only named finding subjects and configured economic relationships are evaluated. Source counts do not increase review priority."
+            ],
+            "snapshot_id": "psn_58a4735938144a63",
+            "evidence_ids": [],
+            "rule_version": "fund-relevance/v1",
+            "sample_inputs": true,
+            "review_priority": "medium",
+            "knowledge_cutoff": "2026-11-17T21:32:46.288246+00:00",
+            "rule_contributions": [],
+            "affected_assumptions": [],
+            "snapshot_effective_at": "2026-11-17T20:01:18.676496+00:00",
+            "private_sources_unavailable": false
+          },
+          "available_at": "2026-11-17T20:02:19.004888+00:00",
+          "outside_period": false
+        }
+      ],
+      "snapshot": {
+        "id": "psn_58a4735938144a63",
+        "nav": null,
+        "fund_id": "fund:synthetic_agentic_039e2132",
+        "coverage": {
+          "limitations": [
+            "Contains sample portfolio inputs",
+            "Price and FX coverage has not been reconciled for this snapshot"
+          ],
+          "net_exposure": "1.000000000000",
+          "sample_inputs": true,
+          "gross_exposure": "1.000000000000",
+          "holdings_scope": "complete_snapshot",
+          "freshness_status": "current",
+          "known_weight_fraction": "1.000000000000",
+          "priced_weight_fraction": null,
+          "unpriced_weight_fraction": null,
+          "undisclosed_weight_fraction": "0"
+        },
+        "import_id": "pim_355fb05c0553408a",
+        "positions": [
+          {
+            "name": "[Sample data] Fictional Company Alpha",
+            "ticker": "SYNTHA",
+            "weight": "0.600000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:SYNTH_A_039e2132"
+          },
+          {
+            "name": "[Sample data] Fictional Company Beta",
+            "ticker": "SYNTHB",
+            "weight": "0.400000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:SYNTH_B_039e2132"
+          }
+        ],
+        "recorded_at": "2026-11-17T20:02:18.741581Z",
+        "source_name": "[Sample data] Fictional complete portfolio",
+        "effective_at": "2026-11-17T20:01:18.676496Z",
+        "base_currency": "USD",
+        "exposure_basis": "long_only"
+      },
+      "decisions": [],
+      "visibility": "private",
+      "assumptions": [],
+      "limitations": [
+        "This report covers an explicit selection, not all workspace research or all fund risks.",
+        "Financial observations and source claims retain their recorded provenance and human-review limitations.",
+        "Approved selected quotations may lack a public source identifier; current source entitlement cannot be inferred from the frozen approved excerpt."
+      ],
+      "occurrences": [],
+      "dependencies": [
+        {
+          "id": "psn_58a4735938144a63",
+          "kind": "snapshot"
+        },
+        {
+          "id": "ins_490d5b06e90e4cf3",
+          "kind": "finding",
+          "digest": "6a5f3954a05895f4472e71ccaee4235eeeb4f1eaf3dd504aa5e31333745d32f6",
+          "revision": 1,
+          "story_id": "sty_66f8930939d741a6"
+        },
+        {
+          "id": "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1",
+          "kind": "source",
+          "item_id": "smp_agentic_reported_039e2132",
+          "content_hash": "9d19fe2a8de551cc227d32ef995b3b93a25536bd1a147284dff97af12e653579"
+        },
+        {
+          "id": "baseline",
+          "kind": "policy"
+        },
+        {
+          "id": "rri_6d59783bfdbf42cc",
+          "kind": "review_item",
+          "revision": "ba0b448464641c68dfde906b43434ee6007abcff46289590164b0d42b436dab1"
+        },
+        {
+          "id": "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+          "kind": "source",
+          "item_id": "smp_agentic_prior_039e2132",
+          "content_hash": "cdbaae2aa8783095a5cf2890b55bd74d345e852d55cdbe1a58106eafed0af21e"
+        }
+      ],
+      "period_start": "2026-11-16T21:32:46.288246+00:00",
+      "sample_inputs": true,
+      "scenario_runs": [],
+      "valuation_runs": [],
+      "knowledge_cutoff": "2026-11-17T21:32:46.288246+00:00",
+      "observation_checks": [],
+      "performance_records": []
+    }
+  },
+  "final_answer": "## Report saved \u2014 `ibr_4167779b9a774bae`\n\n**Title:** [Sample data] Fresh supervisor and specialist review \u00b7 **Status:** saved \u00b7 **Visibility:** private \u00b7 **Audience:** general \u00b7 **Lint:** ok, no problems [15][16]\n\n**Report link:** the saved product is `ibr_4167779b9a774bae` in workspace `agentic-synthetic-039e2132`; retrieve it via `reports.report.get` (rendered) or `reports.report_md.get` (markdown) with that product ID. I am not typing a URL I did not receive from a tool.\n\n### Snapshot coverage\nAccepted snapshot `psn_58a4735938144a63`, scope `complete_snapshot`, base currency USD, long-only, effective 2026-11-17T20:01:18.676496Z, accepted by demo-user under import `pim_355fb05c0553408a` [1]. Two positions, both equity/USD, returned in one page: SYNTHA at weight 0.600000000000 and SYNTHB at 0.400000000000 [1]. `known_weight_fraction` 1.000000000000, `undisclosed_weight_fraction` 0, gross and net exposure both 1.000000000000, `sample_inputs` true, freshness `current` [1]. Limitations recorded verbatim: \"Contains sample portfolio inputs\" and \"Price and FX coverage has not been reconciled for this snapshot\" [1].\n\n### Deterministic comparison (compare_expectation)\nExpectation `exp_1d6c64577933467f` (private, prior) vs observation `obs_576cffa4cc7b41d1` (workspace, reported), same metric `synthetic_agentic_margin_039e2132`, same period Q3 2026 (2026-07-01 to 2026-09-30), same accounting basis and consolidation scope \u2014 `compatible: true`, no incompatibilities [4]. Actual 0.160000000000 vs expected 0.200000000000, expected range 0.18\u20130.22; `range_position: below`, absolute delta \u22120.040000000000, relative delta \u22120.200000000000, `is_prior_expectation: true`, `favorable: false` [4]. The expectation was recorded 2026-11-17T20:02:18.938378Z and the observation 2026-11-17T20:02:18.986680Z, so the expectation is genuinely prior, not retrospective [2][3]. Underlying quotes: planned margin 20 percent with an 18\u201322 percent range [5]; reported margin 16 percent [6].\n\n### Specialist statuses\n- **exposure_analyst \u2014 `needs_input`** (run `agr_d31ef6730947:exposure_analyst:b704ac01`) [9]. Read the snapshot once; confirmed weights fully known but `nav` null, and `quantity`/`market_value` null on both positions, with `priced_weight_fraction` and `unpriced_weight_fraction` both null [9]. It flagged two internal tensions: the envelope reports `positions_included: false` while returning 2 positions, and full weight knowledge coexisting with unreconciled price/FX coverage [9].\n- **thesis_analyst \u2014 `needs_input`** (run `agr_d31ef6730947:thesis_analyst:86e51815`) [10]. First attempt returned `incomplete` with no valid structured findings [11]; I revised the assignment once (narrower, exact evidence IDs) and it then returned valid structured output. It confirmed the reported 16 percent sits below the bottom of the planned 18\u201322 percent range \u2014 a downside surprise, qualitative only \u2014 and that the thesis assumption projection returned `assumption_count` 0 with empty assumptions and funds lists [10][8].\n\n### Unresolved coverage (qualifies the review, not re-investigated)\n- **No NAV, no quantity, no market value** \u2192 no dollar valuation, NAV-based sizing, per-position market value, or dollar attribution can be computed [1][9].\n- **Price/FX unreconciled; priced/unpriced weight split null** \u2192 no mark-to-market, FX translation, volatility, correlation or factor-exposure work; full weight knowledge must not be read as valuation readiness [1][9].\n- **No valuation model, scenario revision or risk dataset in the snapshot** \u2192 `run_valuation` and `run_portfolio_scenario` are not runnable on this record [9].\n- **Zero approved thesis assumptions** \u2192 no pillars, falsifiers, human conviction or source coverage exist at this cutoff, so the margin shortfall cannot be mapped to any thesis driver or falsifier [8][10].\n- **`positions_included: false` vs 2 returned positions** \u2014 unresolved serialisation/flag inconsistency; does not change the reported weights [9].\n\n### Review item and linkage\n`rri_6d59783bfdbf42cc` (\"[Sample data] Review fictional margin miss\") is **open**, owner demo-user, due 2026-11-19T20:29:09.805810Z, priority medium, revision `ba0b4484\u2026dab1` [12]. The report links it to finding `ins_490d5b06e90e4cf3` (revision 1, verified, available 2026-11-17T20:02:19.004888Z) as an `review_item` action [7][13]. The saved report renders it as **open** and does not resolve it [15]. Preview returned no blockers and hash `3fbd9b78\u2026d39ca7`, which the save carried as `expected_preview_hash` [13][14].\n\n### What I did not do\nNo new review item, no publication, no schedule activation, no external browsing, no policy change, no trade. The report is a private saved record; the human review remains open and unapproved by me. All figures above are labelled synthetic acceptance data.\n\n**Footnotes**\n\n1. tool:get_portfolio_snapshot (2026-11-17) {ev-e1d8008e1edde82bdd8ffee128783b7f1110b3c5624ab53f26fb55599d232d03}\n2. tool:list_investment_inputs (2026-11-17) {ev-46b01c8b27c72395c69e265ee5f2cb5f04c950d1def32d67bb8370e1a7d8d3eb}\n3. tool:list_investment_inputs (2026-11-17) {ev-ec5b803feadac1462c456bfd905c267d9c7b1f9374da59b5b3ca9ba263587572}\n4. tool:compare_expectation (2026-11-17) {ev-6e97aed57ff7dccf3b86d36a4a13a791758c30955197c5b3e4dcd055f6a95291}\n5. [Sample data] planned operating margin 20 percent, range 18\u201322 percent \u2014 step:synthetic-agentic-acceptance (2026-11-17) {ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c}\n6. [Sample data] reported operating margin 16 percent \u2014 step:synthetic-agentic-acceptance (2026-11-17) {ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1}\n7. tool:insight_get (2026-11-17) {ev-d375b26d7f6f4af1b1c072157d298cd67296a8ae4ab315d0dc171c520ac04dc3}\n8. tool:get_thesis_assumptions (2026-11-17) {ev-12824461ce5623b06203f7015e2cdd77d5413112c1d4dd3f8773a7ebb08b95f4}\n9. tool:task exposure_analyst (2026-11-17) {ev-08a0a1cdb26ffe683bc2a46d3761450b2756c8375c4012391d55bce1bc31c0f8}\n10. tool:task thesis_analyst (2026-11-17) {ev-09302c74f49caa34740ce042d774f07c3a311535ad917ff11503088b65293366}\n11. tool:task thesis_analyst first attempt, incomplete (2026-11-17) {ev-ce0babd8acbaceb05f74bd2b6b8405d06f2fbf6337fb481dc8a65c6331a29aba}\n12. tool:portfolio_read review item (2026-11-17) {ev-5e943dceda4906bb8c7e388213ac2ad5bb282a9d1d720197d01a3d4807856342}\n13. tool:portfolio_read report preview (2026-11-17) {ev-a233f6eeb235c52db69191f084ac4349d53206865c0c2c0c714492f9011bb4cf}\n14. tool:portfolio_action report save (2026-11-17) {ev-99dd1bdc2f531ca4e400c9b81fe27edaa6fef6b53e9b774898022a6e185a45c4}\n15. tool:portfolio_read saved report (2026-11-17) {ev-4524e257396dd5781b69f3cfd2014797fc00e5ab27cf05eff2b82cccf1b80664}\n16. tool:portfolio_read report list (2026-11-17) {ev-b433b3048145566a0d931e2618f82f1b9562f035cbfceeba237150b3c278c8de}",
+  "spend": {
+    "liability_eur_minor": 250,
+    "provider_cost_usd": 0.21398587908,
+    "calls": 242
+  },
+  "cap_eur_minor": 1000,
+  "earlier_citation_failure_chat": "chat_82438a90f90f4283ad97fa4e35960668",
+  "scope": "Synthetic-only fresh review, one task prompt plus exact save approval"
+}

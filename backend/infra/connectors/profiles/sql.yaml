@@ -1,0 +1,10 @@
+type: sql
+auth: full SQLAlchemy URL stored as a secret
+drivers: only drivers installed in the image (psycopg2, sqlite built in; others need an extra)
+cursor: per table, max(cursor column)
+catalog: SQLAlchemy inspector (tables, columns, PK/FK, comments where the dialect supports them)
+reads: opt-in per table
+tag: A
+terms: >
+  Operator-supplied SQL source: read-only, least-privilege credentials in the Fernet secret store; the operator
+  confirms the data's licence and personal-data basis before connecting it.

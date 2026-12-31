@@ -1,0 +1,60 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.36kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load metadata for ghcr.io/astral-sh/uv:0.6.11
+#3 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 127B done
+#4 DONE 0.0s
+
+#5 FROM ghcr.io/astral-sh/uv:0.6.11@sha256:fb91e82e8643382d5bce074ba0d167677d678faff4bd518dac670476d19b159c
+#5 resolve ghcr.io/astral-sh/uv:0.6.11@sha256:fb91e82e8643382d5bce074ba0d167677d678faff4bd518dac670476d19b159c 0.0s done
+#5 DONE 0.0s
+
+#6 [base 1/7] FROM docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+#6 resolve docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 314.01kB 0.1s done
+#7 DONE 0.1s
+
+#8 [base 2/7] RUN apt-get update && apt-get install -y --no-install-recommends build-essential libpq5 curl git ca-certificates gnupg     && install -d /usr/share/postgresql-common/pgdg     && curl -fsSL -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc https://www.postgresql.org/media/keys/ACCC4CF8.asc     && . /etc/os-release     && echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt ${VERSION_CODENAME}-pgdg main" > /etc/apt/sources.list.d/pgdg.list     && apt-get update && apt-get install -y --no-install-recommends postgresql-client-16     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [base 3/7] COPY --from=ghcr.io/astral-sh/uv:0.6.11 /uv /usr/local/bin/uv
+#9 CACHED
+
+#10 [base 4/7] WORKDIR /app
+#10 CACHED
+
+#11 [base 5/7] COPY pyproject.toml uv.lock ./
+#11 CACHED
+
+#12 [base 6/7] RUN uv sync --frozen --no-dev --extra full --no-install-project
+#12 CACHED
+
+#13 [base 7/7] COPY . .
+#13 DONE 2.3s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 1.0s done
+#14 exporting manifest sha256:986cb7c9a9109c65ed96eff383f22eccc72f431df5500e4493bc33100c2d3b80
+#14 exporting manifest sha256:986cb7c9a9109c65ed96eff383f22eccc72f431df5500e4493bc33100c2d3b80 done
+#14 exporting config sha256:ff459d9f94d48d24b588f25f7d84226dfef6c27e80d028126a6b4ad1446216cd done
+#14 exporting attestation manifest sha256:351939c58e408eb22a602c2e1809e34b6ffafb552448dbedde71b55ab28e089c 0.0s done
+#14 exporting manifest list sha256:15f0b24ffac57da425f7b7d9367a76dc92c9506a53624187bf0908f7f182f8f5 done
+#14 naming to docker.io/library/fundthesia-backend:workspace-complete done
+#14 unpacking to docker.io/library/fundthesia-backend:workspace-complete
+#14 unpacking to docker.io/library/fundthesia-backend:workspace-complete 0.7s done
+#14 DONE 1.7s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/ung2xvnko0qv0h20qagq1sji4

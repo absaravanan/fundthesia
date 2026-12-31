@@ -1,0 +1,221 @@
+                                                                   BIT Aggressive                                                              Statements as of 30.10.2026
+
+
+                                                                   Growth R-I (EUR)
+Factsheet | Marketing information                                  WKN: A2QJLA               ISIN: DE000A2QJLA8
+
+
+
+
+Fund details                                                       Investment strategy
+                                                                   The BIT Aggressive Growth fund (formerly BIT Global Fintech Leaders) is an actively managed,
+Fund assets                                     68.4 M EUR
+                                                                   benchmark-independent equity fund that invests globally and sector-agnostically in technology-
+Fund type / legal form                                  UCITS      driven growth companies. As the offensive expression of the BIT Global Technology strategy, it
+                                                                   complements the core portfolio of BIT Global Technology Leaders as well as the more defensive
+Fund domicile                                      Germany         BIT Defensive Growth variant.
+                                                                   The portfolio combines highly concentrated single-stock positions aimed at capturing structural
+Inception date                                   03.05.2021        technology winners with satellite positions in early scaling phases. The focus is on concentrated
+                                                                   positions in companies that may benefit from structural technology-driven and, in particular, AI-
+Fund manager                            BIT Capital GmbH           driven growth processes. Options and derivatives may be used to actively manage market
+                                                                   exposure, the risk profile and the return profile.
+Fund admin                                   HANSAINVEST           Through valuation-sensitive stock selection and the weighting of high-growth companies, the
+                                                                   fund seeks to achieve the most positive possible performance over the recommended
+Custodian                        DONNER & REUSCHEL                 investment horizon of at least five years. The flexible investment approach aims to dynamically
+                                                                   adapt the portfolio to changing market conditions, technological innovation cycles and
+Term                                              Open end
+                                                                   structural shifts within the global technology universe.
+SFDR classification                                   Article 6
+
+
+
+                                                                   Performance since inception1
+
+Conditions
+Minimum investment                                       None
+Min.top up
+                                                         None
+investment
+Registration for sale                            DE, AT, CH
+
+Restrictions                                             None
+
+Management fee                                    1.02% p.a.
+                               Up to 15% over a hurdle
+Performance fee                   rate of 7% with High
+                                       Watermark p.a.              Rolling 12-months performance1
+Ongoing costs                                         1.1% p.a.
+
+Liquidity                                                Daily
+
+Use of income                                Accumulating
+
+Subscription fee                                        3.00%
+
+Redemption fee                                           None
+
+
+
+
+SRI - Risk Indicator                                               Performance & Risk Metrics1
+Recommended holding                                    5 Years                         MTD           2026 YTD         1 Year         3 Years         5 Years     Since inception
+
+                                                                   Performance
+Typically lower return and lower risk                                                 -11.0%          5.3%            -2.3%          236.3%          68.7%           93.0%
+                                                                   (cumulative)
+    1       2        3          4        5        6        7       Performance
+                                                                                         -              -               -            49.8%           11.0%           12.7%
+                         Typically higher return and higher risk   p.a.
+
+                                                                   Volatility p.a.    40.3%           38.7%           39.0%          33.4%           36.1%           35.5%
+
+                                                                   Sharpe ratio          -              -             neg.             1.4             0.2            0.3
+
+
+                                                                   1Source: HANSAINVEST, own calculations; notes: All data is provided in EUR as of the share class launch date.
+
+                                                                   Fund performance is reported after fees. Past performance is no guarantee of future results. Statements as
+                                                                   of 30.10.2026
+
+
+                                                                                                                                                                             1 |3
+                                            BIT Aggressive                                                        Statements as of 30.10.2026
+
+
+                                            Growth R-I (EUR)
+Factsheet | Marketing information           WKN: A2QJLA             ISIN: DE000A2QJLA8
+
+
+
+
+Portfolio details                           Commentary as of 31.10.2026
+Top 102                                     The fund delivered a return of -11.0% in October. Technology stocks, particularly AI
+                                            infrastructure, came under significant pressure. Rising US yields, persistent inflationary
+SK Hynix                             9.8%   pressure and growing concerns over the financing and returns of the AI build-out weighed on
+                                            sentiment. Signs of slowing growth at some frontier labs temporarily added to demand
+IREN                                 9.5%   concerns. The market made little distinction between well-funded companies and more highly
+                                            leveraged business models. At the same time, quarterly results from many hyperscalers and
+Amazon                               9.2%   semiconductor companies confirmed robust operating performance as well as further increases
+                                            in AI infrastructure CapEx planned for 2027.
+Silicon Motion                       5.5%
+                                            IREN was among the largest detractors in the portfolio and was unable to escape the sector-
+Compass Pathways                     5.4%   wide sell-off in neocloud providers. SK Hynix remained comparatively resilient in the weak
+                                            market environment while reporting strong operating results. Operating profit increased by 38%
+Figure Technology                    5.1%   quarter-on-quarter, supported by persistently strong demand for HBM and DRAM.
+TSMC                                 4.9%
+                                            Despite the correction, we remain convinced of the structural build-out of AI infrastructure.
+Lumentum                             4.7%   Persistently strong compute demand supports our view that investment in the AI build-out
+                                            remains economically attractive. Our portfolio combines AI infrastructure, hyperscalers and
+Samsung                              4.4%   technology companies with independent growth drivers. We are selectively using lower prices to
+                                            add exposure where demand and funding are particularly robust, while closely monitoring
+Zijin Mining                         3.8%   developments in AI agents and agentic commerce.
+
+
+
+
+Asset classes2                              Region Allocation (excl. Cash & Derivatives)2
+Equity                              98.8%
+                                                                                         United States                 50.3%
+Cash & Derivatives                   1.2%                                                RoW                           37.3%
+                                                                                         Europe                         8.5%
+                                                                                         China                          3.9%
+
+
+
+
+Currencies2                                 Sector Allocation (excl. Cash & Derivatives) 2
+USD                                 84.3%
+                                                                                         Information Technology        60.5%
+EUR                                 11.8%                                                Health Care                   12.8%
+                                                                                         Consumer Discretionary         9.3%
+HKD                                  3.9%                                                Financials                     7.5%
+                                                                                         Materials                      5.1%
+                                                                                         Communication Services         4.7%
+
+
+
+
+Number of positions2                   28
+
+
+
+                                            2The values shown are subject to change and refer to 30.10.2026
+
+
+
+Source: BIT Capital GmbH
+                                                                                                                                         2|3
+                                                        BIT Aggressive                                                       Statements as of 30.10.2026
+
+
+                                                        Growth R-I (EUR)
+Factsheet | Marketing information                       WKN: A2QJLA           ISIN: DE000A2QJLA8
+
+
+
+
+Contact details                                         Opportunities & Risks
+sales@bitcap.com                                        Opportunities: Technology stocks offer significant long-term return potential. Through
+                                                        successful single-stock selection, active management may provide the opportunity to generate
+                                                        additional returns.
+Disclaimer                                              Risks: The BIT Aggressive Growth fund actively invests in high-growth technology companies and
+This is a marketing material.                           may therefore be subject to fluctuations in value. The fund invests independently of a
+Please read the prospectus and the key                  benchmark. The technology sector may underperform the broader market. General, geographic
+information document (PRIIPs KID) before making a       and geopolitical country risks as well as currency risks may negatively affect performance. Due
+final investment decision. Legal basis of the
+investment in the fund is the PRIIPs KID, the
+                                                        to its concentration in a limited number of individual securities, the fund’s performance is highly
+currently valid prospectus, the most recent             dependent on the performance of individual holdings. Although the fund seeks to generate
+audited annual report and the most recent               steady capital appreciation, this cannot be guaranteed. If fund units are sold at a time when the
+unaudited semi-annual report. The aforementioned        redemption price is below the purchase price, the invested capital will not be fully returned.
+documents are available free of charge in German        However, the investor’s risk is limited to the amount invested. Investors should understand
+from HansaInvest (Hanseatische Investment-              these risks before making an investment decision in relation to these financial instruments. An
+GmbH), Kapstadtring 8, 22297 Hamburg (check             investment in this fund is therefore suitable for investors with a long investment horizon and the
+https://fondswelt.hansainvest.com/de/fondswelt/
+fondsuebersicht). Risks can be found in the
+                                                        corresponding willingness and ability to bear risk.
+prospectus. The PRIIPs KID must be made available
+prior to the investment. The tax treatment depends      Please read the sales prospectus, mainly the risk information within the sales prospectus, to
+on the individual circumstances of each investor.       overview all opportunities and risks.
+This marketing material is for information purposes
+only and does not constitute a solicitation to buy or
+sell shares of the fund. In particular, the recipient
+is recommended, if necessary with the assistance
+of an advisor, to check the information with regard
+to its compatibility with one owns personal
+circumstances, legal, regulatory, tax and other
+consequences. No assurance can be made that the
+investment objectives will be achieved. This            BIT Capital - Berlin Investment Technologies
+marketing material is directed exclusively to
+interested parties in countries in which the fund is    BIT Capital is an asset manager combining the expertise of an industry leader in asset
+authorized for public distribution.                     management with the agility and drive of a young technology company. The actively managed
+                                                        equity and crypto funds empower investors to benefit from both mass-market potential of
+The fund was established under German law and is        established technologies and the high growth potential of emerging technologies and their
+authorized for distribution in Germany, Austria and
+                                                        adoption leaps. At BIT Capital analysts and algorithms wotk together as a team, where humans
+Switzerland. The fund may not be publicly offered
+for sale in the United States of America or for the     and technology complement and enhance each other.
+benefit of U.S. persons.                                The experienced BIT Capital team comprises 40 professionals includes a 20-person investment
+                                                        team made up of financial market experts, sector specialists, data engineers and software
+Past performance, simulations or forecasts are not      developers. With its investment products, BIT Capital offers investors the opportunitiy to
+a reliable indicator for future performance. The        participate in the future growth of an increasingly technologized world. Driven by our core
+gross performance according to the BVI method           philosophy "Ahead of the Curve" - we position ourselves to be where megatrends and major
+does not take into account the costs charged on
+                                                        investment opportunities of the future already taking shape.
+issuance and redemption of shares (subscription
+fee and redemption fee) and fees incurred during        In doing so, the BIT Capital Team navigates the constantly evolving landscape of complex
+the holding period (e.g. transaction costs). If an      technology sectors and identifies tomorrow's industry leaders at an early stage for its investors.
+investor wants to invest shares for EUR 1,000.00,
+with a subscription fee of 3% the investor must pay
+EUR 1,030.00. The investor may incur custody costs
+and other costs, which reduce the performance. It
+should be noted that the value of the acquired
+shares may fluctuate due to fluctuation in the
+underlying investments of the fund and the listing
+of the securities.
+
+
+
+
+                                                                                                                                                      3| 3
+

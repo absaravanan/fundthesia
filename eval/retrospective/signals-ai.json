@@ -1,0 +1,199 @@
+[
+  {
+    "signal_id": "S0001",
+    "direction": "abstain",
+    "rationale": "Anthropic reports a Singapore office and MOU, and explicitly names in-region inference on Amazon Bedrock. This establishes a distribution channel, but provides no incremental AWS spending, contract value or earnings effect. A positive Amazon price implication is speculative and insufficient to choose outperformance versus SPY over five sessions.",
+    "evidence_ids": [
+      "ev-f81382c7487c4e7ddfc06e29d92ad81d300f434298e00461ca60d0b8dd4bb236",
+      "ev-775562bd5229008930c2162f090d447614deb996454fcef9e6fc2f8c1dafdef5"
+    ]
+  },
+  {
+    "signal_id": "S0002",
+    "direction": "abstain",
+    "rationale": "The paper reports Station benchmark improvements and uses Meta Reflection as a method name. That phrase does not establish a development at listed issuer Meta Platforms. There is no defensible META-specific economic mechanism or five-session relative-return direction.",
+    "evidence_ids": [
+      "ev-9ec140821e012c1a2f4f734ae2d1f4ef07e99a54e3080a627057d20e5d395aec",
+      "ev-83b08d1fd8a2d99eecdf41ae25c3368a4554b5848d32ea71b63b3396473cb3e4"
+    ]
+  },
+  {
+    "signal_id": "S0003",
+    "direction": "abstain",
+    "rationale": "NVIDIA releases a driving research model and additional dataset labels. These observations support research activity, but establish no commercial order, deployment revenue or material cost change. Turning benchmark progress into five-session NVDA outperformance would be speculative.",
+    "evidence_ids": [
+      "ev-949bdf6fb8633108a467e8360ba46988b15eab9f124bde637fc3471b57e200a5",
+      "ev-c61e8175eea4c40872b6d42f4d3c0e4411a4dfc90b07781fb2103186b7edad08",
+      "ev-300295e827e34c923879b17628c86061f7dc47269f935c35de3379c8cc8b633a"
+    ]
+  },
+  {
+    "signal_id": "S0004",
+    "direction": "abstain",
+    "rationale": "Google DeepMind publishes a ten-task evaluation benchmark for multimodal work. This is research infrastructure, with no demonstrated customer adoption, monetization or issuer earnings effect. It does not support a five-session GOOGL direction versus SPY.",
+    "evidence_ids": [
+      "ev-5cfc35b5125806aacf08120fedc74754948960befe7f72aa576aa92176130cff",
+      "ev-70f4fd076d9a4ce3ecfd4b6e7eae71051ff27b7cc40648e0119b059e1de328bc",
+      "ev-86d4566bb2d76eac3f2719faa4e22210152e7a738793b3c9c71ac51dfc37dd3e"
+    ]
+  },
+  {
+    "signal_id": "S0005",
+    "direction": "abstain",
+    "rationale": "Public SynthID availability and named partners demonstrate distribution of a watermark detector and integration with Google products. No revenue, paid adoption, cost savings or competitive financial impact is quantified. A reputational benefit is possible but does not establish five-session GOOGL outperformance.",
+    "evidence_ids": [
+      "ev-9d3615c1151c527d0e719c9f735afcf3d8af32f41ffdc0c120d641b0738433bc",
+      "ev-7965d26bf4bca3ccddfdc4c1686881e04cc25a09b1d8677a56710952377feaf7",
+      "ev-ade5362a12a64c5097fc6be4ae247969c511b9a7fb3e521ffe578d5c5bd3ed97",
+      "ev-454c2a333cde53a4f1e312586e86807cdad4899a18710da6279f5ac05673090f"
+    ]
+  },
+  {
+    "signal_id": "S0006",
+    "direction": "abstain",
+    "rationale": "Claude Code adds permission-mode support and fixes across several cloud providers, explicitly including Amazon Bedrock. The release does not establish incremental AWS demand or material economics; improved compatibility alone is insufficient to infer AMZN outperformance over five sessions.",
+    "evidence_ids": [
+      "ev-6fe38e07c44ba3b9ddd756aadf727eb860ce3743f2a591ee68adf118264468fd",
+      "ev-e1ac3a164e49c4a1619f2956f8df1bd3aa5bccfe78917ff3ace1c9cc7f1d8fa1",
+      "ev-388f0c28f59b73dd42dbfe717bcf6ecf630cde9dd69ea84161edd9d8ad110bfe"
+    ]
+  },
+  {
+    "signal_id": "S0007",
+    "direction": "abstain",
+    "rationale": "The Meta FAIR benchmark reports offline safety and task-success measurements, primarily comparing other providers. Publishing this evaluation does not establish a change in Meta revenue, costs or competitive economics. Neither five-session META outperformance nor underperformance follows from these observations.",
+    "evidence_ids": [
+      "ev-01407bd8c57c14b023202e6a3a3466af7da891ad2939c43a5edf2a0a5f416de7",
+      "ev-73e4b5ab763652b353af3636721d65fed3ef4cb7dddb252c633c5d37cbbe4fe0",
+      "ev-5ccebd975e242b757ed3a4dd2e9c4c7778dd9c18397a8057a072b96ec0a8e5df"
+    ]
+  },
+  {
+    "signal_id": "S0008",
+    "direction": "abstain",
+    "rationale": "Neuro-VL reports specialized neuroimaging advantages over general-purpose Google models, with access to clinical training data identified as a distinction. This is a bounded research comparison, not evidence of lost Google customers or material revenue displacement. A five-session GOOGL short would require unsupported extrapolation.",
+    "evidence_ids": [
+      "ev-33a5aef62461e711fd59142c19f5110749ae03b8aa9fa037dab82e81867f8945",
+      "ev-b026f6dabe8da10df456901e12a13c84786b4df97ce7cd71a57490c75bfeb3fe",
+      "ev-0534ad5aa1e92f79fa0b29a3f5fa1c1ed8c1bb4394e3b54404447435971d8990",
+      "ev-50027289ced464ab878f938f8f2a820d2aefde951df02cf45deed81ee8a260bc"
+    ]
+  },
+  {
+    "signal_id": "S0009",
+    "direction": "abstain",
+    "rationale": "The energy study uses NVIDIA H100 hardware and measures higher energy per agentic request alongside caching savings. Hardware use in a paper is not an NVIDIA order catalyst, and greater compute intensity could affect demand and efficiency in opposing ways. No issuer-specific five-session relative-return direction is substantiated.",
+    "evidence_ids": [
+      "ev-7387c7961fba29b289ff4c32b5eaba405c0caef0b7b7ede532b4ee8fc2d51681",
+      "ev-35291285c0c816a4798e92a35e12ea20f5c517d52d0a905ffc01ec992167ffc6",
+      "ev-f4a722e488699a14892c2b7071b4fa69f23d33439e3aba2550f4603329a20500"
+    ]
+  },
+  {
+    "signal_id": "S0010",
+    "direction": "abstain",
+    "rationale": "Sable demonstrates proof generation on one NVIDIA Blackwell GPU and reports substantial proof overhead. The paper establishes a technical workload, not commercial adoption or incremental GPU orders. Any NVDA demand or price implication over five sessions remains speculative.",
+    "evidence_ids": [
+      "ev-edcc0681991234784d86dc055bcf32b87000335f5e662cdeebfe04f6e478ba69",
+      "ev-4c1c85a33bbb38ed620ae6c827d46bd4d94fd087b0dc35aa4a2bec3c6bc1738f",
+      "ev-84eb61068a1517383d0396331bfb2af80253597da52d58d9b1e67dd60e9a1af4"
+    ]
+  },
+  {
+    "signal_id": "S0011",
+    "direction": "abstain",
+    "rationale": "Experiments in NVIDIA's open-source harness report improved agent scores and reduced tokens or prefill compute, with heterogeneous model behavior. No NVIDIA product revenue or material cost effect is established; efficiency could also change demand in opposing ways. The evidence does not justify a five-session NVDA direction.",
+    "evidence_ids": [
+      "ev-9be9484e0594ed8bd9359be3d49200f735d712912c21a20c8ebd197fb22b25be",
+      "ev-66dde69d04f5218c0894359d143a921afb75ce292e46bfe802f4938744b9e863",
+      "ev-3b252a20a5fc2a429ea0f8224e4aabd39c1166cb30dc3aaccfbece29d1fb3149",
+      "ev-b828fd471914df26e5dddaf486c12c96afca0e34dcfeeb8495672c65a62b108b",
+      "ev-8635c3d33fce237f5c65ea80920b50d4925e9030131e10c8816ae6ca5622915f"
+    ]
+  },
+  {
+    "signal_id": "S0012",
+    "direction": "abstain",
+    "rationale": "Google reports four Gemini agents completing Minecraft autonomously in a sandbox. This demonstrates a bounded capability, without commercial availability, paid usage or financial consequences. Extrapolating the demonstration to GOOGL outperformance over five sessions is unsupported.",
+    "evidence_ids": [
+      "ev-7bdf1c9f5f47391f7ca32e4dd1557941f5a89276f326ea7a46f7680fc45e3c15",
+      "ev-d27c06d16193ac38783dbe45470fa939370a030ca0b45dbe020d4e3d38b979ea",
+      "ev-77b018a5f3024861087ffe84824711d078ffcd90e2507232a4e3c8554a42b629"
+    ]
+  },
+  {
+    "signal_id": "S0013",
+    "direction": "abstain",
+    "rationale": "NVIDIA is named among SynthID ecosystem partners, but the observed release is Google's public watermark detector. The evidence supplies no NVIDIA contract value, sales effect or material cost implication. Partner inclusion alone does not justify five-session NVDA outperformance.",
+    "evidence_ids": [
+      "ev-9d3615c1151c527d0e719c9f735afcf3d8af32f41ffdc0c120d641b0738433bc",
+      "ev-7965d26bf4bca3ccddfdc4c1686881e04cc25a09b1d8677a56710952377feaf7",
+      "ev-ade5362a12a64c5097fc6be4ae247969c511b9a7fb3e521ffe578d5c5bd3ed97"
+    ]
+  },
+  {
+    "signal_id": "S0014",
+    "direction": "abstain",
+    "rationale": "Codex Security adds Amazon Bedrock as an optional inference provider alongside alternatives while retaining OpenAI as default. This creates a possible usage channel, but no customer migration, spend or material AWS impact is demonstrated. A five-session AMZN long would rest on unsubstantiated uptake.",
+    "evidence_ids": [
+      "ev-f88d04bf70cd2d0c312c1c5caa491e08943e5eb7d7d13bcfda0480ec529c15f9",
+      "ev-795c6a0c11ffc751a17e83b081f063996ab49d2b36989d4a95db48c8b0d5f2ec"
+    ]
+  },
+  {
+    "signal_id": "S0015",
+    "direction": "abstain",
+    "rationale": "Cadence uses Google TimesFM-3 and reports domain-specific compression gains alongside weak or negative results elsewhere. This establishes a research application, not a Google commercial product or financial catalyst. No defensible five-session GOOGL direction follows.",
+    "evidence_ids": [
+      "ev-5cd1f465d76512b9aee4b4cc9e84628f4aef1cd4940fbf22b2512e229fd7b2c6",
+      "ev-135ef895ccb2ba4e8adec495dd726dc702ec6e78fa338544fd5c7681ca21d55a",
+      "ev-52137e265783c31d7cf27ef73a1c7dd749af78d75bf56f08aedcb18c3bf76f01",
+      "ev-5041332ecd4f5156ea616f648d4a7db56f63a319eb54905d34bf9607822b3a5f"
+    ]
+  },
+  {
+    "signal_id": "S0016",
+    "direction": "abstain",
+    "rationale": "The supplied repository description identifies an official ForeSpark implementation for speculative decoding. It gives no measured production savings, deployment scale or revenue impact at Meta. A five-session META price implication would be speculative.",
+    "evidence_ids": [
+      "ev-8c8e0e8d5346051e0fa4177322d8a4a6515161ae756d161f7ff97312a58d6078"
+    ]
+  },
+  {
+    "signal_id": "S0017",
+    "direction": "abstain",
+    "rationale": "Google describes protein watermarking and an open research release. Potential verification and biosecurity utility is stated, but paid adoption, licensing revenue and material issuer economics are not established. The evidence is insufficient for five-session GOOGL outperformance.",
+    "evidence_ids": [
+      "ev-0d207c3b5b67adb48a6e18bfd7b46e7ad20f6a532c4310afcc3a715a8274bfa2",
+      "ev-45ffa44e773d7f39156fa3f09b3bbb33b5ca93abca5e4ca6cce7bb833c5ca691",
+      "ev-347ffd867f6e550d797ed64a9fd16e8c54931a8986cbb6ee41b4b9ac03e54d74",
+      "ev-2d0ff1898f1b04b85280b482766c824c92a0598fc716c8ef44fbba8d7c5df4a2"
+    ]
+  },
+  {
+    "signal_id": "S0018",
+    "direction": "abstain",
+    "rationale": "Claude Code adds Code Mode support on Bedrock and Claude Platform on AWS, alongside competing clouds, plus telemetry and reliability changes. These are compatibility observations without evidence of incremental AWS consumption or material earnings impact. They do not establish an AMZN direction versus SPY over five sessions.",
+    "evidence_ids": [
+      "ev-e0e1cb17fb94da226382b100f9ff72cf1a7ed3e6a8b39a14f574484ccdd2bde8",
+      "ev-cddaa71d840fcdf9f3ddd3e2c5d3bddb805a53207a44e2a37df2abc41c5d2583",
+      "ev-f17912806c0f7659b5a0c9788133d0941ed773cf252d8487f532752b3bcedcca"
+    ]
+  },
+  {
+    "signal_id": "S0019",
+    "direction": "abstain",
+    "rationale": "DetectorScope's brief description states a research purpose for auditable AI text detection. It contains no performance results, commercial rollout or Alphabet financial mechanism. No five-session GOOGL relative-return direction is supportable.",
+    "evidence_ids": [
+      "ev-2fdfbe6e7f206ead1573964cf31b81289b3d88c44527873607bb9a691bd68dce"
+    ]
+  },
+  {
+    "signal_id": "S0020",
+    "direction": "abstain",
+    "rationale": "HEAR is described as an audio-bias evaluation dataset with diverse human recordings. The description supplies no Meta commercial adoption, cost benefit or material financial consequence. Inferring five-session META outperformance or underperformance would be speculative.",
+    "evidence_ids": [
+      "ev-a2c19e33cf7fb51ac99445ebf139278bc2c3e3d01534f2921d6c8861089e320f"
+    ]
+  }
+]

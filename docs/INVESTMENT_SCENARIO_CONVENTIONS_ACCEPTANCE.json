@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-17",
+  "database": "fundthesia_investment_launcher_20261117",
+  "positive": {
+    "foreign_cash": {
+      "scenario_id": "psr_735a454fb0d34848",
+      "status": "complete",
+      "cases": [
+        {
+          "name": "Fictional FX cash stress",
+          "rationale": "Explicit local return and FX shocks for a fictional foreign-currency cash balance.",
+          "contributions": [
+            {
+              "instrument_id": "instrument:NVDA",
+              "local_total_return": "-0.2",
+              "fx_return": null,
+              "base_currency_return": "-0.200000000000",
+              "current_contribution": "-0.120000000000",
+              "proposed_contribution": "-0.100000000000",
+              "contribution_change": "0.020000000000"
+            },
+            {
+              "instrument_id": "instrument:sample_eur_cash_be53e7cc",
+              "local_total_return": "0.1",
+              "fx_return": "-0.1",
+              "base_currency_return": "-0.010000000000",
+              "current_contribution": "-0.004000000000",
+              "proposed_contribution": "-0.005000000000",
+              "contribution_change": "-0.001000000000"
+            }
+          ],
+          "missing_instruments": [],
+          "scope": "total_portfolio",
+          "known_current_contribution": "-0.124000000000",
+          "known_proposed_contribution": "-0.105000000000",
+          "known_contribution_change": "0.019000000000",
+          "current_portfolio_return": "-0.124000000000",
+          "proposed_portfolio_return": "-0.105000000000"
+        }
+      ],
+      "exposure": {
+        "current_net": "0.600000000000",
+        "proposed_net": "0.500000000000",
+        "current_gross": "0.600000000000",
+        "proposed_gross": "0.500000000000",
+        "current_cash": "0.400000000000",
+        "proposed_cash": "0.500000000000"
+      }
+    },
+    "missing_prices": {
+      "scenario_id": "psr_6b0a7f9a1edc4f29",
+      "status": "incomplete",
+      "cases": [
+        {
+          "name": "Fictional equity stress",
+          "rationale": "User-defined fictional price shocks; these are not predicted investment outcomes.",
+          "contributions": [],
+          "missing_instruments": [
+            "instrument:NVDA",
+            "instrument:MSFT"
+          ],
+          "scope": "known_sleeve",
+          "known_current_contribution": null,
+          "known_proposed_contribution": null,
+          "known_contribution_change": null,
+          "current_portfolio_return": null,
+          "proposed_portfolio_return": null
+        }
+      ],
+      "exposure": {
+        "current_net": "1.000000000000",
+        "proposed_net": "1.000000000000",
+        "current_gross": "1.000000000000",
+        "proposed_gross": "1.000000000000",
+        "current_cash": "0.000000000000",
+        "proposed_cash": "0.000000000000"
+      }
+    },
+    "partial": {
+      "scenario_id": "psr_09549d4d234f4f31",
+      "status": "partial_coverage",
+      "cases": [
+        {
+          "name": "Fictional equity stress",
+          "rationale": "User-defined fictional price shocks; these are not predicted investment outcomes.",
+          "contributions": [
+            {
+              "instrument_id": "instrument:NVDA",
+              "local_total_return": "-0.2",
+              "fx_return": null,
+              "base_currency_return": "-0.200000000000",
+              "current_contribution": "-0.080000000000",
+              "proposed_contribution": "-0.060000000000",
+              "contribution_change": "0.020000000000"
+            },
+            {
+              "instrument_id": "instrument:MSFT",
+              "local_total_return": "-0.1",
+              "fx_return": null,
+              "base_currency_return": "-0.100000000000",
+              "current_contribution": "-0.030000000000",
+              "proposed_contribution": "-0.040000000000",
+              "contribution_change": "-0.010000000000"
+            }
+          ],
+          "missing_instruments": [],
+          "scope": "known_sleeve",
+          "known_current_contribution": "-0.110000000000",
+          "known_proposed_contribution": "-0.100000000000",
+          "known_contribution_change": "0.010000000000",
+          "current_portfolio_return": null,
+          "proposed_portfolio_return": null
+        }
+      ],
+      "exposure": {
+        "current_net": "0.700000000000",
+        "proposed_net": "0.700000000000",
+        "current_gross": "0.700000000000",
+        "proposed_gross": "0.700000000000",
+        "current_cash": "0.000000000000",
+        "proposed_cash": "0.000000000000"
+      }
+    },
+    "signed": {
+      "scenario_id": "psr_cdda978016e449f0",
+      "status": "complete",
+      "cases": [
+        {
+          "name": "Fictional equity stress",
+          "rationale": "User-defined fictional price shocks; these are not predicted investment outcomes.",
+          "contributions": [
+            {
+              "instrument_id": "instrument:NVDA",
+              "local_total_return": "-0.2",
+              "fx_return": null,
+              "base_currency_return": "-0.200000000000",
+              "current_contribution": "-0.160000000000",
+              "proposed_contribution": "-0.140000000000",
+              "contribution_change": "0.020000000000"
+            },
+            {
+              "instrument_id": "instrument:sample_cash_42255b8e",
+              "local_total_return": "0",
+              "fx_return": null,
+              "base_currency_return": "0.000000000000",
+              "current_contribution": "0.000000000000",
+              "proposed_contribution": "0.000000000000",
+              "contribution_change": "0.000000000000"
+            },
+            {
+              "instrument_id": "instrument:MSFT",
+              "local_total_return": "-0.1",
+              "fx_return": null,
+              "base_currency_return": "-0.100000000000",
+              "current_contribution": "0.020000000000",
+              "proposed_contribution": "0.010000000000",
+              "contribution_change": "-0.010000000000"
+            }
+          ],
+          "missing_instruments": [],
+          "scope": "total_portfolio",
+          "known_current_contribution": "-0.140000000000",
+          "known_proposed_contribution": "-0.130000000000",
+          "known_contribution_change": "0.010000000000",
+          "current_portfolio_return": "-0.140000000000",
+          "proposed_portfolio_return": "-0.130000000000"
+        }
+      ],
+      "exposure": {
+        "current_net": "0.600000000000",
+        "proposed_net": "0.600000000000",
+        "current_gross": "1.000000000000",
+        "proposed_gross": "0.800000000000",
+        "current_cash": "0.400000000000",
+        "proposed_cash": "0.400000000000"
+      }
+    }
+  },
+  "negative": [
+    {
+      "case": "unfunded_increase",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "short_in_long_only",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "negative_cash",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "wrong_fx_direction",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "foreign_shock_wrong_currency",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "missing_foreign_fx_shock",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "base_currency_separate_fx_shock",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "nonfinite_weight",
+      "status": 422,
+      "code": "invalid_input"
+    },
+    {
+      "case": "cash_wrong_instrument_price",
+      "status": 422,
+      "code": "invalid_input"
+    }
+  ],
+  "snapshots_scenario_revisions_runs_reports_unchanged": true,
+  "unit_tests": false,
+  "main_bit_modified": false,
+  "limits": [
+    "Uses existing accepted isolated sample scenarios and their original acquisition cutoffs with current authority guards.",
+    "Does not establish live FX pricing or calendar/provider correctness."
+  ],
+  "unsupported_asset_fixture": {
+    "date": "2026-11-17",
+    "database": "fundthesia_investment_launcher_20261117",
+    "fund_id": "fund:sample_unsupported_asset_565755eb",
+    "instrument_id": "instrument:sample_bond_565755eb",
+    "snapshot_id": "psn_2f2e3bf42d3c4f29",
+    "generic_holdings_retains_bond_classification": true,
+    "equity_cash_scenario_rejected": 422,
+    "error": {
+      "code": "invalid_input",
+      "message": "This scenario template supports explicitly classified listed equities and cash only",
+      "retryable": false,
+      "detail": "This scenario template supports explicitly classified listed equities and cash only",
+      "field_errors": []
+    },
+    "previous_snapshots_unchanged": true,
+    "no_scenario_revision_or_run_created": true,
+    "new_sample_imports_and_snapshots": 1,
+    "main_bit_modified": false,
+    "unit_tests": false
+  },
+  "scope": "Current API equity/cash, foreign FX, signed/partial/missing inputs and invalid/unsupported scenario boundaries"
+}

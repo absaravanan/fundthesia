@@ -1,0 +1,225 @@
+                                                                   BIT Global                                                                  Statements as of 30.10.2026
+
+
+                                                                   Crypto Leaders I-I (EUR)
+Factsheet | Marketing information                                  WKN: A3CNGL               ISIN: DE000A3CNGL5
+
+
+
+
+Fund details                                                       Investment strategy
+                                                                   The BIT Global Crypto Leaders fund is an actively and independently from a benchmark managed
+Fund assets                                   186.9 M EUR
+                                                                   equity fund that invests in companies in the blockchain and crypto sector.
+Fund type / legal form                                  UCITS      The Fund aims to achieve positive performance over the recommended investment horizon of at
+                                                                   least ten years by selecting innovative growth companies that offer essential products and
+Fund domicile                                      Germany         services in the blockchain and crypto sector. This is supplemented with an exposure of up to
+                                                                   25% of crypto assets via ETPs. The Fund’s investment team works with a structured investment
+Inception date                                   01.09.2021        process that incorporates classic, bottom-up fundamental analysis and innovative use of
+                                                                   alternative data sources to assess the value of a stock.
+Fund manager                            BIT Capital GmbH           The Fund's investment strategy is focused on selecting stocks and crypto assets that have the
+                                                                   potential to multiply in value over the next few years.
+Fund admin                                   HANSAINVEST
+
+Custodian                        DONNER & REUSCHEL
+
+Term                                              Open end
+
+SFDR classification                                   Article 6
+
+
+
+                                                                   Performance since inception1
+
+Conditions
+Minimum investment                                    5 M EUR
+Min.top up
+                                                         None
+investment
+Registration for sale                            DE, AT, CH
+
+Restrictions                                             None
+
+Management fee                                   0.87% p.a.
+                               Up to 15% over a hurdle
+Performance fee                   rate of 7% with High
+                                       Watermark p.a.              Rolling 12-months performance1
+Ongoing costs                                      0.9% p.a.
+
+Liquidity                                                Daily
+
+Use of income                                Accumulating
+
+Subscription fee                                         None
+
+Redemption fee                                           None
+
+
+
+
+SRI - Risk Indicator                                               Performance & Risk Metrics1
+Recommended holding                                   10 Years                         MTD           2026 YTD         1 Year         3 Years         5 Years     Since inception
+
+                                                                   Performance
+Typically lower return and lower risk                                                 -20.5%          -10.0%         -40.2%          176.7%          -24.9%          -21.5%
+                                                                   (cumulative)
+    1       2        3          4        5        6        7       Performance
+                                                                                         -              -               -            40.4%           -5.6%           -4.6%
+                         Typically higher return and higher risk   p.a.
+
+                                                                   Volatility p.a.    53.4%           59.8%           61.7%          64.4%           63.4%           62.8%
+
+                                                                   Sharpe ratio          -              -             neg.             0.6            neg.            neg.
+
+
+                                                                   1Source: HANSAINVEST, own calculations; notes: All data is provided in EUR as of the share class launch date.
+
+                                                                   Fund performance is reported after fees. Past performance is no guarantee of future results. Statements as
+                                                                   of 30.10.2026
+
+
+                                                                                                                                                                              1 |3
+                                            BIT Global                                                          Statements as of 30.10.2026
+
+
+                                            Crypto Leaders I-I (EUR)
+Factsheet | Marketing information           WKN: A3CNGL             ISIN: DE000A3CNGL5
+
+
+
+
+Portfolio details                           Commentary as of 31.10.2026
+Top 102                                     The fund delivered a return of -20.5% in October. Crypto assets came under pressure in October
+                                            alongside technology and AI infrastructure stocks. BTC fell 6.0% and ETH 15.1%, both in EUR.
+IREN                                9.4%    Rising US yields, persistent inflationary pressure and ongoing geopolitical tensions in the Middle
+                                            East weighed on markets. Weaker results from major technology companies, the sell-off in
+Hut8                                9.4%    CoreWeave bonds and concerns over the financing of the AI boom further increased risk
+                                            aversion.
+Terawulf                            9.3%
+                                            Additional pressure came from the Binance hack at the end of October. Despite losses of around
+Riot                                8.6%    USD 6.3 billion, Bitcoin only sold off sharply for a brief period; Binance announced that it would
+                                            fully reimburse the losses. We were not directly affected and held no BNB position. Hyperliquid
+HYPE                                4.8%    was a positive exception: subject to regulatory approval, ICE is set to become the exclusive
+                                            operator of a regulated US market for Hyperliquid-based perpetuals and is taking a strategic
+Cipher Mining                       4.4%    stake in Trade.XYZ. HYPE rose sharply in response.
+Coinbase                            4.2%
+                                            Within the portfolio, our Bitcoin miners were the main detractors. We partially realized gains in
+Galaxy Digital                      4.2%    crypto assets and reallocated capital into heavily sold-off crypto equities. Despite the pullback,
+                                            we continue to see supply constraints in AI compute and recovery potential for AI infrastructure
+Bitwise NEAR                        3.8%    stocks.
+
+Applied Digital                     3.6%    In the near term, the implications of the midterm results, developments around Iran and the
+                                            interest-rate outlook remain key risk factors. From mid-November, we expect a more
+                                            constructive market backdrop as political uncertainty recedes and fundamentals regain
+                                            importance.
+
+
+
+Asset classes2                              Region Allocation (excl. Cash & Derivatives)2
+Equity                              77.9%
+                                                                                         United States                64.2%
+Crypto Assets                       11.2%                                                RoW                          23.2%
+                                                                                         Crypto Assets                12.6%
+Cash & Derivatives                  10.9%
+
+
+
+
+Currencies2                                 Sector Allocation (excl. Cash & Derivatives) 2
+USD                                 78.2%
+                                                                                         Mining                       52.0%
+EUR                                 21.8%                                                Broker                       13.4%
+                                                                                         Crypto Assets                12.6%
+                                                                                         Banking & Fintech             11.0%
+                                                                                         Cloud Networking              4.0%
+                                                                                         Treasury                      4.0%
+                                                                                         Energy                         3.1%
+
+
+
+
+Number of positions2                   27
+
+
+
+                                            2The values shown are subject to change and refer to 30.10.2026
+
+
+
+Source: BIT Capital GmbH
+                                                                                                                                          2|3
+                                                        BIT Global                                                            Statements as of 30.10.2026
+
+
+                                                        Crypto Leaders I-I (EUR)
+Factsheet | Marketing information                       WKN: A3CNGL           ISIN: DE000A3CNGL5
+
+
+
+
+Contact details                                         Opportunities & Risks
+sales@bitcap.com                                        Opportunities: Crypto-Assets and crypto-technology stocks have high return potential in the
+                                                        long term. With a successful selection of individual stocks, there is the opportunity to generate
+                                                        additional returns through active management while avoiding total losses. The increasing
+Disclaimer                                              application possibilities of blockchain and the increasing acceptance of crypto assets offer
+                                                        opportunities to benefit from the winners of the crypto market in the long term with this fund.
+This is a marketing material.
+Please read the prospectus and the key                  Risks: The fund actively invests in high-growth crypto-technology companies and crypto-assets
+information document (PRIIPs KID) before making a       and may therefore be subject to relevant fluctuations in value. The fund is managed
+final investment decision. Legal basis of the
+investment in the fund is the PRIIPs KID, the
+                                                        independently from a benchmark. The crypto sector may underperform relative to the market.
+currently valid prospectus, the most recent             Due to the concentration on a small number of individual stocks and crypto assets, the fund's
+audited annual report and the most recent               performance is heavily dependent on the performance of individual securities. Although the
+unaudited semi-annual report. The aforementioned        fund aims to achieve steady growth in value, this cannot be guaranteed. The possible
+documents are available free of charge in German        investment in securities based on crypto assets leads to an increased risk of loss. This implies
+from HansaInvest (Hanseatische Investment-              that the value of the securities and therefore the fund price can also fluctuate significantly.
+GmbH), Kapstadtring 8, 22297 Hamburg (check             There is a risk that the fund price may fall sharply and negatively over the long term, causing
+https://fondswelt.hansainvest.com/de/fondswelt/
+fondsuebersicht). Risks can be found in the
+                                                        investors to suffer high losses (up to the total loss of the invested capital). Investors should have
+prospectus. The PRIIPs KID must be made available       understood these risks before making an investment decision to invest. Investments in this fund
+prior to the investment. The tax treatment depends      are suitable for investors with a long investment horizon and a corresponding willingness and
+on the individual circumstances of each investor.       ability to take risks.
+This marketing material is for information purposes
+only and does not constitute a solicitation to buy or   Please read the sales prospectus, mainly the risk information within the sales prospectus, to
+sell shares of the fund. In particular, the recipient   overview all opportunities and risks.
+is recommended, if necessary with the assistance
+of an advisor, to check the information with regard
+to its compatibility with one owns personal
+circumstances, legal, regulatory, tax and other
+consequences. No assurance can be made that the
+investment objectives will be achieved. This            BIT Capital - Berlin Investment Technologies
+marketing material is directed exclusively to
+interested parties in countries in which the fund is    BIT Capital is an asset manager combining the expertise of an industry leader in asset
+authorized for public distribution.                     management with the agility and drive of a young technology company. The actively managed
+                                                        equity and crypto funds empower investors to benefit from both mass-market potential of
+The fund was established under German law and is        established technologies and the high growth potential of emerging technologies and their
+authorized for distribution in Germany, Austria and
+                                                        adoption leaps. At BIT Capital analysts and algorithms wotk together as a team, where humans
+Switzerland. The fund may not be publicly offered
+for sale in the United States of America or for the     and technology complement and enhance each other.
+benefit of U.S. persons.                                The experienced BIT Capital team comprises 40 professionals includes a 20-person investment
+                                                        team made up of financial market experts, sector specialists, data engineers and software
+Past performance, simulations or forecasts are not      developers. With its investment products, BIT Capital offers investors the opportunitiy to
+a reliable indicator for future performance. The        participate in the future growth of an increasingly technologized world. Driven by our core
+gross performance according to the BVI method           philosophy "Ahead of the Curve" - we position ourselves to be where megatrends and major
+does not take into account the costs charged on
+                                                        investment opportunities of the future already taking shape.
+issuance and redemption of shares (subscription
+fee and redemption fee) and fees incurred during        In doing so, the BIT Capital Team navigates the constantly evolving landscape of complex
+the holding period (e.g. transaction costs). If an      technology sectors and identifies tomorrow's industry leaders at an early stage for its investors.
+investor wants to invest shares for EUR 1,000.00,
+with a subscription fee of 0% the investor must pay
+EUR 1,000.00. The investor may incur custody costs
+and other costs, which reduce the performance. It
+should be noted that the value of the acquired
+shares may fluctuate due to fluctuation in the
+underlying investments of the fund and the listing
+of the securities.
+
+
+
+
+                                                                                                                                                        3| 3
+

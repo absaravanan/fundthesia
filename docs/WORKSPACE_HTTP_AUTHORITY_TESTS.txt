@@ -1,0 +1,10 @@
+HTTP request/nested execution authority verification — 16 November 2026
+
+Combined: workspace execution, Ather port, workspaces, UI workflows, run UI, agent security
+........................................................................ [ 84%]
+.............                                                            [100%]
+85 passed in 129.48s (0:02:09)
+
+Focused final source: workspace execution, ingress and catalog
+...................                                                      [100%]
+19 passed in 23.82s

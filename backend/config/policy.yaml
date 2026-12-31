@@ -1,0 +1,25 @@
+# Admin policy for the LLM gateway and agents. NOT pack config: agents and packs cannot change it.
+# Model allow-list per trust tier (fnmatch patterns); "*" applies to every tier.
+allow:
+  "*":
+    - "anthropic/claude-*"
+    - "openai/gpt-5*"
+    - "google/gemini-*"
+    - "deepseek/*"
+    - "qwen/*"
+    - "local/*"
+    - "fake/*"          # offline test provider
+    - "fake-judge/*"
+# Cost-first: the judge may use the writer's own family (DeepSeek V4.1 Flash for both). Set true to require a
+# different family for every judge call and receipt.
+judge:
+  require_distinct_family: false
+caps:
+  max_output_tokens: 8000
+  max_reasoning_tokens: 16000
+  max_cost_per_call_usd: 0.50
+  max_tool_rounds: 30
+# Hard budget caps (shrink-only from the UI/agents; raising needs an admin edit of this file)
+hard_budgets:
+  - {scope: global, scope_key: "*", period: total, cap_usd: 100, action: skip_llm}
+  - {scope: global, scope_key: "*", period: day, cap_usd: 5, action: hold}

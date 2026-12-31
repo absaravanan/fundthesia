@@ -1,0 +1,19 @@
+type: newsapi
+auth: X-Api-Key header
+rate_limits:
+  - scope: developer (free)
+    limit: "100 req/day; delayed articles; development use only"
+    tag: S
+  - scope: business (paid)
+    limit: "plan-dependent daily requests; real-time; longer history"
+    tag: S
+budget: monthly_request_cap (default 0 = disabled)
+cursor: newest publishedAt per query
+cost: paid for production
+terms: >
+  NewsAPI terms: headlines and snippets for internal use under the plan (developer plan is non-commercial and
+  delayed); do not republish full articles; link to the source. Store title, URL, outlet, timestamps and the
+  snippet only.
+failure_modes:
+  - status=error with code apiKeyInvalid/apiKeyMissing -> AUTH
+  - rateLimited -> HTTP 429, retried by the HTTP client

@@ -1,0 +1,238 @@
+                                                                   BIT Global                                                                  Statements as of 30.10.2026
+
+
+                                                                   Multi Asset R-II (EUR)
+Factsheet | Marketing information                                  WKN: A40J9Z               ISIN: DE000A40J9Z0
+
+
+
+
+Fund details                                                       Investment strategy
+                                                                   The BIT Global Multi Asset is an actively managed, global multi-asset fund that invests across
+Fund assets                                     30.0 M EUR
+                                                                   equities, fixed income, gold and crypto assets.
+Fund type / legal form                                  UCITS      The portfolio captures global growth opportunities in the technology sector within a broadly
+                                                                   diversified framework, aiming for a balanced risk-return profile by combining asset classes with
+Fund domicile                                      Germany         low correlation to one another. The portfolio architecture is built on three core components: i) A
+                                                                   fixed income portfolio of high-quality, technology-oriented issuers with short duration, serving
+Inception date                                  28.04.2025         as the portfolio’s low-volatility stability anchor. ii) An equity portfolio combining established
+                                                                   mega-caps with selected growth stocks offering alpha potential – based on proprietary and
+Fund manager                            BIT Capital GmbH           well-established BIT Capital research. iii) a flexible allocation to crypto assets alongside safe-
+                                                                   haven assets such as gold.
+Fund admin                                   HANSAINVEST           The result is an investment solution that blends stability with growth orientation – targeting an
+                                                                   asymmetric return profile: high participation in upward market phases while limiting potential
+Custodian                        DONNER & REUSCHEL                 losses during downturns.
+Term                                              Open end
+
+SFDR classification                                   Article 8
+
+
+
+                                                                   Performance since inception1
+
+Conditions
+Minimum investment                                       None
+Min.top up
+                                                         None
+investment
+Registration for sale                            DE, AT, CH
+
+Restrictions                                             None
+
+Management fee                                    1.57% p.a.
+                               Up to 10% over a hurdle
+Performance fee                   rate of 4% with High
+                                       Watermark p.a.              Rolling 12-months performance1
+Ongoing costs                                         1.9% p.a.
+
+Liquidity                                                Daily
+
+Use of income                                Accumulating
+
+Subscription fee                                        5.00%
+
+Redemption fee                                           None
+
+
+
+
+SRI - Risk Indicator                                               Performance & Risk Metrics1
+Recommended holding                                    3 Years                         MTD           2026 YTD         1 Year         3 Years         5 Years     Since inception
+
+                                                                   Performance
+Typically lower return and lower risk                                                 -3.4%           3.0%            -0.5%             -               -            12.3%
+                                                                   (cumulative)
+    1       2        3          4        5        6        7       Performance
+                                                                                         -              -               -               -               -             8.0%
+                         Typically higher return and higher risk   p.a.
+
+                                                                   Volatility p.a.    13.5%           15.0%           14.1%             -               -            12.3%
+
+                                                                   Sharpe ratio          -              -             neg.              -               -             0.5
+
+
+                                                                   1Source: HANSAINVEST, own calculations; notes: All data is provided in EUR as of the share class launch date.
+
+                                                                   Fund performance is reported after fees. Past performance is no guarantee of future results. Statements as
+                                                                   of 30.10.2026
+
+
+                                                                                                                                                                             1 |3
+                                                     BIT Global                                                               Statements as of 30.10.2026
+
+
+                                                     Multi Asset R-II (EUR)
+Factsheet | Marketing information                    WKN: A40J9Z             ISIN: DE000A40J9Z0
+
+
+
+
+Portfolio details                                    Commentary as of 31.10.2026
+Top 102                                              The fund delivered a return of -3.4% in October. Concerns over the financing of the AI
+                                                     infrastructure build-out triggered a broad rotation out of the sector and into safer assets.
+BlackRock ICS          Fixed Income          6.0%    Investors focused on whether companies could sustain the rapidly rising capital expenditure and
+                                                     debt required for data center expansion. The rotation accelerated further as leading AI labs
+Amazon                 Equity                2.5%    reported slowing growth rates. The market showed little differentiation: highly leveraged
+                                                     companies with weaker funding profiles sold off alongside fundamentally sound businesses.
+Coinbase               Fixed Income          2.4%    Safe-haven assets, by contrast, were in demand: the yield on 10-year US Treasuries fell from
+                                                     5.3% to 4.9%, the US dollar strengthened and defensive consumer stocks advanced.
+KLA                    Fixed Income          2.4%
+                                                     Our equity portfolio was significantly affected by the rotation due to its exposure across the AI
+Micron                 Equity                2.4%    infrastructure value chain. The bond portfolio provided a stabilizing contribution. Following the
+                                                     rise in yields, we had increased our bond allocation and modestly extended duration to lock in
+Xetra Gold             Precious Metals       2.3%    higher yields. As yields declined in October, this positioning proved beneficial. We maintained an
+                                                     underweight position in gold and reduced our crypto exposure, which helped limit losses as both
+Nvidia                 Fixed Income          2.2%
+                                                     asset classes declined sharply.
+ASML                   Fixed Income          2.0%
+                                                     In our view, the lack of differentiation within the AI sector is creating opportunities. We are
+Intel                  Fixed Income          2.0%    selectively adding to positions where demand is underpinned by ongoing investment and funding
+                                                     is not reliant on favorable capital-market conditions. Over the coming months, we expect the
+Apple                  Fixed Income          2.0%    market to differentiate more clearly between these groups, while rising AI token consumption
+                                                     continues to drive demand for compute, memory, networking and power.
+
+Number of positions                            78
+
+                                                     Region Allocation (excl. Cash & Derivatives)2
+Asset classes2
+
+Fixed Income                               56.6%
+
+Equity                                     30.0%
+
+Crypto Assets                                2.5%
+
+Precious Metals                              2.3%
+
+Cash & Derivatives                           8.5%
+
+
+
+Currencies2
+
+USD                                         79.3%
+
+EUR                                        20.3%                                      Fixed Income         Equity      Crypto Assets     Precious Metals
+
+JPY                                          0.4%
+                                                     Sector Allocation (excl. Cash & Derivatives) 2
+
+
+Key bond figures2
+
+Yield to maturity                            5.0%
+
+Average remaining maturity               2.8 Years
+
+Average rating                                 A-
+
+Macaulay Duration
+                                               2.5
+(including futures)
+
+Modified Duration
+                                               2.4
+(including futures)
+
+Average Coupon                               3.5%                                     Fixed Income         Equity      Crypto Assets     Precious Metals
+
+                                                     2The values shown are subject to change and refer to 30.10.2026
+
+
+
+Quelle: BIT Capital GmbH
+                                                                                                                                                      2|3
+                                                        BIT Global                                                              Statements as of 30.10.2026
+
+
+                                                        Multi Asset R-II (EUR)
+Factsheet | Marketing information                       WKN: A40J9Z            ISIN: DE000A40J9Z0
+
+
+
+
+Contact details                                         Opportunities & Risks
+sales@bitcap.com                                        Opportunities: The portfolio, comprising technology equities, fixed income, gold and crypto
+                                                        assets offers the potential to generate attractive returns through broad diversification and
+                                                        targeted active management. In particular, the allocation to gold and crypto assets, which
+Disclaimer                                              historically exhibit low correlation with traditional asset classes, is intended to enhance the
+                                                        portfolio’s risk-return profile. The flexible approach also enables swift adjustments to dynamic
+This is a marketing material.                           market conditions.
+Please read the prospectus and the key
+information document (PRIIPs KID) before making a       Risks: The fund actively invests in high-growth sectors such as technology and may therefore be
+final investment decision. Legal basis of the
+investment in the fund is the PRIIPs KID, the
+                                                        subject to relevant fluctuations in value. The fund is managed independently from a benchmark
+currently valid prospectus, the most recent             and the technology sector may underperform relative to the market. General, geographic and
+audited annual report and the most recent               geopolitical country risks, as well as currency risks, may negatively impact performance.
+unaudited semi-annual report. The aforementioned        Although the fund aims for positive performance, this cannot be guaranteed. Similarly, a full
+documents are available free of charge in German        return of the invested capital, if the sale price falls below the entry price. However, risk is limited
+from HansaInvest (Hanseatische Investment-              to the amount invested. Investors should be aware of these risks and maintain a recommended
+GmbH), Kapstadtring 8, 22297 Hamburg (check             investment horizon of at least three years.
+https://fondswelt.hansainvest.com/de/fondswelt/
+fondsuebersicht). Risks can be found in the
+prospectus. The PRIIPs KID must be made available       Please read the sales prospectus, mainly the risk information within the sales prospectus, to
+prior to the investment. The tax treatment depends      overview all opportunities and risks.
+on the individual circumstances of each investor.
+This marketing material is for information purposes
+only and does not constitute a solicitation to buy or
+sell shares of the fund. In particular, the recipient
+is recommended, if necessary with the assistance
+of an advisor, to check the information with regard
+to its compatibility with one owns personal
+circumstances, legal, regulatory, tax and other
+consequences. No assurance can be made that the
+investment objectives will be achieved. This            BIT Capital - Berlin Investment Technologies
+marketing material is directed exclusively to
+interested parties in countries in which the fund is    BIT Capital is an asset manager combining the expertise of an industry leader in asset
+authorized for public distribution.                     management with the agility and drive of a young technology company. The actively managed
+                                                        equity and crypto funds empower investors to benefit from both mass-market potential of
+The fund was established under German law and is        established technologies and the high growth potential of emerging technologies and their
+authorized for distribution in Germany, Austria and
+                                                        adoption leaps. At BIT Capital analysts and algorithms wotk together as a team, where humans
+Switzerland. The fund may not be publicly offered
+for sale in the United States of America or for the     and technology complement and enhance each other.
+benefit of U.S. persons.                                The experienced BIT Capital team comprises 40 professionals includes a 20-person investment
+                                                        team made up of financial market experts, sector specialists, data engineers and software
+Past performance, simulations or forecasts are not      developers. With its investment products, BIT Capital offers investors the opportunitiy to
+a reliable indicator for future performance. The        participate in the future growth of an increasingly technologized world. Driven by our core
+gross performance according to the BVI method           philosophy "Ahead of the Curve" - we position ourselves to be where megatrends and major
+does not take into account the costs charged on
+                                                        investment opportunities of the future already taking shape.
+issuance and redemption of shares (subscription
+fee and redemption fee) and fees incurred during        In doing so, the BIT Capital Team navigates the constantly evolving landscape of complex
+the holding period (e.g. transaction costs). If an      technology sectors and identifies tomorrow's industry leaders at an early stage for its investors.
+investor wants to invest shares for EUR 1,000.00,
+with a subscription fee of 5% the investor must pay
+EUR 1,050.00. The investor may incur custody costs
+and other costs, which reduce the performance. It
+should be noted that the value of the acquired
+shares may fluctuate due to fluctuation in the
+underlying investments of the fund and the listing
+of the securities.
+
+
+
+
+                                                                                                                                                          3| 3
+

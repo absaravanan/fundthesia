@@ -1,0 +1,30 @@
+# Capability theme -> ticker map for the hiring-intent decoder (REVIEW_V4 I4) and the trend radar.
+# Leading underscore: not imported as an `exposure` config doc (pack importer skips `_*` files);
+# read directly by services/insights/products/hiring.py. Directions are estimates, not disclosed edges.
+chips:          # custom silicon / ASIC roles at a lab -> custom-accelerator partners up, merchant GPU down
+  - {ticker: AVGO, direction: long, note: custom accelerator design partner}
+  - {ticker: MRVL, direction: long, note: custom accelerator design partner}
+  - {ticker: NVDA, direction: short, note: merchant GPU share at risk}
+datacenter:     # power / facilities / datacenter roles -> power and neocloud chain
+  - {ticker: VRT, direction: long, note: power and cooling}
+  - {ticker: ETN, direction: long, note: electrical gear}
+  - {ticker: IREN, direction: long, note: powered-land neocloud}
+  - {ticker: CEG, direction: long, note: nuclear PPAs}
+inference:
+  - {ticker: NVDA, direction: long, note: inference GPUs}
+  - {ticker: MU, direction: long, note: HBM / memory per token}
+robotics:
+  - {ticker: NVDA, direction: long, note: Jetson / Isaac}
+  - {ticker: TER, direction: long, note: collaborative robots}
+on_device:
+  - {ticker: QCOM, direction: long, note: on-device NPUs}
+  - {ticker: ARM, direction: long, note: edge IP}
+  - {ticker: AAPL, direction: long, note: on-device platform}
+enterprise:     # enterprise sales motion at a lab -> seat-based SaaS pressure
+  - {ticker: CRM, direction: short, note: seat-based SaaS displacement}
+  - {ticker: NOW, direction: short, note: workflow SaaS displacement}
+agents:
+  - {ticker: HNGE, direction: short, note: vertical-agent moat threat}
+  - {ticker: NAVN, direction: short, note: vertical-agent moat threat}
+finance: []     # IPO / treasury hiring: no direct ticker; routes to the lab's investor edges
+safety: []

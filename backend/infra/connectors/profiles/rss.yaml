@@ -1,0 +1,16 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: rss
+auth: none
+rate_limits:
+  - scope: per host
+    limit: "2 req/s"
+    tag: A
+    note: No published limit; polite default. ETag/Last-Modified make most polls 304s.
+cursor: per-feed ETag + Last-Modified + last 200 entry ids
+backfill: "none (feeds expose only the latest 10-50 entries). With a backfill window (since), entries older than since are dropped and a feed whose oldest entry is still newer than since is reported as window_covered: false (window_uncovered lists the feed) in connector_runs.stats"
+cost: free
+terms: Respect robots.txt and the publisher's terms; store full text only where allowed.
+failure_modes:
+  - feed moved (301) -> followed automatically
+  - malformed XML -> feedparser bozo; entries still read where possible

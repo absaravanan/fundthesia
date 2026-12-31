@@ -1,0 +1,7 @@
+# Preserve exact bytes for frozen evaluations.
+eval/** -text
+scripts/eval-score.py -text
+scripts/workflow-pilot-*.py -text
+scripts/retrospective-*.py -text
+
+*.pdf binary

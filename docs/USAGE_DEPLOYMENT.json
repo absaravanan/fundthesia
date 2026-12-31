@@ -1,0 +1,41 @@
+{
+  "stamp": "20261116T202554Z",
+  "source": "/tmp/fundthesia-usage-release-20261116T202554Z",
+  "ui_release": "/Users/abs/Documents/abs/projects/fundthesia/data/preview-ui/usage-20261116t202554z",
+  "image": "fundthesia-backend:usage-20261116t202554z",
+  "backup": "/Users/abs/Documents/abs/projects/fundthesia/data/backups/usage-deploy-20261116T202554Z",
+  "previous_ui_link": "/Users/abs/Documents/ChatGPT/ather/fundthesia/data/preview-ui/workspace-20261116t161812z",
+  "previous_ui_directory": "/Users/abs/Documents/abs/projects/fundthesia/data/preview-ui/workspace-20261116t161812z",
+  "previous_image": "sha256:eacdd1fe8f2398ca25e82cf6da0e6ce097ae433cfbcaa392885b2f2eeefbf396",
+  "image_id": "sha256:e5e5568c61dca6d81eff5b29db30dd148fdd8f32b3f16db6c434f218207d8d5a",
+  "frozen_database_backup": "data/backups/20261116T203037Z",
+  "ui_status": 200,
+  "served_ui_matches_release": true,
+  "/health": 200,
+  "/api/workspaces/frontier/configuration": 200,
+  "/api/workspaces/frontier/intel/feed": 200,
+  "/api/workspaces/frontier/intel/book": 200,
+  "/api/workspaces/frontier/intel/reports": 200,
+  "/api/workspaces/frontier/system/runs": 200,
+  "/api/workspaces/frontier/admin/usage": 403,
+  "/api/workspaces/frontier/admin/usage/settings": 403,
+  "/api/workspaces/frontier/admin/usage/calls": 403,
+  "current_browser_role": "analyst",
+  "saved_files": 50,
+  "files_unchanged": true,
+  "schema": "0038_usage_cost",
+  "tables_verified": 115,
+  "table_mismatches": [],
+  "backend_tests": {
+    "passed": 45
+  },
+  "ui_tests": {
+    "passed": 142,
+    "failed": 2,
+    "known_failure_area": "publication stale-draft reload controls"
+  },
+  "watchdog_queue": "interactive",
+  "llm_mode": "cache_only",
+  "existing_admin_projection_ok": true,
+  "browser_verified": "deployed page loads; analyst session restricted to admin-only notice"
+}

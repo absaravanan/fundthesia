@@ -1,0 +1,18 @@
+{"id": "prefilter", "version": 1,
+ "table": {"hit": "first", "inputs": [], "outputs": [], "rows": []},
+ "keywords": {
+   "must_any": ["model", "release", "launch", "compute", "gpu", "data center", "datacenter", "funding", "round", "valuation",
+                "revenue", "arr", "s-1", "ipo", "partnership", "agreement", "contract", "joins", "leaves", "departure",
+                "hire", "safety", "pause", "pricing", "price", "open-weight", "open weights", "benchmark", "eval",
+                "system card", "model card", "agent", "api", "capacity", "gw", "mw", "chip", "tpu", "trainium"],
+   "boost": {"s-1": 3, "form d": 2, "gigawatt": 2, " gw": 1.5, "prepaid": 2, "valuation": 1.5, "system card": 2,
+             "open-weight": 1.5, "steps down": 2, "departs": 2, "safety incident": 3},
+   "block": ["webinar", "register now", "join us at", "sponsored"]},
+ "min_score": 1.5, "require_entity": true,
+ "seed_texts": ["Compute is the binding constraint; demand exceeds supply; lab capacity deals, rationing, waitlists",
+                "Financing quality separates winners from losers; prepaid contracts; funding shortfalls; contract delays",
+                "Frontier labs decelerating; ARR; quarterly revenue growth; S-1 risk factors",
+                "Memory and NAND are strategic; KV-cache offload; long context; agent memory",
+                "Chinese open models pressure US lab margins; open-weight release; cost per task",
+                "Labs launch vertical agents that threaten application software moats",
+                "Key researcher leaves the lab to found a startup; stealth company"]}

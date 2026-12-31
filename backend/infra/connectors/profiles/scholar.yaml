@@ -1,0 +1,26 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: scholar
+auth: api_key (x-api-key header, free on request)
+rate_limits:
+  - scope: per API key
+    limit: "1 req/s on all endpoints (introductory)"
+    tag: C
+    note: Higher limits on request after review.
+  - scope: unauthenticated
+    limit: "shared public pool; 429 under load"
+    tag: S
+    note: Sources disagree (1000 req/s shared vs ~100 req/5 min); always configure a key.
+  - scope: /author/batch
+    limit: "<= 1000 ids per request"
+    tag: S
+cursor: snapshots per author (watched fields hash); searched names in cursor
+backfill: papers by publication date within lookback_days or the backfill window
+cost: free
+terms: >
+  Semantic Scholar API licence: attribution required; public metadata for research use; respect rate limits
+  (shared pool without a key). No scraping of Google Scholar.
+failure_modes:
+  - unknown author id -> null slot in batch response, logged and skipped
+  - year-only papers are dated 1 Jan of that year
+  - author disambiguation errors in S2 (merged / split profiles) -> candidates go to review, never auto-merged

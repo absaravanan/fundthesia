@@ -1,0 +1,12 @@
+{
+  "observed_modes": {
+    "frontier": "cache_only",
+    "ws_5d91ed4f0be14650": "live",
+    "ws_72496b45594b4099": "live"
+  },
+  "non_allowlisted_workspace_abstained": "cache_miss",
+  "additional_provider_reservations": 0,
+  "only_synthetic_prompt_used": true,
+  "private_memories_or_records_loaded": false,
+  "cap_eur_minor": 1000
+}

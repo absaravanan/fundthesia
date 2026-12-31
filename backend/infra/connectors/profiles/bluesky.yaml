@@ -1,0 +1,35 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: bluesky
+auth: none (public AppView public.api.bsky.app)
+rate_limits:
+  - scope: per IP, public AppView
+    limit: "~3000 req / 5 min"
+    tag: S
+    note: Documented for the PDS/AppView in general; connector runs at a polite 5 req/s (A).
+  - scope: getAuthorFeed / searchPosts limit
+    limit: "1..100 per page, opaque cursor for the next (older) page"
+    tag: C
+  - scope: pages per handle / query per run
+    limit: "max_pages (default 5, max 50)"
+    tag: A
+cursor: per handle last indexedAt + last 200 post URIs; per search query (keyed by query hash) the same
+backfill: >
+  cursor paging back to the last post seen, or to since during a backfill, capped at max_pages pages per
+  handle and per query (first run without a window: newest page only). Posts created before since are
+  dropped. A handle or query whose last page read is still newer than since (cap hit) is reported as
+  window_covered: false (window_uncovered lists it) in connector_runs.stats.
+search: >
+  optional queries [{name, query}] use app.bsky.feed.searchPosts (sort=latest, since=last seen / window
+  start) on the public AppView without auth; matching posts carry search_query / search_name in meta.
+  The public AppView has refused unauthenticated search at times (401/403): the connector then skips
+  the remaining queries, keeps the handle posts and reports search_unavailable in the run stats.
+  Shape of searchPosts (q, sort, since, limit, cursor -> posts, cursor) is from the lexicon; tag U until
+  observed against the live endpoint.
+cost: free
+terms: Public posts; respect deletions and labels. Reposts and pins (feed items with "reason") are skipped.
+failure_modes:
+  - searchPosts 401/403 unauthenticated -> search_unavailable in run stats, handle posts still ingested
+  - malformed search query -> HTTP 400, that query skipped and reported
+  - unknown handle -> HTTP 400 InvalidRequest
+  - blocked / taken-down account -> 400 BlockedActor / AccountTakedown

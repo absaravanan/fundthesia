@@ -1,0 +1,6 @@
+event_id,description,entity,keywords,event_date,bit_reaction_date,source_url,insight_id
+# Time-to-BIT labels (ARCHITECTURE §8.10a). USER-GATED: fill from BIT's public posts/podcasts and verify each date.
+# Rows starting with '#' are ignored. Examples named in the design doc (unverified, therefore commented out):
+# openai_round_cut,FT: OpenAI cuts round to ~$20bn,lab:openai,"round,$20bn",2026-10-30,2026-11-06,,
+# anthropic_growth,Bloomberg: Anthropic ~45% QoQ growth,lab:anthropic,"growth,45%",2026-10-15,2026-11-06,,
+# pace_the_frontier,Amodei essay "Pace the Frontier",lab:anthropic,"pace the frontier",2026-09-12,2026-09-30,,

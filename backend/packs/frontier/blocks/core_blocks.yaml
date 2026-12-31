@@ -1,0 +1,11 @@
+# Block contracts and implementation kinds (v3 Blocks). Policy hard limits still apply at run time.
+- {block: insights.triage, input: "list[story_id]", output: "list[story_id] | Abstain", reads_untrusted: true,
+   impl: {kind: llm, prompt: semantic_triage, llm: {profile: triage, batch: false}}, budget_usd: 0.5, cache: by_input_hash}
+- {block: insights.extract, input: story_id, output: "draft | Abstain", reads_untrusted: true,
+   impl: {kind: llm, llm: {profile: extract, max_output_tokens: 3000}}, budget_usd: 0.05, cache: by_input_hash}
+- {block: insights.verify, input: "list[draft]", output: "list[draft]", impl: {kind: deterministic}}
+# Model-owned materiality and audience assessment. Unavailable decisions remain pending.
+- {block: insights.rate, input: "list[draft]", output: "list[draft]", reads_untrusted: true,
+   impl: {kind: llm, prompt: semantic_assess, llm: {profile: triage, batch: false}}, budget_usd: 0.25, cache: by_input_hash}
+- {block: insights.gates_tier, input: "list[draft]", output: "list[draft]", impl: {kind: deterministic}}
+- {block: insights.sync, input: None, output: dict, infrastructure: true, impl: {kind: deterministic}}

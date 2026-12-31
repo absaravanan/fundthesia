@@ -1,0 +1,21 @@
+......F.....                                                             [100%]
+=================================== FAILURES ===================================
+_____________ test_one_operation_three_surfaces_one_audit_row_each _____________
+services/agents_v2/tests/test_agents.py:108: in test_one_operation_three_surfaces_one_audit_row_each
+    await call_as("route", "action_mute", {"scope": "lab", "value": "lab:x", "audience": "investment"},
+services/agents_v2/operations.py:160: in call_as
+    return await invoke(name, args, ctx, approved=approved, approval_token=approval_token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+infra/workspace.py:71: in wrapped
+    return await fn(*bound.args, **bound.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/agents_v2/policy.py:167: in invoke
+    check_scope(ctx, args)
+services/agents_v2/scope.py:32: in check
+    deny("audience outside principal scope")
+services/agents_v2/scope.py:27: in deny
+    raise ToolError(message, code="denied", retry="never")
+E   services.agents_v2.tools.base.ToolError: audience outside principal scope
+=========================== short test summary info ============================
+FAILED services/agents_v2/tests/test_agents.py::test_one_operation_three_surfaces_one_audit_row_each
+1 failed, 11 passed in 83.28s (0:01:23)

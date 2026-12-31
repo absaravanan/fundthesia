@@ -1,0 +1,103 @@
+{
+  "schema": "investment-pilot-acceptance/v1",
+  "run_id": "8262fc47",
+  "status": "passed_local_api_export_workflow",
+  "data_kind": "labelled_fictional_sample",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "api": "http://127.0.0.1:8010/api/workspaces/frontier",
+    "ui": "http://127.0.0.1:5186",
+    "workspace": "frontier",
+    "deployment_performed": false
+  },
+  "started_at": "2026-11-17T11:04:43.095051+00:00",
+  "verified_at": "2026-11-17T11:09:17.804831+00:00",
+  "execution": "checkpointed fresh sample dataset; fixture corrections resumed existing records rather than deleting history",
+  "records": {
+    "funds": [
+      "fund:sample_pilot_a_8262fc47",
+      "fund:sample_pilot_b_8262fc47"
+    ],
+    "snapshots": [
+      "psn_46df40873de34f4e",
+      "psn_0ecbf3d801ec4391"
+    ],
+    "original_decision_snapshot": "psn_5b1f74769db54336",
+    "expectation": "exp_6cdf7619c3d94130",
+    "observation": "obs_a1e86423d55c4efd",
+    "monitor": "mon_979e41c0c08f4c36",
+    "occurrence": "moc_ea3b47499ec34315",
+    "review": "rri_31675b322fa041ec",
+    "private_decision": "idr_1c6fd5be60dd444a",
+    "approved_decision": "ipr_4ad562c245e349b4",
+    "valuation_run": "vru_998daa61f62d4e07",
+    "scenario_run": "psu_5c6f1de91ee74b36",
+    "partial_scenario_run": "psu_a57b911cd5b34f71",
+    "reports": [
+      "ibr_3e7714d0661147c3",
+      "ibr_92ce42a8819f4d15"
+    ]
+  },
+  "verified_checks": [
+    "isolated labelled records created",
+    "two funds imported and acceptance retries deduplicated",
+    "prior expectation and independently approved assumption retained",
+    "later cited observation, prior delta and fund-specific relevance verified",
+    "one monitor occurrence and one logical assignment alert despite retries",
+    "private decision independently approved and finding review resolved",
+    "explicit equity classifications accepted without rewriting original snapshots",
+    "R2 exact valuation sensitivity and funded signed stress verified",
+    "frozen numerical meeting brief saved privately and idempotently",
+    "live revisions preserve original decisions, comparisons, reports and before/after replay",
+    "partial sleeve stress/export keeps 80 percent undisclosed and no full-fund return",
+    "canonical finding correction warns without rewriting report and is excluded from earlier replay"
+  ],
+  "key_results": {
+    "prior_expectation": "0.18",
+    "later_reported_margin": "0.16",
+    "absolute_margin_delta": "-0.02",
+    "valuation_base_total_return": "0.02",
+    "current_full_stress_return": "-0.16",
+    "proposed_full_stress_return": "-0.15",
+    "partial_known_stress_contribution": "-0.02",
+    "partial_unknown_weight_fraction": "0.8",
+    "partial_full_portfolio_return": null,
+    "logical_monitor_assignment_notifications": 1,
+    "frozen_report_content_hash": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+    "partial_report_content_hash": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+  },
+  "browser_verified": [
+    "complete meeting brief retains original expectation and model/sensitivity/stress values",
+    "partial meeting brief labels 80 percent undisclosed and total-fund return unavailable"
+  ],
+  "artifacts": {
+    "full_development_evidence": "/private/tmp/fundthesia-integrated-pilot-checks.json",
+    "report_screenshot": "/private/tmp/fundthesia-integrated-pilot-report.jpg",
+    "partial_report_screenshot": "/private/tmp/fundthesia-integrated-pilot-partial-report.jpg"
+  },
+  "source_fingerprints": {
+    "backend/services/portfolio/imports.py": "52350ec5682f42951d289adb63c97eacd5694d01079bff6dbef72178e18b5928",
+    "backend/services/investments/metrics.py": "66093a18048849bb757a1eaa7f03ab69f7875232a1ac0209c7e76ac5d0cbe980",
+    "backend/services/investments/reviews.py": "87afcf10e48469170e815352e2ba3696bd84b227e348223dd59fac4a9eb6a1e6",
+    "backend/services/investments/conditions.py": "8eb93bfe3be799fe975b7a3c4f0272f111cdd915b4503c3b61a7c99971e7066f",
+    "backend/services/investments/monitoring.py": "688be2dd5d5161ca92d6016709a4fdde4923acf6808122d9e96f3dbf1c6ba030",
+    "backend/services/investments/workqueue.py": "d955c7eb71cfcc848632061d6431b4ec6ad10f1a40771348dff104d48c43c6f9",
+    "backend/services/investments/valuation.py": "82add57fba89fd9c66f73e5f9b44a8b2744d203d048b64b88c33e2a931156e45",
+    "backend/services/investments/scenarios.py": "1119302ee1d2d0e9098ff9e61aafa4b743190fc37c35f6a81115fcd92060d341",
+    "backend/services/investments/reports.py": "4f7e5887448e00197078fefe69419bccf5e3fa462f9b077e7332f33598b16bad",
+    "backend/services/investments/report_inputs.py": "8fb1e86ec328c0f02b65f131bb1192801be12558de78d2b02ed8f7297054b2b1",
+    "backend/services/investments/report_render.py": "915973962c38f5123de96dd2b649107f220d8585619e79f5144358cd58e96e3d",
+    "backend/services/investments/report_retention.py": "c698c81660b5dbd64c3be8997eae7f9a29c6913ab8058c5a777096176a23b058",
+    "backend/services/evidence/access.py": "87a31c0d9e8179cc30c089d2f9ed3d02bc867562104c80d17e93ccb402e0aaec"
+  },
+  "limitations": [
+    "Not a production deployment or rollback/recovery exercise",
+    "Not representative load or p95 performance evidence",
+    "Not a real manager pilot or investment usefulness/alpha evidence",
+    "Not a live provider integration or independent source verification",
+    "Initial fixture omitted asset classes; explicit classification imports were appended without rewriting original snapshots/decision",
+    "Fixture field/alias mistakes were corrected while resuming the same retained sample records",
+    "Logical notification deduplication was checked; external transport delivery was not measured"
+  ],
+  "unit_tests_added_or_run": false
+}

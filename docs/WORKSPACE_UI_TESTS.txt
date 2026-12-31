@@ -1,0 +1,184 @@
+
+> fundthesia-ui@0.2.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /Users/abs/Documents/ChatGPT/ather/fundthesia/ui
+
+stderr | src/test/publication.test.tsx > shows the selected source URL and reference during review without enabling evidence edits
+An update to PublishInsight inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to PublishInsight inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ ❯ src/test/publication.test.tsx (9 tests | 1 failed) 897ms
+   × shows the selected source URL and reference during review without enabling evidence edits 11ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/publication.test.tsx > shows the selected source URL and reference during review without enabling evidence edits
+TestingLibraryElementError: Unable to find an element with the text: selected-source. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"drawer-overlay"[39m
+    [36m/>[39m
+    [36m<div[39m
+      [33maria-label[39m=[32m"Review an insight"[39m
+      [33maria-modal[39m=[32m"true"[39m
+      [33mclass[39m=[32m"drawer"[39m
+      [33mdata-modal-open[39m=[32m"true"[39m
+      [33mrole[39m=[32m"dialog"[39m
+      [33mstyle[39m=[32m"width: min(720px, 95vw);"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"row between mb-3"[39m
+      [36m>[39m
+        [36m<h2>[39m
+          [0mReview selected insight[0m
+        [36m</h2>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-[background-color,color,border-color,box-shadow,transform] duration-150 ease-out active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:ring-ring/60 focus-visible:ring-[2px] focus-visible:ring-offset-1 focus-visible:ring-offset-background aria-invalid:ring-destructive/30 aria-invalid:border-destructive text-foreground hover:bg-accent hover:text-accent-foreground h-9 px-4 py-2 has-[>svg]:px-3"[39m
+          [33mdata-slot[39m=[32m"button"[39m
+        [36m>[39m
+          [0mClose[0m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"stack"[39m
+      [36m>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"small muted"[39m
+        [36m>[39m
+          [0mThe selected draft and evidence are shared with authorized reviewers. The source chat remains private.[0m
+        [36m</p>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"stack small"[39m
+        [36m>[39m
+          [0mClaim[0m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"Insight claim"[39m
+            [33mdisabled[39m=[32m""[39m
+            [33mmaxlength[39m=[32m"2000"[39m
+            [33mrows[39m=[32m"4"[39m
+          [36m>[39m
+            [0mThe company announced a new research product.[0m
+          [36m</textarea>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"stack small"[39m
+        [36m>[39m
+          [0mSummary (optional)[0m
+          [36m<textarea[39m
+            [33maria-label[39m=[32m"Insight summary"[39m
+            [33mdisabled[39m=[32m""[39m
+            [33mmaxlength[39m=[32m"6000"[39m
+            [33mrows[39m=[32m"3"[39m
+          [36m/>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"stack small"[39m
+        [36m>[39m
+          [0mInsight type[0m
+          [36m<select[39m
+            [33maria-label[39m=[32m"Insight type"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [36m<option[39m
+              [33mvalue[39m=[32m"research"[39m
+            [36m>[39m
+              [0mResearch[0m
+            [36m</option>[39m
+          [36m</select>[39m
+        [36m</label>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"stack"[39m
+        [36m>[39m
+          [36m<h3>[39m
+            [0mSelected supporting evidence[0m
+          [36m</h3>[39m
+          [36m<blockquote[39m
+            [33mclass[39m=[32m"card small stack gap-2"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0mThe company announced a new research product.[0m
+            [36m</span>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"small muted stack gap-1 min-w-0"[39m
+            [36m>[39m
+              [36m<span>[39m
+                [0mSelected announcement[0m
+              [36m</span>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"break-all"[39m
+                [33mhref[39m=[32m"https://example.test/selected"[39m
+                [33mrel[39m=[32m"noreferrer noopener"[39m
+                [33mtarget[39m=[32m"_blank"[39m
+              [36m>[39m
+                [0mhttps://example.test/selected[0m
+              [36m</a>[39m
+            [36m</div>[39m
+          [36m</blockquote>[39m
+        [36m</section>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"banner"[39m
+          [33mrole[39m=[32m"status"[39m
+        [36m>[39m
+          [0mVerified against the selected evidence.[0m
+        [36m</div>[39m
+        [36m<p[39m
+          [33mclass[39m=[32m"small muted"[39m
+        [36m>[39m
+          [0mThe creator approved sharing these selected quotes upon publication.[0m
+        [36m</p>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"row flex-wrap"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-[background-color,color,border-color,box-shadow,transform] duration-150 ease-out active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:ring-ring/60 focus-visible:ring-[2px] focus-visible:ring-offset-1 focus-visible:ring-offset-background aria-invalid:ring-destructive/30 aria-invalid:border-destructive bg-primary text-primary-foreground shadow-[0_1px_0_0_rgba(255,255,255,0.08)_inset,0_1px_2px_0_rgba(0,0,0,0.08)] hover:bg-primary/92 active:bg-primary/88 h-9 px-4 py-2 has-[>svg]:px-3"[39m
+            [33mdata-slot[39m=[32m"button"[39m
+            [33mdisabled[39m=[32m""[39m
+          [36m>[39m
+            [0mApprove and publish to workspace[0m
+          [36m</button>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/test/publication.test.tsx:43:17
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 26 passed (27)
+      Tests  1 failed | 124 passed (125)
+   Start at  17:10:02
+   Duration  10.15s (environment 47%, tests 35%, import 15%, transform 2%, worker 1%)
+
+Environment  jsdom was created 27 times · 26.09s total, 47% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

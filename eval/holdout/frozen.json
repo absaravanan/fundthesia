@@ -1,0 +1,2377 @@
+{
+  "format": "assignment-holdout/v1",
+  "seed": 20261130,
+  "baseline_frozen_sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c",
+  "clock": {
+    "mode": "retrospective",
+    "as_of": "2026-11-27T23:59:59.999999+00:00",
+    "window_days": 90,
+    "capture_cutoff": "2026-11-28T11:10:55.257468+00:00"
+  },
+  "window": {
+    "start": "2026-08-30T00:00:00+00:00",
+    "end": "2026-11-28T00:00:00+00:00",
+    "end_exclusive": true
+  },
+  "namespace": "replay:frontier:history-assignment90",
+  "code_commit": "7d60748",
+  "runtime_code_commit": "5b9fcde",
+  "sampler_sha256": "64acef3e732ea62dbeb1c3f57d273054f88e102dfd39d0030ee69018d0fe35e0",
+  "review_items": [
+    {
+      "review_id": "H0001",
+      "finding_id": "ins_e242dcf9f3764317",
+      "story_id": "sto_f58dc062c7534ccd",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "OpenAI partnered with the Frontier Model Forum and its member firms on a framework for identifying when bypassing an AI system's safeguards could enable serious cyber harm.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "n/a",
+          "how_to_try": null
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": null
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-a780238bcce781f99e8975c51216c7f217d3cf19bf7b94d62c93b72d4e2eceec"
+          ],
+          "text": "OpenAI announced a joint framework with the Frontier Model Forum to identify when bypassing safeguards could enable serious cyber harm.",
+          "quote": "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections.",
+          "entity": "lab:openai",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections."
+          ]
+        },
+        {
+          "ev": [
+            "ev-203f003f94d0c4def33b24d79dfbac0d4f155aa359c6841da542527f27a3cf80"
+          ],
+          "text": "The framework is described as a step toward a common methodology for evaluating something, per a quoted excerpt.",
+          "quote": "\"...This framework is an important step toward a common methodology for evaluating",
+          "entity": "lab:openai",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "\"...This framework is an important step toward a common methodology for evaluating"
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-a780238bcce781f99e8975c51216c7f217d3cf19bf7b94d62c93b72d4e2eceec",
+          "source_id": "74d09cdf-bd25-47d1-9b3b-60c1932cef53",
+          "text": "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections.",
+          "source_content_hash": "8641c6ccb3c348793509f280688b33efae20f11918bbcbdd8b5b4c285dba07fc",
+          "quote_sha256": "e7c0f2e5c5e3879bc691bfe6156526f52455f27709612597a13c6bf5657c8d2c"
+        },
+        {
+          "evidence_id": "ev-203f003f94d0c4def33b24d79dfbac0d4f155aa359c6841da542527f27a3cf80",
+          "source_id": "74d09cdf-bd25-47d1-9b3b-60c1932cef53",
+          "text": "\"...This framework is an important step toward a common methodology for evaluating",
+          "source_content_hash": "8641c6ccb3c348793509f280688b33efae20f11918bbcbdd8b5b4c285dba07fc",
+          "quote_sha256": "0ea86bb8021ab8fde4ae09c7077f1492ca11d964e89909933f7516f5b77fd32f"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "74d09cdf-bd25-47d1-9b3b-60c1932cef53",
+          "title": null,
+          "url": "https://x.com/openai/status/2118795218099253606",
+          "full_text": "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections.\n\n\"...This framework is an important step toward a common methodology for evaluating",
+          "full_text_sha256": "22bef0c1dfd50bf2ea537607e6f626f27882e96b86e01a7d3c8f66ac08300eef",
+          "content_hash": "8641c6ccb3c348793509f280688b33efae20f11918bbcbdd8b5b4c285dba07fc",
+          "source_revision": "snapshot_05ed4df9b6e74ae2",
+          "published_at": "2026-11-06T19:58:39+00:00",
+          "fetched_at": "2026-11-28T11:07:51.095011+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "74d09cdf-bd25-47d1-9b3b-60c1932cef53"
+      ],
+      "prompt_inputs": {
+        "finding": "OpenAI partnered with the Frontier Model Forum and its member firms on a framework for identifying when bypassing an AI system's safeguards could enable serious cyber harm.",
+        "citations": [
+          {
+            "ev": [
+              "ev-a780238bcce781f99e8975c51216c7f217d3cf19bf7b94d62c93b72d4e2eceec"
+            ],
+            "text": "OpenAI announced a joint framework with the Frontier Model Forum to identify when bypassing safeguards could enable serious cyber harm.",
+            "quote": "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections.",
+            "entity": "lab:openai",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We partnered with @fmf_org and its member firms on a new framework to help identify when bypassing an AI system's safeguards could enable serious cyber harm, and prioritize stronger protections."
+            ]
+          },
+          {
+            "ev": [
+              "ev-203f003f94d0c4def33b24d79dfbac0d4f155aa359c6841da542527f27a3cf80"
+            ],
+            "text": "The framework is described as a step toward a common methodology for evaluating something, per a quoted excerpt.",
+            "quote": "\"...This framework is an important step toward a common methodology for evaluating",
+            "entity": "lab:openai",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "\"...This framework is an important step toward a common methodology for evaluating"
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0002",
+      "finding_id": "ins_2b2dbc1ccb0c452d",
+      "story_id": "sto_6fda23da781b457a",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "Qwen-Image-HD adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation. On Qwen-Image-Bench at 4K, the authors report stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "When upscaling a diffusion backbone, train on 1K tiles conditioned on high-res upper/left neighbors plus a downsampled thumbnail, then generate tiles in anti-diagonal waves across GPUs."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "Conditional technical interpretation only: the reported comparison is against a single baseline on the authors' own benchmark; no independent validation, absolute compute figures, or generality across other baselines is established."
+        }
+      },
+      "entities": [
+        "lab:qwen",
+        "lab:hugging_face"
+      ],
+      "citations": [
+        {
+          "ev": [
+            "ev-c642e77c761496d0c64fcfcafaf0cbee9ff2f1f9e35bb129734ca9ac152d248f"
+          ],
+          "text": "Qwen-Image-HD adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation.",
+          "quote": "We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation.",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-c642e77c761496d0c64fcfcafaf0cbee9ff2f1f9e35bb129734ca9ac152d248f",
+              "text": "2.0",
+              "badge": "quoted",
+              "value": 2.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation."
+          ]
+        },
+        {
+          "ev": [
+            "ev-50734a912ac6f2f41d5f5960d74018cbb98fdbc0bebdc225b9c3e3f2671f84de"
+          ],
+          "text": "Each prediction covers a 1K-scale target tile conditioned on high-resolution neighbors and a compressed thumbnail.",
+          "quote": "Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail.",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-50734a912ac6f2f41d5f5960d74018cbb98fdbc0bebdc225b9c3e3f2671f84de",
+              "text": "1K",
+              "badge": "quoted",
+              "value": 1000.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail."
+          ]
+        },
+        {
+          "ev": [
+            "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba"
+          ],
+          "text": "On Qwen-Image-Bench at 4K, Qwen-Image-HD outperforms direct 4K generation with FLUX-3-Image-Klein.",
+          "quote": "On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+              "text": "4K",
+              "badge": "quoted",
+              "value": 4000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+              "text": "4K",
+              "badge": "quoted",
+              "value": 4000.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein."
+          ]
+        },
+        {
+          "ev": [
+            "ev-63aa7d43ada862130ba6955aaa91edbd040f1c06f67800776f42f027230de747"
+          ],
+          "text": "Versus full-image 4K supervised fine-tuning of the same backbone, it gets better quality with lower training compute and higher inference efficiency.",
+          "quote": "Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons.",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+              "text": "4K",
+              "badge": "quoted",
+              "value": 4000.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons."
+          ]
+        },
+        {
+          "ev": [
+            "ev-7c96fcf06d12542a6f26a19e41b46fac68a03f507733975b57ae4fd5ceda6e24"
+          ],
+          "text": "A Wavefront-AutoRegressive inference schedule generates same-anti-diagonal tiles concurrently across GPUs to cut single-image latency.",
+          "quote": "We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency.",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-c642e77c761496d0c64fcfcafaf0cbee9ff2f1f9e35bb129734ca9ac152d248f",
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "text": "We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation.",
+          "source_content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "quote_sha256": "1a0adfe8143567cafec92183bd45172ef364a93ec049ab345e0bb8314a95283b"
+        },
+        {
+          "evidence_id": "ev-50734a912ac6f2f41d5f5960d74018cbb98fdbc0bebdc225b9c3e3f2671f84de",
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "text": "Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail.",
+          "source_content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "quote_sha256": "8de632c6523cd7d4cc37e3ca18b6477396382ad512d15997c10f409d2b78897f"
+        },
+        {
+          "evidence_id": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "text": "On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+          "source_content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "quote_sha256": "2cc39d096ca1a7d422e74b3023e7aa32dc173fdcd19a6a1c09c0788b1f580de6"
+        },
+        {
+          "evidence_id": "ev-63aa7d43ada862130ba6955aaa91edbd040f1c06f67800776f42f027230de747",
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "text": "Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons.",
+          "source_content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "quote_sha256": "24a9561a0ac5b17e63f3b1ffd0b1ae1fb8d5a7f7f05e4559537a66f3661ffeab"
+        },
+        {
+          "evidence_id": "ev-7c96fcf06d12542a6f26a19e41b46fac68a03f507733975b57ae4fd5ceda6e24",
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "text": "We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency.",
+          "source_content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "quote_sha256": "ad5965680a6c7ee1e6e698f95c5b8e0bb1bc482a7812f7afeaac06f83e78a664"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "d20caec6-6fc9-443b-abd7-658608284417",
+          "title": "Qwen-Image-HD: Autoregressive Diffusion for High Definition Image Generation",
+          "url": "https://huggingface.co/papers/2611.32736",
+          "full_text": "Fine-tuning a generator on a complete high-resolution canvas requires long image sequences and substantial computation, yet local regions can still exhibit unnatural repetitive stripes when training resources are limited. We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation. Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail. These conditions provide adjacent fine-scale structures and an overview of the scene generated so far. To integrate these complementary cues, we map both forms of history and the target to a shared canvas coordinate system to express their spatial relationships and scale differences. On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein. Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons. We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency.",
+          "full_text_sha256": "a140cc716ba503676a6d4512be62473fb4ff1511b6470a9e1be14e2541dfd1c4",
+          "content_hash": "b06d2542f3e76bcc5704b636ca97488763fcb7e34642417142298ef99f3fabed",
+          "source_revision": "snapshot_d3388967faaa4e02",
+          "published_at": "2026-11-24T00:00:00+00:00",
+          "fetched_at": "2026-11-28T11:05:21.992925+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "d20caec6-6fc9-443b-abd7-658608284417"
+      ],
+      "prompt_inputs": {
+        "finding": "Qwen-Image-HD adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation. On Qwen-Image-Bench at 4K, the authors report stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+        "citations": [
+          {
+            "ev": [
+              "ev-c642e77c761496d0c64fcfcafaf0cbee9ff2f1f9e35bb129734ca9ac152d248f"
+            ],
+            "text": "Qwen-Image-HD adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation.",
+            "quote": "We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation.",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-c642e77c761496d0c64fcfcafaf0cbee9ff2f1f9e35bb129734ca9ac152d248f",
+                "text": "2.0",
+                "badge": "quoted",
+                "value": 2.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "We introduce Qwen-Image-HD, which adapts Qwen-Image 2.0 to high-resolution synthesis through local training and blockwise autoregressive generation."
+            ]
+          },
+          {
+            "ev": [
+              "ev-50734a912ac6f2f41d5f5960d74018cbb98fdbc0bebdc225b9c3e3f2671f84de"
+            ],
+            "text": "Each prediction covers a 1K-scale target tile conditioned on high-resolution neighbors and a compressed thumbnail.",
+            "quote": "Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail.",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-50734a912ac6f2f41d5f5960d74018cbb98fdbc0bebdc225b9c3e3f2671f84de",
+                "text": "1K",
+                "badge": "quoted",
+                "value": 1000.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Each prediction covers a target tile at 1K scale, conditioned on high-resolution upper and left neighbors and a compressed historical thumbnail."
+            ]
+          },
+          {
+            "ev": [
+              "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba"
+            ],
+            "text": "On Qwen-Image-Bench at 4K, Qwen-Image-HD outperforms direct 4K generation with FLUX-3-Image-Klein.",
+            "quote": "On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+                "text": "4K",
+                "badge": "quoted",
+                "value": 4000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+                "text": "4K",
+                "badge": "quoted",
+                "value": 4000.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "On Qwen-Image-Bench at 4K, Qwen-Image-HD achieves stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein."
+            ]
+          },
+          {
+            "ev": [
+              "ev-63aa7d43ada862130ba6955aaa91edbd040f1c06f67800776f42f027230de747"
+            ],
+            "text": "Versus full-image 4K supervised fine-tuning of the same backbone, it gets better quality with lower training compute and higher inference efficiency.",
+            "quote": "Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons.",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-964d8381bdbd14fb159ebef47212e249627645d6a7cb5127201342243b45e6ba",
+                "text": "4K",
+                "badge": "quoted",
+                "value": 4000.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Compared with full-image 4K supervised fine-tuning of the same backbone, it achieves better generation quality with lower training compute and higher inference efficiency, while exhibiting fewer unnatural repetitive stripes in original-resolution comparisons."
+            ]
+          },
+          {
+            "ev": [
+              "ev-7c96fcf06d12542a6f26a19e41b46fac68a03f507733975b57ae4fd5ceda6e24"
+            ],
+            "text": "A Wavefront-AutoRegressive inference schedule generates same-anti-diagonal tiles concurrently across GPUs to cut single-image latency.",
+            "quote": "We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency.",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We further introduce a Wavefront-AutoRegressive inference schedule that generates tiles on the same anti-diagonal concurrently across GPUs to reduce single-image latency."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0003",
+      "finding_id": "ins_a985361c496e4bb7",
+      "story_id": "sto_00e0886c23874542",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "A Hugging Face paper (2609.14306) presents four memory-bounding techniques that let MoE models of 120B to 667B parameters train at 1M context length, up to 10.4x the throughput of a tuned FSDP2 baseline.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Read the paper (arXiv 2609.14306 via Hugging Face papers) and check for released code; benchmark the dispatch cap and vocabulary-projection ring against your current parallelism plan at your target context length."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "Software-level memory savings on MoE training modestly reduce the compute intensity per trained token, a mild headwind to the pure 'compute scarcity' framing but supportive of memory/HBM and host-DRAM demand for offload; no direct listed-name read-through."
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-802336922a33cf3bcfe8e249a2e53ba67051ae3d70712b99a57a178eaf98e017"
+          ],
+          "text": "The paper targets bounding all four unbounded memory peaks in long-context MoE training rather than the average footprint.",
+          "quote": "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint."
+          ]
+        },
+        {
+          "ev": [
+            "ev-60ccbf1d3a59f34ce3a5c420f91e3102c1dd70302ae915805d293c4767d06184"
+          ],
+          "text": "PipelinedLLEP cuts the MoE dispatch peak by up to 59.3% without losing throughput.",
+          "quote": "they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-60ccbf1d3a59f34ce3a5c420f91e3102c1dd70302ae915805d293c4767d06184",
+              "text": "59.3%",
+              "badge": "quoted",
+              "value": 59.3,
+              "family": "pct"
+            }
+          ],
+          "source_context": [
+            "they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster"
+          ]
+        },
+        {
+          "ev": [
+            "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f"
+          ],
+          "text": "Composed on 120B to 667B parameter MoE models, the methods train at 1M context, 8-32x the reach of a tuned FSDP2 baseline.",
+          "quote": "Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+              "text": "120B",
+              "badge": "quoted",
+              "value": 120000000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+              "text": "667B",
+              "badge": "quoted",
+              "value": 667000000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+              "text": "1M",
+              "badge": "quoted",
+              "value": 1000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+              "text": "8",
+              "badge": "quoted",
+              "value": 8.0,
+              "family": "count"
+            },
+            {
+              "text": "32x",
+              "badge": "unsupported",
+              "value": 32.0,
+              "family": "multiple"
+            }
+          ],
+          "source_context": [
+            "Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput."
+          ]
+        },
+        {
+          "ev": [
+            "ev-df255894170a7e4f5e4a351a621b7217893fb8399e537791bcfc93ebd547e426"
+          ],
+          "text": "The techniques change only computation order and granularity, keeping loss and gradients exact.",
+          "quote": "All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact."
+          ]
+        },
+        {
+          "ev": [
+            "ev-2f8f9b684be4385aa8ad9adc85102e4943f83f46b3d5e6a5ba5a88a52c17d851"
+          ],
+          "text": "Selective checkpoint offload keeps each checkpoint boundary's long-lived tensor in CPU memory.",
+          "quote": "Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory"
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-802336922a33cf3bcfe8e249a2e53ba67051ae3d70712b99a57a178eaf98e017",
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "text": "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint.",
+          "source_content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "quote_sha256": "dfa238c29cde661fbd3b96f6d7abc3b1226bbfe53ae3f498017cb2fefd6eef3f"
+        },
+        {
+          "evidence_id": "ev-60ccbf1d3a59f34ce3a5c420f91e3102c1dd70302ae915805d293c4767d06184",
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "text": "they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster",
+          "source_content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "quote_sha256": "36334832330cfbf1f59ab389d897b06925255d1b24d265db240a61bdb9cc2137"
+        },
+        {
+          "evidence_id": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "text": "Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput.",
+          "source_content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "quote_sha256": "e22aa9f00a81e740f09f286aa3e72472e84103337d241682c220633671671ad1"
+        },
+        {
+          "evidence_id": "ev-df255894170a7e4f5e4a351a621b7217893fb8399e537791bcfc93ebd547e426",
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "text": "All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact.",
+          "source_content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "quote_sha256": "7636444b01667b492dec8dacb1db72e8eca0596dd829f74e52d216dc37903322"
+        },
+        {
+          "evidence_id": "ev-2f8f9b684be4385aa8ad9adc85102e4943f83f46b3d5e6a5ba5a88a52c17d851",
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "text": "Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory",
+          "source_content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "quote_sha256": "e803433f5e1ea681ab1dd4879ecbc4b102df4fd817e905477ae5d46ed23fee57"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "d0659629-5506-47d9-9273-167350b96a78",
+          "title": "Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training",
+          "url": "https://huggingface.co/papers/2609.14306",
+          "full_text": "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint. Four are left unbounded by the parallelism plans in common use, and each grows differently: expert dispatch with the routing matrix, the vocabulary projection with tokens times vocabulary, gradient checkpoint boundaries with depth times sequence length, and optimizer state with parameter count. Which one runs out first changes with the model, the context length, and the device count, so lowering the largest only exposes the next. We bound all four with schedules whose GPU working set is fixed at launch: PipelinedLLEP extends least-loaded expert parallelism with a cap on the tokens each source contributes to a dispatch chunk, Ring-DTP circulates activations or weight shards around a ring at the vocabulary projection and folds each block of logits into an online log-sum-exp, Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory, and OffloadStreamAdamW turns the serial CPU Adam update of optimizer offload into a bucket pipeline. All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact. In matched component tests, they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster. Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput.",
+          "full_text_sha256": "f8938fc6595dcec97ac49d27b44b6877dc77777b83badde4d48acef481612d47",
+          "content_hash": "fdecb5d8c62317f2283147bf08aeb1da2dfd13352e8da7dc7c45c0d62249cdc4",
+          "source_revision": "snapshot_ca6702aadab9439d",
+          "published_at": "2026-09-13T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:53.646900+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "d0659629-5506-47d9-9273-167350b96a78"
+      ],
+      "prompt_inputs": {
+        "finding": "A Hugging Face paper (2609.14306) presents four memory-bounding techniques that let MoE models of 120B to 667B parameters train at 1M context length, up to 10.4x the throughput of a tuned FSDP2 baseline.",
+        "citations": [
+          {
+            "ev": [
+              "ev-802336922a33cf3bcfe8e249a2e53ba67051ae3d70712b99a57a178eaf98e017"
+            ],
+            "text": "The paper targets bounding all four unbounded memory peaks in long-context MoE training rather than the average footprint.",
+            "quote": "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Training a Mixture-of-Experts (MoE) model at long context or large batch size fails as soon as any one component's peak allocation exceeds device memory, so the target is every peak at once, not the average footprint."
+            ]
+          },
+          {
+            "ev": [
+              "ev-60ccbf1d3a59f34ce3a5c420f91e3102c1dd70302ae915805d293c4767d06184"
+            ],
+            "text": "PipelinedLLEP cuts the MoE dispatch peak by up to 59.3% without losing throughput.",
+            "quote": "they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-60ccbf1d3a59f34ce3a5c420f91e3102c1dd70302ae915805d293c4767d06184",
+                "text": "59.3%",
+                "badge": "quoted",
+                "value": 59.3,
+                "family": "pct"
+              }
+            ],
+            "source_context": [
+              "they cut the MoE dispatch peak by up to 59.3% without losing throughput, the vocabulary projection peak by 86.6%, and the offloaded optimizer step by 2.05times faster"
+            ]
+          },
+          {
+            "ev": [
+              "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f"
+            ],
+            "text": "Composed on 120B to 667B parameter MoE models, the methods train at 1M context, 8-32x the reach of a tuned FSDP2 baseline.",
+            "quote": "Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+                "text": "120B",
+                "badge": "quoted",
+                "value": 120000000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+                "text": "667B",
+                "badge": "quoted",
+                "value": 667000000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+                "text": "1M",
+                "badge": "quoted",
+                "value": 1000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-64ff664ba714674876b50566e01b96385875883e95b56b93a9276720397e130f",
+                "text": "8",
+                "badge": "quoted",
+                "value": 8.0,
+                "family": "count"
+              },
+              {
+                "text": "32x",
+                "badge": "unsupported",
+                "value": 32.0,
+                "family": "multiple"
+              }
+            ],
+            "source_context": [
+              "Composed on MoE models from 120B to 667B parameters, they train at 1M context length, 8--32times the reach of a tuned FSDP2 baseline, and up to 10.4times its throughput."
+            ]
+          },
+          {
+            "ev": [
+              "ev-df255894170a7e4f5e4a351a621b7217893fb8399e537791bcfc93ebd547e426"
+            ],
+            "text": "The techniques change only computation order and granularity, keeping loss and gradients exact.",
+            "quote": "All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "All four change only the order and granularity of computation and data movement, so the loss and gradients stay exact."
+            ]
+          },
+          {
+            "ev": [
+              "ev-2f8f9b684be4385aa8ad9adc85102e4943f83f46b3d5e6a5ba5a88a52c17d851"
+            ],
+            "text": "Selective checkpoint offload keeps each checkpoint boundary's long-lived tensor in CPU memory.",
+            "quote": "Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Selective checkpoint offload (SCO) keeps the one long-lived tensor of each checkpoint boundary in CPU memory"
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0004",
+      "finding_id": "ins_12fcdd4fad714f61",
+      "story_id": "sto_83014c41622d410b",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "A robotization pipeline converts heterogeneous human videos into robot-aligned observations and action trajectories, yielding the HuRo dataset of about 630K robotized episodes and 142M processed frames from five human-video sources. Across four real-world manipulation tasks, increasing robotized pretraining data was reported to raise overall completion from 51.5% to 80.3%, with out-of-distribution completion under spatial and visual shifts rising from 34.9% to 72.2%.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Use the released HuRo pipeline to robotize in-domain human video, then pretrain with retargeted action labels rather than visual-only alignment."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "Conditional and not an investment recommendation: these are single-preprint, four-task results with no independent replication shown, so they do not establish broad generalization or expected returns."
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4"
+          ],
+          "text": "The HuRo dataset contains about 630K robotized episodes and 142M processed frames drawn from five human-video sources.",
+          "quote": "Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4",
+              "text": "630K",
+              "badge": "quoted",
+              "value": 630000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4",
+              "text": "142M",
+              "badge": "quoted",
+              "value": 142000000.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources."
+          ]
+        },
+        {
+          "ev": [
+            "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed"
+          ],
+          "text": "Scaling robotized pretraining data raised overall task completion from 51.5% to 80.3% across four real-world manipulation tasks.",
+          "quote": "Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3%",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed",
+              "text": "51.5%",
+              "badge": "quoted",
+              "value": 51.5,
+              "family": "pct"
+            },
+            {
+              "ev": "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed",
+              "text": "80.3%",
+              "badge": "quoted",
+              "value": 80.3,
+              "family": "pct"
+            }
+          ],
+          "source_context": [
+            "Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3%"
+          ]
+        },
+        {
+          "ev": [
+            "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7"
+          ],
+          "text": "Out-of-distribution completion under spatial and visual shifts improved from 34.9% to 72.2%.",
+          "quote": "and OOD completion under spatial and visual shifts from 34.9% to 72.2%.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7",
+              "text": "34.9%",
+              "badge": "quoted",
+              "value": 34.9,
+              "family": "pct"
+            },
+            {
+              "ev": "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7",
+              "text": "72.2%",
+              "badge": "quoted",
+              "value": 72.2,
+              "family": "pct"
+            }
+          ],
+          "source_context": [
+            "and OOD completion under spatial and visual shifts from 34.9% to 72.2%."
+          ]
+        },
+        {
+          "ev": [
+            "ev-c47d76e1de0cf098b3352b1a4370e156f5c9a766787e0c97e2041731488f6586"
+          ],
+          "text": "Ablations show visual robotization improves OOD robustness and end-to-end pretraining with retargeted actions beats visual-only transfer.",
+          "quote": "Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer."
+          ]
+        },
+        {
+          "ev": [
+            "ev-011727e59f1e09a26554de825da4fb282dde36a8180372cc8f7036e711ea6dd7"
+          ],
+          "text": "The pipeline converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals.",
+          "quote": "we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels"
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4",
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "text": "Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources.",
+          "source_content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "quote_sha256": "056bb8fca170bc5b65189181cda3e39bb806973c828d1a678aa01f4cccfa8378"
+        },
+        {
+          "evidence_id": "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed",
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "text": "Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3%",
+          "source_content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "quote_sha256": "8a87ae4e15fd18fbe16e120f2fdde539d04b3773b4e4dab601c24c5687b1605a"
+        },
+        {
+          "evidence_id": "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7",
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "text": "and OOD completion under spatial and visual shifts from 34.9% to 72.2%.",
+          "source_content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "quote_sha256": "8f2cf120438e43959462740a1ae6e6dc385705fcf239a1a1274298a4c20c03f9"
+        },
+        {
+          "evidence_id": "ev-c47d76e1de0cf098b3352b1a4370e156f5c9a766787e0c97e2041731488f6586",
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "text": "Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer.",
+          "source_content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "quote_sha256": "490fe19d5332252bf79c62f0adda075b94722025c81850ad2a7ed2d0ae60ddee"
+        },
+        {
+          "evidence_id": "ev-011727e59f1e09a26554de825da4fb282dde36a8180372cc8f7036e711ea6dd7",
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "text": "we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels",
+          "source_content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "quote_sha256": "f9ef67bc46ca3d14e4bad6e0f58f3cc3afc99c6a471df87b850da4f7fa4488f8"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49",
+          "title": "HuRo: Robotizing Human Videos for Scalable VLA Pretraining",
+          "url": "https://huggingface.co/papers/2609.10706",
+          "full_text": "Human video datasets offer an abundant and diverse source of interaction data that can complement expensive real-robot data. To bridge the human-to-robot embodiment gap, existing approaches either robotize videos in task-matched settings or address observation and action alignment separately at scale. In this work, we systematically examine whether robotized human videos can serve as an effective and scalable source of supervision for VLA pretraining. To this end, we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels. Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources. Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3% and OOD completion under spatial and visual shifts from 34.9% to 72.2%. Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer. Project website: https://3587jjh.github.io/HuRo.",
+          "full_text_sha256": "0ed0d316f1072ec836c83b1865b8699e7a75d6c4f8c0b0da3a579ec946b7a6b3",
+          "content_hash": "691f114899553a18e0f7a06ebeab38f608016e0a2945937d2aba40078d599cee",
+          "source_revision": "snapshot_9571af13ede54c79",
+          "published_at": "2026-09-18T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:51.090960+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "29a1ba2e-d2cf-4a86-ab03-92cd5d6c1a49"
+      ],
+      "prompt_inputs": {
+        "finding": "A robotization pipeline converts heterogeneous human videos into robot-aligned observations and action trajectories, yielding the HuRo dataset of about 630K robotized episodes and 142M processed frames from five human-video sources. Across four real-world manipulation tasks, increasing robotized pretraining data was reported to raise overall completion from 51.5% to 80.3%, with out-of-distribution completion under spatial and visual shifts rising from 34.9% to 72.2%.",
+        "citations": [
+          {
+            "ev": [
+              "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4"
+            ],
+            "text": "The HuRo dataset contains about 630K robotized episodes and 142M processed frames drawn from five human-video sources.",
+            "quote": "Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4",
+                "text": "630K",
+                "badge": "quoted",
+                "value": 630000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-2797835eaebc4ad980a307958bcecbb513fca057e18810efac5be2a418f892d4",
+                "text": "142M",
+                "badge": "quoted",
+                "value": 142000000.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Using this pipeline, we construct the HuRo dataset, comprising about 630K robotized episodes and 142M processed frames from five human-video sources."
+            ]
+          },
+          {
+            "ev": [
+              "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed"
+            ],
+            "text": "Scaling robotized pretraining data raised overall task completion from 51.5% to 80.3% across four real-world manipulation tasks.",
+            "quote": "Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3%",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed",
+                "text": "51.5%",
+                "badge": "quoted",
+                "value": 51.5,
+                "family": "pct"
+              },
+              {
+                "ev": "ev-1c9099152e1bc2d5ff7cf36d2940dc88ebc4068764473822705e35baafc9a9ed",
+                "text": "80.3%",
+                "badge": "quoted",
+                "value": 80.3,
+                "family": "pct"
+              }
+            ],
+            "source_context": [
+              "Across four real-world manipulation tasks, increasing the amount of robotized pretraining data improves overall completion from 51.5% to 80.3%"
+            ]
+          },
+          {
+            "ev": [
+              "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7"
+            ],
+            "text": "Out-of-distribution completion under spatial and visual shifts improved from 34.9% to 72.2%.",
+            "quote": "and OOD completion under spatial and visual shifts from 34.9% to 72.2%.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7",
+                "text": "34.9%",
+                "badge": "quoted",
+                "value": 34.9,
+                "family": "pct"
+              },
+              {
+                "ev": "ev-4a4c6805c66761e711eadd5c0d8e0cd96ef78e61ac07bc09ac145b144827bee7",
+                "text": "72.2%",
+                "badge": "quoted",
+                "value": 72.2,
+                "family": "pct"
+              }
+            ],
+            "source_context": [
+              "and OOD completion under spatial and visual shifts from 34.9% to 72.2%."
+            ]
+          },
+          {
+            "ev": [
+              "ev-c47d76e1de0cf098b3352b1a4370e156f5c9a766787e0c97e2041731488f6586"
+            ],
+            "text": "Ablations show visual robotization improves OOD robustness and end-to-end pretraining with retargeted actions beats visual-only transfer.",
+            "quote": "Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Ablations further show that visual robotization improves OOD robustness and that end-to-end pretraining with retargeted actions outperforms visual-only transfer."
+            ]
+          },
+          {
+            "ev": [
+              "ev-011727e59f1e09a26554de825da4fb282dde36a8180372cc8f7036e711ea6dd7"
+            ],
+            "text": "The pipeline converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals.",
+            "quote": "we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "we develop a robotization pipeline that converts heterogeneous human videos into robot-aligned observations and action trajectories while inferring missing intermediate signals across annotation levels"
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0005",
+      "finding_id": "ins_60f8b235aa51429b",
+      "story_id": "sto_3de50bf84c4b4bb7",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "A Hugging Face paper introduces Player-1, a post-training framework that learns game control from synthetic experience, with Player-1-9B reaching 38.33% success on MineDojo-300 versus 12.63% for the strongest baseline.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Fine-tune a computer-use model on curated trajectories, then run PPO in a set of synthetic environments with verifiable rewards and randomized dynamics."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "No direct listed-ticker mechanism; relevant only as evidence that agent training is shifting toward RL in synthetic environments, which raises training compute demand over time."
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-f70defab8dbc936a4821ff5abfe324597e693c8e9e200f6c2c90f988c2e31b43"
+          ],
+          "text": "Player-1 is a post-training framework for learning game control beyond demonstrations through synthetic experience.",
+          "quote": "We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience."
+          ]
+        },
+        {
+          "ev": [
+            "ev-3fd1aeba32dba299a84c1e509de9948810231820184e217521a6aa87fe14f42a"
+          ],
+          "text": "Supervised initialization fine-tunes computer-use models on 6,044 curated gameplay trajectories.",
+          "quote": "For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-3fd1aeba32dba299a84c1e509de9948810231820184e217521a6aa87fe14f42a",
+              "text": "6,044",
+              "badge": "quoted",
+              "value": 6044.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning."
+          ]
+        },
+        {
+          "ev": [
+            "ev-f980fdbdf4e534c37bb6de829e20b8420e87bd1b889abc5da108b497e788b52f"
+          ],
+          "text": "Player-1-Gym consists of sixteen synthetic 2D and 3D environments for multi-environment RL with PPO.",
+          "quote": "We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games."
+          ]
+        },
+        {
+          "ev": [
+            "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813"
+          ],
+          "text": "Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points.",
+          "quote": "The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+              "text": "9B",
+              "badge": "quoted",
+              "value": 9000000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+              "text": "35B",
+              "badge": "quoted",
+              "value": 35000000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+              "text": "27.8",
+              "badge": "quoted",
+              "value": 27.8,
+              "family": "count"
+            },
+            {
+              "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+              "text": "17.7",
+              "badge": "quoted",
+              "value": 17.7,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively."
+          ]
+        },
+        {
+          "ev": [
+            "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c"
+          ],
+          "text": "Player-1-9B reaches 38.33% success versus 12.63% for the strongest evaluated baseline.",
+          "quote": "Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+              "text": "9B",
+              "badge": "quoted",
+              "value": 9000000000.0,
+              "family": "count"
+            },
+            {
+              "ev": "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c",
+              "text": "38.33%",
+              "badge": "quoted",
+              "value": 38.33,
+              "family": "pct"
+            },
+            {
+              "ev": "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c",
+              "text": "12.63%",
+              "badge": "quoted",
+              "value": 12.63,
+              "family": "pct"
+            }
+          ],
+          "source_context": [
+            "Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld."
+          ]
+        },
+        {
+          "ev": [
+            "ev-a0abafc1ff07eb9355d405aecfbb90f6f89eac607a45b1491c0f2d160ef199d7"
+          ],
+          "text": "Broader synthetic environment coverage improves transfer, and composite action use rises during RL.",
+          "quote": "Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-f70defab8dbc936a4821ff5abfe324597e693c8e9e200f6c2c90f988c2e31b43",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "61f44e617899c5bcaa10baef84693c0c10c78246ed99ad5ed16b1e07560ca8b3"
+        },
+        {
+          "evidence_id": "ev-3fd1aeba32dba299a84c1e509de9948810231820184e217521a6aa87fe14f42a",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "7b8f4dc898bf549b5cb5bd19980da6a7db65cfe574ada052f0c5ae6ca10844e6"
+        },
+        {
+          "evidence_id": "ev-f980fdbdf4e534c37bb6de829e20b8420e87bd1b889abc5da108b497e788b52f",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "069c6672832f3e1f899308258c8dd0ccb6823aa083e91532318cd682afcdf85c"
+        },
+        {
+          "evidence_id": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "f22d121f72f11b377d7d81407e824e21340d12df288748b8f559eab488cfc3b5"
+        },
+        {
+          "evidence_id": "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "33bd50bad69683de2cc9d9dd119e98c4ae3d838bc6dca9e740d5dc441cbd5842"
+        },
+        {
+          "evidence_id": "ev-a0abafc1ff07eb9355d405aecfbb90f6f89eac607a45b1491c0f2d160ef199d7",
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "text": "Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL.",
+          "source_content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "quote_sha256": "f6ce488d859b758d482229b772cc87ecbb8a78c16f198fa20b42035867d88a49"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "4f84842a-6d56-49da-af5e-104081abdb2e",
+          "title": "Player-1: Learning to Play from Synthetic Experience",
+          "url": "https://huggingface.co/papers/2610.20584",
+          "full_text": "Computer-use agents have demonstrated strong capabilities in interpreting screens and executing keyboard and mouse actions. However, games, with their visually rich worlds and diverse mechanics, remain challenging and offer a demanding next step toward general digital control. Current game-agent learning pipelines often rely on large-scale demonstrations with limited coverage of dynamic game states, while scalable environments for interactive training remain difficult to obtain. We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience. We extend the computer-use action space with relative pointer motion, sustained inputs, and composite actions. For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning. We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games. Programmatically verifiable rewards and randomized observations and control dynamics support multi-environment reinforcement learning with PPO. The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively. Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld. Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL. We demonstrate that learning from synthetic experience substantially improves game control beyond supervised initialization, with gains that generalize beyond the RL training suite.",
+          "full_text_sha256": "67b539468bd2bbf0d3b49a5a7eed4791a8ddca4b56ad9515d23a29204d1f069f",
+          "content_hash": "766b26f2829719dbaed8e1aa119bd173aea5b50d668be84cb7814958521c2fe7",
+          "source_revision": "snapshot_5d66144f045e4116",
+          "published_at": "2026-10-14T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:34.455698+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "4f84842a-6d56-49da-af5e-104081abdb2e"
+      ],
+      "prompt_inputs": {
+        "finding": "A Hugging Face paper introduces Player-1, a post-training framework that learns game control from synthetic experience, with Player-1-9B reaching 38.33% success on MineDojo-300 versus 12.63% for the strongest baseline.",
+        "citations": [
+          {
+            "ev": [
+              "ev-f70defab8dbc936a4821ff5abfe324597e693c8e9e200f6c2c90f988c2e31b43"
+            ],
+            "text": "Player-1 is a post-training framework for learning game control beyond demonstrations through synthetic experience.",
+            "quote": "We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We introduce Player-1, a post-training framework for learning game control beyond demonstrations through synthetic experience."
+            ]
+          },
+          {
+            "ev": [
+              "ev-3fd1aeba32dba299a84c1e509de9948810231820184e217521a6aa87fe14f42a"
+            ],
+            "text": "Supervised initialization fine-tunes computer-use models on 6,044 curated gameplay trajectories.",
+            "quote": "For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-3fd1aeba32dba299a84c1e509de9948810231820184e217521a6aa87fe14f42a",
+                "text": "6,044",
+                "badge": "quoted",
+                "value": 6044.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "For supervised initialization, we fine-tune computer-use models on 6,044 curated gameplay trajectories that pair recorded actions with task instructions and visual reasoning."
+            ]
+          },
+          {
+            "ev": [
+              "ev-f980fdbdf4e534c37bb6de829e20b8420e87bd1b889abc5da108b497e788b52f"
+            ],
+            "text": "Player-1-Gym consists of sixteen synthetic 2D and 3D environments for multi-environment RL with PPO.",
+            "quote": "We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We construct Player-1-Gym, sixteen synthetic 2D and 3D environments designed around control demands shared across games."
+            ]
+          },
+          {
+            "ev": [
+              "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813"
+            ],
+            "text": "Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points.",
+            "quote": "The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+                "text": "9B",
+                "badge": "quoted",
+                "value": 9000000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+                "text": "35B",
+                "badge": "quoted",
+                "value": 35000000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+                "text": "27.8",
+                "badge": "quoted",
+                "value": 27.8,
+                "family": "count"
+              },
+              {
+                "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+                "text": "17.7",
+                "badge": "quoted",
+                "value": 17.7,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively."
+            ]
+          },
+          {
+            "ev": [
+              "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c"
+            ],
+            "text": "Player-1-9B reaches 38.33% success versus 12.63% for the strongest evaluated baseline.",
+            "quote": "Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-2e90d23b4d6825a27141ba99fdfd4628482e8ad3c9aead21fbf234edcac6c813",
+                "text": "9B",
+                "badge": "quoted",
+                "value": 9000000000.0,
+                "family": "count"
+              },
+              {
+                "ev": "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c",
+                "text": "38.33%",
+                "badge": "quoted",
+                "value": 38.33,
+                "family": "pct"
+              },
+              {
+                "ev": "ev-7bf0c6d25735fb3050fd658a239ed105f9be76dbe0c3219ed26a0a0e60702b1c",
+                "text": "12.63%",
+                "badge": "quoted",
+                "value": 12.63,
+                "family": "pct"
+              }
+            ],
+            "source_context": [
+              "Player-1-9B reaches 38.33% success compared with 12.63% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld."
+            ]
+          },
+          {
+            "ev": [
+              "ev-a0abafc1ff07eb9355d405aecfbb90f6f89eac607a45b1491c0f2d160ef199d7"
+            ],
+            "text": "Broader synthetic environment coverage improves transfer, and composite action use rises during RL.",
+            "quote": "Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Further analyses show that broader synthetic environment coverage improves transfer, while the use of composite actions that combine multiple keyboard and mouse inputs increases during RL."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0006",
+      "finding_id": "ins_66ca8b630b2546a3",
+      "story_id": "sto_5335e4e7fde14a40",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "In the reported abstract, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over random-initialization baselines across GDN, KDA, GDN2, Mamba-2, and RWKV-7, and calibrates the GDN-family implementation without adding trainable parameters.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Apply the DAMI initialization to a small GDN or Mamba-2 model, calibrate with a small activation sample, and compare RULER-style retrieval against random init at matched compute."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "Conditional and unverified: the reported retrieval gains are abstract-level only, with no per-architecture results, model sizes, training budgets, or independent replication; this is not evidence of production-scale benefit or expected returns."
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c"
+          ],
+          "text": "DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over random-initialization baselines.",
+          "quote": "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c",
+              "text": "5.29",
+              "badge": "quoted",
+              "value": 5.29,
+              "family": "count"
+            },
+            {
+              "ev": "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c",
+              "text": "16.71",
+              "badge": "quoted",
+              "value": 16.71,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines."
+          ]
+        },
+        {
+          "ev": [
+            "ev-b26d6f190c13ce948a209a3ddd62d1f12135c407cd8809636daafbc1bcd9ec93"
+          ],
+          "text": "Gate parameters A_log and dt_bias stay highly correlated with their initial values after training in controlled Gated DeltaNet experiments.",
+          "quote": "In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization."
+          ]
+        },
+        {
+          "ev": [
+            "ev-9bfa62dd4134abe381f9b9b19aea8f256f3578d992c8fc7404a20ce4ec281946"
+          ],
+          "text": "DAMI adds no trainable parameters and calibrates the GDN-family implementation with a small activation sample.",
+          "quote": "A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters."
+          ]
+        },
+        {
+          "ev": [
+            "ev-725677aca1d98359e35dff20e78283d63ea56db1aaf084de51969d651defe80a"
+          ],
+          "text": "Language modeling, commonsense reasoning and 2K real-world retrieval performance stays broadly comparable to baselines.",
+          "quote": "Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-725677aca1d98359e35dff20e78283d63ea56db1aaf084de51969d651defe80a",
+              "text": "2K",
+              "badge": "quoted",
+              "value": 2000.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines."
+          ]
+        },
+        {
+          "ev": [
+            "ev-03731f30dee2267bfa4c95eb83716ccea1acf78a99a9e3ad320d6a6d5581e024"
+          ],
+          "text": "DAMI assigns geometric timescales across heads and a low-high-low input-sensitivity profile across layers.",
+          "quote": "DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c",
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "text": "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines.",
+          "source_content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "quote_sha256": "ae50292a887faea3400cb21ca39dcca32cd175a2382e9fd96b9153d5cab1c0c4"
+        },
+        {
+          "evidence_id": "ev-b26d6f190c13ce948a209a3ddd62d1f12135c407cd8809636daafbc1bcd9ec93",
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "text": "In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization.",
+          "source_content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "quote_sha256": "25c6d1a215f997e314d965f6aad17b5f64de65905078ef81035982e20270691e"
+        },
+        {
+          "evidence_id": "ev-9bfa62dd4134abe381f9b9b19aea8f256f3578d992c8fc7404a20ce4ec281946",
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "text": "A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters.",
+          "source_content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "quote_sha256": "afd1fbe333dbf9b272ec1418ddd88371eef2f321a98698569954490b588d316f"
+        },
+        {
+          "evidence_id": "ev-725677aca1d98359e35dff20e78283d63ea56db1aaf084de51969d651defe80a",
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "text": "Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines.",
+          "source_content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "quote_sha256": "c032a6842e9da067479844e43bec146b27249f6d9e0c282db80c7f799a04e55a"
+        },
+        {
+          "evidence_id": "ev-03731f30dee2267bfa4c95eb83716ccea1acf78a99a9e3ad320d6a6d5581e024",
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "text": "DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers.",
+          "source_content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "quote_sha256": "5c72f73bcf5db29f7e5e18af8ce27dfe87880eb83984a4a8ab2ad775b2c91f89"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "01264db7-f524-410b-9961-3f1d1d886d25",
+          "title": "DAMI: Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention",
+          "url": "https://huggingface.co/papers/2610.41994",
+          "full_text": "Linear attention scales linearly with sequence length, but its finite-state memory can limit long-context retrieval. In gated linear recurrences, memory retention depends on state decay, which is shaped jointly by gate parameters A_log and dt_bias and by input activations. In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization. Therefore, we introduce Dual-Axis Memory Initialization (DAMI), which jointly configures these parameters before training. DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers. A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters. Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines. Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines. Our code is available at https://speedai.com/research/dami.",
+          "full_text_sha256": "0802e076dbf2786160e2f4092168d6c4f8054856e160683b19fbbfe44ee9a025",
+          "content_hash": "58f73a85e17317f20a369317b2ab23d4abb3ec78019f62c70d751576a5b9d70c",
+          "source_revision": "snapshot_ae3b9fecd01b417d",
+          "published_at": "2026-10-30T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:19.135750+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "01264db7-f524-410b-9961-3f1d1d886d25"
+      ],
+      "prompt_inputs": {
+        "finding": "In the reported abstract, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over random-initialization baselines across GDN, KDA, GDN2, Mamba-2, and RWKV-7, and calibrates the GDN-family implementation without adding trainable parameters.",
+        "citations": [
+          {
+            "ev": [
+              "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c"
+            ],
+            "text": "DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over random-initialization baselines.",
+            "quote": "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c",
+                "text": "5.29",
+                "badge": "quoted",
+                "value": 5.29,
+                "family": "count"
+              },
+              {
+                "ev": "ev-583db0b197f2337dec6c6f57c768451c055ddc73b9147a764691dc33a921e30c",
+                "text": "16.71",
+                "badge": "quoted",
+                "value": 16.71,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI improves average RULER-style retrieval accuracy by 5.29 to 16.71 percentage points over the corresponding random-initialization baselines."
+            ]
+          },
+          {
+            "ev": [
+              "ev-b26d6f190c13ce948a209a3ddd62d1f12135c407cd8809636daafbc1bcd9ec93"
+            ],
+            "text": "Gate parameters A_log and dt_bias stay highly correlated with their initial values after training in controlled Gated DeltaNet experiments.",
+            "quote": "In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "In controlled Gated DeltaNet (GDN) experiments, both parameters remain highly correlated with their initial values after training, highlighting the importance of initialization."
+            ]
+          },
+          {
+            "ev": [
+              "ev-9bfa62dd4134abe381f9b9b19aea8f256f3578d992c8fc7404a20ce4ec281946"
+            ],
+            "text": "DAMI adds no trainable parameters and calibrates the GDN-family implementation with a small activation sample.",
+            "quote": "A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "A small activation sample calibrates the GDN-family implementation to match both behavioral targets without adding trainable parameters."
+            ]
+          },
+          {
+            "ev": [
+              "ev-725677aca1d98359e35dff20e78283d63ea56db1aaf084de51969d651defe80a"
+            ],
+            "text": "Language modeling, commonsense reasoning and 2K real-world retrieval performance stays broadly comparable to baselines.",
+            "quote": "Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-725677aca1d98359e35dff20e78283d63ea56db1aaf084de51969d651defe80a",
+                "text": "2K",
+                "badge": "quoted",
+                "value": 2000.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Performance on language modeling, commonsense reasoning, and 2K real-world retrieval remains broadly comparable to those baselines."
+            ]
+          },
+          {
+            "ev": [
+              "ev-03731f30dee2267bfa4c95eb83716ccea1acf78a99a9e3ad320d6a6d5581e024"
+            ],
+            "text": "DAMI assigns geometric timescales across heads and a low-high-low input-sensitivity profile across layers.",
+            "quote": "DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "DAMI assigns geometric timescales across heads for varied retrieval distances and a low-high-low input-sensitivity profile across layers."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0007",
+      "finding_id": "ins_58f922e879024026",
+      "story_id": "sto_412829cacac94f77",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "A Hugging Face-hosted paper proposes ReSPO, a reshaped sequence policy optimization method that replaces clipping with a smooth two-branch kernel to fix gradient starvation in off-policy RLVR, and reports faster early optimization and higher held-out benchmark scores on dense and MoE Qwen3 models.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "A/B your existing clipped RLVR recipe against a two-branch sequence-level kernel on one model size, tracking early-training speed and held-out scores under the same rollout-reuse budget."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": null
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-f35c61cd4815dcf2608aa8499a115a0d395711298f04f25f8014dff8f18a7edb"
+          ],
+          "text": "The paper identifies a sign-dependent gradient starvation problem in clipped policy optimization used for RLVR.",
+          "quote": "We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail."
+          ]
+        },
+        {
+          "ev": [
+            "ev-7dc3c406c9db53bb6c9b9694434b7c9e0344dc1dfb574b9e9c90a2106a3420e9"
+          ],
+          "text": "ReSPO replaces clipping with a smooth two-branch sequence-level kernel derived from an alpha-divergence objective and an exponential variance-control tilt.",
+          "quote": "we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt"
+          ]
+        },
+        {
+          "ev": [
+            "ev-67b5709028f0fdb0c894f28a5c2c27abe7547d0779375de4a1c5deb6523e0776"
+          ],
+          "text": "On dense and MoE Qwen3 models, ReSPO accelerates early optimization and improves final training scores and held-out benchmark performance under rollout reuse.",
+          "quote": "On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse",
+          "entity": "lab:qwen",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse"
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-f35c61cd4815dcf2608aa8499a115a0d395711298f04f25f8014dff8f18a7edb",
+          "source_id": "161fad80-7209-4d5b-8121-56a2a0d69895",
+          "text": "We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail.",
+          "source_content_hash": "ec8e643763ebce05208363e2d7dbca702b237093aad5a2ed67c0d8242c041be2",
+          "quote_sha256": "8b3a6c75edc7965a2404516ab0dcea0d59f7e6659f432dc15949a89edd16dd30"
+        },
+        {
+          "evidence_id": "ev-7dc3c406c9db53bb6c9b9694434b7c9e0344dc1dfb574b9e9c90a2106a3420e9",
+          "source_id": "161fad80-7209-4d5b-8121-56a2a0d69895",
+          "text": "we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt",
+          "source_content_hash": "ec8e643763ebce05208363e2d7dbca702b237093aad5a2ed67c0d8242c041be2",
+          "quote_sha256": "ca06eaa9fcd8388eceea2cc3d82ff2c9b27fcac587b86d7b032cd08663a0d7aa"
+        },
+        {
+          "evidence_id": "ev-67b5709028f0fdb0c894f28a5c2c27abe7547d0779375de4a1c5deb6523e0776",
+          "source_id": "161fad80-7209-4d5b-8121-56a2a0d69895",
+          "text": "On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse",
+          "source_content_hash": "ec8e643763ebce05208363e2d7dbca702b237093aad5a2ed67c0d8242c041be2",
+          "quote_sha256": "ccf246b8ff56a930fe3c2e433513732490e900e30ed768a1b4ebf73239496b20"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "161fad80-7209-4d5b-8121-56a2a0d69895",
+          "title": "ReSPO: Reshaped Sequence Policy Optimization for Gradient Starvation in Off-Policy Learning",
+          "url": "https://huggingface.co/papers/2609.35433",
+          "full_text": "Reinforcement learning from verifiable rewards (RLVR) frequently reuses rollouts across multiple policy updates, increasing the mismatch between the current policy and the data-generating policy. We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail. To address this, we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt. The positive branch preserves a nonzero gradient weight for under-generated positive responses, while the negative branch suppresses heavily over-generated negative responses. We demonstrate that ReSPO effectively learns from long positive reasoning trajectories during early training, even when accumulated policy drift relegates them to the low-importance-weight tail. On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse, validating our approach on importance-weight tail control in off-policy learning.",
+          "full_text_sha256": "009477c19dfb75dd276ad7798322c77f30416fcd9f389b17973a9a3abbcbd314",
+          "content_hash": "ec8e643763ebce05208363e2d7dbca702b237093aad5a2ed67c0d8242c041be2",
+          "source_revision": "snapshot_55e79fead9954935",
+          "published_at": "2026-09-28T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:37.748583+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "161fad80-7209-4d5b-8121-56a2a0d69895"
+      ],
+      "prompt_inputs": {
+        "finding": "A Hugging Face-hosted paper proposes ReSPO, a reshaped sequence policy optimization method that replaces clipping with a smooth two-branch kernel to fix gradient starvation in off-policy RLVR, and reports faster early optimization and higher held-out benchmark scores on dense and MoE Qwen3 models.",
+        "citations": [
+          {
+            "ev": [
+              "ev-f35c61cd4815dcf2608aa8499a115a0d395711298f04f25f8014dff8f18a7edb"
+            ],
+            "text": "The paper identifies a sign-dependent gradient starvation problem in clipped policy optimization used for RLVR.",
+            "quote": "We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We identify a sign-dependent gradient starvation problem in clipped policy optimization: clipping suppresses under-generated positive responses at the low-importance-weight tail while permitting severely over-generated negative responses to dominate the high-weight tail."
+            ]
+          },
+          {
+            "ev": [
+              "ev-7dc3c406c9db53bb6c9b9694434b7c9e0344dc1dfb574b9e9c90a2106a3420e9"
+            ],
+            "text": "ReSPO replaces clipping with a smooth two-branch sequence-level kernel derived from an alpha-divergence objective and an exponential variance-control tilt.",
+            "quote": "we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "we propose ReSPO (Reshaped Sequence Policy Optimization), which replaces clipping with a smooth, two-branch sequence-level kernel derived from an \u03b1-divergence variational objective and an exponential variance-control tilt"
+            ]
+          },
+          {
+            "ev": [
+              "ev-67b5709028f0fdb0c894f28a5c2c27abe7547d0779375de4a1c5deb6523e0776"
+            ],
+            "text": "On dense and MoE Qwen3 models, ReSPO accelerates early optimization and improves final training scores and held-out benchmark performance under rollout reuse.",
+            "quote": "On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse",
+            "entity": "lab:qwen",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "On dense and MoE Qwen3 models, ReSPO accelerates early optimization, improves final training scores, and achieves higher held-out benchmark performance under a rollout reuse"
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0008",
+      "finding_id": "ins_1e31922f28a04689",
+      "story_id": "sto_99fc2cfef4cb4153",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "Google DeepMind says Gemini 4 Neon recreated Alan Turing's 1936 study at Cambridge in interactive 3D, building Room X.8 at King's College with a running Universal Turing Machine using archival photos in Antigravity.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "ignore",
+          "how_to_try": null
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "No direct read-through to listed positions: the post gives no pricing, capacity or usage figures, so it does not change compute-demand or margin assumptions."
+        }
+      },
+      "entities": [
+        "lab:google_deepmind"
+      ],
+      "citations": [
+        {
+          "ev": [
+            "ev-e5600bd95c759ab887c7fd79b8f1b6fb25830123657aace1d1e873b510e621c8"
+          ],
+          "text": "Google DeepMind states Gemini 4 Neon recreated Turing's 1936 study at Cambridge in interactive 3D.",
+          "quote": "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D.",
+          "entity": "lab:google_deepmind",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-e5600bd95c759ab887c7fd79b8f1b6fb25830123657aace1d1e873b510e621c8",
+              "text": "4",
+              "badge": "quoted",
+              "value": 4.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D."
+          ]
+        },
+        {
+          "ev": [
+            "ev-5113eccd25f859185e5963b9d5ae8581f56c0e88b6138e598a6d67f88fac9dc9"
+          ],
+          "text": "The model used archival photos in Antigravity to build Room X.8 at King's College with a running Universal Turing Machine.",
+          "quote": "Using archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine.",
+          "entity": "lab:google_deepmind",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Using archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-e5600bd95c759ab887c7fd79b8f1b6fb25830123657aace1d1e873b510e621c8",
+          "source_id": "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46",
+          "text": "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D.",
+          "source_content_hash": "ba4de7db979742db88fed49e8e239a57ac1f439b90287028e2ef0415a6bce28d",
+          "quote_sha256": "531df29bf09799d05201cf3e6b9510e0d0bd463068f573d9a1881ae4f41e1985"
+        },
+        {
+          "evidence_id": "ev-5113eccd25f859185e5963b9d5ae8581f56c0e88b6138e598a6d67f88fac9dc9",
+          "source_id": "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46",
+          "text": "Using archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine.",
+          "source_content_hash": "ba4de7db979742db88fed49e8e239a57ac1f439b90287028e2ef0415a6bce28d",
+          "quote_sha256": "b88e00716a0582f984553f44a53be7c6b78d9b81a0e08b0d16c87112e1f85963"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2124959312606818597",
+          "full_text": "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D.\n\nUsing archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine. https://t.co/mHYg9CW6jJ",
+          "full_text_sha256": "663437d6f072476305c40762f55de7e21af69c6de292f2b5533d1bbc403c8e81",
+          "content_hash": "ba4de7db979742db88fed49e8e239a57ac1f439b90287028e2ef0415a6bce28d",
+          "source_revision": "snapshot_0e0501189ce14698",
+          "published_at": "2026-11-23T20:12:34+00:00",
+          "fetched_at": "2026-11-28T11:07:30.107631+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "d4ef78a1-cfb1-4cb1-a5e5-d5b534b17e46"
+      ],
+      "prompt_inputs": {
+        "finding": "Google DeepMind says Gemini 4 Neon recreated Alan Turing's 1936 study at Cambridge in interactive 3D, building Room X.8 at King's College with a running Universal Turing Machine using archival photos in Antigravity.",
+        "citations": [
+          {
+            "ev": [
+              "ev-e5600bd95c759ab887c7fd79b8f1b6fb25830123657aace1d1e873b510e621c8"
+            ],
+            "text": "Google DeepMind states Gemini 4 Neon recreated Turing's 1936 study at Cambridge in interactive 3D.",
+            "quote": "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D.",
+            "entity": "lab:google_deepmind",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-e5600bd95c759ab887c7fd79b8f1b6fb25830123657aace1d1e873b510e621c8",
+                "text": "4",
+                "badge": "quoted",
+                "value": 4.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Gemini 4 Neon recreated Alan Turing\u2019s 1936 study at @Cambridge_Uni in interactive 3D."
+            ]
+          },
+          {
+            "ev": [
+              "ev-5113eccd25f859185e5963b9d5ae8581f56c0e88b6138e598a6d67f88fac9dc9"
+            ],
+            "text": "The model used archival photos in Antigravity to build Room X.8 at King's College with a running Universal Turing Machine.",
+            "quote": "Using archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine.",
+            "entity": "lab:google_deepmind",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Using archival photos in @Antigravity, the model built Room X.8 at King\u2019s College with a running Universal Turing Machine."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0009",
+      "finding_id": "ins_d526d9a2e34f4d51",
+      "story_id": "sto_0ce1dae809df4dfe",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "A Hugging Face paper introduces Self-Assessment Reinforcement Learning (SARL), a standalone RL framework that teaches search agents to recognize their own search state, reporting a 24.3% relative improvement over the strongest baseline with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Reproduce the dual-reward SARL setup on your own multi-hop search traces and compare against a baseline agent with the same base model and no test-time assessment."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": "No direct ticker mechanism; the result is a public training recipe that lowers the cost of building competent search agents, mildly supportive of agent-layer and inference-demand theses rather than any single listed name."
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-63b6b725659f5a2d8ad20a39bd19875d249787032c07c101d3ed8c74344ec102"
+          ],
+          "text": "SARL is an RL framework in which models learn to recognize their own search state during training without extra test-time assessment.",
+          "quote": "we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time."
+          ]
+        },
+        {
+          "ev": [
+            "ev-c5e43ca71457b9c75bd1ffc0ea17b2a7a4818d02e1a8c408d547d9a77110d06f"
+          ],
+          "text": "SARL reports a 24.3% relative improvement over the strongest baseline.",
+          "quote": "SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-c5e43ca71457b9c75bd1ffc0ea17b2a7a4818d02e1a8c408d547d9a77110d06f",
+              "text": "24.3%",
+              "badge": "quoted",
+              "value": 24.3,
+              "family": "pct"
+            }
+          ],
+          "source_context": [
+            "SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines."
+          ]
+        },
+        {
+          "ev": [
+            "ev-b6373b368c1fedaaa34ce3b7f21c950e4949d627627094d54ed4e3a060ae2ef1"
+          ],
+          "text": "SARL uses a dual reward that rewards corrective assessment and penalizes over-reliance on it.",
+          "quote": "SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories."
+          ]
+        },
+        {
+          "ev": [
+            "ev-e8eb66703599b8255354942c8529dbf3e90fd26735d270f394f09f1a925891b7"
+          ],
+          "text": "SARL outperforms auxiliary-supervision and multi-agent methods while remaining a standalone RL framework with no inference-time scaffolding.",
+          "quote": "SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding."
+          ]
+        },
+        {
+          "ev": [
+            "ev-f2287ecd24ffff253be4516ca5467f16e4ea57701bf9c1e228578807cbc01d04"
+          ],
+          "text": "SARL maintains training stability under extended search horizons where existing methods degrade.",
+          "quote": "SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows."
+          ]
+        },
+        {
+          "ev": [
+            "ev-79d2d2c9739c3d5c2b853bd058a70ef2c2b2cb5508d7a63db1eb631996558f73"
+          ],
+          "text": "The paper frames the problem as search agents lacking search-state awareness, causing hallucinated reasoning and premature termination.",
+          "quote": "existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-63b6b725659f5a2d8ad20a39bd19875d249787032c07c101d3ed8c74344ec102",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "64a3196190f4c14e732f5dbfd56f2b63ba02d6abb724544e014278bf93669265"
+        },
+        {
+          "evidence_id": "ev-c5e43ca71457b9c75bd1ffc0ea17b2a7a4818d02e1a8c408d547d9a77110d06f",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "471e1133b2588b4042d5b9f396149c700f4682a4467dbcd4053a7badfbb4e9aa"
+        },
+        {
+          "evidence_id": "ev-b6373b368c1fedaaa34ce3b7f21c950e4949d627627094d54ed4e3a060ae2ef1",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "157b417ec93b34e82d9d7641410fc221fff714529d1c04f6170abbcc4c04f7ab"
+        },
+        {
+          "evidence_id": "ev-e8eb66703599b8255354942c8529dbf3e90fd26735d270f394f09f1a925891b7",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "1464661c938d9fea3cae662cbd66e04a6d39b26d2b493cea2887d6a8c5dca1f7"
+        },
+        {
+          "evidence_id": "ev-f2287ecd24ffff253be4516ca5467f16e4ea57701bf9c1e228578807cbc01d04",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "2d97713b9e4ffe4fa61fde8e30cdc6c63efbe9ac95357a5b42ea89d9b08d1898"
+        },
+        {
+          "evidence_id": "ev-79d2d2c9739c3d5c2b853bd058a70ef2c2b2cb5508d7a63db1eb631996558f73",
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "text": "existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search.",
+          "source_content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "quote_sha256": "3aa7b6698075567df19776402e1af0cb0897f8f4ba9361e1625f6e3cce66a81a"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "2deadc51-a5be-4194-8db9-e9b9ff0a5188",
+          "title": "Self-Assessment Reinforcement Learning for Search-State Awareness in Retrieval-Augmented Large Language Models",
+          "url": "https://huggingface.co/papers/2610.30435",
+          "full_text": "Recent advances in search agents have enabled large language models to tackle complex tasks by retrieving and synthesizing external information. However, existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search. To address this limitation, we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time. SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories. Under this setup, SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines. SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding. Beyond final performance, SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows.",
+          "full_text_sha256": "a20260460f973069693d6a00fa893bdfae6a30880d8cffb54f513c47fa6d87b8",
+          "content_hash": "5313e24705311e11650e52537a26dcf3eecfef34b19ef4e7a0ef3fb66b58a3f8",
+          "source_revision": "snapshot_ea43aac3ee3e492f",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:22.985491+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "2deadc51-a5be-4194-8db9-e9b9ff0a5188"
+      ],
+      "prompt_inputs": {
+        "finding": "A Hugging Face paper introduces Self-Assessment Reinforcement Learning (SARL), a standalone RL framework that teaches search agents to recognize their own search state, reporting a 24.3% relative improvement over the strongest baseline with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks.",
+        "citations": [
+          {
+            "ev": [
+              "ev-63b6b725659f5a2d8ad20a39bd19875d249787032c07c101d3ed8c74344ec102"
+            ],
+            "text": "SARL is an RL framework in which models learn to recognize their own search state during training without extra test-time assessment.",
+            "quote": "we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "we propose Self-Assessment Reinforcement Learning (SARL), a reinforcement learning framework in which models learn to recognize their own search state during training and improve their search behavior accordingly, without requiring additional assessment at test time."
+            ]
+          },
+          {
+            "ev": [
+              "ev-c5e43ca71457b9c75bd1ffc0ea17b2a7a4818d02e1a8c408d547d9a77110d06f"
+            ],
+            "text": "SARL reports a 24.3% relative improvement over the strongest baseline.",
+            "quote": "SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-c5e43ca71457b9c75bd1ffc0ea17b2a7a4818d02e1a8c408d547d9a77110d06f",
+                "text": "24.3%",
+                "badge": "quoted",
+                "value": 24.3,
+                "family": "pct"
+              }
+            ],
+            "source_context": [
+              "SARL achieves a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines."
+            ]
+          },
+          {
+            "ev": [
+              "ev-b6373b368c1fedaaa34ce3b7f21c950e4949d627627094d54ed4e3a060ae2ef1"
+            ],
+            "text": "SARL uses a dual reward that rewards corrective assessment and penalizes over-reliance on it.",
+            "quote": "SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "SARL achieves this through a dual reward design that captures the corrective effect of each assessment while penalizing excessive reliance on it, jointly encouraging effective and efficient search trajectories."
+            ]
+          },
+          {
+            "ev": [
+              "ev-e8eb66703599b8255354942c8529dbf3e90fd26735d270f394f09f1a925891b7"
+            ],
+            "text": "SARL outperforms auxiliary-supervision and multi-agent methods while remaining a standalone RL framework with no inference-time scaffolding.",
+            "quote": "SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "SARL further surpasses methods built on auxiliary supervision or multi-agent coordination, despite operating as a standalone RL framework with no inference-time scaffolding."
+            ]
+          },
+          {
+            "ev": [
+              "ev-f2287ecd24ffff253be4516ca5467f16e4ea57701bf9c1e228578807cbc01d04"
+            ],
+            "text": "SARL maintains training stability under extended search horizons where existing methods degrade.",
+            "quote": "SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "SARL maintains training stability under extended search horizons, a regime where existing methods consistently degrade, enabling sustained gains as task complexity grows."
+            ]
+          },
+          {
+            "ev": [
+              "ev-79d2d2c9739c3d5c2b853bd058a70ef2c2b2cb5508d7a63db1eb631996558f73"
+            ],
+            "text": "The paper frames the problem as search agents lacking search-state awareness, causing hallucinated reasoning and premature termination.",
+            "quote": "existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "existing search agents often lack search-state awareness, i.e., the ability to recognize what information has been obtained and what remains missing, leading to hallucinated reasoning and prematurely terminated search."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    },
+    {
+      "review_id": "H0010",
+      "finding_id": "ins_c376c0f1e4234c52",
+      "story_id": "sto_6905e4c42b374e6e",
+      "revision": 1,
+      "status": "verified",
+      "original_claim": "Pivot-SD, an offline self-distillation method that supervises only high-impact 'pivot' tokens in masked diffusion language models, improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines using only 200 questions and four rollouts each.",
+      "audience_takes": {
+        "ops": {},
+        "ai_team": {
+          "adopt": "trial",
+          "how_to_try": "Reproduce on LLaDA-8B-Instruct with 200 questions and four rollouts, comparing against full-sequence SFT and budget-matched diffusion RL on math and code benchmarks."
+        },
+        "preview": {},
+        "investment": {
+          "what_it_means": null
+        }
+      },
+      "entities": [],
+      "citations": [
+        {
+          "ev": [
+            "ev-580516e5f78cd8cb76abd364bb39d052087583fa3fcb547496b1fbd73686697b"
+          ],
+          "text": "Pivot-SD supervises only high-impact commitments (pivots) in masked diffusion LMs rather than the final text or whole denoising steps.",
+          "quote": "We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots).",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots)."
+          ]
+        },
+        {
+          "ev": [
+            "ev-07ad6c42523644a2e080c7f23ed1a285797e02fddc9367f57e99c4101ad8c89c"
+          ],
+          "text": "Pivots are selected with an information-gain metric measuring uncertainty reduction over remaining masked positions.",
+          "quote": "Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions."
+          ]
+        },
+        {
+          "ev": [
+            "ev-0cbc757f204240a77aa7920242ee7f0b29fa205d73a210fd317dec8deb857a2b"
+          ],
+          "text": "Pivots from successful trajectories use cross-entropy while pivots from failed trajectories use targeted unlikelihood.",
+          "quote": "Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [],
+          "source_context": [
+            "Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched."
+          ]
+        },
+        {
+          "ev": [
+            "ev-85e91bc2b7e75207bb1719384408d7fa6b80e4aa4fbd4ce13a5d1385ebd15007"
+          ],
+          "text": "With only 200 questions and four rollouts each, Pivot-SD beats full-sequence SFT and budget-matched diffusion RL baselines on math and code benchmarks for LLaDA-8B-Instruct.",
+          "quote": "Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks.",
+          "entity": "lab:hugging_face",
+          "status": "ok",
+          "numbers": [
+            {
+              "ev": "ev-85e91bc2b7e75207bb1719384408d7fa6b80e4aa4fbd4ce13a5d1385ebd15007",
+              "text": "200",
+              "badge": "quoted",
+              "value": 200.0,
+              "family": "count"
+            }
+          ],
+          "source_context": [
+            "Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks."
+          ]
+        }
+      ],
+      "source_passages": [
+        {
+          "evidence_id": "ev-580516e5f78cd8cb76abd364bb39d052087583fa3fcb547496b1fbd73686697b",
+          "source_id": "5ecd8ace-d822-4de9-b772-d846c537416b",
+          "text": "We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots).",
+          "source_content_hash": "30d1cd093995e91cc206eb18527d6dc00816dbaea8a6f6a860cf12c3e2e5b707",
+          "quote_sha256": "b7c4367b63eac4995f2780d69d3f13887e1603f13bf58762b4f1faa0d39d827e"
+        },
+        {
+          "evidence_id": "ev-07ad6c42523644a2e080c7f23ed1a285797e02fddc9367f57e99c4101ad8c89c",
+          "source_id": "5ecd8ace-d822-4de9-b772-d846c537416b",
+          "text": "Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions.",
+          "source_content_hash": "30d1cd093995e91cc206eb18527d6dc00816dbaea8a6f6a860cf12c3e2e5b707",
+          "quote_sha256": "ebba5929744f20085800fd8271f0beadfe759f9a12e92830fc95d61b99b0b673"
+        },
+        {
+          "evidence_id": "ev-0cbc757f204240a77aa7920242ee7f0b29fa205d73a210fd317dec8deb857a2b",
+          "source_id": "5ecd8ace-d822-4de9-b772-d846c537416b",
+          "text": "Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched.",
+          "source_content_hash": "30d1cd093995e91cc206eb18527d6dc00816dbaea8a6f6a860cf12c3e2e5b707",
+          "quote_sha256": "60715bc6c4720128ab09ce8c4da552197d45b22669b15c1c0a83997f5d209130"
+        },
+        {
+          "evidence_id": "ev-85e91bc2b7e75207bb1719384408d7fa6b80e4aa4fbd4ce13a5d1385ebd15007",
+          "source_id": "5ecd8ace-d822-4de9-b772-d846c537416b",
+          "text": "Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks.",
+          "source_content_hash": "30d1cd093995e91cc206eb18527d6dc00816dbaea8a6f6a860cf12c3e2e5b707",
+          "quote_sha256": "df565346dee659fe4e1e71bc70c2036271322eb442cde5d69e85bd6f3e76c8d3"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "5ecd8ace-d822-4de9-b772-d846c537416b",
+          "title": "Pivot-SD: Efficient Self-Distillation for Masked Diffusion Language Models",
+          "url": "https://huggingface.co/papers/2610.03665",
+          "full_text": "Masked diffusion language models (dLMs) offer a promising parallel alternative to autoregressive models for complex reasoning. However, they face a distinct credit-assignment challenge, since a few commitments during denoising sharply reduce the uncertainty over the remaining masked positions and shape much of the response. Most post-training recipes for dLMs do not use this signal to decide which tokens to train on: they typically train on the final text or assign rewards to whole denoising steps, rather than selecting the individual commitments that shape the response. We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots). Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions. Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched. Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks.",
+          "full_text_sha256": "c09ef2c5a1e8b80790bcdb3369f7e8cf0f578bdf615ea6f08b2dda1c5c00719b",
+          "content_hash": "30d1cd093995e91cc206eb18527d6dc00816dbaea8a6f6a860cf12c3e2e5b707",
+          "source_revision": "snapshot_f5794e76d6da400a",
+          "published_at": "2026-10-02T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:41.767253+00:00"
+        }
+      ],
+      "all_story_source_ids": [
+        "5ecd8ace-d822-4de9-b772-d846c537416b"
+      ],
+      "prompt_inputs": {
+        "finding": "Pivot-SD, an offline self-distillation method that supervises only high-impact 'pivot' tokens in masked diffusion language models, improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines using only 200 questions and four rollouts each.",
+        "citations": [
+          {
+            "ev": [
+              "ev-580516e5f78cd8cb76abd364bb39d052087583fa3fcb547496b1fbd73686697b"
+            ],
+            "text": "Pivot-SD supervises only high-impact commitments (pivots) in masked diffusion LMs rather than the final text or whole denoising steps.",
+            "quote": "We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots).",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "We introduce Pivot-SD, an efficient offline self-distillation framework that supervises only these high-impact commitments (pivots)."
+            ]
+          },
+          {
+            "ev": [
+              "ev-07ad6c42523644a2e080c7f23ed1a285797e02fddc9367f57e99c4101ad8c89c"
+            ],
+            "text": "Pivots are selected with an information-gain metric measuring uncertainty reduction over remaining masked positions.",
+            "quote": "Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Pivot-SD selects pivots using an information-gain metric measuring uncertainty reduction over the remaining masked positions."
+            ]
+          },
+          {
+            "ev": [
+              "ev-0cbc757f204240a77aa7920242ee7f0b29fa205d73a210fd317dec8deb857a2b"
+            ],
+            "text": "Pivots from successful trajectories use cross-entropy while pivots from failed trajectories use targeted unlikelihood.",
+            "quote": "Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [],
+            "source_context": [
+              "Pivots from successful trajectories are trained with cross-entropy, and pivots from failed trajectories with targeted unlikelihood, leaving the rest of the failed trajectory untouched."
+            ]
+          },
+          {
+            "ev": [
+              "ev-85e91bc2b7e75207bb1719384408d7fa6b80e4aa4fbd4ce13a5d1385ebd15007"
+            ],
+            "text": "With only 200 questions and four rollouts each, Pivot-SD beats full-sequence SFT and budget-matched diffusion RL baselines on math and code benchmarks for LLaDA-8B-Instruct.",
+            "quote": "Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks.",
+            "entity": "lab:hugging_face",
+            "status": "ok",
+            "numbers": [
+              {
+                "ev": "ev-85e91bc2b7e75207bb1719384408d7fa6b80e4aa4fbd4ce13a5d1385ebd15007",
+                "text": "200",
+                "badge": "quoted",
+                "value": 200.0,
+                "family": "count"
+              }
+            ],
+            "source_context": [
+              "Using only 200 questions and four rollouts each, Pivot-SD improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks."
+            ]
+          }
+        ],
+        "review": "Check factual support and scope against the supplied passages; repair only as needed."
+      }
+    }
+  ],
+  "limitations": [
+    "Offline holdout for a prompt experiment, not human labels or a new production assessment.",
+    "Every item uses the same predeclared generic review request; no item-specific label is supplied.",
+    "Retrospective later-captured sources; no historical live-detection claim."
+  ]
+}

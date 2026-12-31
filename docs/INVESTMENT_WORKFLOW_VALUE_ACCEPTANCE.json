@@ -1,0 +1,161 @@
+{
+  "checks": [
+    "Evaluator agreement required and cannot be forged by another owner",
+    "Immutable correction, stale predecessor and point-in-time reads preserve earlier measurement",
+    "Descriptive median, denominator, unknown timing and observed return participation values verified",
+    "Known sample-fund measurements are labelled and excluded by default",
+    "Finalization and retries are idempotent; subsequent new measurements denied",
+    "Private owner isolation, readonly/replay denial and prospective end-window guard hold",
+    "Shared protocol designated evaluator can consent/record and readers can inspect",
+    "Four new table models match the applied migration with no schema differences",
+    "Direct overwrite of an actual measurement is rejected by the immutable ledger guard",
+    "Sample flag does not bypass evidence access validation; rejected source writes add no observation",
+    "Actual browser agreement, dated measurement save and finalization succeeded; absent baseline remains unknown"
+  ],
+  "observations": [
+    "wmo_f750651a3e9b47d3",
+    "wmo_eb83795d57ac4f00",
+    "wmo_312f3b4c77594d96",
+    "wmo_abe1c0b1b30c48cd",
+    "wmo_4ac3069c512444bf",
+    "wmo_14e26458009e4fc3",
+    "wmo_fd51cb1434144cdd",
+    "wmo_bba4b50adc76439f",
+    "wmo_0df1326077804dc6",
+    "wmo_6d8e363b3b5e4944",
+    "wmo_4507431ec15148e5",
+    "wmo_e046e17e530b42be",
+    "wmo_53da43039b5d4e01"
+  ],
+  "study_id": "wmp_f3abb216c5384dc7",
+  "result_id": "wmr_57b88b627fde4f85",
+  "content_hash": "695f9e6166d6b09d1b5dc45395211c67de7d3b6385fd5a39683c16e30286c77d",
+  "excluded_study_id": "wmp_9a4a281e2e654d9d",
+  "shared_study_id": "wmp_ae70641fc18f4136",
+  "prospective_study_id": "wmp_28b9d93e4ef64536",
+  "corrected_observation_id": "wmo_0ca412deda434d8f",
+  "metrics": {
+    "observations": 13,
+    "excluded_samples": 0,
+    "timing": {
+      "research_review": {
+        "baseline": {
+          "observations": 2,
+          "known_durations": 2,
+          "unknown_durations": 0,
+          "median_seconds": "150"
+        },
+        "pilot": {
+          "observations": 3,
+          "known_durations": 2,
+          "unknown_durations": 1,
+          "median_seconds": "70"
+        },
+        "pilot_minus_baseline_seconds": "-80"
+      },
+      "report_preparation": {
+        "baseline": {
+          "observations": 1,
+          "known_durations": 1,
+          "unknown_durations": 0,
+          "median_seconds": "600"
+        },
+        "pilot": {
+          "observations": 1,
+          "known_durations": 1,
+          "unknown_durations": 0,
+          "median_seconds": "420"
+        },
+        "pilot_minus_baseline_seconds": "-180"
+      },
+      "monitor_review": {
+        "baseline": {
+          "observations": 1,
+          "known_durations": 1,
+          "unknown_durations": 0,
+          "median_seconds": "30"
+        },
+        "pilot": {
+          "observations": 1,
+          "known_durations": 1,
+          "unknown_durations": 0,
+          "median_seconds": "35"
+        },
+        "pilot_minus_baseline_seconds": "5"
+      }
+    },
+    "recorded_counts": {
+      "baseline": {
+        "reported_material_misses": {
+          "count": 3,
+          "recorded_opportunities": 30,
+          "unknown_observations": 0,
+          "fraction": "0.1"
+        },
+        "reported_monitor_false_positives": {
+          "count": 2,
+          "recorded_opportunities": 10,
+          "unknown_observations": 0,
+          "fraction": "0.2"
+        }
+      },
+      "pilot": {
+        "reported_material_misses": {
+          "count": 1,
+          "recorded_opportunities": 20,
+          "unknown_observations": 1,
+          "fraction": "0.05"
+        },
+        "reported_monitor_false_positives": {
+          "count": 1,
+          "recorded_opportunities": 8,
+          "unknown_observations": 0,
+          "fraction": "0.125"
+        }
+      }
+    },
+    "recorded_return_participation": {
+      "baseline_participants": 2,
+      "pilot_participants": 2,
+      "returning_participants": 1,
+      "unobserved_baseline_participants": 1,
+      "fraction": "0.5"
+    },
+    "sample_inputs": true
+  },
+  "status": "passed",
+  "browser_study_id": "wmp_094f74f209aa40c2",
+  "browser_result_id": "wmr_94c0ba89b9a14e6a",
+  "browser_screenshot": "/private/tmp/fundthesia-workflow-value-browser.jpg",
+  "schema": "investment-workflow-value-acceptance/v1",
+  "verified_at": "2026-11-17T15:11:28.305740+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "migration_head": "0057_workflow_measurements",
+    "external_deployment": false
+  },
+  "backup": "/private/tmp/fundthesia-before-workflow-measurements-20261117",
+  "validation": [
+    "Targeted Ruff passed",
+    "Four-table migration/model parity passed",
+    "Actual immutable observation overwrite rejected",
+    "Production UI build passed",
+    "Actual API and browser flows passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Fictional sample measurements establish functional behavior only; no actual portfolio-manager acceptance or time-saving claim",
+    "Reported denominators and pseudonymous sessions are not independently audited or exhaustive",
+    "No causal time-saving, investment-alpha or production-readiness claim"
+  ],
+  "source_fingerprints": {
+    "backend/db/workflow_measurement_models.py": "c7b4d55df405353a5bcb6855b624527fcd5835f1c0070d7a3c7ae77a428e5fdf",
+    "backend/alembic/versions/0057_workflow_measurements.py": "5d4436fb79b4d801804322b6b7eed17e9ea9b77f9928c59636b173b9b1bdb738",
+    "backend/services/evals/workflow_contracts.py": "0eca2c4327adc9fa33442dac9bd41a03371041493e50842fd2f4af606bb4ed34",
+    "backend/services/evals/workflow_value.py": "6af924577a94686223ebb5ba1866f4a670a9b0302b62e8bfe7931ed1fae3028a",
+    "backend/api/system/workflow_measurement.py": "fca87f8c86b328224f506670766f2168349a9ff16eb09f73d67408789ae4c8aa",
+    "ui/src/components/investments/WorkflowValue.tsx": "d547c3724dfe67b1c75810c2f64a70912873ef1080faafa6f30131313b74531b",
+    "ui/src/pages/system/Quality.tsx": "79b966c9b1e0e6310f0268cec3ff2c45930951b1626ee032977b080b52655f5c"
+  }
+}

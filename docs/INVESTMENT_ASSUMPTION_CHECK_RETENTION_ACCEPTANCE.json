@@ -1,0 +1,64 @@
+{
+  "tag": "0cd3ea75",
+  "fund": "fund:sample_check_retention_0cd3ea75",
+  "thesis": "thesis:sample_check_retention_0cd3ea75",
+  "checks": [
+    "Exact/replay private checks and follow-ups/history deny withdrawn source",
+    "Idempotent check retry cannot return withdrawn frozen result",
+    "Paged and legacy lists omit withdrawn records and preserve older eligible rows/raw cursors",
+    "Report choices omit withdrawn titles and report preview denies selected check",
+    "Shared check and shared follow-up retain their explicit shared lifecycle",
+    "Private owner isolation preserved",
+    "Frozen check and follow-up payload hashes unchanged",
+    "Source-free manual evidence follow-up remains readable/retryable only by owner",
+    "BIT Capital v8 brief and integrated sample report remain readable",
+    "Unknown conflict result also denies exact/replay access through its observation ancestry"
+  ],
+  "publication_id": "ipr_1b9c575b0ea94710",
+  "snapshot_id": "psn_9319efb2761d4e0c",
+  "sources": {
+    "eligible": "smp_check_retention_eligible_0cd3ea75",
+    "withdraw": "smp_check_retention_withdraw_0cd3ea75"
+  },
+  "evidence": {
+    "eligible": "ev-5837ec9c8ed02358014a8ca2c477363fec48a63a8e2d6c77360f5e4b1b331e5f",
+    "withdraw": "ev-990da2e70aabc1e1846b4271b03c1996a451859c996e34eba61c5f893d4cc54a"
+  },
+  "check_ids": {
+    "eligible": "aoc_e50b26e4347f4b56",
+    "withdraw": "aoc_900ab2c34f85487f"
+  },
+  "item_ids": {
+    "eligible": "rri_e05ad5383c0545db",
+    "withdraw": "rri_64dfc383a1214bba"
+  },
+  "fixture_note": "An initial conflicting-observation check correctly returned unknown; an explicit correction of the earlier sample observation then resolved the conflict. The unknown record remains retained.",
+  "shared_check_id": "aoc_fcda885ec0c549bf",
+  "shared_item_id": "rri_b1fa1deeb0f047b0",
+  "cutoff": "2026-11-17T13:45:20.577279+00:00",
+  "stored_hashes": {
+    "check": "49096176e004ea7b436c734ad10a13d2e188e2cb6cf0877ff87e7d520abe687c",
+    "item": "8edc5c1acbf504388af4567281e6b319eb785b18cedf64a1cdce27e8f2ca2d51"
+  },
+  "status": "passed",
+  "manual_follow_up_id": "rri_18eeb27f46be4921",
+  "unknown_check_id": "aoc_4a344711a0944714",
+  "browser": {
+    "unavailable_check_notice": true,
+    "unavailable_follow_up_notice": true,
+    "eligible_private_check_visible": true,
+    "shared_lifecycle_visible": true,
+    "check_screenshot": "/private/tmp/fundthesia-check-source-retention.jpg"
+  },
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "production_ui_build": "passed",
+    "unit_tests": "not run per user instruction"
+  },
+  "limits": [
+    "Current access on private check and follow-up read/list/retry/history/report-selection surfaces only; broader monitor retention and operational audits remain open.",
+    "Shared checks/follow-ups and independently approved selections retain their separate explicit lifecycles.",
+    "No migration, deployment, generic-default change or real manager acceptance."
+  ]
+}

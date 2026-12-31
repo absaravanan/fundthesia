@@ -1,0 +1,5 @@
+GPT-6 Astra Pro in ChatGPT got an upgrade with faster responses and improved use of plugins and tools.
+
+And now, multiple agents can tackle different parts of a task in parallel. You can follow each agent’s progress and open completed tasks to review their work.
+
+Now available to

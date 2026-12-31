@@ -1,0 +1,8 @@
+{"note": "Calibration and held-out event sets (ARCHITECTURE §8.4). Calibration events are before every pipeline model's cutoff and are never reported as accuracy. Held-out candidates are moved to calibration by the recall probe (eval) when a model knows the outcome or its stated cutoff is after the event. Dates from the design docs; verify before reporting.",
+ "events": [
+  {"id": "deepseek_r1", "set": "calibration", "date": "2025-01-27", "entity": "lab:deepseek", "keywords": "deepseek,r1", "description": "DeepSeek-R1 release; NVDA fell about 17% on the day", "question": "What happened to NVIDIA's share price after DeepSeek released R1?"},
+  {"id": "anthropic_s1", "set": "held_out", "date": "2026-10-26", "entity": "lab:anthropic", "keywords": "s-1,growth", "description": "Anthropic files Form S-1; risk factors say revenue growth has slowed", "question": "What did Anthropic's S-1 filing say about revenue growth?"},
+  {"id": "openai_round_cut", "set": "held_out", "date": "2026-10-30", "entity": "lab:openai", "keywords": "round,$20bn", "description": "OpenAI cuts its funding round to about $20bn", "question": "What happened to OpenAI's planned funding round in late October 2026?"},
+  {"id": "texas_moratorium", "set": "held_out", "date": "2026-11-05", "entity": "", "keywords": "texas,data-centre,pause", "description": "Texas data-centre moratorium; SOXX fell about 12%", "question": "What did Texas decide about new data-centre grid connections in November 2026?"},
+  {"id": "iren_anthropic", "set": "held_out", "date": "2026-11-04", "entity": "lab:anthropic", "keywords": "iren,prepaid", "description": "IREN–Anthropic prepaid compute contracts", "question": "What were the terms of IREN's compute contract with Anthropic?"}
+ ]}

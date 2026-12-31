@@ -1,0 +1,2043 @@
+{
+  "status": "implementation inventory; test results and deployment are separate evidence",
+  "tool_count": 105,
+  "tools": [
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_create_watch",
+      "name": "action_create_watch",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_mute",
+      "name": "action_mute",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_notify",
+      "name": "action_notify",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_publish_insight",
+      "name": "action_publish_insight",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_register_write",
+      "name": "action_register_write",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_request_deep_dive",
+      "name": "action_request_deep_dive",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.action:action_start_trial",
+      "name": "action_start_trial",
+      "path": "services/agents_v2/tools/action.py",
+      "read_only": false,
+      "source_digest": "58dcc33f372f0d13ef8724fc772b06c1f7a2f06f946863ab75f8158586b452e4",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:ask_user",
+      "name": "ask_user",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.bg:bg_cancel",
+      "name": "bg_cancel",
+      "path": "services/agents_v2/tools/bg.py",
+      "read_only": false,
+      "source_digest": "47dcebde0dcfef0eeab956d711222aa7725bda68e3ae647e6d6358ff1ef9e612",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.bg:bg_list",
+      "name": "bg_list",
+      "path": "services/agents_v2/tools/bg.py",
+      "read_only": true,
+      "source_digest": "47dcebde0dcfef0eeab956d711222aa7725bda68e3ae647e6d6358ff1ef9e612",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.bg:bg_output",
+      "name": "bg_output",
+      "path": "services/agents_v2/tools/bg.py",
+      "read_only": true,
+      "source_digest": "47dcebde0dcfef0eeab956d711222aa7725bda68e3ae647e6d6358ff1ef9e612",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.bg:bg_spawn",
+      "name": "bg_spawn",
+      "path": "services/agents_v2/tools/bg.py",
+      "read_only": false,
+      "source_digest": "47dcebde0dcfef0eeab956d711222aa7725bda68e3ae647e6d6358ff1ef9e612",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:block_compile",
+      "name": "block_compile",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:block_repair",
+      "name": "block_repair",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.core:calc",
+      "name": "calc",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:compose_citations",
+      "name": "compose_citations",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_abnormal_return",
+      "name": "compute_abnormal_return",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_book_attribution",
+      "name": "compute_book_attribution",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_correlation",
+      "name": "compute_correlation",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_corroboration",
+      "name": "compute_corroboration",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_exposure_by_theme",
+      "name": "compute_exposure_by_theme",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_factor_exposure",
+      "name": "compute_factor_exposure",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_kpi_delta",
+      "name": "compute_kpi_delta",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_model_compare",
+      "name": "compute_model_compare",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_novelty",
+      "name": "compute_novelty",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_statistics",
+      "name": "compute_statistics",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_trend_z",
+      "name": "compute_trend_z",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.compute:compute_volatility",
+      "name": "compute_volatility",
+      "path": "services/agents_v2/tools/compute.py",
+      "read_only": true,
+      "source_digest": "89452df0ed4ebe0d2de575f9cd56f7f097ba1fdac545793806d0272e62daff77",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_diff",
+      "name": "config_diff",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_get",
+      "name": "config_get",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_list",
+      "name": "config_list",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_propose",
+      "name": "config_propose",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_publish",
+      "name": "config_publish",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_rollback",
+      "name": "config_rollback",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_search",
+      "name": "config_search",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:config_test",
+      "name": "config_test",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:connector_list",
+      "name": "connector_list",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": true,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:connector_run",
+      "name": "connector_run",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:connector_status",
+      "name": "connector_status",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:connector_test",
+      "name": "connector_test",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_13f",
+      "name": "data_filings_13f",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_8k_items",
+      "name": "data_filings_8k_items",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_facts",
+      "name": "data_filings_facts",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_list",
+      "name": "data_filings_list",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_private_rounds",
+      "name": "data_filings_private_rounds",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_s1_sections",
+      "name": "data_filings_s1_sections",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.filings:data_filings_text",
+      "name": "data_filings_text",
+      "path": "services/agents_v2/tools/filings.py",
+      "read_only": true,
+      "source_digest": "8a649c86f0c224dd896f5267c2cc2aa7142a3326da29fff2491bba70421e87d0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_github_activity",
+      "name": "data_github_activity",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_hf_models",
+      "name": "data_hf_models",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_compute_contracts",
+      "name": "data_labs_compute_contracts",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_jobs",
+      "name": "data_labs_jobs",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_kpis",
+      "name": "data_labs_kpis",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_model_cards",
+      "name": "data_labs_model_cards",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_page_diff",
+      "name": "data_labs_page_diff",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_labs_posts",
+      "name": "data_labs_posts",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.market:data_market_benchmark",
+      "name": "data_market_benchmark",
+      "path": "services/agents_v2/tools/market.py",
+      "read_only": true,
+      "source_digest": "063dd4457fed4c705088872c3e6a4c1b8f0ad935fdd7663ca57f661cfd0c14e5",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.market:data_market_calendar",
+      "name": "data_market_calendar",
+      "path": "services/agents_v2/tools/market.py",
+      "read_only": true,
+      "source_digest": "063dd4457fed4c705088872c3e6a4c1b8f0ad935fdd7663ca57f661cfd0c14e5",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.market:data_market_prices",
+      "name": "data_market_prices",
+      "path": "services/agents_v2/tools/market.py",
+      "read_only": true,
+      "source_digest": "063dd4457fed4c705088872c3e6a4c1b8f0ad935fdd7663ca57f661cfd0c14e5",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.market:data_market_snapshot",
+      "name": "data_market_snapshot",
+      "path": "services/agents_v2/tools/market.py",
+      "read_only": true,
+      "source_digest": "063dd4457fed4c705088872c3e6a4c1b8f0ad935fdd7663ca57f661cfd0c14e5",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.news:data_news_first_mainstream",
+      "name": "data_news_first_mainstream",
+      "path": "services/agents_v2/tools/news.py",
+      "read_only": true,
+      "source_digest": "0541ec1d32739c7c49d4f50ba7a3b9016cdc2cd5e69b558e32a92d0471d27474",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.news:data_news_search",
+      "name": "data_news_search",
+      "path": "services/agents_v2/tools/news.py",
+      "read_only": true,
+      "source_digest": "0541ec1d32739c7c49d4f50ba7a3b9016cdc2cd5e69b558e32a92d0471d27474",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_openrouter_models",
+      "name": "data_openrouter_models",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_papers_search",
+      "name": "data_papers_search",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.labs:data_x_posts",
+      "name": "data_x_posts",
+      "path": "services/agents_v2/tools/labs.py",
+      "read_only": true,
+      "source_digest": "48e3b417bdc31d083ecd0005bdbddcfbe2d3322ae2632ae4f8a31638d2634d39",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:evidence_tool",
+      "name": "evidence",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.insight:insight_decisions",
+      "name": "insight_decisions",
+      "path": "services/agents_v2/tools/insight.py",
+      "read_only": true,
+      "source_digest": "73a911e111169c6338633e81a0294205a71749ae01d7b9576499e83225753321",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.insight:insight_followups",
+      "name": "insight_followups",
+      "path": "services/agents_v2/tools/insight.py",
+      "read_only": true,
+      "source_digest": "73a911e111169c6338633e81a0294205a71749ae01d7b9576499e83225753321",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.insight:insight_get",
+      "name": "insight_get",
+      "path": "services/agents_v2/tools/insight.py",
+      "read_only": true,
+      "source_digest": "73a911e111169c6338633e81a0294205a71749ae01d7b9576499e83225753321",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.insight:insight_search",
+      "name": "insight_search",
+      "path": "services/agents_v2/tools/insight.py",
+      "read_only": true,
+      "source_digest": "73a911e111169c6338633e81a0294205a71749ae01d7b9576499e83225753321",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.insight:insight_story",
+      "name": "insight_story",
+      "path": "services/agents_v2/tools/insight.py",
+      "read_only": true,
+      "source_digest": "73a911e111169c6338633e81a0294205a71749ae01d7b9576499e83225753321",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_entity",
+      "name": "kg_entity",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_exposure_path",
+      "name": "kg_exposure_path",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_lab_timeline",
+      "name": "kg_lab_timeline",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_people_moves",
+      "name": "kg_people_moves",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_positions",
+      "name": "kg_positions",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_related",
+      "name": "kg_related",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.kg:kg_resolve",
+      "name": "kg_resolve",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.kg:kg_thesis_state",
+      "name": "kg_thesis_state",
+      "path": "services/agents_v2/tools/kg.py",
+      "read_only": true,
+      "source_digest": "5adacee0ac48168f9aab1560403501a8e317a9444d7075f1cccc44d430e39214",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:list_tools",
+      "name": "list_tools",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:load_skill",
+      "name": "load_skill",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:load_tool",
+      "name": "load_tool",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.mcp:mcp_call",
+      "name": "mcp_call",
+      "path": "services/agents_v2/tools/mcp.py",
+      "read_only": true,
+      "source_digest": "30d87db502ac6548701c728344a3cf5813afb27a80d6eab16fce28fb2231f8a0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.mcp:mcp_search",
+      "name": "mcp_search",
+      "path": "services/agents_v2/tools/mcp.py",
+      "read_only": true,
+      "source_digest": "30d87db502ac6548701c728344a3cf5813afb27a80d6eab16fce28fb2231f8a0",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:pack_create",
+      "name": "pack_create",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": false,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.config:pack_export",
+      "name": "pack_export",
+      "path": "services/agents_v2/tools/config.py",
+      "read_only": true,
+      "source_digest": "dafd4b6a944c5cfd3c193708c60fc8a0528ecdb1296778c3d5145cbff3f61d6f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.web:rules_explain",
+      "name": "rules_explain",
+      "path": "services/agents_v2/tools/web.py",
+      "read_only": true,
+      "source_digest": "d0b15604ca7fed465179a4a36e8316ecb05bba8673e6f20e5ff32a7a105ae4cb",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.web:rules_simulate",
+      "name": "rules_simulate",
+      "path": "services/agents_v2/tools/web.py",
+      "read_only": true,
+      "source_digest": "d0b15604ca7fed465179a4a36e8316ecb05bba8673e6f20e5ff32a7a105ae4cb",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_create",
+      "name": "schedule_create",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_history",
+      "name": "schedule_history",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_list",
+      "name": "schedule_list",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_pause",
+      "name": "schedule_pause",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_resume",
+      "name": "schedule_resume",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": true,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_run_now",
+      "name": "schedule_run_now",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:schedule_update",
+      "name": "schedule_update",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:task",
+      "name": "task",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.core:update_plan",
+      "name": "update_plan",
+      "path": "services/agents_v2/tools/core.py",
+      "read_only": true,
+      "source_digest": "73013f3a167814787af6c6b3c117c6882f3594c0c3d7dd00c9969cdc30a6e5f3",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.web:web_search",
+      "name": "web_search",
+      "path": "services/agents_v2/tools/web.py",
+      "read_only": true,
+      "source_digest": "d0b15604ca7fed465179a4a36e8316ecb05bba8673e6f20e5ff32a7a105ae4cb",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": true,
+      "handler": "services.agents_v2.tools.web:web_visit",
+      "name": "web_visit",
+      "path": "services/agents_v2/tools/web.py",
+      "read_only": true,
+      "source_digest": "d0b15604ca7fed465179a4a36e8316ecb05bba8673e6f20e5ff32a7a105ae4cb",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_cancel",
+      "name": "workflow_cancel",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_graph",
+      "name": "workflow_graph",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_list",
+      "name": "workflow_list",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    },
+    {
+      "approval": true,
+      "async": true,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_plan_run",
+      "name": "workflow_plan_run",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": true,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_resume",
+      "name": "workflow_resume",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": true,
+      "async": true,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_run",
+      "name": "workflow_run",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": false,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api"
+      ],
+      "trust_tiers": [
+        "operator"
+      ]
+    },
+    {
+      "approval": false,
+      "async": false,
+      "evidence": false,
+      "handler": "services.agents_v2.tools.platform:workflow_status",
+      "name": "workflow_status",
+      "path": "services/agents_v2/tools/platform.py",
+      "read_only": true,
+      "source_digest": "faf8dc18c0455e976404a41720a90a53736a422334ae6daec0c310d0e443421f",
+      "surfaces": [
+        "tool",
+        "api",
+        "mcp"
+      ],
+      "trust_tiers": [
+        "analyst",
+        "operator",
+        "writer"
+      ]
+    }
+  ]
+}

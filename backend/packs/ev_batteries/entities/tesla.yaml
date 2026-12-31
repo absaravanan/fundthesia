@@ -1,0 +1,5 @@
+id: ev:tesla
+type: oem
+name: Tesla
+tier: 2
+tickers: [TSLA]

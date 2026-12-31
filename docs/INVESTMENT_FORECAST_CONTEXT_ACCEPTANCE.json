@@ -1,0 +1,36 @@
+{
+  "finding_id": "ins_9e50d4239cd04afb",
+  "fund_id": "fund:bit_global_technology_leaders",
+  "shared_protocol_id": "fep_5df4a69e25ad41d2",
+  "private_protocol_id": "fep_18c43cc74c224973",
+  "private_protocol_owner": "admin",
+  "visible_counts": {
+    "demo": 1,
+    "investment-dev-admin": 8,
+    "reviewer": 1
+  },
+  "checks": [
+    "Exact frozen finding membership matched for selected fund",
+    "Shared evaluation visible to workspace readers; private protocol visible only to its owner",
+    "Displayed result metrics match frozen evaluation",
+    "Different fund and pre-cohort replay do not show unrelated/future evaluations",
+    "Sample qualification retained without calibration promotion",
+    "Manager uncertainty intervals match the frozen evaluation exactly"
+  ],
+  "status": "passed",
+  "browser": {
+    "investment_finding_context_opened": true,
+    "shared_sample_capture_counts_metrics_and_intervals_visible": true,
+    "market_correction_qualification_visible": true,
+    "exact_console_deep_link_followed": "fep_5df4a69e25ad41d2",
+    "console_forecast_tab_and_protocol_preselected": true,
+    "screenshot": "/private/tmp/fundthesia-forecast-context-browser.jpg"
+  },
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "production_ui_build": "passed",
+    "unit_tests": "not run per user instruction"
+  },
+  "scope": "Uses existing immutable evaluations and exact finding membership. No new forecast, evaluation, source, financial decision or predictive-skill claim is created."
+}

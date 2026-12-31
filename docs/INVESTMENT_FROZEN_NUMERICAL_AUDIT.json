@@ -1,0 +1,101 @@
+{
+  "schema": "investment-current-frozen-numerical-audit/v1",
+  "database": "fundthesia_investments_dev_20261116",
+  "verified_at": "2026-11-17T17:19:26.506454+00:00",
+  "families": {
+    "investment_valuation_runs": {
+      "rows": 14,
+      "frozen_input_and_output_hashes_valid": true
+    },
+    "investment_portfolio_scenario_runs": {
+      "rows": 16,
+      "frozen_input_and_output_hashes_valid": true
+    },
+    "investment_reports": {
+      "rows": 23,
+      "body_input_hashes_and_each_numeric_claim_valid": true
+    },
+    "investment_performance_records": {
+      "rows": 34,
+      "accepted_input_hashes_valid": true
+    },
+    "research_evaluation_protocols": {
+      "rows": 7,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "research_evaluation_cohorts": {
+      "rows": 7,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "research_evaluation_results": {
+      "rows": 6,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "forecast_evaluation_protocols": {
+      "rows": 10,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "forecast_evaluation_cohorts": {
+      "rows": 10,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "forecast_evaluation_results": {
+      "rows": 8,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "workflow_measurement_protocols": {
+      "rows": 5,
+      "frozen_hashes_and_execution_links_valid": true
+    },
+    "workflow_measurement_results": {
+      "rows": 3,
+      "frozen_hashes_and_execution_links_valid": true
+    }
+  },
+  "known_sample_results": {
+    "multiple": {
+      "eps": "5",
+      "exit_price": "100",
+      "total_return": "0.02",
+      "earnings_600_exit_price": "120"
+    },
+    "dcf": {
+      "enterprise_value": "1000",
+      "residual_equity_value": "800",
+      "value_per_share": "8",
+      "growth_at_discount_rate": "invalid"
+    },
+    "funded_scenario": {
+      "current_return": "-0.16",
+      "proposed_return": "-0.15"
+    },
+    "partial_scenario": {
+      "known_contribution": "-0.02",
+      "full_fund_return": null
+    },
+    "provider_linked_returns": {
+      "fund_return": "0.0506",
+      "benchmark_return": "0.0302",
+      "active_difference": "0.0204"
+    }
+  },
+  "status": "passed",
+  "mutations": 0,
+  "unit_tests_added_or_run": false,
+  "limits": [
+    "Integrity inspection and known labelled sample numerical fixtures, not a new valuation or performance save",
+    "Frozen histories are verified without rerendering or modifying earlier reports",
+    "Source/owner authorization is audited separately; internal fingerprint checks do not grant API access",
+    "Known scenarios and valuation/performance values are fictional engineering examples, not BIT returns or manager forecasts"
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/valuation_compute.py": "c851a2464bc3373ae52803ce7a1bca75f3552e3b02af13fd36a46f96387f579d",
+    "backend/services/investments/valuation_dcf.py": "fc60731c1e8cc596827c3d3839d7c6f2fe643ddc0a545d373ebde32d4e519f30",
+    "backend/services/investments/scenario_compute.py": "4f17c5ad8ac088a30671991ef8f2d621bc15d1de5d478cbf5dac86a01c885ca4",
+    "backend/services/investments/performance_compute.py": "88caaa6711baec108b3f08483c2677ee008cead8b3c088104738b8709a89847f",
+    "backend/services/investments/report_render.py": "e6fc1475c9c4d15121b08b6cfbe60f813512d1991dd0871b0b23dd307fd5fa72"
+  },
+  "fixture_corrections": [
+    "The known-sleeve field is named known_current_contribution; corrected the read-only audit lookup without changing application or stored data"
+  ]
+}

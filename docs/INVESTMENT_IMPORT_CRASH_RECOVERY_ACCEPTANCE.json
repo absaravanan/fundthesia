@@ -1,0 +1,43 @@
+{
+  "tag": "cb6277b5",
+  "queue": "investment-crash-proof-cb6277b5",
+  "checks": [
+    "Real native worker killed after task running and before stage commit",
+    "Recovery denied before real execution deadline plus grace",
+    "Original attempt fenced; stale commit guard rejects it",
+    "Concurrent recovery requests create one replacement task/job",
+    "Replacement retains original bytes, selection, clock and configuration pins",
+    "Native replacement worker creates exactly one stage and no accepted snapshot",
+    "API recovery retry returns same replacement and terminal/replay/unauthorized recovery deny",
+    "Retained clock/configuration/import key verified on stored replacement; actual held row lock rejects API recovery promptly"
+  ],
+  "original_task_id": "bg_149b0ba543e14083",
+  "request_key": "04ae7230-44a4-4ed6-8ef7-24980b1459d8",
+  "blob_key": "workspaces/c7575274a20d035b5a72baa8/portfolio/sha256/f6/f661e7f75f61281b5c7980d91b6d4a023adc535e05873af54862d8f6bbef3095.csv",
+  "original_job_id": 5,
+  "started_at": "2026-11-17 13:53:18.626686+00:00",
+  "original_attempt": "attempt_9459c8cccb8e4886",
+  "crashed_worker_pid": 5259,
+  "worker_exit_code": -9,
+  "recovery_deadline": "2026-11-17 13:54:19.626686+00:00",
+  "replacement_task_id": "bg_457af1b94b084e97",
+  "replacement_job_id": 6,
+  "import_id": "pim_610d405202e04ffb",
+  "replacement_status": "succeeded",
+  "status": "passed",
+  "original_queue_status_after_verified_death": "failed",
+  "queue_cleanup_note": "Only the dedicated SIGKILL-confirmed dead rehearsal job was marked failed via the installed queue manager, with delete_job=False. Product recovery fences task commits but does not infer worker death or rewrite queue job state.",
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "production_ui_build": "passed",
+    "operator_controls": "Implemented and built; browser session is an analyst, so operator button interaction was not independently exercised.",
+    "unit_tests": "not run per user instruction"
+  },
+  "limits": [
+    "Portfolio reconciliation only; private investment preview process recovery remains open.",
+    "Recovery is operator initiated after timeout plus 60-second grace. It does not infer a dead worker, reset cancelled requests, accept snapshots or start global collectors.",
+    "Queue runtime recovery remains separate; the dedicated confirmed-dead rehearsal job was marked failed through the queue manager without deletion.",
+    "No migration, deployment, real fund data mutation or generic workspace configuration change."
+  ]
+}

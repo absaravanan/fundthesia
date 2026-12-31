@@ -1,0 +1,24 @@
+{
+  "scenarioUrl": "http://127.0.0.1:5186/w/frontier/intel/book?fund=fund%3Asample_pilot_a_8262fc47&view=scenarios&portfolio_scenario=psr_502cef3bdb864b28&portfolio_scenario_run=psu_5c6f1de91ee74b36",
+  "scenarioReloadExpanded": true,
+  "performance": {
+    "start": "2026-10-01",
+    "url": "http://127.0.0.1:5186/w/frontier/intel/book?fund=fund%3Asample_performance_pages_a4c32762&view=performance&portfolio_performance=pfr_1407f1fdee714256&portfolio_performance_start=2026-10-01"
+  },
+  "date": "2026-11-17",
+  "scope": "Saved scenario revision/run and accepted performance record/date context in portfolio URLs",
+  "fund_switch": {
+    "url": "http://127.0.0.1:5186/w/frontier/intel/book?fund=fund%3Abit_global_technology_leaders_r_i&view=performance",
+    "scopeParametersCleared": true
+  },
+  "verification": [
+    "Actual scenario selection and run expansion write URL parameters; reload reopens exact saved run.",
+    "Actual performance selection survives reload. Explicit date-window URL restores start date and one-period 3% fund / 2% benchmark results from labelled samples.",
+    "Actual fund switch to BIT R-I clears all portfolio detail parameters and shows no permitted official performance records."
+  ],
+  "limitations": [
+    "Browser date fill changes native value without committing a React change in this automation; date-window restoration verified through direct supported URL."
+  ],
+  "no_investment_writes": true,
+  "no_unit_tests": true
+}

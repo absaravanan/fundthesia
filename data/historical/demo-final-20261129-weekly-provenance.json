@@ -1,0 +1,230 @@
+{
+  "observed_at": "2026-11-29T05:01:22.269681+00:00",
+  "checks": [
+    "frozen source snapshots and finding decisions",
+    "stored routing cutoff",
+    "original written attestation",
+    "cached writer raw and parsed identity",
+    "exact rendered prose digest",
+    "typed numeric checks",
+    "reconstructed reviewer input and successful verdict",
+    "partial-week label"
+  ],
+  "counts": {
+    "published": 26,
+    "blocked": 0
+  },
+  "products": [
+    {
+      "period_index": 0,
+      "audience": "ai_team",
+      "product": "prd_916b2d3dccd54655",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 0,
+      "audience": "investment",
+      "product": "prd_5feeb3363b1c4534",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 1,
+      "audience": "ai_team",
+      "product": "prd_341d42e289994656",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 1,
+      "audience": "investment",
+      "product": "prd_b6d182e5d87b49b1",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 2,
+      "audience": "ai_team",
+      "product": "prd_2514f06ec7bc4e0d",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 2,
+      "audience": "investment",
+      "product": "prd_322ecc93094c4c55",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 3,
+      "audience": "ai_team",
+      "product": "prd_bb4d2073ae084cd4",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 3,
+      "audience": "investment",
+      "product": "prd_cca40b0c843d41ff",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 4,
+      "audience": "ai_team",
+      "product": "prd_f17a9fb41a6546a2",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 4,
+      "audience": "investment",
+      "product": "prd_f2d071cf5f854fb6",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 5,
+      "audience": "ai_team",
+      "product": "prd_436b1242ce9a4913",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 5,
+      "audience": "investment",
+      "product": "prd_3b7b1cdc468b4670",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 6,
+      "audience": "ai_team",
+      "product": "prd_4253e857758b4135",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 6,
+      "audience": "investment",
+      "product": "prd_f3728a4d87e3401e",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 7,
+      "audience": "ai_team",
+      "product": "prd_28e167a44fb44dd4",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 7,
+      "audience": "investment",
+      "product": "prd_5fdb4d8fa3ad4df2",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 8,
+      "audience": "ai_team",
+      "product": "prd_10ca6db9e51541a8",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 8,
+      "audience": "investment",
+      "product": "prd_ba84f9e2f43e484d",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 9,
+      "audience": "ai_team",
+      "product": "prd_0546f5067a5549e5",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 9,
+      "audience": "investment",
+      "product": "prd_a981363da1174e29",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 10,
+      "audience": "ai_team",
+      "product": "prd_e70a6c3bf50a4617",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 10,
+      "audience": "investment",
+      "product": "prd_f6a75f333381490a",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 11,
+      "audience": "ai_team",
+      "product": "prd_1d8044a4b1724b88",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 11,
+      "audience": "investment",
+      "product": "prd_24456c4e0cd843e2",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 12,
+      "audience": "ai_team",
+      "product": "prd_e6a9c28d24974512",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    },
+    {
+      "period_index": 12,
+      "audience": "investment",
+      "product": "prd_8f3d13e4c3c74371",
+      "status": "published",
+      "failures": [],
+      "verified": true
+    }
+  ],
+  "failures": [],
+  "database": "isolated demo localhost5435",
+  "model_calls": 0
+}

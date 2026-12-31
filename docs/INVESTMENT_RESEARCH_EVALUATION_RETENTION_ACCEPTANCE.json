@@ -1,0 +1,50 @@
+{
+  "schema": "investment-research-source-retention/v1",
+  "database": "fundthesia_investment_launcher_20261117",
+  "tag": "41f8f136",
+  "protocol_id": "rep_220f04258cd5464b",
+  "label_id": "rel_f1e09998776442db",
+  "result_id": "rer_b286e4a0dde3426f",
+  "source_id": "smp_research_retention_41f8f136",
+  "evidence_id": "ev-5a17f8d5607d69277737d79dea5cb6bf7c81b522e9f7cd7fdd9aabae64317425",
+  "result_hash": "5402680e83620ba0948a9e547d2247ddea4238aca45e6f46e142f75c5aca0445",
+  "checks": [
+    "Eligible private miss labels and finalized results remain idempotently readable by owner",
+    "Other administrator cannot read private protocol/results",
+    "Withdrawal blocks live/replay detail, original label retry, new miss and existing finalization retry",
+    "Direct frozen result service rechecks cohort and consumed miss source rights",
+    "Generic quality summary excludes source-dependent research/forecast/workflow evaluations; dedicated guarded readers own their metrics",
+    "Original label payload and finalized result hash remain unchanged",
+    "Restoring only the dedicated sample source restores eligible reads without rewriting research history"
+  ],
+  "status": "passed",
+  "verified_at": "2026-11-17T16:43:28.055503+00:00",
+  "source_fingerprints": {
+    "backend/services/evals/research.py": "6370214985710cf320d472589b5384033579bd0565c76dfe79322b5dae66eb4d",
+    "backend/api/system/quality.py": "85453ec12e3538f3eeee572a6ea21715795b18cdf6fef9f3a3b6b1a73a1477bb"
+  },
+  "validation": [
+    "Actual API and direct service source-withdrawal/restoration workflow",
+    "Private owner/admin separation",
+    "Live/replay and idempotent retry checks",
+    "Frozen label/result payload fingerprints unchanged",
+    "Targeted Ruff/Python compilation passed",
+    "No frontend changes, schema migration or unit tests"
+  ],
+  "fixture_corrections": [
+    "Historical timestamp encoded before retrying existing study",
+    "New labels on finalized study correctly use the existing 409 finalization lock; no duplicate study created"
+  ],
+  "live_pilot": {
+    "database": "fundthesia_investments_dev_20261116",
+    "migration_head": "0059_event_receipts",
+    "launcher_session": 79018,
+    "retained_state_unchanged": true,
+    "no_financial_mutations": true
+  },
+  "limits": [
+    "Specific research-label/final-result and generic summary paths; not a full platform authority certification",
+    "Canonical source restoration only touched the dedicated labelled rehearsal source",
+    "Manager acceptance remains unestablished"
+  ]
+}

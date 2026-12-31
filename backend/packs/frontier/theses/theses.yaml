@@ -1,0 +1,103 @@
+# BIT Capital's public lab-linked theses (Nov 2026), research/11 §2. Pillars and falsifiers come from the
+# (+)/(−) signal columns. T13, T15, T17 are BIT theses that are not lab-driven and are not routed here.
+- id: T1
+  title: Compute is the binding constraint; demand exceeds supply
+  stance: long
+  about: [NVDA, IREN, CRWV, ORCL, MU]
+  signals: {plus: lab capacity deals, rationing, waitlists; minus: lab growth slowing, rounds cut}
+  pillars:
+    - {id: p1, text: Labs sign new capacity deals and still ration access, falsifier: Labs cut capacity commitments or rounds shrink}
+    - {id: p2, text: Lab revenue growth keeps absorbing new capacity, falsifier: Lab QoQ growth decelerates below 20%}
+- id: T2
+  title: Token growth is the structural driver
+  stance: long
+  about: [NVDA, MU, AMZN, MSFT]
+  signals: {plus: OpenRouter and agent token data; price cuts that lift volume}
+  pillars:
+    - {id: p1, text: Token volumes grow faster than price per token falls, falsifier: Token volume flat after a price cut}
+- id: T3
+  title: Financing quality separates winners from losers
+  stance: watch
+  about: [IREN, CRWV, NBIS, ORCL]
+  signals: {plus: prepaid contracts, investment-grade counterparties; minus: lab funding shortfalls, contract delays}
+  pillars:
+    - {id: p1, text: Compute contracts are prepaid by investment-grade or well-funded counterparties, falsifier: A lab delays or renegotiates a compute contract}
+    - {id: p2, text: Labs can still raise at or near target, falsifier: A round is cut or repriced down}
+- id: T4
+  title: Existing data-centre capacity gains value as new builds slow
+  stance: long
+  about: [IREN, CRWV]
+  signals: {plus: moratoria, grid delays}
+  pillars:
+    - {id: p1, text: New builds slow on power and permitting, falsifier: Grid connections accelerate}
+- id: T5
+  title: Frontier labs decelerating, capital still available
+  stance: watch
+  about: [MSFT, AMZN, GOOGL]
+  signals: {kpi: lab KPI tracker (ARR, QoQ growth, cash, S-1 deltas)}
+  pillars:
+    - {id: p1, text: Lab growth slows but stays positive, falsifier: A lab reports a sequential revenue decline}
+    - {id: p2, text: Capital markets stay open to labs, falsifier: An IPO or round is pulled}
+- id: T6
+  title: Memory and NAND are strategic; KV-cache offload
+  stance: long
+  about: [MU, 000660.KS, SIMO, SNDK]
+  signals: {plus: long-context and agent-memory papers and releases; cache-pricing changes}
+  pillars:
+    - {id: p1, text: Long-context and agent memory raise memory per accelerator, falsifier: Labs cut context windows or cache pricing rises sharply}
+- id: T7
+  title: Safety shifts the infrastructure mix to memory, storage, security and DPUs
+  stance: long
+  about: [MU, SNDK, NVDA]
+  signals: {events: safety incidents, evaluator access, training pauses}
+  pillars:
+    - {id: p1, text: Safety events move spend from training GPUs to memory, storage and security, falsifier: Safety events pass with no change in capex mix}
+- id: T8
+  title: A controlled pace is good for investors
+  stance: watch
+  about: [NVDA, MSFT]
+  signals: {events: lab pace commitments, regulation}
+  pillars:
+    - {id: p1, text: Labs commit to a paced frontier, falsifier: A lab abandons a pace commitment}
+- id: T9
+  title: Sovereign AI is price-inelastic demand
+  stance: long
+  about: [NVDA, SAP, ASML]
+  signals: {events: model-access and export-control events, national compute programmes}
+  pillars:
+    - {id: p1, text: Governments fund national compute regardless of price, falsifier: A national programme is cancelled}
+- id: T10
+  title: Chinese open models pressure US lab margins
+  stance: watch
+  about: [NVDA, AVGO, MSFT, GOOGL, BABA]
+  signals: {events: open-weight releases with rank and cost per task}
+  pillars:
+    - {id: p1, text: Chinese open-weight models reach near-frontier rank at a fraction of the cost, falsifier: The rank gap to US frontier widens}
+- id: T11
+  title: Off-balance-sheet financing turns compute into an asset class
+  stance: watch
+  about: [ORCL, CRWV, IREN]
+  signals: {events: SPV/lease deals, hyperscaler RPO disclosures}
+  pillars:
+    - {id: p1, text: SPVs and leases fund compute outside lab balance sheets, falsifier: SPV financing dries up}
+- id: T12
+  title: Software splits into moat/data vs replaceable SaaS
+  stance: short
+  about: [HNGE, NAVN]
+  signals: {events: lab vertical-agent launches (moat threats to app holdings)}
+  pillars:
+    - {id: p1, text: Labs launch vertical agents into application categories, falsifier: Vertical launches fail to gain adoption}
+- id: T14
+  title: The application layer catches up
+  stance: long
+  about: [MSFT, AMZN, GOOGL]
+  signals: {events: agent SDKs, frontier capability jumps}
+  pillars:
+    - {id: p1, text: Agent SDKs and capability jumps make apps viable, falsifier: Agent reliability stalls}
+- id: T16
+  title: Agents are the third phase and drive infrastructure
+  stance: long
+  about: [NVDA, MU, AMZN, MSFT]
+  signals: {events: agent-platform launches, agent token share}
+  pillars:
+    - {id: p1, text: Agent workloads take a rising share of tokens, falsifier: Agent token share falls}

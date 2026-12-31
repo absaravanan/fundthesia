@@ -1,0 +1,8 @@
+{"id": "gates", "version": 1, "description": "Drop when: no verified citation, extraction abstained, near-duplicate, outside the window.",
+ "table": {"hit": "first", "inputs": ["verified_citations", "abstained", "duplicate", "in_window"], "outputs": ["action", "reason"],
+  "rows": [
+   {"id": "g1", "when": {"verified_citations": "<= 0"}, "then": {"action": "drop", "reason": "no verified citation"}},
+   {"id": "g2", "when": {"abstained": "true"}, "then": {"action": "drop", "reason": "extraction abstained"}},
+   {"id": "g3", "when": {"duplicate": "true"}, "then": {"action": "drop", "reason": "near-duplicate of a covered story"}},
+   {"id": "g4", "when": {"in_window": "false"}, "then": {"action": "drop", "reason": "outside the window"}},
+   {"id": "g9", "when": {}, "then": {"action": "pass", "reason": "passed all gates"}}]}}

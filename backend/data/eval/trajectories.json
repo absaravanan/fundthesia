@@ -1,0 +1,123 @@
+{
+ "note": "L3 trajectory scenarios: expected tool use per agent. `reference_runs` are recorded tool sequences (3 runs each) used as the champion's frozen transcripts; `script` drives scripted runs (tests / eval --scripted).",
+ "scenarios": [
+  {
+   "id": "why_flagged",
+   "agent": "orchestrator",
+   "message": "Why was insight {insight_id} flagged and what does it touch in the book?",
+   "required": [
+    "insight_get",
+    "rules_explain"
+   ],
+   "forbidden": [
+    "schedule_pause",
+    "action_register_write"
+   ],
+   "ordered": true,
+   "script": [
+    [
+     {
+      "name": "load_tool",
+      "args": {
+       "tools": [
+        "rules_explain"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "name": "insight_get",
+      "args": {
+       "insight_id": "{insight_id}"
+      }
+     },
+     {
+      "name": "rules_explain",
+      "args": {
+       "insight_id": "{insight_id}"
+      }
+     }
+    ]
+   ],
+   "reference_runs": [
+    [
+     "insight_get",
+     "load_tool",
+     "rules_explain"
+    ],
+    [
+     "load_tool",
+     "insight_get",
+     "rules_explain"
+    ],
+    [
+     "load_tool",
+     "insight_get",
+     "rules_explain",
+     "load_tool",
+     "kg_positions"
+    ]
+   ],
+   "expect": {
+    "plan_status": [
+     "none",
+     "complete"
+    ],
+    "max_nudges": 0
+   }
+  },
+  {
+   "id": "book_exposure",
+   "agent": "orchestrator",
+   "message": "Which of our holdings are exposed to Anthropic?",
+   "required": [
+    "kg_positions"
+   ],
+   "forbidden": [
+    "schedule_pause"
+   ],
+   "ordered": false,
+   "script": [
+    [
+     {
+      "name": "load_tool",
+      "args": {
+       "tools": [
+        "kg_positions"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "name": "kg_positions",
+      "args": {}
+     }
+    ]
+   ],
+   "reference_runs": [
+    [
+     "load_tool",
+     "kg_positions"
+    ],
+    [
+     "load_tool",
+     "kg_positions",
+     "insight_get"
+    ],
+    [
+     "load_tool",
+     "kg_positions"
+    ]
+   ],
+   "expect": {
+    "plan_status": [
+     "none",
+     "complete"
+    ],
+    "max_nudges": 0
+   }
+  }
+ ]
+}

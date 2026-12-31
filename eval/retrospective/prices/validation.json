@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks_passed": 622,
+  "symbols": 9,
+  "rows": 576,
+  "manifest_sha256": "9c661a75e8587a36b92952a3c9d4ef6ddb0a9b49cca479970df73e0e6c705a6f",
+  "checks": [
+    "raw/normalized/CSV hashes",
+    "downloader hash",
+    "USD currency",
+    "64 exchange sessions per symbol",
+    "exact provider OHLC/adjusted-close/volume preservation",
+    "exchange-local timestamp dates",
+    "dividend/split events preserved"
+  ],
+  "returns_computed": false,
+  "scope": "Price-data normalization integrity only; not independent provider verification or backtest results."
+}

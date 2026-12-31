@@ -1,0 +1,3644 @@
+{
+  "date": "2026-11-17",
+  "database": "fundthesia_investment_launcher_20261117",
+  "scope": "Every current OpenAPI investment/portfolio/research/forecast/workflow/report GET/POST/PUT/PATCH/DELETE operation, explicit workspace and compatibility variants; live and historical requests under a revoked member",
+  "openapi_operations": 302,
+  "requests": 604,
+  "all_denied": true,
+  "positive_control_before_after": 200,
+  "membership_restored_exactly": true,
+  "financial_table_fingerprints_unchanged": 42,
+  "results": [
+    {
+      "route": "/api/intel/portfolio/summary",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/summary",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshot-history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshot-history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshots/{snapshot_id}/positions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshots/{snapshot_id}/positions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/cancel",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/cancel",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/retry-dispatch",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/retry-dispatch",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/recover-interrupted",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/recover-interrupted",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/import-jobs/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports/{import_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports/{import_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports/{import_id}/accept",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/imports/{import_id}/accept",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshots",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/portfolio/snapshots",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/summary",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/summary",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshot-history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshot-history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshots/{snapshot_id}/positions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshots/{snapshot_id}/positions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/cancel",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/cancel",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/retry-dispatch",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/retry-dispatch",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/recover-interrupted",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/recover-interrupted",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/import-jobs/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports/{import_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports/{import_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports/{import_id}/accept",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/imports/{import_id}/accept",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshots",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/portfolio/snapshots",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/metrics",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/metrics",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/metrics",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/metrics",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/comparisons",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/comparisons",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/comparisons",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/comparisons",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/finding-financial-inputs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/finding-financial-inputs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/finding-comparison",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/finding-comparison",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/observations/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/expectations/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/metrics",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/metrics",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/metrics",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/metrics",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/comparisons",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/comparisons",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/comparisons",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/comparisons",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/finding-financial-inputs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/finding-financial-inputs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/finding-comparison",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/finding-comparison",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/observations/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/expectations/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reviewers",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reviewers",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/references",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/references",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reviewers/grants",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reviewers/grants",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumptions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumptions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/decisions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/decisions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/revisions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/revisions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/revisions/{kind}/{revision_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/revisions/{kind}/{revision_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}/events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}/events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}/events",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/submissions/{submission_id}/events",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/published-reviews",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/published-reviews",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/published-reviews/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/published-reviews/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reviewers",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reviewers",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/references",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/references",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reviewers/grants",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reviewers/grants",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumptions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumptions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/decisions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/decisions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/revisions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/revisions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/revisions/{kind}/{revision_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/revisions/{kind}/{revision_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}/events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}/events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}/events",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/submissions/{submission_id}/events",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/published-reviews",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/published-reviews",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/published-reviews/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/published-reviews/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/dry-run",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/dry-run",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/dry-run",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/dry-run",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/lifecycle-events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/lifecycle-events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/lifecycle",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/lifecycle",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/evaluate",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/evaluate",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/evaluations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/monitors/{identifier}/evaluations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/review-events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/review-events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/review",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/review",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/support",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/occurrences/{identifier}/support",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/event-observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/event-observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/event-observations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/event-observations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}/events",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}/events",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}/assign",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}/assign",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}/assignments",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/legacy-follow-ups/{identifier}/assignments",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}/history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/review-items/{identifier}/history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/dry-run",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/dry-run",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/dry-run",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/dry-run",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/lifecycle-events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/lifecycle-events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/lifecycle",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/lifecycle",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/evaluate",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/evaluate",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/evaluations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/monitors/{identifier}/evaluations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/review-events",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/review-events",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/review",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/review",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/support",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/occurrences/{identifier}/support",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/event-observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/event-observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/event-observations",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/event-observations",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}/events",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}/events",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}/assign",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}/assign",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}/assignments",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/legacy-follow-ups/{identifier}/assignments",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}/history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/review-items/{identifier}/history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/forecast-evaluation-context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/forecast-evaluation-context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-checks/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-review",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/assumption-review",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relationships",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relationships",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relationships",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relationships",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-assessments",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-assessments",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-assessments",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-assessments",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relevance-policy",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relevance-policy",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relevance-policy",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/relevance-policy",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance/history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/fund-relevance/history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/forecast-evaluation-context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/forecast-evaluation-context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-checks/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-review",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/assumption-review",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relationships",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relationships",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relationships",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relationships",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-assessments",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-assessments",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-assessments",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-assessments",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relevance-policy",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relevance-policy",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relevance-policy",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/relevance-policy",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance/history",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/fund-relevance/history",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports/options",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/reports/options",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports/options",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/reports/options",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/portfolio-summary",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/portfolio-summary",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/thesis-models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/thesis-models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/candidate-models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/candidate-models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/models/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/valuation/runs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/portfolio-summary",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/portfolio-summary",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/thesis-models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/thesis-models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/candidate-models",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/candidate-models",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/models/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/valuation/runs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/valuation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/valuation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/scenarios",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/scenarios",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/reports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/reports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/cancel",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/cancel",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/restart-interrupted",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/restart-interrupted",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/workflow-previews/tasks/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/valuation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/valuation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/scenarios",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/scenarios",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/reports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/reports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/cancel",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/cancel",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/restart-interrupted",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/restart-interrupted",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/workflow-previews/tasks/{identifier}/finalize-cancellation",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/mandate",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/mandate",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/mandate",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/mandate",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/editor-context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/editor-context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/instrument-options",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/instrument-options",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/rebase/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/rebase/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/rebase",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/rebase",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/revisions/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/scenarios/runs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/mandate",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/mandate",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/mandate",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/mandate",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/editor-context",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/editor-context",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/instrument-options",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/instrument-options",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/rebase/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/rebase/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/rebase",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/rebase",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/revisions/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/scenarios/runs/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}/access",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}/access",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}/access",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/risk-datasets/{identifier}/access",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/preview",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/preview",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}/access",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}/access",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}/access",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/risk-datasets/{identifier}/access",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/benchmark",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/benchmark",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/benchmark",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/benchmark",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/providers",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/providers",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/providers",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/providers",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports/{identifier}/accept",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/imports/{identifier}/accept",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records/{identifier}/source",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/investments/performance/records/{identifier}/source",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/benchmark",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/benchmark",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/benchmark",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/benchmark",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/providers",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/providers",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/providers",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/providers",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports/{identifier}/accept",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/imports/{identifier}/accept",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records/{identifier}/source",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/investments/performance/records/{identifier}/source",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/references",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/references",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/labels",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/labels",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/misses",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/misses",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/research/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/references",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/references",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/labels",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/labels",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/misses",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/misses",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/research/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/forecasts/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}/freeze",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}/freeze",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/forecasts/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/agreement",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/agreement",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/system/quality/workflow/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/agreement",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/agreement",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/observations",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/observations",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/finalize",
+      "method": "POST",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/system/quality/workflow/{identifier}/finalize",
+      "method": "POST",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/corrections",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/corrections",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/{product_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/{product_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/{product_id}/markdown",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/intel/reports/{product_id}/markdown",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/corrections",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/corrections",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/{product_id}",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/{product_id}",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/{product_id}/markdown",
+      "method": "GET",
+      "historical": false,
+      "status": 404
+    },
+    {
+      "route": "/api/workspaces/{workspace_id}/intel/reports/{product_id}/markdown",
+      "method": "GET",
+      "historical": true,
+      "status": 404
+    }
+  ],
+  "limitations": [
+    "Uses unavailable identifiers and empty mutation payloads to verify membership rejection precedes resource/payload resolution; existing owner/exact-reader/write audits separately use retained resources and valid bodies.",
+    "Does not certify individual successful export/source-grant behavior, tools, delayed workers or browser cleanup.",
+    "This is a bounded functional authority matrix, not a performance benchmark."
+  ],
+  "unit_tests": false,
+  "main_pilot_modified": false
+}

@@ -1,0 +1,108 @@
+{
+  "parent_replacement_rehearsal": {
+    "tag": "c1810c1f",
+    "queue": "investment-parent-fence-c1810c1f",
+    "checks": [
+      "Real PostgreSQL worker paused inside calculation after frozen-input artifact committed",
+      "Live parent background attempt replaced while workflow lease remained active",
+      "Late compute/verify artifact commit denied and parent terminal status preserved",
+      "Prior frozen input evidence retained; no financial run/report saved",
+      "Explicit workflow cancellation closes in-flight step status without rewriting completed input step",
+      "Valuation, scenarios and reports API previews complete normally; another owner cannot read outputs"
+    ],
+    "task_id": "bg_af5c04789c5640e2",
+    "job_id": null,
+    "workflow_run_id": "run_a424de27f9084f62",
+    "original_attempt": "attempt_7b09c1c331464243",
+    "freeze_artifacts": 1,
+    "status": "passed",
+    "financial_counts_unchanged": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 23
+    },
+    "late_compute_artifacts": 0,
+    "terminal_workflow_status": "cancelled",
+    "normal_api_previews": [
+      {
+        "kind": "valuation",
+        "task_id": "bg_25999d263570410d",
+        "workflow_run_id": "run_884f3a0bbfb8434a",
+        "status": "succeeded"
+      },
+      {
+        "kind": "scenarios",
+        "task_id": "bg_e96179ae7e8e448e",
+        "workflow_run_id": "run_64bd9908570b4a4e",
+        "status": "succeeded"
+      },
+      {
+        "kind": "reports",
+        "task_id": "bg_40da86fba5ae41be",
+        "workflow_run_id": "run_0ac58032b14147a3",
+        "status": "succeeded"
+      }
+    ],
+    "native_queue_job": {
+      "id": 9,
+      "status": "succeeded",
+      "task_id": "bg_af5c04789c5640e2"
+    },
+    "financial_counts_after_all_normal_previews": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 23
+    }
+  },
+  "api_cancellation_rehearsal": {
+    "tag": "1991a4e1",
+    "queue": "investment-parent-fence-1991a4e1",
+    "checks": [
+      "Real PostgreSQL worker paused inside calculation after frozen-input artifact committed",
+      "Owner cancelled paused live preview through actual API",
+      "Late compute/verify artifact commit denied; parent and workflow remain cancelled",
+      "Prior frozen input evidence retained; no financial run/report saved",
+      "API cancellation closes in-flight step status without rewriting completed input step"
+    ],
+    "task_id": "bg_df5dc400107547e3",
+    "job_id": null,
+    "workflow_run_id": "run_100e121a4b5e4c9c",
+    "original_attempt": "attempt_21af64cc50594ca4",
+    "freeze_artifacts": 1,
+    "status": "passed",
+    "financial_counts_unchanged": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 23
+    },
+    "late_compute_artifacts": 0,
+    "terminal_workflow_status": "cancelled",
+    "native_queue_job": {
+      "id": 10,
+      "status": "succeeded",
+      "task_id": "bg_df5dc400107547e3"
+    },
+    "financial_counts_after_all_normal_previews": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 23
+    }
+  },
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "frontend": "No frontend source changed; no rebuild needed",
+    "unit_tests": "not run per user instruction"
+  },
+  "scope": [
+    "New investment previews bind background-task attempts to native workflow commit guards. Existing workflows without the additive binding keep their earlier contracts.",
+    "Native valuation rehearsals cover a live superseded parent and owner API cancellation; normal API completion covers valuation, scenarios and reports.",
+    "This establishes commit fencing and live cancellation behavior, not product restart/checkpoint recovery after a killed preview process. That recovery action remains open.",
+    "No migration, generic configuration change, deployment or real fund data mutation."
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/workflow_previews.py": "b038ee04e3df191f95be605fc1687e3800732b0bbd3fcbeeb4b8d8491d724846",
+    "backend/services/workflow/engine.py": "f8d89201064415055816d425e1ec52844dedaf3cccddac4c8eb6963439512090",
+    "backend/services/workflow/execution.py": "59147eae42bfc4a327d502c2109f8d77cbdecab5784596e8a97904ab1d79f75a"
+  }
+}

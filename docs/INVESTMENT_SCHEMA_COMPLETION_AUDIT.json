@@ -1,0 +1,1580 @@
+{
+  "database": "fundthesia_investments_dev_20261116",
+  "head": "0057_workflow_measurements",
+  "modules": [
+    "investment_models",
+    "investment_review_models",
+    "investment_metric_models",
+    "investment_report_models",
+    "investment_relevance_models",
+    "investment_assumption_models",
+    "workflow_measurement_models",
+    "investment_scenario_models",
+    "research_evaluation_models",
+    "forecast_evaluation_models",
+    "investment_performance_models",
+    "investment_monitor_models",
+    "investment_risk_models",
+    "investment_valuation_models"
+  ],
+  "tables": [
+    "economic_relationship_revisions",
+    "forecast_evaluation_cohorts",
+    "forecast_evaluation_protocols",
+    "forecast_evaluation_results",
+    "fund_finding_assessments",
+    "fund_finding_impacts",
+    "fund_relevance_policy_revisions",
+    "investment_assumption_observation_checks",
+    "investment_decision_revisions",
+    "investment_domain_events",
+    "investment_event_observations",
+    "investment_expectation_comparisons",
+    "investment_expectation_revisions",
+    "investment_fund_benchmark_revisions",
+    "investment_fund_mandate_revisions",
+    "investment_metric_definitions",
+    "investment_metric_observations",
+    "investment_monitor_definitions",
+    "investment_monitor_evaluations",
+    "investment_monitor_lifecycle",
+    "investment_monitor_occurrence_reviews",
+    "investment_monitor_occurrences",
+    "investment_performance_imports",
+    "investment_performance_provider_revisions",
+    "investment_performance_records",
+    "investment_portfolio_scenario_revisions",
+    "investment_portfolio_scenario_runs",
+    "investment_reports",
+    "investment_research_review_events",
+    "investment_research_review_items",
+    "investment_review_events",
+    "investment_review_submissions",
+    "investment_reviewer_grants",
+    "investment_risk_dataset_access",
+    "investment_risk_datasets",
+    "investment_thesis_assumptions",
+    "investment_valuation_model_revisions",
+    "investment_valuation_runs",
+    "portfolio_imports",
+    "portfolio_positions",
+    "portfolio_snapshots",
+    "published_investment_reviews",
+    "research_evaluation_cohorts",
+    "research_evaluation_labels",
+    "research_evaluation_protocols",
+    "research_evaluation_results",
+    "retained_price_observations",
+    "workflow_measurement_agreements",
+    "workflow_measurement_observations",
+    "workflow_measurement_protocols",
+    "workflow_measurement_results"
+  ],
+  "differences": [],
+  "composite_foreign_keys": [
+    {
+      "table": "economic_relationship_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "instrument_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "economic_relationship_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "subject_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "economic_relationship_revisions",
+      "target": "economic_relationship_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "forecast_evaluation_cohorts",
+      "target": "forecast_evaluation_protocols",
+      "local_columns": [
+        "workspace_id",
+        "protocol_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "forecast_evaluation_protocols",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "forecast_evaluation_results",
+      "target": "eval_runs",
+      "local_columns": [
+        "workspace_id",
+        "eval_run_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "forecast_evaluation_results",
+      "target": "forecast_evaluation_cohorts",
+      "local_columns": [
+        "workspace_id",
+        "cohort_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "investment_expectation_comparisons",
+      "local_columns": [
+        "workspace_id",
+        "comparison_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "economic_relationship_revisions",
+      "local_columns": [
+        "workspace_id",
+        "relationship_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "fund_finding_assessments",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "insights",
+      "local_columns": [
+        "workspace_id",
+        "finding_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "published_investment_reviews",
+      "local_columns": [
+        "workspace_id",
+        "published_assumption_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_assessments",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "instrument_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_impacts",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_impacts",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_impacts",
+      "target": "fund_relevance_policy_revisions",
+      "local_columns": [
+        "workspace_id",
+        "policy_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_finding_impacts",
+      "target": "insights",
+      "local_columns": [
+        "workspace_id",
+        "finding_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_relevance_policy_revisions",
+      "target": "fund_relevance_policy_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "fund_relevance_policy_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_assumption_observation_checks",
+      "target": "published_investment_reviews",
+      "local_columns": [
+        "workspace_id",
+        "published_assumption_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_assumption_observation_checks",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_assumption_observation_checks",
+      "target": "investment_research_review_items",
+      "local_columns": [
+        "workspace_id",
+        "review_item_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_decision_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "instrument_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_decision_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_decision_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "thesis_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_decision_revisions",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_decision_revisions",
+      "target": "investment_decision_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_event_observations",
+      "target": "investment_event_observations",
+      "local_columns": [
+        "workspace_id",
+        "supersedes_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_event_observations",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "entity_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_comparisons",
+      "target": "investment_expectation_revisions",
+      "local_columns": [
+        "workspace_id",
+        "expectation_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_comparisons",
+      "target": "investment_metric_observations",
+      "local_columns": [
+        "workspace_id",
+        "observation_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_revisions",
+      "target": "investment_metric_definitions",
+      "local_columns": [
+        "workspace_id",
+        "metric_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_revisions",
+      "target": "investment_expectation_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "thesis_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_expectation_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "entity_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_fund_benchmark_revisions",
+      "target": "investment_fund_benchmark_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_fund_benchmark_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_fund_mandate_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_fund_mandate_revisions",
+      "target": "investment_fund_mandate_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_metric_observations",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "entity_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_metric_observations",
+      "target": "investment_metric_observations",
+      "local_columns": [
+        "workspace_id",
+        "supersedes_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_metric_observations",
+      "target": "investment_metric_definitions",
+      "local_columns": [
+        "workspace_id",
+        "metric_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_definitions",
+      "target": "investment_monitor_definitions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_definitions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_evaluations",
+      "target": "investment_monitor_definitions",
+      "local_columns": [
+        "workspace_id",
+        "monitor_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_lifecycle",
+      "target": "investment_monitor_definitions",
+      "local_columns": [
+        "workspace_id",
+        "monitor_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_occurrence_reviews",
+      "target": "investment_monitor_occurrences",
+      "local_columns": [
+        "workspace_id",
+        "occurrence_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_occurrences",
+      "target": "investment_monitor_definitions",
+      "local_columns": [
+        "workspace_id",
+        "monitor_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_monitor_occurrences",
+      "target": "investment_monitor_evaluations",
+      "local_columns": [
+        "workspace_id",
+        "evaluation_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_imports",
+      "target": "investment_fund_benchmark_revisions",
+      "local_columns": [
+        "workspace_id",
+        "benchmark_revision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_imports",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_imports",
+      "target": "investment_performance_records",
+      "local_columns": [
+        "workspace_id",
+        "previous_record_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_imports",
+      "target": "investment_performance_provider_revisions",
+      "local_columns": [
+        "workspace_id",
+        "provider_revision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_provider_revisions",
+      "target": "investment_performance_provider_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_records",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_records",
+      "target": "investment_performance_imports",
+      "local_columns": [
+        "workspace_id",
+        "import_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_performance_records",
+      "target": "investment_performance_records",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_portfolio_scenario_revisions",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_portfolio_scenario_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_portfolio_scenario_revisions",
+      "target": "investment_portfolio_scenario_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_portfolio_scenario_runs",
+      "target": "investment_portfolio_scenario_revisions",
+      "local_columns": [
+        "workspace_id",
+        "scenario_revision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_reports",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_reports",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_reports",
+      "target": "investment_reports",
+      "local_columns": [
+        "workspace_id",
+        "previous_report_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_events",
+      "target": "investment_research_review_items",
+      "local_columns": [
+        "workspace_id",
+        "item_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_items",
+      "target": "investment_monitor_occurrences",
+      "local_columns": [
+        "workspace_id",
+        "occurrence_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_items",
+      "target": "insights",
+      "local_columns": [
+        "workspace_id",
+        "finding_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_items",
+      "target": "investment_monitor_definitions",
+      "local_columns": [
+        "workspace_id",
+        "monitor_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_items",
+      "target": "published_investment_reviews",
+      "local_columns": [
+        "workspace_id",
+        "published_review_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_research_review_items",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_review_events",
+      "target": "investment_review_submissions",
+      "local_columns": [
+        "workspace_id",
+        "submission_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_review_submissions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_review_submissions",
+      "target": "investment_decision_revisions",
+      "local_columns": [
+        "workspace_id",
+        "decision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_review_submissions",
+      "target": "investment_thesis_assumptions",
+      "local_columns": [
+        "workspace_id",
+        "assumption_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_risk_dataset_access",
+      "target": "investment_risk_datasets",
+      "local_columns": [
+        "workspace_id",
+        "dataset_revision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_risk_datasets",
+      "target": "investment_risk_datasets",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_risk_datasets",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_thesis_assumptions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "thesis_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_thesis_assumptions",
+      "target": "investment_expectation_revisions",
+      "local_columns": [
+        "workspace_id",
+        "expectation_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_thesis_assumptions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_thesis_assumptions",
+      "target": "investment_thesis_assumptions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_valuation_model_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "instrument_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_valuation_model_revisions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_valuation_model_revisions",
+      "target": "investment_valuation_model_revisions",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "investment_valuation_runs",
+      "target": "investment_valuation_model_revisions",
+      "local_columns": [
+        "workspace_id",
+        "model_revision_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_imports",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_imports",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "baseline_snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_positions",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "instrument_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_positions",
+      "target": "portfolio_snapshots",
+      "local_columns": [
+        "workspace_id",
+        "snapshot_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_snapshots",
+      "target": "portfolio_imports",
+      "local_columns": [
+        "workspace_id",
+        "import_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "portfolio_snapshots",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "published_investment_reviews",
+      "target": "investment_review_submissions",
+      "local_columns": [
+        "workspace_id",
+        "submission_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "published_investment_reviews",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_cohorts",
+      "target": "research_evaluation_protocols",
+      "local_columns": [
+        "workspace_id",
+        "protocol_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_labels",
+      "target": "research_evaluation_labels",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_labels",
+      "target": "research_evaluation_cohorts",
+      "local_columns": [
+        "workspace_id",
+        "cohort_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_protocols",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_results",
+      "target": "research_evaluation_cohorts",
+      "local_columns": [
+        "workspace_id",
+        "cohort_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "research_evaluation_results",
+      "target": "eval_runs",
+      "local_columns": [
+        "workspace_id",
+        "eval_run_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "retained_price_observations",
+      "target": "retained_price_observations",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_agreements",
+      "target": "workflow_measurement_protocols",
+      "local_columns": [
+        "workspace_id",
+        "protocol_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_observations",
+      "target": "workflow_measurement_observations",
+      "local_columns": [
+        "workspace_id",
+        "previous_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_observations",
+      "target": "workflow_measurement_protocols",
+      "local_columns": [
+        "workspace_id",
+        "protocol_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_protocols",
+      "target": "kg_nodes",
+      "local_columns": [
+        "workspace_id",
+        "fund_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_results",
+      "target": "eval_runs",
+      "local_columns": [
+        "workspace_id",
+        "eval_run_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    },
+    {
+      "table": "workflow_measurement_results",
+      "target": "workflow_measurement_protocols",
+      "local_columns": [
+        "workspace_id",
+        "protocol_id"
+      ],
+      "target_columns": [
+        "workspace_id",
+        "id"
+      ]
+    }
+  ],
+  "missing_workspace_fk_components": [],
+  "non_internal_triggers": [
+    [
+      "economic_relationship_revisions",
+      "immutable_economic_relationship_revisions"
+    ],
+    [
+      "forecast_evaluation_cohorts",
+      "immutable_forecast_evaluation"
+    ],
+    [
+      "forecast_evaluation_protocols",
+      "immutable_forecast_evaluation"
+    ],
+    [
+      "forecast_evaluation_results",
+      "immutable_forecast_evaluation"
+    ],
+    [
+      "fund_finding_assessments",
+      "immutable_fund_finding_assessments"
+    ],
+    [
+      "fund_finding_impacts",
+      "immutable_fund_finding_impacts"
+    ],
+    [
+      "fund_relevance_policy_revisions",
+      "immutable_fund_relevance_policy_revisions"
+    ],
+    [
+      "investment_assumption_observation_checks",
+      "immutable_assumption_observation_check"
+    ],
+    [
+      "investment_decision_revisions",
+      "immutable_investment_decision_revisions"
+    ],
+    [
+      "investment_domain_events",
+      "immutable_investment_domain_events"
+    ],
+    [
+      "investment_event_observations",
+      "immutable_investment_event_observations"
+    ],
+    [
+      "investment_expectation_comparisons",
+      "immutable_investment_expectation_comparisons"
+    ],
+    [
+      "investment_expectation_revisions",
+      "immutable_investment_expectation_revisions"
+    ],
+    [
+      "investment_fund_benchmark_revisions",
+      "immutable_investment_performance"
+    ],
+    [
+      "investment_fund_mandate_revisions",
+      "immutable_investment_scenario"
+    ],
+    [
+      "investment_metric_definitions",
+      "immutable_investment_metric_definitions"
+    ],
+    [
+      "investment_metric_observations",
+      "immutable_investment_metric_observations"
+    ],
+    [
+      "investment_monitor_definitions",
+      "immutable_investment_monitor_definitions"
+    ],
+    [
+      "investment_monitor_evaluations",
+      "immutable_investment_monitor_evaluations"
+    ],
+    [
+      "investment_monitor_lifecycle",
+      "immutable_investment_monitor_lifecycle"
+    ],
+    [
+      "investment_monitor_occurrence_reviews",
+      "immutable_investment_monitor_occurrence_reviews"
+    ],
+    [
+      "investment_monitor_occurrences",
+      "immutable_investment_monitor_occurrences"
+    ],
+    [
+      "investment_performance_imports",
+      "immutable_investment_performance"
+    ],
+    [
+      "investment_performance_provider_revisions",
+      "immutable_investment_performance"
+    ],
+    [
+      "investment_performance_records",
+      "immutable_investment_performance"
+    ],
+    [
+      "investment_portfolio_scenario_revisions",
+      "immutable_investment_scenario"
+    ],
+    [
+      "investment_portfolio_scenario_runs",
+      "immutable_investment_scenario"
+    ],
+    [
+      "investment_reports",
+      "immutable_investment_report"
+    ],
+    [
+      "investment_research_review_events",
+      "immutable_investment_research_review_events"
+    ],
+    [
+      "investment_research_review_items",
+      "immutable_investment_research_review_items"
+    ],
+    [
+      "investment_review_events",
+      "immutable_investment_review_events"
+    ],
+    [
+      "investment_review_submissions",
+      "immutable_investment_review_submissions"
+    ],
+    [
+      "investment_reviewer_grants",
+      "immutable_investment_reviewer_grants"
+    ],
+    [
+      "investment_risk_dataset_access",
+      "immutable_risk_dataset"
+    ],
+    [
+      "investment_risk_datasets",
+      "immutable_risk_dataset"
+    ],
+    [
+      "investment_thesis_assumptions",
+      "immutable_investment_thesis_assumptions"
+    ],
+    [
+      "investment_valuation_model_revisions",
+      "immutable_investment_valuation"
+    ],
+    [
+      "investment_valuation_runs",
+      "immutable_investment_valuation"
+    ],
+    [
+      "portfolio_imports",
+      "immutable_portfolio_imports"
+    ],
+    [
+      "portfolio_positions",
+      "immutable_portfolio_positions"
+    ],
+    [
+      "portfolio_snapshots",
+      "immutable_portfolio_snapshots"
+    ],
+    [
+      "published_investment_reviews",
+      "immutable_published_investment_reviews"
+    ],
+    [
+      "research_evaluation_cohorts",
+      "immutable_research_evaluation"
+    ],
+    [
+      "research_evaluation_labels",
+      "immutable_research_evaluation"
+    ],
+    [
+      "research_evaluation_protocols",
+      "immutable_research_evaluation"
+    ],
+    [
+      "research_evaluation_results",
+      "immutable_research_evaluation"
+    ],
+    [
+      "retained_price_observations",
+      "immutable_forecast_evaluation"
+    ]
+  ],
+  "schema": "investment-schema-completion-audit/v1",
+  "verified_at": "2026-11-17T15:55:59.764826+00:00",
+  "status": "passed_read_only_schema_and_workspace_fk_audit",
+  "validation_scope": {
+    "tables": 51,
+    "workspace_domain_foreign_keys": 108,
+    "non_internal_triggers": 47,
+    "compare_column_types": true,
+    "migration_performed": false,
+    "data_mutation": false
+  },
+  "qualifications": [
+    "Model/schema parity covers declared columns, types, foreign keys, indexes and unique constraints within the listed domain tables",
+    "Trigger names are inventoried, not proof that each possible direct SQL mutation is rejected",
+    "This check does not certify all authorization paths, data quality, manager acceptance or deferred performance work",
+    "No unit tests added or run"
+  ]
+}

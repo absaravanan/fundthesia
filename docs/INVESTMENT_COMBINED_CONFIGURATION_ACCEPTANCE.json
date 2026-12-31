@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-17",
+  "database": "fundthesia_investment_launcher_20261117",
+  "fund_id": "fund:bit_global_technology_leaders",
+  "new_private_sample_report_id": "ibr_cc788a3dce9947dc",
+  "selected_valuation_run": "vru_9cb260f43a6e4e40",
+  "selected_scenario_run": "psu_e1174401d23d4ced",
+  "selected_performance_record": "pfr_f1f238dc93214030",
+  "policy_transition_ids": {
+    "mandate": "fmr_e24b0f587a3646dc",
+    "benchmark": "fbr_2f9868119274463b",
+    "provider": "ppr_69647cfda59749ef"
+  },
+  "restoration_ids": {
+    "provider": "ppr_62fdbb1a82d8472e",
+    "benchmark": "fbr_ffc73bfffc074351",
+    "mandate": "fmr_d320489501c6482c"
+  },
+  "all_original_settings_restored": true,
+  "frozen_report_run_and_performance_unchanged": true,
+  "report_current_dependency_warnings": [
+    "performance_benchmark_changed",
+    "performance_corrected",
+    "scenario_run_mandate_changed",
+    "valuation_run_model_superseded",
+    "valuation_run_price_corrected"
+  ],
+  "report_historical_values_unchanged": true,
+  "report_idempotent_retry_same_id": true,
+  "new_save_with_stale_preview_rejected": 409,
+  "new_scenario_preview_uses_current_mandate": true,
+  "old_usd_import_against_new_eur_conventions_rejected": 422,
+  "new_policy_revisions": 6,
+  "new_reports": 1,
+  "new_accepted_performance_or_calculation_runs": 0,
+  "unit_tests": false,
+  "main_bit_modified": false,
+  "four_inspected_frozen_families_byte_equivalent": true,
+  "limits": [
+    "Existing labelled legacy sample fund in the isolated restored database, not the real BIT R-I pilot.",
+    "Four inspected frozen families: valuation runs, scenario runs, accepted performance records and reports; one new private labelled report excluded from the preexisting-report equality check.",
+    "The report is an engineering acceptance fixture, not a manager-approved investment review."
+  ]
+}

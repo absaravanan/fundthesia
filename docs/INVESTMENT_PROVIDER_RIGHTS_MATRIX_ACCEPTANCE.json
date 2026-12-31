@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-17",
+  "database": "fundthesia_investment_launcher_20261117",
+  "record_id": "pfr_f1f238dc93214030",
+  "report_id": "ibr_93539e9140d944c8",
+  "states": [
+    {
+      "display": false,
+      "source_file_export": false,
+      "report_export": false,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_d63a6db241634193",
+      "record_and_report_status": 404,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": false,
+      "source_file_export": false,
+      "report_export": true,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_60eaf824acba40cf",
+      "record_and_report_status": 404,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": false,
+      "source_file_export": true,
+      "report_export": false,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_b4c72e3e793842a6",
+      "record_and_report_status": 404,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": false,
+      "source_file_export": true,
+      "report_export": true,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_3025cba2a01a445d",
+      "record_and_report_status": 404,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": true,
+      "source_file_export": false,
+      "report_export": false,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_29f0977ecc1c478c",
+      "record_and_report_status": 200,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": true,
+      "source_file_export": false,
+      "report_export": true,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_d93c83ab084e4218",
+      "record_and_report_status": 200,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": true,
+      "source_file_export": true,
+      "report_export": false,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_e433a3bd6fab499d",
+      "record_and_report_status": 200,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    },
+    {
+      "display": true,
+      "source_file_export": true,
+      "report_export": true,
+      "ingestion_enabled": false,
+      "current_revision": "ppr_a49edf90ec5144cc",
+      "record_and_report_status": 200,
+      "historical_current_rights_enforced": true,
+      "idempotency_retry_same_revision": true,
+      "stale_predecessor_rejected": true
+    }
+  ],
+  "restored_policy_revision": "ppr_1a5f6b7e16504479",
+  "original_policy_settings_restored": true,
+  "performance_records_unchanged": 8,
+  "frozen_reports_unchanged": 21,
+  "source_bytes_and_frozen_report_body_unchanged": true,
+  "export_dependency_prefix_is_current_and_may_change": true,
+  "new_policy_revisions": 9,
+  "main_bit_modified": false,
+  "unit_tests": false,
+  "limits": [
+    "Existing shared sample source/report; no new performance import or report generated.",
+    "Mutation authorities exercised with administrator; read/export matrix exercised with read-only reviewer.",
+    "Does not certify live vendor licensing or every adapter/source convention."
+  ],
+  "scope": "All display/source-file-export/report-export combinations under versioned provider policies, current/historical accepted record and report reads, idempotent policy retries and stale-predecessor rejection",
+  "fixture_note": "An initial export assertion compared the whole response, whose current dependency-review timestamp can legitimately change. That run restored policy settings in finally. The completed matrix compares frozen body/fingerprint separately from current warnings; all sample policy history is retained."
+}

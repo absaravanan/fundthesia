@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-11-18",
+  "source_checks": [
+    {
+      "reference": "0001878848-26-000065:irenreportsq1-fy27result.htm",
+      "raw_sha256": "7d7d155a598b5d9d17a65bad62a75323e7e1111ca0ccdca08179b21d877d2f96",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001878848-26-000052:iren-20260630.htm",
+      "raw_sha256": "40e1213de84e76084854cc160506c7be49af5823dc72c0f780e80f691e3e9203",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001878848-26-000066",
+      "raw_sha256": "8fa2f51e392c3338c1c0f5b904f7c813dfbaa5b18d2dfafc524dba7bb2b8cb24",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001878848-26-000065",
+      "raw_sha256": "b2eee36198b2cdddbf4ae3adfe0d2d85b3758d78525efd4bff23e6b0c56529fa",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001878848-26-000052",
+      "raw_sha256": "40e1213de84e76084854cc160506c7be49af5823dc72c0f780e80f691e3e9203",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001878848-26-000051",
+      "raw_sha256": "874ee4bffa86720f0d453619e76930fb868473ef2cc182f31f365aa44930eebf",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001140361-26-032638",
+      "raw_sha256": "d5c25ff09f020aacb542f289204e1a98315029ed9235d48fb81f51375129f868",
+      "sample": false,
+      "raw_hash_verified": true
+    },
+    {
+      "reference": "0001140361-26-031053",
+      "raw_sha256": "40ed1db7d85ff8dd734cc4faffdd324288e0871e9d116f345469d7a25f8b5a7c",
+      "sample": false,
+      "raw_hash_verified": true
+    }
+  ],
+  "source_semantic_input_checks": [
+    {
+      "claim": "remaining FY27 capex USD m",
+      "value": 15000,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "combined funding bucket USD m",
+      "value": 9000,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "target financing USD m",
+      "value": 6000,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "funded program scope IT GW",
+      "value": "0.3",
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "unreceived prepayments qualifier",
+      "value": true,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "funding conditions qualifier",
+      "value": true,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "operating ARR anchor USD m",
+      "value": 1000,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "target ARR round anchor USD m",
+      "value": 4000,
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "remaining capex date",
+      "value": "2026-09-30",
+      "source_token_verified": true,
+      "source": "earnings release"
+    },
+    {
+      "claim": "outstanding shares September and June",
+      "value": [
+        406865943,
+        380193608
+      ],
+      "source_token_verified": true,
+      "source": "10-Q"
+    },
+    {
+      "claim": "latest outstanding shares",
+      "value": 424357381,
+      "source_token_verified": true,
+      "source": "10-Q"
+    },
+    {
+      "claim": "original ATM authority USD m",
+      "value": 6000,
+      "source_token_verified": true,
+      "source": "10-Q"
+    },
+    {
+      "claim": "cumulative ATM gross sold USD m",
+      "value": 3700,
+      "source_token_verified": true,
+      "source": "10-Q"
+    },
+    {
+      "claim": "October share count date",
+      "value": "2026-10-30",
+      "source_token_verified": true,
+      "source": "10-Q"
+    }
+  ],
+  "independent_fraction_arithmetic": "passed",
+  "canonical_tables_present_verbatim": "passed",
+  "production_autonomy_acceptance": "not achieved",
+  "no_additional_model_calls": true
+}

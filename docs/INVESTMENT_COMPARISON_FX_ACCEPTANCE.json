@@ -1,0 +1,224 @@
+{
+  "scope": "F02 explicit cited FX comparisons; actual isolated API/tool/browser workflows and local pilot rollout, no unit tests",
+  "main": {
+    "database": "fundthesia_investments_dev_20261116",
+    "migration_head": "0060_comparison_fx",
+    "legacy_comparisons_unchanged": 19,
+    "blank_legacy_hashes": true,
+    "result_and_recorded_time_unchanged": true,
+    "null_safe_shape_constraint": true,
+    "health_ok": true,
+    "openapi_accepts_fx": true,
+    "bit_snapshot_unchanged": "psn_0a38c3e2ad21428d",
+    "original_report_hashes": {
+      "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+      "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+      "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+    },
+    "financial_counts": {
+      "portfolio_snapshots": 28,
+      "investment_reports": 24,
+      "investment_decision_revisions": 42,
+      "investment_valuation_runs": 14,
+      "investment_portfolio_scenario_runs": 16
+    },
+    "configuration_revision": 7,
+    "backup": "/private/tmp/fundthesia-before-comparison-fx-main-20261117",
+    "backup_database_and_asset_manifest_verified": true
+  },
+  "rehearsal": {
+    "fixture_tag": "32a016cf",
+    "metric": "sample_fx_32a016cf",
+    "fx_evidence_id": "ev-fc9811704aa6e3d92b84bbc72523f5196caacfdba15dc4721f65aff967da55fe",
+    "fx_source_id": "smp_fx_rate_32a016cf",
+    "tool_evidence_id": "ev-10de46a2c32e6756543eefefc009c36cc8f97f57acc1357093e95e5b2a5de787",
+    "invalid_selections_rejected": 7,
+    "historical_before_fx_source_withdrawal_guarded": true,
+    "lossy_downgrade_rejected": true,
+    "rehearsal_null_safe_constraint_aligned": true,
+    "source_restored": true
+  },
+  "results": {
+    "converted": {
+      "fx_conversion": {
+        "from_currency": "USD",
+        "to_currency": "EUR",
+        "rate": "0.9",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "kind": "quarter",
+          "fiscal_year": 2026,
+          "fiscal_quarter": 3
+        },
+        "rate_basis": "period_average",
+        "evidence_id": "ev-fc9811704aa6e3d92b84bbc72523f5196caacfdba15dc4721f65aff967da55fe",
+        "rationale": "[Sample data] Use the cited fictional Q3 period-average rate to compare the original USD revenue with the EUR expectation.",
+        "original_actual": "120.000000000000",
+        "source_available_at": "2026-11-17T19:14:46.356200Z",
+        "qualification": "Analyst-selected conversion into the expectation currency for this comparison only; not an accounting restatement or an independently verified exchange rate."
+      },
+      "comparison_currency": "EUR",
+      "id": "cmp_0d65adb527864e96",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "observation_id": "obs_586b36774e194119",
+      "expectation_id": "exp_1716dd59f09c4614",
+      "compatible": true,
+      "incompatibilities": [],
+      "actual": "108.000000000000",
+      "expected": "100.000000000000",
+      "expected_range": {
+        "lower": "90",
+        "upper": "110"
+      },
+      "range_position": "within",
+      "absolute_delta": "8.000000000000",
+      "relative_delta": "0.080000000000",
+      "is_prior_expectation": true,
+      "interpretation": "above",
+      "favorable": true,
+      "visibility": "private",
+      "sample_inputs": true
+    },
+    "alternative": {
+      "fx_conversion": {
+        "from_currency": "USD",
+        "to_currency": "EUR",
+        "rate": "0.8",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "kind": "quarter",
+          "fiscal_year": 2026,
+          "fiscal_quarter": 3
+        },
+        "rate_basis": "analyst_selected",
+        "evidence_id": "ev-fc9811704aa6e3d92b84bbc72523f5196caacfdba15dc4721f65aff967da55fe",
+        "rationale": "[Sample data] Use the cited fictional Q3 period-average rate to compare the original USD revenue with the EUR expectation.",
+        "original_actual": "120.000000000000",
+        "source_available_at": "2026-11-17T19:14:46.356200Z",
+        "qualification": "Analyst-selected conversion into the expectation currency for this comparison only; not an accounting restatement or an independently verified exchange rate."
+      },
+      "comparison_currency": "EUR",
+      "id": "cmp_b79e29159e964b1e",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "observation_id": "obs_586b36774e194119",
+      "expectation_id": "exp_1716dd59f09c4614",
+      "compatible": true,
+      "incompatibilities": [],
+      "actual": "96.000000000000",
+      "expected": "100.000000000000",
+      "expected_range": {
+        "lower": "90",
+        "upper": "110"
+      },
+      "range_position": "within",
+      "absolute_delta": "-4.000000000000",
+      "relative_delta": "-0.040000000000",
+      "is_prior_expectation": true,
+      "interpretation": "below",
+      "favorable": false,
+      "visibility": "private",
+      "sample_inputs": true
+    },
+    "zero": {
+      "fx_conversion": {
+        "from_currency": "USD",
+        "to_currency": "EUR",
+        "rate": "0.9",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "kind": "quarter",
+          "fiscal_year": 2026,
+          "fiscal_quarter": 3
+        },
+        "rate_basis": "period_average",
+        "evidence_id": "ev-fc9811704aa6e3d92b84bbc72523f5196caacfdba15dc4721f65aff967da55fe",
+        "rationale": "[Sample data] Use the cited fictional Q3 period-average rate to compare the original USD revenue with the EUR expectation.",
+        "original_actual": "120.000000000000",
+        "source_available_at": "2026-11-17T19:14:46.356200Z",
+        "qualification": "Analyst-selected conversion into the expectation currency for this comparison only; not an accounting restatement or an independently verified exchange rate."
+      },
+      "comparison_currency": "EUR",
+      "id": "cmp_19c44f08dc6d4f05",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "observation_id": "obs_586b36774e194119",
+      "expectation_id": "exp_5876a529d4d34772",
+      "compatible": true,
+      "incompatibilities": [],
+      "actual": "108.000000000000",
+      "expected": "0E-12",
+      "expected_range": null,
+      "range_position": null,
+      "absolute_delta": "108.000000000000",
+      "relative_delta": null,
+      "is_prior_expectation": false,
+      "interpretation": "above",
+      "favorable": true,
+      "visibility": "private",
+      "sample_inputs": true
+    },
+    "same_currency": {
+      "id": "cmp_b8c4eda5c7f14e08",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "observation_id": "obs_586b36774e194119",
+      "expectation_id": "exp_d6c95cf02a654723",
+      "compatible": true,
+      "incompatibilities": [],
+      "actual": "120.000000000000",
+      "expected": "100.000000000000",
+      "expected_range": null,
+      "range_position": null,
+      "absolute_delta": "20.000000000000",
+      "relative_delta": "0.200000000000",
+      "is_prior_expectation": false,
+      "interpretation": "above",
+      "favorable": true,
+      "visibility": "private",
+      "sample_inputs": true
+    },
+    "legacy": {
+      "id": "cmp_3752c387517b409f",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "observation_id": "obs_586b36774e194119",
+      "expectation_id": "exp_1716dd59f09c4614",
+      "compatible": false,
+      "incompatibilities": [
+        "currency"
+      ],
+      "actual": null,
+      "expected": null,
+      "expected_range": {
+        "lower": "90",
+        "upper": "110"
+      },
+      "range_position": null,
+      "absolute_delta": null,
+      "relative_delta": null,
+      "is_prior_expectation": true,
+      "interpretation": "unavailable",
+      "favorable": null,
+      "visibility": "private",
+      "sample_inputs": true
+    }
+  },
+  "browser": {
+    "cross_currency_pair_selected": true,
+    "rate_basis_and_citation_explicit": true,
+    "result": "120 USD \u00d7 0.9 EUR/USD = 108 EUR; delta +8 EUR; relative +8%; within 90\u2013110 EUR; genuinely prior expectation",
+    "original_observation_route_verified": true,
+    "screenshot": "/private/tmp/fundthesia-comparison-fx-browser.png"
+  },
+  "checks": {
+    "production_frontend_build": "passed",
+    "targeted_backend_ruff_and_compilation": "passed",
+    "generated_financial_response_contract_check": "passed"
+  },
+  "limitations": [
+    "Engineering rates and financial inputs are labelled sample data in the isolated rehearsal; no BIT market data or official FX imported.",
+    "The chosen rate is an attributable analyst selection with cited period/basis; no independent rate verification or accounting restatement is claimed.",
+    "Finding comparison and automatic assumption checks retain their existing exact-currency requirements; explicit FX is supported in FinancialMetrics and compare_expectation.",
+    "Human PM review remains pending."
+  ]
+}

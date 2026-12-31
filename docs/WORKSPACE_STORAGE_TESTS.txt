@@ -1,0 +1,33 @@
+.......................................F...............F.............F.. [ 93%]
+.....                                                                    [100%]
+=================================== FAILURES ===================================
+_____________ test_one_operation_three_surfaces_one_audit_row_each _____________
+services/agents_v2/tests/test_agents.py:108: in test_one_operation_three_surfaces_one_audit_row_each
+    await call_as("route", "action_mute", {"scope": "lab", "value": "lab:x", "audience": "investment"},
+services/agents_v2/operations.py:150: in call_as
+    return await invoke(name, args, ctx, approved=approved, approval_token=approval_token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+infra/workspace.py:55: in wrapped
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+services/agents_v2/policy.py:167: in invoke
+    check_scope(ctx, args)
+services/agents_v2/scope.py:32: in check
+    deny("audience outside principal scope")
+services/agents_v2/scope.py:27: in deny
+    raise ToolError(message, code="denied", retry="never")
+E   services.agents_v2.tools.base.ToolError: audience outside principal scope
+_________________ test_data_mount_extracted_is_clock_filtered __________________
+services/agents_v2/tests/test_security_runtime.py:273: in test_data_mount_extracted_is_clock_filtered
+    assert json.loads(late.read(path).file_data["content"])["output"]["facts"][0]["quote"] == "q"
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not subscriptable
+_______________ test_data_files_hide_future_outputs_and_symlinks _______________
+services/agents_v2/tests/test_security_runtime.py:581: in test_data_files_hide_future_outputs_and_symlinks
+    assert fs.read("/data/tasks/bg1/past.json")["error"] is None
+E   AssertionError: assert 'file_not_found' is None
+=========================== short test summary info ============================
+FAILED services/agents_v2/tests/test_agents.py::test_one_operation_three_surfaces_one_audit_row_each
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_mount_extracted_is_clock_filtered
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_files_hide_future_outputs_and_symlinks
+3 failed, 74 passed in 35.47s

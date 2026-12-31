@@ -1,0 +1,3 @@
+GPT-6 Astra is now available to all Pro, Enterprise, and Business Premium users in ChatGPT Work and Codex. It's also live in the API.
+
+It might take a few days to roll out to our Plus and Business users. Thank you for your patience.

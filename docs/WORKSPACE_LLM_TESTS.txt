@@ -1,0 +1,13 @@
+....F........................                                            [100%]
+=================================== FAILURES ===================================
+_ test_parquet_export_and_sandbox_mount_never_mix_workspaces_or_private_quotes _
+tests/test_workspace_llm_files.py:118: in test_parquet_export_and_sandbox_mount_never_mix_workspaces_or_private_quotes
+    assert "Bob research" in serialized and "Alice research" not in serialized and "Other fund" not in serialized
+E   assert ('Bob research' in '[["private-ws_32ee3515a4ea41f7-bob", "tool_result", "Bob research", null, null, null, null, null, null, "2026-11-16 1...ch", "research", null, {}, null, "2026-11-16 11:48:04.604376+01:00", "ws_32ee3515a4ea41f7", "20261117T104804598571Z"]]' and 'Alice research' not in '[["private-...04598571Z"]]'
+E
+E     'Alice research' is contained here:
+E       , "org", "Alice research", "research", null, {}, null, "2026-11-16 11:48:04.604376+01:00", "ws_32ee3515a4ea41f7", "20261117T104804598571Z"]]
+E     ?           ++++++++++++++)
+=========================== short test summary info ============================
+FAILED tests/test_workspace_llm_files.py::test_parquet_export_and_sandbox_mount_never_mix_workspaces_or_private_quotes
+1 failed, 28 passed in 9.13s

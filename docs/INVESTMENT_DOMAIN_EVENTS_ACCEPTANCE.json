@@ -1,0 +1,109 @@
+{
+  "tag": "7b747208",
+  "database": "fundthesia_investment_launcher_20261117",
+  "checks": [
+    "Revision and marker roll back together; committed retries retain exactly one owner-private marker",
+    "One monitor/version consumes an input once; a new version can consume it independently and rollback leaves no receipt",
+    "Saved evaluation has its own marker; result markers are excluded from recomputation inputs to prevent feedback loops",
+    "Another member, including an administrator, cannot read private change markers or consumption receipts",
+    "Checked snapshot acceptance commits a shared marker with the accepted snapshot and graph projection",
+    "Native database trigger rejects receipt history overwrite",
+    "Checked expectation, private decision, valuation, scenario, frozen report and independent thesis-publication services each commit their own marker; financial create retries retain original IDs",
+    "Actual scheduled-maintenance service consumes shared and executing-owner markers into the same evaluation transaction; repeated immediate sweep creates no duplicate receipt/evaluation"
+  ],
+  "assumption_id": "asm_e3d6079a8bfc4b23",
+  "private_marker_id": "iev_33a93e4b35654640",
+  "monitor_id": "mon_1e0c743797b64587",
+  "receipt_id": "ier_77b2c07ff2c24633",
+  "snapshot_id": "psn_b1d11535f6ab4bd4",
+  "shared_marker_id": "iev_ac22848444eb4dcd",
+  "status": "passed",
+  "producer_markers": {
+    "expectation.revised": "iev_5ce5e47e1924400e",
+    "decision.recorded": "iev_61fcffc4b65948ca",
+    "valuation.completed": "iev_d7305af597604a55",
+    "scenario.completed": "iev_ef82a2db195a48be",
+    "report.saved": "iev_b35981c3ffd6406c",
+    "thesis.published": "iev_78b05e3607d240f5"
+  },
+  "maintenance_monitor_id": "mon_dace2a6371304358",
+  "schema": "investment-domain-events-acceptance/v1",
+  "verified_at": "2026-11-17T16:39:01.952996+00:00",
+  "source_fingerprints": {
+    "backend/alembic/versions/0059_event_receipts.py": "42dba2ab0922852a45f97d71108e55b22befdce78c3a452ca6db282e55d7147e",
+    "backend/db/investment_monitor_models.py": "4519ff8374716cfe34569de8192d14baae94c6904d2fdfba8d36feecf120c767",
+    "backend/services/investments/events.py": "d8857b7ce1a19e88aa9ad4aefa5746621eadc041ff191746ce519c41e13bab07",
+    "backend/services/investments/maintenance.py": "bb50947ae2cd489bc3cc367c502af42d4a684ec6921bd353e8c9bd9b574275f9",
+    "backend/services/investments/metrics.py": "f5db9e8082282c45b707968ce88f7d6629590a40d84806162eb6088974e72b93",
+    "backend/services/investments/reviews.py": "0db90a71ac9c60a583c2c91b9769119eceeb6c8a4ac8fd87823f68d5712968ad",
+    "backend/services/investments/monitoring.py": "4de6e8ac04335a5f3fb53f1bb39180fcdfc556f0383fd350473e92bc631072d7",
+    "backend/services/investments/valuation.py": "d3fd0ec4b3c557c6fbbadb0bfc7fb5cd876a23b4c8849e88ecca5999c1a79956",
+    "backend/services/investments/scenarios.py": "a6c0b503e9e2f6b2db25eebceb981636f05606766e6a0aa909549f36c6a4c436",
+    "backend/services/investments/reports.py": "a3ef79dc5b57b7c6953d2d9914033898588a330b7b732d54bf1f76b8e1c03650",
+    "backend/services/portfolio/imports.py": "038fdadd63c6151487a36b3d7c96ba741a96bc76d9f9c16b74d17a6f222693a9"
+  },
+  "validation": [
+    "Checked native service workflows on restored rehearsal",
+    "Actual maintenance consumer and repeated-sweep idempotency",
+    "Database trigger rejects receipt overwrite",
+    "All 52 live domain tables match current models",
+    "Targeted Ruff and Python compilation passed",
+    "No unit tests added or run",
+    "No frontend change or optimization"
+  ],
+  "limits": [
+    "Receipts belong to an individual monitor and consumer version, not all monitors or external delivery",
+    "Legacy processed_at remains compatibility metadata, not proof every monitor consumed an event",
+    "Receipt batches are bounded; later passes can retain further receipts",
+    "Existing historical rows are not backfilled with invented acquisition events",
+    "Result-only events do not trigger another monitoring pass",
+    "Automatic maintenance remains explicitly disabled in the BIT pilot",
+    "No external scheduler or delivery service enabled",
+    "Existing canonical finding/revision ledger remains separate; this change covers the listed investment service producers"
+  ],
+  "live_rollout": {
+    "database": "fundthesia_investments_dev_20261116",
+    "head": "0059_event_receipts",
+    "backup": "/private/tmp/fundthesia-before-event-receipts-main-20261117",
+    "backup_relations": 178,
+    "backup_verified": true,
+    "launcher_session": 69545,
+    "model_schema_tables": 52,
+    "model_schema_differences": 0,
+    "before": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0058_event_assumptions",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "after": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0059_event_receipts",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "financial_data_unchanged": true,
+    "retained_report_hashes_unchanged": true,
+    "api_links_verified": true
+  }
+}

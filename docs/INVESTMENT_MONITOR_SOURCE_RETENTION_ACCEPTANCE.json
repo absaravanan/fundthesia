@@ -1,0 +1,559 @@
+{
+  "tag": "18a30367",
+  "fund": "fund:sample_monitor_retention_18a30367",
+  "entity": "org:sample_monitor_retention_18a30367",
+  "checks": [
+    "Private saved event/evaluation/occurrence data denied after source withdrawal, including unknown conflict inputs without evidence IDs",
+    "Definition remains readable with an explicit latest-evaluation-unavailable signal",
+    "Live/replay legacy and paged lists omit unavailable records with counts",
+    "Occurrence review/history/support and idempotent evaluation/event/review retries cannot release unavailable history",
+    "Report choices omit inaccessible occurrences; selected preview denied",
+    "Eligible private records, private owner isolation and shared lifecycle remain intact",
+    "Fresh evaluation yields source-access unknown without inaccessible input identifiers",
+    "Frozen evaluation hashes remain unchanged"
+  ],
+  "sources": {
+    "eligible": "smp_monitor_retention_eligible_18a30367",
+    "withdraw": "smp_monitor_retention_withdraw_18a30367"
+  },
+  "evidence": {
+    "eligible": "ev-f963518a77a6a907e07f1e30bcf4def9f952a7ac51300d7c9d96573cb24655a4",
+    "withdraw": "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4"
+  },
+  "events": {
+    "eligible": {
+      "id": "eob_1653c35f551643b0",
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "eligible",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:45.626325+00:00",
+      "recorded_at": "2026-11-17T15:14:46.028498+00:00",
+      "evidence_id": "ev-f963518a77a6a907e07f1e30bcf4def9f952a7ac51300d7c9d96573cb24655a4",
+      "supersedes_id": null,
+      "owner_id": "demo-user",
+      "visibility": "private"
+    },
+    "withdraw": {
+      "id": "eob_ed0f8f09c8894695",
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "withdraw",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:46.415888+00:00",
+      "recorded_at": "2026-11-17T15:14:46.465621+00:00",
+      "evidence_id": "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4",
+      "supersedes_id": null,
+      "owner_id": "demo-user",
+      "visibility": "private"
+    },
+    "shared": {
+      "id": "eob_4a912ca39b3c4455",
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "shared",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:46.888963+00:00",
+      "recorded_at": "2026-11-17T15:14:46.991576+00:00",
+      "evidence_id": "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4",
+      "supersedes_id": null,
+      "owner_id": "admin",
+      "visibility": "workspace"
+    }
+  },
+  "monitors": {
+    "eligible": {
+      "id": "mon_e968dd5fcdc9434f",
+      "record_id": "mnr_fee9ee64cf634103",
+      "previous_id": null,
+      "fund_id": "fund:sample_monitor_retention_18a30367",
+      "assignee_id": "demo-user",
+      "title": "[Sample data] Monitor source eligible 18a30367",
+      "condition": {
+        "kind": "dated_event",
+        "entity_id": "org:sample_monitor_retention_18a30367",
+        "event_key": "eligible",
+        "expected_status": "occurred",
+        "not_after": null
+      },
+      "visibility": "private",
+      "owner_id": "demo-user",
+      "due_at": null,
+      "max_source_age_days": 120,
+      "cadence_minutes": 60,
+      "priority": "medium",
+      "follow_up_days": 2,
+      "recorded_at": "2026-11-17T15:14:46.126217+00:00",
+      "state": "active",
+      "successor_id": null,
+      "resumed_after": null,
+      "epoch": "mon_e968dd5fcdc9434f",
+      "revision": "dd0fd0c265b8769da0799d10216b3156e8841a36d1d528fc9683034cdeca1b15",
+      "history": [],
+      "history_included": true,
+      "description": "[Sample data] Monitor retention org 18a30367: eligible recorded as occurred",
+      "assignee_name": "demo-user",
+      "latest_evaluation": null,
+      "latest_evaluation_unavailable": false,
+      "schedule": {
+        "automatic_checks_enabled_current": false,
+        "reason": "workspace_automation_disabled",
+        "cadence_due_at": "2026-11-17T15:14:46.126217+00:00",
+        "lifecycle_current": "active",
+        "sweep_interval_minutes": 2,
+        "effective_cadence_minutes": 60,
+        "minimum_interval_minutes": 0,
+        "basis": "Current workspace opt-in and lifecycle; cadence target belongs to the selected view and is not a worker execution guarantee"
+      }
+    },
+    "withdraw": {
+      "id": "mon_5a82fc01b7c7454d",
+      "record_id": "mnr_0872dc77f97a4928",
+      "previous_id": null,
+      "fund_id": "fund:sample_monitor_retention_18a30367",
+      "assignee_id": "demo-user",
+      "title": "[Sample data] Monitor source withdraw 18a30367",
+      "condition": {
+        "kind": "dated_event",
+        "entity_id": "org:sample_monitor_retention_18a30367",
+        "event_key": "withdraw",
+        "expected_status": "occurred",
+        "not_after": null
+      },
+      "visibility": "private",
+      "owner_id": "demo-user",
+      "due_at": null,
+      "max_source_age_days": 120,
+      "cadence_minutes": 60,
+      "priority": "medium",
+      "follow_up_days": 2,
+      "recorded_at": "2026-11-17T15:14:46.555999+00:00",
+      "state": "active",
+      "successor_id": null,
+      "resumed_after": null,
+      "epoch": "mon_5a82fc01b7c7454d",
+      "revision": "dd8e45b417ac27ef38518bee9b97aba4130aa2d0b0f2bc03a253f6d1a76702a0",
+      "history": [],
+      "history_included": true,
+      "description": "[Sample data] Monitor retention org 18a30367: withdraw recorded as occurred",
+      "assignee_name": "demo-user",
+      "latest_evaluation": null,
+      "latest_evaluation_unavailable": false,
+      "schedule": {
+        "automatic_checks_enabled_current": false,
+        "reason": "workspace_automation_disabled",
+        "cadence_due_at": "2026-11-17T15:14:46.555999+00:00",
+        "lifecycle_current": "active",
+        "sweep_interval_minutes": 2,
+        "effective_cadence_minutes": 60,
+        "minimum_interval_minutes": 0,
+        "basis": "Current workspace opt-in and lifecycle; cadence target belongs to the selected view and is not a worker execution guarantee"
+      }
+    },
+    "shared": {
+      "id": "mon_3e96fe61dec54ce0",
+      "record_id": "mnr_2b5724c1d1d4448a",
+      "previous_id": null,
+      "fund_id": "fund:sample_monitor_retention_18a30367",
+      "assignee_id": "admin",
+      "title": "[Sample data] Monitor source shared 18a30367",
+      "condition": {
+        "kind": "dated_event",
+        "entity_id": "org:sample_monitor_retention_18a30367",
+        "event_key": "shared",
+        "expected_status": "occurred",
+        "not_after": null
+      },
+      "visibility": "workspace",
+      "owner_id": "admin",
+      "due_at": null,
+      "max_source_age_days": 120,
+      "cadence_minutes": 60,
+      "priority": "medium",
+      "follow_up_days": 2,
+      "recorded_at": "2026-11-17T15:14:47.091621+00:00",
+      "state": "active",
+      "successor_id": null,
+      "resumed_after": null,
+      "epoch": "mon_3e96fe61dec54ce0",
+      "revision": "5396943393a96a73f7f6dc4681ca567684bafd9fc7c0b432b9b10808a0c33c9c",
+      "history": [],
+      "history_included": true,
+      "description": "[Sample data] Monitor retention org 18a30367: shared recorded as occurred",
+      "assignee_name": "admin",
+      "latest_evaluation": null,
+      "latest_evaluation_unavailable": false,
+      "schedule": {
+        "automatic_checks_enabled_current": false,
+        "reason": "workspace_automation_disabled",
+        "cadence_due_at": "2026-11-17T15:14:47.091621+00:00",
+        "lifecycle_current": "active",
+        "sweep_interval_minutes": 2,
+        "effective_cadence_minutes": 60,
+        "minimum_interval_minutes": 0,
+        "basis": "Current workspace opt-in and lifecycle; cadence target belongs to the selected view and is not a worker execution guarantee"
+      }
+    },
+    "conflict": {
+      "id": "mon_ffd96a5bcba049b9",
+      "record_id": "mnr_190871e149d349a0",
+      "previous_id": null,
+      "fund_id": "fund:sample_monitor_retention_18a30367",
+      "assignee_id": "demo-user",
+      "title": "[Sample data] Conflicting source inputs 18a30367",
+      "condition": {
+        "operator": "lt",
+        "threshold": {
+          "value": "0.18",
+          "unit": "fraction",
+          "currency": null
+        },
+        "rearm_delta": "0",
+        "kind": "metric_threshold",
+        "metric": {
+          "entity_id": "org:sample_monitor_retention_18a30367",
+          "metric_id": "sample_monitor_retention_18a30367",
+          "period": {
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "kind": "quarter",
+            "fiscal_year": 2026,
+            "fiscal_quarter": 3
+          },
+          "accounting_basis": "sample_gaap",
+          "consolidation_scope": "sample_group",
+          "currency": null,
+          "source_kind": "reported"
+        }
+      },
+      "visibility": "private",
+      "owner_id": "demo-user",
+      "due_at": null,
+      "max_source_age_days": 120,
+      "cadence_minutes": 60,
+      "priority": "medium",
+      "follow_up_days": 2,
+      "recorded_at": "2026-11-17T15:14:47.464533+00:00",
+      "state": "active",
+      "successor_id": null,
+      "resumed_after": null,
+      "epoch": "mon_ffd96a5bcba049b9",
+      "revision": "173b0601ad6c1fd439a879aeaf03530764ab5b19fdd9dfe45be89fd039ee87f5",
+      "history": [],
+      "history_included": true,
+      "description": "[Sample data] Monitor retention org 18a30367: [Sample data] Monitor conflicts 18a30367, 2026-07-01 to 2026-09-30 (reported, sample_gaap, sample_group) below 0.18 fraction; rearm margin 0",
+      "assignee_name": "demo-user",
+      "latest_evaluation": null,
+      "latest_evaluation_unavailable": false,
+      "schedule": {
+        "automatic_checks_enabled_current": false,
+        "reason": "workspace_automation_disabled",
+        "cadence_due_at": "2026-11-17T15:14:47.464533+00:00",
+        "lifecycle_current": "active",
+        "sweep_interval_minutes": 2,
+        "effective_cadence_minutes": 60,
+        "minimum_interval_minutes": 0,
+        "basis": "Current workspace opt-in and lifecycle; cadence target belongs to the selected view and is not a worker execution guarantee"
+      }
+    }
+  },
+  "evaluations": {
+    "eligible": {
+      "id": "mev_74800b4d1e604d58",
+      "monitor_id": "mon_e968dd5fcdc9434f",
+      "knowledge_cutoff": "2026-11-17T15:14:46.232518+00:00",
+      "recorded_at": "2026-11-17T15:14:46.232518+00:00",
+      "status": "met",
+      "result": {
+        "status": "met",
+        "reason": "recorded_event_status",
+        "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:45.626325+00:00; the requested condition is met.",
+        "input_ids": [
+          "eob_1653c35f551643b0"
+        ],
+        "evidence_ids": [
+          "ev-f963518a77a6a907e07f1e30bcf4def9f952a7ac51300d7c9d96573cb24655a4"
+        ],
+        "rearm": false,
+        "sample_inputs": true,
+        "limitations": [
+          "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+        ]
+      },
+      "input_hash": "353565ea41f1f93f4074ce9c1e6f261b0d143547906da47ce7807b43f8a5a3a8",
+      "rearm_epoch": "mon_e968dd5fcdc9434f"
+    },
+    "withdraw": {
+      "id": "mev_0beeef2588af4a60",
+      "monitor_id": "mon_5a82fc01b7c7454d",
+      "knowledge_cutoff": "2026-11-17T15:14:46.650627+00:00",
+      "recorded_at": "2026-11-17T15:14:46.650627+00:00",
+      "status": "met",
+      "result": {
+        "status": "met",
+        "reason": "recorded_event_status",
+        "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:46.415888+00:00; the requested condition is met.",
+        "input_ids": [
+          "eob_ed0f8f09c8894695"
+        ],
+        "evidence_ids": [
+          "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4"
+        ],
+        "rearm": false,
+        "sample_inputs": true,
+        "limitations": [
+          "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+        ]
+      },
+      "input_hash": "7fc928f5bc8017754633660b08265358db6f619b792bbd377749b4b972ee4d48",
+      "rearm_epoch": "mon_5a82fc01b7c7454d"
+    },
+    "shared": {
+      "id": "mev_5e9c7d5a8a034f49",
+      "monitor_id": "mon_3e96fe61dec54ce0",
+      "knowledge_cutoff": "2026-11-17T15:14:47.162421+00:00",
+      "recorded_at": "2026-11-17T15:14:47.162421+00:00",
+      "status": "met",
+      "result": {
+        "status": "met",
+        "reason": "recorded_event_status",
+        "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:46.888963+00:00; the requested condition is met.",
+        "input_ids": [
+          "eob_4a912ca39b3c4455"
+        ],
+        "evidence_ids": [
+          "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4"
+        ],
+        "rearm": false,
+        "sample_inputs": true,
+        "limitations": [
+          "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+        ]
+      },
+      "input_hash": "1f9d01e1a88340f66bc39c8148b120033eeacea43bf47ff99fe88fa19727df51",
+      "rearm_epoch": "mon_3e96fe61dec54ce0"
+    },
+    "conflict": {
+      "id": "mev_07eea939388849ea",
+      "monitor_id": "mon_ffd96a5bcba049b9",
+      "knowledge_cutoff": "2026-11-17T15:14:47.528062+00:00",
+      "recorded_at": "2026-11-17T15:14:47.528062+00:00",
+      "status": "unknown",
+      "result": {
+        "status": "unknown",
+        "reason": "conflicting_observations",
+        "explanation": "Matching financial observations disagree. Record an explicit correction or reconcile the sources.",
+        "input_ids": [
+          "obs_684f47ef05e848f1",
+          "obs_ab3719527616414a"
+        ],
+        "evidence_ids": [],
+        "rearm": false,
+        "sample_inputs": false
+      },
+      "input_hash": "deefa5ef933adb565d76fbd2a6ba764291bd761fa3572914bbbf1051836c0f71",
+      "rearm_epoch": "mon_ffd96a5bcba049b9"
+    }
+  },
+  "occurrences": {
+    "eligible": {
+      "id": "moc_3dff4f87598d47ee",
+      "monitor_id": "mon_e968dd5fcdc9434f",
+      "recorded_at": "2026-11-17T15:14:46.232518+00:00",
+      "state": "proposed",
+      "review_revision": null,
+      "evaluation": {
+        "id": "mev_74800b4d1e604d58",
+        "monitor_id": "mon_e968dd5fcdc9434f",
+        "knowledge_cutoff": "2026-11-17T15:14:46.232518+00:00",
+        "recorded_at": "2026-11-17T15:14:46.232518+00:00",
+        "status": "met",
+        "result": {
+          "rearm": false,
+          "reason": "recorded_event_status",
+          "status": "met",
+          "input_ids": [
+            "eob_1653c35f551643b0"
+          ],
+          "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:45.626325+00:00; the requested condition is met.",
+          "limitations": [
+            "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+          ],
+          "evidence_ids": [
+            "ev-f963518a77a6a907e07f1e30bcf4def9f952a7ac51300d7c9d96573cb24655a4"
+          ],
+          "sample_inputs": true
+        },
+        "input_hash": "353565ea41f1f93f4074ce9c1e6f261b0d143547906da47ce7807b43f8a5a3a8",
+        "rearm_epoch": "mon_e968dd5fcdc9434f"
+      },
+      "history_included": true,
+      "history": []
+    },
+    "withdraw": {
+      "id": "moc_b87d1a3b6ca84eb3",
+      "monitor_id": "mon_5a82fc01b7c7454d",
+      "recorded_at": "2026-11-17T15:14:46.650627+00:00",
+      "state": "confirmed",
+      "review_revision": "mor_5117966f1bcc414a",
+      "evaluation": {
+        "id": "mev_0beeef2588af4a60",
+        "monitor_id": "mon_5a82fc01b7c7454d",
+        "knowledge_cutoff": "2026-11-17T15:14:46.650627+00:00",
+        "recorded_at": "2026-11-17T15:14:46.650627+00:00",
+        "status": "met",
+        "result": {
+          "rearm": false,
+          "reason": "recorded_event_status",
+          "status": "met",
+          "input_ids": [
+            "eob_ed0f8f09c8894695"
+          ],
+          "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:46.415888+00:00; the requested condition is met.",
+          "limitations": [
+            "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+          ],
+          "evidence_ids": [
+            "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4"
+          ],
+          "sample_inputs": true
+        },
+        "input_hash": "7fc928f5bc8017754633660b08265358db6f619b792bbd377749b4b972ee4d48",
+        "rearm_epoch": "mon_5a82fc01b7c7454d"
+      },
+      "history_included": true,
+      "history": [
+        {
+          "id": "mor_5117966f1bcc414a",
+          "action": "confirm",
+          "rationale": "[Sample data] Human review history retained for withdrawal acceptance.",
+          "actor_id": "demo-user",
+          "recorded_at": "2026-11-17T15:14:47.264123+00:00"
+        }
+      ]
+    },
+    "shared": {
+      "id": "moc_6bfa6c7c106e463c",
+      "monitor_id": "mon_3e96fe61dec54ce0",
+      "recorded_at": "2026-11-17T15:14:47.162421+00:00",
+      "state": "proposed",
+      "review_revision": null,
+      "evaluation": {
+        "id": "mev_5e9c7d5a8a034f49",
+        "monitor_id": "mon_3e96fe61dec54ce0",
+        "knowledge_cutoff": "2026-11-17T15:14:47.162421+00:00",
+        "recorded_at": "2026-11-17T15:14:47.162421+00:00",
+        "status": "met",
+        "result": {
+          "rearm": false,
+          "reason": "recorded_event_status",
+          "status": "met",
+          "input_ids": [
+            "eob_4a912ca39b3c4455"
+          ],
+          "explanation": "The cited event is recorded as occurred effective 2026-11-17T15:14:46.888963+00:00; the requested condition is met.",
+          "limitations": [
+            "Recorded event classifications require human review; the monitor does not interpret an arbitrary question"
+          ],
+          "evidence_ids": [
+            "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4"
+          ],
+          "sample_inputs": true
+        },
+        "input_hash": "1f9d01e1a88340f66bc39c8148b120033eeacea43bf47ff99fe88fa19727df51",
+        "rearm_epoch": "mon_3e96fe61dec54ce0"
+      },
+      "history_included": true,
+      "history": []
+    }
+  },
+  "event_bodies": {
+    "eligible": {
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "eligible",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:45.626325+00:00",
+      "evidence_id": "ev-f963518a77a6a907e07f1e30bcf4def9f952a7ac51300d7c9d96573cb24655a4",
+      "visibility": "private",
+      "idempotency_key": "d3527332-06d1-4d7f-86d0-b65741974ed2"
+    },
+    "withdraw": {
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "withdraw",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:46.415888+00:00",
+      "evidence_id": "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4",
+      "visibility": "private",
+      "idempotency_key": "268d4170-ea7f-4f0e-baca-d65cd1749bed"
+    },
+    "shared": {
+      "entity_id": "org:sample_monitor_retention_18a30367",
+      "event_key": "shared",
+      "event_status": "occurred",
+      "effective_at": "2026-11-17T15:14:46.888963+00:00",
+      "evidence_id": "ev-72094541a9e69a89f3b90737ac8e083d5c60019a86ecacde03c32b59b424c4d4",
+      "visibility": "workspace",
+      "idempotency_key": "428fc959-c10e-4c3b-99c1-991dc7a643df"
+    }
+  },
+  "evaluation_bodies": {
+    "eligible": {
+      "idempotency_key": "721f31f0-bbba-42b4-b0a8-3a3fb391119e"
+    },
+    "withdraw": {
+      "idempotency_key": "0af26cf7-c19c-4ec2-9656-0d67e46b44c6"
+    },
+    "shared": {
+      "idempotency_key": "2968511f-91a4-492b-baa3-3ad911525dcb"
+    },
+    "conflict": {
+      "idempotency_key": "1c23cd4c-e279-4a9f-92e1-a0cf967cab48"
+    }
+  },
+  "review_body": {
+    "action": "confirm",
+    "expected_state": "proposed",
+    "rationale": "[Sample data] Human review history retained for withdrawal acceptance.",
+    "idempotency_key": "930fd750-79ba-49c1-a090-73d8b86e74cc"
+  },
+  "snapshot_id": "psn_730aef699785456a",
+  "cutoff": "2026-11-17T15:14:47.792040+00:00",
+  "withdrawn": true,
+  "stored_hashes": {
+    "eligible": "353565ea41f1f93f4074ce9c1e6f261b0d143547906da47ce7807b43f8a5a3a8",
+    "withdraw": "7fc928f5bc8017754633660b08265358db6f619b792bbd377749b4b972ee4d48",
+    "conflict": "deefa5ef933adb565d76fbd2a6ba764291bd761fa3572914bbbf1051836c0f71"
+  },
+  "new_unknown_evaluation": "mev_46da6d60180d4bea",
+  "status": "passed",
+  "schema": "investment-monitor-source-retention-acceptance/v1",
+  "verified_at": "2026-11-17T15:16:03.340352+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "data_kind": "labelled_fictional_sample",
+    "deployment_performed": false
+  },
+  "browser": {
+    "monitor_id": "mon_ffd96a5bcba049b9",
+    "latest_unavailable_notice": true,
+    "history_unavailable_count": 1,
+    "screenshot": "/private/tmp/fundthesia-monitor-source-retention-browser.jpg"
+  },
+  "validation": [
+    "Targeted Ruff and Python compilation passed",
+    "Production UI build passed",
+    "Actual API source-withdrawal workflow and browser notices verified",
+    "Existing BIT Capital and both integrated pilot reports remain readable",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Targeted private monitoring retention; not a complete authority audit of all application surfaces",
+    "Existing explicitly shared records retain their separate lifecycle",
+    "No migration, external deployment, worker restart or real BIT fund mutation"
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/monitoring.py": "45e5f085135c8ef910cc12069f341c080cf02a8c41cc142b707f19a551051780",
+    "backend/api/intel/investment_monitoring.py": "ff2a8727418e3e9b8d2788c3c507bbded751cf00fc18e3da67c668a35c11e62a",
+    "backend/api/intel/investment_reports.py": "5c01842f2adedd9df131ce3c82da10b45d33359d0add484e4e7b09f83e9bc0ba",
+    "ui/src/components/investments/StructuredMonitoring.tsx": "90c5be30a5395bdfb35897bce759f007f0da89d51dbe9719bcf67490274f4a8d",
+    "ui/src/components/investments/monitorTypes.ts": "f925b8fa8fb7462bcba7588a9e851e0e20f66a682db800912cb1806d78cb391f"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "tag": "d87fbd02",
+  "fund": "fund:sample_economic_retention_d87fbd02",
+  "subject": "org:sample_economic_retention_d87fbd02",
+  "evidence": {
+    "eligible": "ev-daa247fe85d35c64488deff31d013295cb6cbf2323e81a3d988b6c229223abba",
+    "withdraw": "ev-6fb5f115c80cd4e6e3d838731303fbe8d3c5ddbcdbe367b72ac528289fb990ad"
+  },
+  "sources": {
+    "eligible": "smp_economic_retention_eligible_d87fbd02",
+    "withdraw": "smp_economic_retention_withdraw_d87fbd02"
+  },
+  "finding_id": "ins_60e0f33a04fb4d7c",
+  "snapshot_id": "psn_6e264de010c24957",
+  "old_relationship": "ecr_65d6a6ffc8f9441b",
+  "relationship": "ecr_b83deb78d1b94fe6",
+  "assessment": "ffa_ab742f02dfc8476d",
+  "comparison_assessment": "ffa_e445a19fa9374669",
+  "shared_assessment": "ffa_f7a3c92df36d4f66",
+  "old_frozen": "ffi_697c638ecdd34084",
+  "frozen": "ffi_adc708b4e7a44083",
+  "cutoff": "2026-11-17T15:25:14.137439+00:00",
+  "comparison": "cmp_39279c5c7ea94f1b",
+  "withdrawn": true,
+  "stored_hashes": {
+    "relationship": "cc07e93fb588dbb901ae86c45d8e140728052533884116f26b2be370f2bd96a1",
+    "assessment": "1921929ebf4a51c2cdb16c005dca3c30583ff918349371ade2678251b6619af6",
+    "comparison_assessment": "added5591675a4fb0a517934feadc2e26e3bbff0e459c6ab41c3ef3656886901",
+    "frozen": "9efa538d5f84ab0a7e6643f27758c4c0d9892816cdbc8e577ad7f32afc66b701"
+  },
+  "checks": [
+    "Private relationship, indirect assessment and comparison-dependent assessment lists/retries deny withdrawn supporting lineage",
+    "Current and point-in-time relevance omit unavailable private prose and flag incomplete coverage",
+    "Unavailable latest relationships never fall back to eligible earlier revisions; retained earlier rows are marked superseded",
+    "Private frozen relevance history/retry rechecks relationships and financial comparison inputs",
+    "Eligible earlier frozen analysis and shared assessment remain readable; private owner isolation preserved",
+    "New assessment writes cannot use withdrawn private dependencies",
+    "Frozen payload hashes remain unchanged",
+    "Coverage notice is scoped to the selected finding and private inclusion; unrelated/shared analyses have no false unavailable flag",
+    "BIT Capital and both integrated pilot reports remain readable"
+  ],
+  "status": "passed",
+  "schema": "investment-economic-retention-acceptance/v1",
+  "verified_at": "2026-11-17T15:27:25.895581+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "data_kind": "labelled_fictional_sample",
+    "external_deployment": false
+  },
+  "browser": {
+    "url": "http://127.0.0.1:5186/w/frontier/intel/insight/ins_60e0f33a04fb4d7c?fund=fund:sample_economic_retention_d87fbd02&lens=investment",
+    "private_inclusion_checked": true,
+    "visible_incomplete_coverage_notice": true,
+    "withdrawn_and_superseded_mechanisms_absent": true,
+    "eligible_shared_assessment_visible": true,
+    "screenshot": "/private/tmp/fundthesia-economic-retention-browser.jpg"
+  },
+  "validation": [
+    "Actual source withdrawal API workflow passed",
+    "Current and historical private lists, calculations, freeze history and retries checked",
+    "Targeted Ruff and Python compilation passed",
+    "Production UI build passed",
+    "Browser presentation checked",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Targeted private economic research/source dependencies, not a full platform authority certification",
+    "Existing shared economic research retains its explicit shared lifecycle",
+    "No migration, deployment, source deletion or real BIT fund mutation"
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/economic.py": "39ca974ca30da7d133020006e572eee0fc2450959bb082a2ccc3b6ab5ffee330",
+    "backend/services/investments/fund_relevance.py": "06a79916520a5e41f3edae24e7702942fdfcc7778b21bd78c00e7c4744049341",
+    "backend/api/intel/investment_relevance.py": "da038535e87dd5e60a970cdef4dd2e09a54f55fcc2c57d3c87078051487534f9",
+    "ui/src/components/investments/relevanceTypes.ts": "730c3d031820bc20342f59e120174e14b098616afb9d6a168acbf859160c0c9f",
+    "ui/src/components/investments/FundResearchEditors.tsx": "2a5251f6903bd0a24e05b7e812a0e5c0c3d15759556dcad2189a71c476bec3d1",
+    "ui/src/components/investments/FundRelevancePanel.tsx": "9e3b97ba72ab3a7e36b19e9cea4f95c79c0b1b9f07862bc1c9085557b919191b"
+  }
+}

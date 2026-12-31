@@ -1,0 +1,30 @@
+type: prices
+auth: per provider (Stooq apikey, Tiingo token, Massive apiKey; Yahoo none)
+rate_limits:
+  - scope: stooq
+    limit: "apikey required since early 2026 (CAPTCHA form on stooq.com); daily quota applies"
+    tag: S
+    note: Without a key Stooq returns an HTML page; treated as AUTH and the next provider is tried.
+  - scope: tiingo end-of-day
+    limit: "free plan ~50 req/hour, 1,000 req/day, 500 unique symbols/month"
+    tag: U
+    note: Figures from third-party docs, not confirmed on Tiingo's pricing page. Paced locally to 50/hour. US stocks and ETFs only.
+  - scope: yahoo chart v8
+    limit: "undocumented; throttles bursts"
+    tag: U
+    note: Unofficial endpoint, may break without notice. Fallback only.
+  - scope: massive (formerly polygon.io)
+    limit: "free Basic: 5 req/min, end-of-day, 2 years of history; paid tiers unlimited"
+    tag: S
+    note: massive_plan free (default) is paced to 5 req/min and clamps history to 730 days, no budget counted. massive_plan paid counts requests against monthly_request_cap.
+cursor: last bar date per ticker; re-read from that date inclusive
+backfill: history_days on first run (default 400) or the backfill window
+cost: free (stooq, tiingo, yahoo, massive basic) / paid (massive paid plans)
+terms: >
+  Stooq / Tiingo / Yahoo daily bars: personal and internal research use; no redistribution of raw price series;
+  respect each provider's rate limits and API keys. Prices are stored only as derived returns/AR in published
+  outputs.
+failure_modes:
+  - non-US tickers need symbol_overrides for stooq; tiingo and massive cover US listings only, so non-US names rely on stooq or yahoo
+  - a provider without its key raises AUTH and the next provider is tried
+  - all providers fail -> ticker listed in cursor.failures, run continues

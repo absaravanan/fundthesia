@@ -1,0 +1,75 @@
+# Two-sided exposure map (ARCHITECTURE §4.1): lab -> ticker, direction, parent|economic, disclosed|estimated.
+# Track every lab; grade alerts only on listed tickers.
+- entity: lab:google_deepmind
+  edges:
+    - {ticker: GOOGL, direction: long, edge_type: parent, disclosed: true}
+    - {ticker: AVGO, direction: supplier, note: TPU co-design}
+- entity: lab:meta_ai
+  edges:
+    - {ticker: META, direction: long, edge_type: parent, disclosed: true}
+    - {ticker: NVDA, direction: supplier, note: capex}
+    - {ticker: AVGO, direction: supplier, note: custom silicon}
+    - {ticker: MU, direction: supplier, note: HBM via GPU capex}
+- entity: lab:microsoft_ai
+  edges:
+    - {ticker: MSFT, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:amazon_agi
+  edges:
+    - {ticker: AMZN, direction: long, edge_type: parent, disclosed: true}
+    - {ticker: MRVL, direction: supplier, note: Trainium}
+- entity: lab:nvidia_research
+  edges:
+    - {ticker: NVDA, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:openai
+  edges:
+    - {ticker: MSFT, direction: investor, disclosed: true, note: largest investor and cloud partner}
+    - {ticker: ORCL, direction: supplier, disclosed: true, note: Stargate / OCI capacity}
+    - {ticker: AMD, direction: supplier, disclosed: true, note: GPU supply agreement}
+    - {ticker: AVGO, direction: supplier, disclosed: true, note: custom accelerator}
+    - {ticker: NVDA, direction: supplier, disclosed: true}
+    - {ticker: MU, direction: supplier, note: HBM}
+    - {ticker: 000660.KS, direction: supplier, note: HBM}
+    - {ticker: 9984.T, direction: investor, disclosed: true, note: SoftBank}
+    - {ticker: CRWV, direction: supplier, disclosed: true, note: neocloud capacity}
+- entity: lab:anthropic
+  edges:
+    - {ticker: AMZN, direction: investor, disclosed: true, note: investor and Trainium/AWS partner}
+    - {ticker: GOOGL, direction: investor, disclosed: true, note: investor and TPU supplier}
+    - {ticker: IREN, direction: supplier, disclosed: true, note: "compute contract (~$22m/MW over 5y, 90% prepaid; BIT)"}
+    - {ticker: NVDA, direction: supplier, disclosed: true}
+    - {ticker: HNGE, direction: competitor, note: vertical-agent moat threat (healthcare)}
+    - {ticker: NAVN, direction: competitor, note: vertical-agent moat threat (travel/expense)}
+- entity: lab:xai
+  edges:
+    - {ticker: NVDA, direction: supplier, disclosed: true}
+    - {ticker: DELL, direction: supplier, disclosed: true}
+    - {ticker: SMCI, direction: supplier}
+- entity: lab:qwen
+  edges:
+    - {ticker: BABA, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:tencent_hunyuan
+  edges:
+    - {ticker: 0700.HK, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:baidu_ernie
+  edges:
+    - {ticker: BIDU, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:deepseek
+  edges:
+    - {ticker: NVDA, direction: short, note: efficiency or export shock is often negative for GPU names}
+    - {ticker: AVGO, direction: short, note: efficiency shock}
+    - {ticker: TSM, direction: short, note: efficiency shock}
+- entity: lab:moonshot
+  edges:
+    - {ticker: BABA, direction: investor, disclosed: true}
+    - {ticker: 0700.HK, direction: investor, disclosed: true}
+- entity: lab:mistral
+  edges:
+    - {ticker: ASML, direction: investor, disclosed: true, note: lead investor}
+    - {ticker: NVDA, direction: supplier}
+    - {ticker: SAP, direction: partner, note: EU sovereign-AI demand}
+- entity: lab:lg_exaone
+  edges:
+    - {ticker: 003550.KS, direction: long, edge_type: parent, disclosed: true}
+- entity: lab:naver_hyperclova
+  edges:
+    - {ticker: 035420.KS, direction: long, edge_type: parent, disclosed: true}

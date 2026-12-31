@@ -1,0 +1,29 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: huggingface
+auth: bearer (optional user access token)
+rate_limits:
+  - scope: per client
+    limit: "5 req/s"
+    tag: A
+    note: Polite default. The Hub applies per-IP/per-token limits that are not published per endpoint.
+  - scope: anonymous vs token
+    limit: "higher quota with a token"
+    tag: U
+    note: Hub docs mention rate limits by account tier without exact API numbers.
+cursor: per author newest createdAt + seen repo ids; daily papers seen arxiv ids (last 500)
+backfill: >
+  one page only for repos (newest limit_per_author per author and type; no cursor paging yet).
+  With a backfill window (since), repos created before since are dropped and an author whose full
+  page is still newer than since is reported as window_covered: false (window_uncovered lists the
+  author) in connector_runs.stats. Daily Papers: today + yesterday normally; during a backfill one
+  request per featured day back to since, capped at 31 days (beyond that reported as not covered).
+cost: free
+terms: >
+  Hugging Face Hub terms: public metadata (model cards, downloads, likes) via the API; model/dataset content
+  keeps its own licence (we store metadata and links, never weights or data). Respect rate limits; gated repos
+  are not accessed.
+failure_modes:
+  - author renamed -> empty list, no error
+  - daily_papers for a date not yet published -> empty list
+  - downloads/likes captured at first sight only

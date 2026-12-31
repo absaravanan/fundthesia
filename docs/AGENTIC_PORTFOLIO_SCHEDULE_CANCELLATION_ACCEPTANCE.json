@@ -1,0 +1,28 @@
+{
+  "run_id": "4b25b9d2-9ac4-4329-881e-e2abcc1569ca",
+  "observed_states": [
+    "queued",
+    "running",
+    "cancel_requested",
+    "cancelled"
+  ],
+  "cancel_response": {
+    "run_id": "4b25b9d2-9ac4-4329-881e-e2abcc1569ca",
+    "status": "cancel_requested",
+    "cancel_requested": true,
+    "qualification": "In-flight provider requests may still incur cost; completed actions are retained."
+  },
+  "terminal": {
+    "run_id": "4b25b9d2-9ac4-4329-881e-e2abcc1569ca",
+    "schedule_id": "schedule_42d3a5d7d2fc4594",
+    "status": "cancelled",
+    "started_at": "2026-11-17T21:29:39.079140Z",
+    "finished_at": "2026-11-17T21:29:40.543826Z",
+    "cost_usd": null,
+    "result": null,
+    "error": "Scheduled execution stopped by its owner",
+    "workflow_run_id": null
+  },
+  "elapsed_seconds": 1.686,
+  "synthetic_only": true
+}

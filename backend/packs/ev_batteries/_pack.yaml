@@ -1,0 +1,12 @@
+# Example pack from ARCHITECTURE_V3 "track the EV battery supply chain". NOT a seed: boot imports only directories
+# with a `pack.yaml`, so this stays out of the database until `pack_builder` writes it through /packs/ (drafts) and an
+# operator publishes it to shadow. The done-when test (tests/test_m7_gaps.py) replays exactly that.
+name: ev_batteries
+title: EV battery supply chain
+owner: ai-team
+description: >
+  Track cell makers, lithium/nickel miners and EV OEMs: supply deals, capacity changes and price moves, scored
+  against the fund's exposure (suppliers and customers of held names).
+status: shadow
+audiences: [investment, preview]
+shadow_days: 30

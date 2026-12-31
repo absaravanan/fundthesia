@@ -1,0 +1,4 @@
+# Filter for the sandbox egress proxy (tinyproxy `Filter` / squid `dstdomain` file), one host regex per line.
+# Empty by default: `cmd` tasks run with `--network none`. Keep in sync with SANDBOX_NET_ALLOW (the per-task
+# subset check in backend/services/background/sandbox.py). Example:
+# ^api\.semanticscholar\.org$

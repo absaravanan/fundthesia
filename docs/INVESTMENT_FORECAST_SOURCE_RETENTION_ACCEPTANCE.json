@@ -1,0 +1,32 @@
+{
+  "phase": "source_withdrawal",
+  "fixture": {
+    "id": "fer_da9599f64c0f4a48",
+    "cohort_id": "fec_67609c2fcfe54832",
+    "protocol_id": "fep_5df4a69e25ad41d2",
+    "owner_id": "admin",
+    "evidence_id": "ev-smp-forecast-785410C",
+    "item_id": "smp_forecast_785410C"
+  },
+  "withdrawn_http": 410,
+  "withdrawn_direct_reader": 410,
+  "restored_http_and_direct": 200,
+  "source_item_restored_exactly": true,
+  "historical_and_finalization_withdrawal": 410,
+  "all_forecast_result_inputs_hashes_unchanged": 8,
+  "date": "2026-11-17",
+  "scope": "Retained forecast source withdrawal through HTTP, historical HTTP, direct checked result and idempotent finalization",
+  "verification": [
+    "A genuinely shared retained sample result is readable before withdrawal.",
+    "Temporarily marking its existing mutable source item deleted returns 410 from live detail, pre-withdrawal historical detail, direct checked_result and finalization retry.",
+    "Restoring the exact source-item row restores current/historical/direct/finalization access to 200.",
+    "All eight retained forecast result inputs/content hashes remain byte-equivalent after rehearsal.",
+    "Retained evidence mutation was separately rejected by the database immutability trigger; no evidence update committed."
+  ],
+  "limitations": [
+    "One shared sample protocol exercised end-to-end; the result contains 430 retained price inputs tied to the existing sample source.",
+    "Does not establish live price-provider licensing, calendar completeness, independent training isolation or every provider policy transition."
+  ],
+  "unit_tests": false,
+  "main_pilot_modified": false
+}

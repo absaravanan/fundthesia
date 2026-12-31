@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1500" height="850" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1500 850" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1500" height="850"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-850)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="275" y="86" width="950" height="764" rx="18" ry="18" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(98%,98%,99%); fill-rule: evenodd;"/>
+			<text x="295" y="827" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(19%,40%,79%); stroke:none;" transform="translate(0,1654) scale(1,-1)">FUNDTHESIA CORE</text>
+			<text x="965.216" y="827" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1654) scale(1,-1)">Logical modules; API + worker processes</text>
+			<rect x="297" y="717" width="906" height="91" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="297" y="720" width="906" height="91" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="312" y="782" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="326" y="782" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1564) scale(1,-1)">Product UI  /  React</text>
+			<text x="316" y="756" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1512) scale(1,-1)">Overview  ·  Research  ·  Directory  ·  Portfolio  ·  Theses  ·  Trends</text>
+			<text x="316" y="733" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1466) scale(1,-1)">Monitoring  ·  Research tasks  ·  Drafts  ·  Reports  |  Console for operators</text>
+			<polyline points="750 720, 750 690" style="stroke: rgb(19%,40%,79%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="750 690, 746.5203 697.2036, 753.4797 697.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="771" y="700" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1400) scale(1,-1)">HTTPS / API requests</text>
+			<rect x="297" y="611" width="906" height="76" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="297" y="614" width="906" height="76" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="312" y="661" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="326" y="661" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1322) scale(1,-1)">FastAPI  /  request &amp; access boundary</text>
+			<text x="316" y="635" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1270) scale(1,-1)">Sessions + roles  ·  workspace / owner scope  ·  shared and private research</text>
+			<polyline points="750 614, 750 585" style="stroke: rgb(19%,40%,79%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="750 585, 746.5203 592.2036, 753.4797 592.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="300" y="568" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1136) scale(1,-1)">APPLICATION SERVICES</text>
+			<rect x="297" y="443" width="286" height="109" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="297" y="446" width="286" height="109" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="312" y="526" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="326" y="526" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1052) scale(1,-1)">Research &amp; knowledge</text>
+			<text x="316" y="500" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1000) scale(1,-1)">Directory + entity identities</text>
+			<text x="316" y="477" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,954) scale(1,-1)">Evidence, findings, theses</text>
+			<rect x="607" y="443" width="286" height="109" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="607" y="446" width="286" height="109" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="622" y="526" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="636" y="526" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1052) scale(1,-1)">Portfolio &amp; analysis</text>
+			<text x="626" y="500" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1000) scale(1,-1)">Holdings + issuer research</text>
+			<text x="626" y="477" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,954) scale(1,-1)">Valuation, scenarios, risk</text>
+			<rect x="917" y="443" width="286" height="109" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="917" y="446" width="286" height="109" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(93%,95%,100%); fill-rule: evenodd;"/>
+			<rect x="932" y="526" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="946" y="526" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1052) scale(1,-1)">Chat, reports &amp; delivery</text>
+			<text x="936" y="500" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1000) scale(1,-1)">Research chat + drafts</text>
+			<text x="936" y="477" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,954) scale(1,-1)">Publication + outbox</text>
+			<polyline points="750 446, 750 398" style="stroke: rgb(19%,40%,79%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="750 398, 746.5203 405.2036, 753.4797 405.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<text x="772" y="418" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,836) scale(1,-1)">enqueue / run / resume</text>
+			<text x="300" y="401" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,802) scale(1,-1)">EXECUTION  /  WORKER + SCOPED INTERACTIVE RUNS</text>
+			<rect x="297" y="269" width="286" height="111" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="297" y="272" width="286" height="111" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,97%,95%); fill-rule: evenodd;"/>
+			<rect x="312" y="354" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="326" y="354" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,708) scale(1,-1)">Connectors</text>
+			<text x="316" y="328" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,656) scale(1,-1)">Fetch, paginate, checkpoint</text>
+			<text x="316" y="305" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,610) scale(1,-1)">Source and quota boundaries</text>
+			<rect x="607" y="269" width="286" height="111" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="607" y="272" width="286" height="111" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,97%,95%); fill-rule: evenodd;"/>
+			<rect x="622" y="354" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="636" y="354" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,708) scale(1,-1)">Scheduler + workflows</text>
+			<text x="626" y="328" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,656) scale(1,-1)">Postgres jobs / Procrastinate</text>
+			<text x="626" y="305" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,610) scale(1,-1)">Versioned steps + checkpoints</text>
+			<rect x="917" y="269" width="286" height="111" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="917" y="272" width="286" height="111" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,94%,98%); fill-rule: evenodd;"/>
+			<rect x="932" y="354" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<text x="946" y="354" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,708) scale(1,-1)">Agent runtime</text>
+			<text x="936" y="328" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,656) scale(1,-1)">Tools, permissions, memory</text>
+			<text x="936" y="305" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,610) scale(1,-1)">Bounded loops + approvals</text>
+			<polyline points="607 334, 583 334" style="stroke: rgb(7%,48%,44%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="583 334, 590.2036 337.4797, 590.2036 330.5203" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<polyline points="893 334, 917 334" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="917 334, 909.7964 330.5203, 909.7964 337.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<polyline points="440 272, 440 228" style="stroke: rgb(7%,48%,44%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="440 228, 436.5203 235.2036, 443.4797 235.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="455" y="247" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,494) scale(1,-1)">capture</text>
+			<polyline points="750 272, 750 228" style="stroke: rgb(7%,48%,44%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="750 228, 746.5203 235.2036, 753.4797 235.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="765" y="247" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,494) scale(1,-1)">state / receipts</text>
+			<polyline points="1060 272, 1060 228" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="1060 228, 1056.52 235.2036, 1063.48 235.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<text x="1075" y="247" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,494) scale(1,-1)">agent calls</text>
+			<polyline points="870 272, 870 256, 941 256, 941 228" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="941 228, 937.5203 235.2036, 944.4797 235.2036" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<text x="879" y="263" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,526) scale(1,-1)">step calls</text>
+			<rect x="297" y="107" width="596" height="118" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="297" y="110" width="596" height="118" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,97%,95%); fill-rule: evenodd;"/>
+			<rect x="312" y="199" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="326" y="199" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,398) scale(1,-1)">Shared data plane</text>
+			<text x="316" y="173" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,346) scale(1,-1)">Postgres + pgvector: research, holdings, config, jobs, ledgers</text>
+			<text x="316" y="150" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,300) scale(1,-1)">File / blob storage: captured bytes, PDFs and attachments</text>
+			<text x="316" y="127" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,254) scale(1,-1)">API and worker use the same scoped stores</text>
+			<rect x="917" y="107" width="286" height="118" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="917" y="110" width="286" height="118" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,94%,98%); fill-rule: evenodd;"/>
+			<rect x="932" y="199" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<text x="946" y="199" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,398) scale(1,-1)">LLM gateway</text>
+			<text x="936" y="173" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,346) scale(1,-1)">Resolve model + prompt</text>
+			<text x="936" y="150" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,300) scale(1,-1)">Reserve, cache, validate</text>
+			<text x="936" y="127" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,254) scale(1,-1)">Record usage + provenance</text>
+			<polyline points="917 140, 893 140" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="893 140, 900.2036 143.4797, 900.2036 136.5203" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<text x="300" y="92" style="font-family: Helvetica; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,184) scale(1,-1)">Shared controls: evaluations  ·  usage / cost  ·  audit  ·  monitoring</text>
+			<text x="18" y="784" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1568) scale(1,-1)">PEOPLE &amp; CONFIGURATION</text>
+			<rect x="17" y="671" width="228" height="94" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="17" y="674" width="228" height="94" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="32" y="739" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="46" y="739" style="font-family: Helvetica-Bold; font-size: 18.194472062040166px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1478) scale(1,-1)">Analysts &amp; operators</text>
+			<text x="36" y="713" style="font-family: Helvetica; font-size: 15.331235374808358px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1426) scale(1,-1)">Research, review, configure</text>
+			<polyline points="245 742, 297 742" style="stroke: rgb(19%,40%,79%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="297 742, 289.7964 738.5203, 289.7964 745.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<rect x="17" y="492" width="228" height="135" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="17" y="495" width="228" height="135" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="32" y="601" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="46" y="601" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1202) scale(1,-1)">Versioned packs</text>
+			<text x="36" y="575" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1150) scale(1,-1)">Prompts + model profiles</text>
+			<text x="36" y="552" style="font-family: Helvetica; font-size: 16.240704333703736px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1104) scale(1,-1)">Agents + workflow presets</text>
+			<text x="36" y="529" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1058) scale(1,-1)">Audiences + capabilities</text>
+			<text x="20" y="470" style="font-family: Helvetica; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,940) scale(1,-1)">Configuration is resolved by</text>
+			<text x="20" y="449" style="font-family: Helvetica; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,898) scale(1,-1)">API, workflows and agents.</text>
+			<text x="18" y="401" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,802) scale(1,-1)">EXTERNAL EVIDENCE</text>
+			<rect x="17" y="237" width="228" height="143" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="17" y="240" width="228" height="143" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="32" y="354" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="46" y="354" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,708) scale(1,-1)">Public sources</text>
+			<text x="36" y="328" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,656) scale(1,-1)">Official sites / RSS</text>
+			<text x="36" y="305" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,610) scale(1,-1)">GitHub, HF, arXiv, X</text>
+			<text x="36" y="282" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,564) scale(1,-1)">Jobs, filings, disclosures</text>
+			<text x="36" y="259" style="font-family: Helvetica; font-size: 15.471052845859457px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,518) scale(1,-1)">Coverage is source-specific</text>
+			<polyline points="245 334, 297 334" style="stroke: rgb(7%,48%,44%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="297 334, 289.7964 330.5203, 289.7964 337.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="254" y="348" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,696) scale(1,-1)">fetch</text>
+			<rect x="17" y="107" width="228" height="90" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="17" y="110" width="228" height="90" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="32" y="171" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="46" y="171" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,342) scale(1,-1)">Accepted imports</text>
+			<text x="36" y="145" style="font-family: Helvetica; font-size: 14.576141158419638px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,290) scale(1,-1)">Dated holdings + provenance</text>
+			<text x="36" y="122" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,244) scale(1,-1)">No inferred private book</text>
+			<polyline points="245 155, 297 155" style="stroke: rgb(7%,48%,44%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="297 155, 289.7964 151.5203, 289.7964 158.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,48%,44%); fill-rule: evenodd;"/>
+			<text x="1255" y="568" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1136) scale(1,-1)">EXTERNAL DESTINATIONS</text>
+			<rect x="1255" y="443" width="228" height="109" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="1255" y="446" width="228" height="109" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="1270" y="526" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="1284" y="526" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,1052) scale(1,-1)">Delivery adapters</text>
+			<text x="1274" y="500" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,1000) scale(1,-1)">Configured notifications</text>
+			<text x="1274" y="477" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,954) scale(1,-1)">Transport receipts</text>
+			<text x="1274" y="454" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,908) scale(1,-1)">Not every run sends</text>
+			<polyline points="1203 500, 1255 500" style="stroke: rgb(19%,40%,79%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="1255 500, 1247.796 496.5203, 1247.796 503.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,40%,79%); fill-rule: evenodd;"/>
+			<rect x="1255" y="269" width="228" height="111" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="1255" y="272" width="228" height="111" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd; stroke-dasharray: 6, 5;"/>
+			<rect x="1270" y="354" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="1284" y="354" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,708) scale(1,-1)">Optional tools</text>
+			<text x="1274" y="328" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,656) scale(1,-1)">Browser / sandbox / MCP</text>
+			<text x="1274" y="305" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,610) scale(1,-1)">Explicit tool permissions</text>
+			<text x="1274" y="282" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,564) scale(1,-1)">Full profile / configured</text>
+			<polyline points="1203 334, 1255 334" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 4;"/>
+			<polygon points="1255 334, 1247.796 330.5203, 1247.796 337.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<rect x="1255" y="107" width="228" height="118" rx="13" ry="13" style="stroke: rgb(92%,94%,95%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(92%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="1255" y="110" width="228" height="118" rx="12" ry="12" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="1270" y="199" width="5" height="13" rx="2" ry="0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(34%,43%,52%); fill-rule: evenodd;"/>
+			<text x="1284" y="199" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(7%,15%,24%); stroke:none;" transform="translate(0,398) scale(1,-1)">Model providers</text>
+			<text x="1274" y="173" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,346) scale(1,-1)">OpenRouter adapter</text>
+			<text x="1274" y="150" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,300) scale(1,-1)">DeepSeek / Anthropic</text>
+			<text x="1274" y="127" style="font-family: Helvetica; font-size: 16.5px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,254) scale(1,-1)">As configured per profile</text>
+			<polyline points="1203 178, 1255 178" style="stroke: rgb(47%,32%,67%); stroke-linecap: butt; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+			<polygon points="1255 178, 1247.796 174.5203, 1247.796 181.4797" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,32%,67%); fill-rule: evenodd;"/>
+			<rect x="17" y="14" width="1466" height="51" rx="10" ry="10" style="stroke: rgb(85%,89%,92%); stroke-linecap: butt; stroke-width: 1.4; fill: rgb(96%,96%,98%); fill-rule: evenodd; stroke-dasharray: 6, 5;"/>
+			<text x="33" y="43" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,86) scale(1,-1)">OPTIONAL INFRASTRUCTURE</text>
+			<text x="291" y="43" style="font-family: Helvetica; font-size: 16px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,86) scale(1,-1)">Redis  ·  MLflow  ·  MinIO / S3  ·  browser service  ·  sandbox  ·  MCP server</text>
+			<text x="33" y="24" style="font-family: Helvetica; font-size: 13px;fill: rgb(34%,43%,52%); stroke:none;" transform="translate(0,48) scale(1,-1)">Core execution does not require these services. Arrows show selected calls / data transfers; shared bands show common responsibilities.</text>
+		</g>
+	</g>
+</svg>

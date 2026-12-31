@@ -1,0 +1,262 @@
+{
+  "version": "public-disclosure-refresh/v1",
+  "status": "needs_review",
+  "connection_id": "disclosure_6d5eb7334848dedc7680",
+  "connector_run_id": "d125d1e5-edc5-4bdf-be90-d8138a95ed58",
+  "fund_id": "fund:bit_global_technology_leaders",
+  "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+  "captured_at": "2026-11-28T12:26:06.281334+00:00",
+  "capture_origin": "retained_pinned_pdf",
+  "network_fetch": false,
+  "acceptance_performed": false,
+  "calls": [
+    {
+      "role": "extract",
+      "call_id": "llm_a11d0346a32d412e",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_extract@2"
+    },
+    {
+      "role": "review",
+      "call_id": "llm_4e0ab99d3d2845ce",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_review@2"
+    }
+  ],
+  "cost_usd": 0.008220363,
+  "catalogue_captured_at": "2026-11-15",
+  "observation_note": "New review of retained public PDF bytes; not a fresh network fetch or newly dated holdings disclosure.",
+  "document_sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "document_blob_key": "workspaces/c7575274a20d035b5a72baa8/public_disclosures/sha256/77/775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7.pdf",
+  "source_item_id": "105b427b-7171-416a-939c-7233ba39a87f",
+  "source_revision_id": "snapshot_3d26de38838a4db5",
+  "source_revision_digest": "3dce12257f0b9e77a9ced918a77ecc5006fa4b1607074577c73a79ce14793954",
+  "extraction": {
+    "ready": false,
+    "fund_matches": true,
+    "effective_at": "2026-10-30",
+    "base_currency": "EUR",
+    "scope": "partial_disclosure",
+    "weight_denominator": "not_established",
+    "header_evidence": [
+      {
+        "line_id": "p2-l116",
+        "quote": "BIT Global"
+      },
+      {
+        "line_id": "p2-l117",
+        "quote": "Technology Leaders R-I (EUR)"
+      },
+      {
+        "line_id": "p2-l121",
+        "quote": "ISIN: DE000A2N8127"
+      },
+      {
+        "line_id": "p2-l118",
+        "quote": "Statements as of 30.10.2026"
+      },
+      {
+        "line_id": "p2-l124",
+        "quote": "Top 102"
+      },
+      {
+        "line_id": "p2-l202",
+        "quote": "2The values shown are subject to change and refer to 30.10.2026"
+      },
+      {
+        "line_id": "p1-l22",
+        "quote": "1,468.6 M EUR"
+      },
+      {
+        "line_id": "p1-l112",
+        "quote": "All data is provided in EUR"
+      }
+    ],
+    "positions": [
+      {
+        "name": "Amazon",
+        "instrument_id": "instrument:AMZN",
+        "asset_class": null,
+        "weight_percent": 9.4,
+        "evidence": [
+          {
+            "line_id": "p2-l125",
+            "quote": "Amazon"
+          },
+          {
+            "line_id": "p2-l142",
+            "quote": "9.4%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; portfolio allocation chart does not classify individual positions."
+      },
+      {
+        "name": "IREN",
+        "instrument_id": "instrument:IREN",
+        "asset_class": null,
+        "weight_percent": 8.7,
+        "evidence": [
+          {
+            "line_id": "p2-l126",
+            "quote": "IREN"
+          },
+          {
+            "line_id": "p2-l143",
+            "quote": "8.7%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Micron",
+        "instrument_id": "instrument:MU",
+        "asset_class": null,
+        "weight_percent": 6.1,
+        "evidence": [
+          {
+            "line_id": "p2-l127",
+            "quote": "Micron"
+          },
+          {
+            "line_id": "p2-l144",
+            "quote": "6.1%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Hinge Health",
+        "instrument_id": "instrument:HNGE",
+        "asset_class": null,
+        "weight_percent": 5.2,
+        "evidence": [
+          {
+            "line_id": "p2-l128",
+            "quote": "Hinge Health"
+          },
+          {
+            "line_id": "p2-l145",
+            "quote": "5.2%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "TSMC",
+        "instrument_id": "instrument:TSM",
+        "asset_class": null,
+        "weight_percent": 4.8,
+        "evidence": [
+          {
+            "line_id": "p2-l129",
+            "quote": "TSMC"
+          },
+          {
+            "line_id": "p2-l146",
+            "quote": "4.8%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Microsoft",
+        "instrument_id": "instrument:MSFT",
+        "asset_class": null,
+        "weight_percent": 4.8,
+        "evidence": [
+          {
+            "line_id": "p2-l130",
+            "quote": "Microsoft"
+          },
+          {
+            "line_id": "p2-l147",
+            "quote": "4.8%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Navan",
+        "instrument_id": "instrument:NAVN",
+        "asset_class": null,
+        "weight_percent": 4.6,
+        "evidence": [
+          {
+            "line_id": "p2-l131",
+            "quote": "Navan"
+          },
+          {
+            "line_id": "p2-l148",
+            "quote": "4.6%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Lumentum",
+        "instrument_id": "instrument:LITE",
+        "asset_class": null,
+        "weight_percent": 4.5,
+        "evidence": [
+          {
+            "line_id": "p2-l132",
+            "quote": "Lumentum"
+          },
+          {
+            "line_id": "p2-l149",
+            "quote": "4.5%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Silicon Motion",
+        "instrument_id": "instrument:SIMO",
+        "asset_class": null,
+        "weight_percent": 4.3,
+        "evidence": [
+          {
+            "line_id": "p2-l133",
+            "quote": "Silicon Motion"
+          },
+          {
+            "line_id": "p2-l150",
+            "quote": "4.3%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      },
+      {
+        "name": "Freeport",
+        "instrument_id": "instrument:BITCAP:EQUITY_FREEPORT",
+        "asset_class": null,
+        "weight_percent": 3.7,
+        "evidence": [
+          {
+            "line_id": "p2-l134",
+            "quote": "Freeport"
+          },
+          {
+            "line_id": "p2-l151",
+            "quote": "3.7%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed."
+      }
+    ],
+    "limitations": [
+      "Top 10 list is a partial disclosure; fund reports 28 positions total (p2-l200), so this is not a complete snapshot.",
+      "Weight denominator is not explicitly stated; the top-10 weights are not confirmed as percentages of total fund NAV, so weight_denominator=not_established and ready=false.",
+      "Row-level asset class is not disclosed for individual positions; the asset class allocation chart (Equity 90.7%, Crypto Assets 2.0%, Cash & Derivatives 7.3%) does not classify each row.",
+      "Commentary header says 'as of 31.10.2026' (p2-l123) while statements and footnote 2 say 30.10.2026; effective date taken as 30.10.2026 per statements and footnote."
+    ]
+  },
+  "disclosed_weight_sum_percent": 56.1,
+  "review": {
+    "verdict": "accept",
+    "reason": "All ten rows pair the correct name line with the correct weight line by page-2 y-coordinate: Amazon 9.4% (p2-l125/p2-l142), IREN 8.7% (l126/l143), Micron 6.1% (l127/l144), Hinge Health 5.2% (l128/l145), TSMC 4.8% (l129/l146), Microsoft 4.8% (l130/l147), Navan 4.6% (l131/l148), Lumentum 4.5% (l132/l149), Silicon Motion 4.3% (l133/l150), Freeport 3.7% (l134/l151). Each name sits in the left column and each weight in the right column at the same vertical position, so no cross-row association error exists. Candidate IDs are consistent with the printed names (AMZN, IREN, MU, HNGE, TSM, MSFT, NAVN, LITE, SIMO, and the Freeport equity candidate); no ticker, issuer form or security type is invented beyond the candidate metadata. Row-level asset_class is correctly left null: the asset-class chart (Equity 90.7%, Crypto Assets 2.0%, Cash & Derivatives 7.3%, p2-l136/l152, l137/l153, l138/l154) is an allocation summary and does not classify individual positions, so null is the honest value. The header is accurate: fund identity is supported by p2-l116/l117 and ISIN DE000A2N8127 (p2-l121), matching the target fund; effective date 2026-10-30 is supported by p2-l118 and footnote p2-l202, and the 31.10.2026 commentary header (p2-l123) is correctly flagged as a discrepancy rather than adopted. Scope is correctly marked partial_disclosure: the list is labeled 'Top 10' (p2-l124) while the fund reports 28 positions (p2-l200), so it is not a complete snapshot. Weight denominator is correctly not_established: the document never states whether these percentages are of fund NAV, and the extraction does not rescale or assume a denominator. Base currency EUR is supported by p1-l22 (1,468.6 M EUR) and p1-l112 ('All data is provided in EUR'). ready=false is appropriate given the unresolved denominator and partial scope; this is an accurate unresolved extraction and must not be treated as an import. No future-date or PDF-creation-date substitution occurred, and no price forecast or recommendation is present.",
+    "issues": []
+  },
+  "reason": "Reviewed disclosure has unresolved required facts"
+}

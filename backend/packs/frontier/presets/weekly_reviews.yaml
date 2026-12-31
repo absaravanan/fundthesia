@@ -1,0 +1,8 @@
+name: frontier.weekly_reviews
+description: Book review and thesis review (code computes; writer explains).
+clock: {mode: live, window_days: 7}
+schedule: "0 7 * * 1"
+caps: {budget_usd: 0.6}
+steps:
+  - {id: book, block: products.book_review, params: {period: 5}}
+  - {id: theses, block: products.thesis_review, params: {days: 7}}

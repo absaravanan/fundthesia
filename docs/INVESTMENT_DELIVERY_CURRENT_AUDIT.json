@@ -1,0 +1,398 @@
+{
+  "verified_at": "2026-11-17T18:02:03.887739+00:00",
+  "current": {
+    "configuration_revision": 7,
+    "migration_head": "0059_event_receipts",
+    "snapshot": {
+      "id": "psn_0a38c3e2ad21428d",
+      "fund_id": "fund:bit_global_technology_leaders_r_i",
+      "source_name": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+      "scope": "partial_disclosure",
+      "effective_at": "2026-10-30T00:00:00Z",
+      "recorded_at": "2026-11-17T13:28:00.499320Z",
+      "base_currency": "EUR",
+      "nav": null,
+      "exposure_basis": "long_only",
+      "import_id": "pim_bc83c57efb8647e5",
+      "accepted_by": "admin",
+      "input_hash": "12765a7c68a08dc251a2fa46cf949577ec4e7755fc3a8271232cf037ea92970f",
+      "coverage": {
+        "holdings_scope": "partial_disclosure",
+        "known_weight_fraction": "0.561000000000",
+        "priced_weight_fraction": null,
+        "unpriced_weight_fraction": null,
+        "undisclosed_weight_fraction": "0.439000000000",
+        "gross_exposure": "0.561000000000",
+        "net_exposure": "0.561000000000",
+        "sample_inputs": false,
+        "freshness_status": "stale",
+        "limitations": [
+          "Partial disclosure; undisclosed holdings are unknown and weights are not normalized",
+          "Price and FX coverage has not been reconciled for this snapshot",
+          "Holdings are more than seven days old"
+        ]
+      },
+      "position_count": 10,
+      "positions_included": false
+    }
+  },
+  "frozen": {
+    "schema": "investment-current-frozen-numerical-audit/v1",
+    "database": "fundthesia_investments_dev_20261116",
+    "verified_at": "2026-11-17T18:02:03.887739+00:00",
+    "families": {
+      "investment_valuation_runs": {
+        "rows": 14,
+        "frozen_input_and_output_hashes_valid": true
+      },
+      "investment_portfolio_scenario_runs": {
+        "rows": 16,
+        "frozen_input_and_output_hashes_valid": true
+      },
+      "investment_reports": {
+        "rows": 23,
+        "body_input_hashes_and_each_numeric_claim_valid": true
+      },
+      "investment_performance_records": {
+        "rows": 34,
+        "accepted_input_hashes_valid": true
+      },
+      "research_evaluation_protocols": {
+        "rows": 7,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "research_evaluation_cohorts": {
+        "rows": 7,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "research_evaluation_results": {
+        "rows": 6,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "forecast_evaluation_protocols": {
+        "rows": 10,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "forecast_evaluation_cohorts": {
+        "rows": 10,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "forecast_evaluation_results": {
+        "rows": 8,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "workflow_measurement_protocols": {
+        "rows": 5,
+        "frozen_hashes_and_execution_links_valid": true
+      },
+      "workflow_measurement_results": {
+        "rows": 3,
+        "frozen_hashes_and_execution_links_valid": true
+      }
+    },
+    "known_sample_results": {
+      "multiple": {
+        "eps": "5",
+        "exit_price": "100",
+        "total_return": "0.02",
+        "earnings_600_exit_price": "120"
+      },
+      "dcf": {
+        "enterprise_value": "1000",
+        "residual_equity_value": "800",
+        "value_per_share": "8",
+        "growth_at_discount_rate": "invalid"
+      },
+      "funded_scenario": {
+        "current_return": "-0.16",
+        "proposed_return": "-0.15"
+      },
+      "partial_scenario": {
+        "known_contribution": "-0.02",
+        "full_fund_return": null
+      },
+      "provider_linked_returns": {
+        "fund_return": "0.0506",
+        "benchmark_return": "0.0302",
+        "active_difference": "0.0204"
+      }
+    },
+    "status": "passed",
+    "mutations": 0,
+    "unit_tests_added_or_run": false,
+    "limits": [
+      "Integrity inspection and known labelled sample numerical fixtures, not a new valuation or performance save",
+      "Frozen histories are verified without rerendering or modifying earlier reports",
+      "Source/owner authorization is audited separately; internal fingerprint checks do not grant API access",
+      "Known scenarios and valuation/performance values are fictional engineering examples, not BIT returns or manager forecasts"
+    ]
+  },
+  "private_owner": {
+    "schema": "investment-current-private-owner-boundary/v1",
+    "database": "fundthesia_investments_dev_20261116",
+    "status": "passed",
+    "exact_reader_families": {
+      "investment_metric_observations": 47,
+      "investment_expectation_revisions": 51,
+      "investment_thesis_assumptions": 11,
+      "investment_decision_revisions": 41,
+      "investment_monitor_definitions": 13,
+      "investment_assumption_observation_checks": 37,
+      "investment_research_review_items": 33,
+      "investment_valuation_model_revisions": 27,
+      "investment_valuation_runs": 12,
+      "investment_portfolio_scenario_revisions": 13,
+      "investment_portfolio_scenario_runs": 13,
+      "investment_risk_datasets": 11,
+      "investment_reports": 19,
+      "research_evaluation_protocols": 1,
+      "forecast_evaluation_protocols": 9,
+      "workflow_measurement_protocols": 4
+    },
+    "requests": 342,
+    "all_other_owner_reads_concealed": true,
+    "limits": [
+      "All current private demo-user/admin rows in listed exact-reader families; participant submissions have separate explicit sharing rules",
+      "Does not replace source-withdrawal, mutation, retained-tool/file or cross-workspace checks",
+      "No data mutations, optimizations or unit tests"
+    ]
+  },
+  "compatibility": {
+    "schema": "investment-current-snapshot-compatibility/v1",
+    "database": "fundthesia_investments_dev_20261116",
+    "checked_at": "2026-11-17T18:02:04.792938+00:00",
+    "snapshots": [
+      {
+        "acceptance_id": "psn_3a15186794e5497a",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:bit_global_technology_leaders",
+        "selected_snapshot_id": "psn_3a15186794e5497a",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_62f08a9c6d11428c",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_relevance_3363254860",
+        "selected_snapshot_id": "psn_62f08a9c6d11428c",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_e1478980ca7a4312",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_scenario_partial_42255b8e",
+        "selected_snapshot_id": "psn_e1478980ca7a4312",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_ae9566cec5934e28",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_scenario_signed_42255b8e",
+        "selected_snapshot_id": "psn_ae9566cec5934e28",
+        "canonical_positions": 3,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_d5b8a674b71d41a1",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_scenario_partial_42255b8e",
+        "selected_snapshot_id": "psn_d5b8a674b71d41a1",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_06213ea7b3e84cef",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_fx_scenario_be53e7cc",
+        "selected_snapshot_id": "psn_06213ea7b3e84cef",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_1cc68d04c85c4b54",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_rebase_48515724",
+        "selected_snapshot_id": "psn_1cc68d04c85c4b54",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_961f341393174301",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_rebase_48515724",
+        "selected_snapshot_id": "psn_961f341393174301",
+        "canonical_positions": 3,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_9c21936fdd8c43b2",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_rebase_48515724",
+        "selected_snapshot_id": "psn_9c21936fdd8c43b2",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_4741065b5c7e4729",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_rebase_cae52f2c",
+        "selected_snapshot_id": "psn_4741065b5c7e4729",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_376f2e22e22e4652",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_rebase_cae52f2c",
+        "selected_snapshot_id": "psn_376f2e22e22e4652",
+        "canonical_positions": 3,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_00797f12de804ec6",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_rebase_cae52f2c",
+        "selected_snapshot_id": "psn_00797f12de804ec6",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_b143c187c19d478c",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_async_accept_f9ae0d6c",
+        "selected_snapshot_id": "psn_b143c187c19d478c",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_7e8f31065cbd42bc",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_async_accept_f9ae0d6c",
+        "selected_snapshot_id": "psn_7e8f31065cbd42bc",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_69b3b253e81c42cf",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_async_accept_f9ae0d6c",
+        "selected_snapshot_id": "psn_69b3b253e81c42cf",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_609fa6cd25864317",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_async_import_f9ae0d6c",
+        "selected_snapshot_id": "psn_609fa6cd25864317",
+        "canonical_positions": 5000,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_2fbb44e8371549bf",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_async_accept_f9ae0d6c",
+        "selected_snapshot_id": "psn_2fbb44e8371549bf",
+        "canonical_positions": 3,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_36592e792bf64e0f",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_alias_read_d3e14b4f",
+        "selected_snapshot_id": "psn_36592e792bf64e0f",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_5b1f74769db54336",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_pilot_a_8262fc47",
+        "selected_snapshot_id": "psn_5b1f74769db54336",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_07b3f00e2b7948d1",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_pilot_b_8262fc47",
+        "selected_snapshot_id": "psn_07b3f00e2b7948d1",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_46df40873de34f4e",
+        "scope": "complete_snapshot",
+        "fund_id": "fund:sample_pilot_a_8262fc47",
+        "selected_snapshot_id": "psn_46df40873de34f4e",
+        "canonical_positions": 2,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_0ecbf3d801ec4391",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_pilot_b_8262fc47",
+        "selected_snapshot_id": "psn_0ecbf3d801ec4391",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_887248be3ff74df5",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:bit_global_technology_leaders_r_i",
+        "selected_snapshot_id": "psn_887248be3ff74df5",
+        "canonical_positions": 8,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_0a38c3e2ad21428d",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:bit_global_technology_leaders_r_i",
+        "selected_snapshot_id": "psn_0a38c3e2ad21428d",
+        "canonical_positions": 10,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_9319efb2761d4e0c",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_check_retention_0cd3ea75",
+        "selected_snapshot_id": "psn_9319efb2761d4e0c",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_730aef699785456a",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_monitor_retention_18a30367",
+        "selected_snapshot_id": "psn_730aef699785456a",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      },
+      {
+        "acceptance_id": "psn_6e264de010c24957",
+        "scope": "partial_disclosure",
+        "fund_id": "fund:sample_economic_retention_d87fbd02",
+        "selected_snapshot_id": "psn_6e264de010c24957",
+        "canonical_positions": 1,
+        "acquisition_fence": true
+      }
+    ],
+    "status": "passed",
+    "accepted_snapshots": 27,
+    "funds": 16,
+    "compatibility_edges": 5064,
+    "closed_edge_revisions": 27,
+    "live_head": "0059_event_receipts",
+    "limits": [
+      "Checks every currently retained accepted snapshot cutoff and mapped position, not unseen future schemas or unimported instruments",
+      "Legacy float display weights compared to authoritative Decimal inputs within 1e-12",
+      "Retained partial disclosures stay partial; absence from accepted disclosure is not inferred as a sale",
+      "Read-only inspection, no unit tests or mutations"
+    ]
+  },
+  "backend_modules_compiled": 74,
+  "unit_tests_run": false,
+  "completion_claim": false
+}

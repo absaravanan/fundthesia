@@ -1,0 +1,46 @@
+# The fund's book (HARNESS §3.1 fund graph). Weights are public estimates (research/11 §3) unless marked;
+# the investment team replaces them with the real book via the Book page or an import.
+- id: fund:bit_global_technology_leaders
+  type: fund
+  name: BIT Global Technology Leaders
+  tier: 1
+  status: core
+  benchmark: QQQ
+  holdings:
+    - {ticker: IREN, weight: 0.09, estimate: true, source: "BIT flagship update, Oct 2026 (~9%)"}
+    - {ticker: AMZN, weight: 0.09, estimate: true, source: "research/11 §3 (~9%)"}
+    - {ticker: MU, estimate: true, source: "13F / memory theses T6-T7"}
+    - {ticker: 000660.KS, estimate: true, source: "memory theses T6-T7"}
+    - {ticker: SIMO, estimate: true, source: "13F"}
+    - {ticker: SNDK, estimate: true, source: "13F"}
+    - {ticker: MSFT, estimate: true, source: "re-added by Oct 2026 (factsheet)"}
+    - {ticker: NVDA, estimate: true, source: "re-added in Q3 2026 (quarterly)"}
+    - {ticker: LITE, estimate: true, source: "optical; Q3 quarterly"}
+    - {ticker: HNGE, estimate: true, source: "app holding (moat-threat side)"}
+    - {ticker: NAVN, estimate: true, source: "app holding (moat-threat side)"}
+- id: org:frontier_sources
+  type: org
+  name: Shared market and news sources
+  tier: 1
+  status: core
+  channels:
+    - type: prices
+      connector_type: prices
+      config:
+        tickers: [IREN, AMZN, MU, MSFT, NVDA, LITE, GOOGL, META, ORCL, AMD, AVGO, CRWV, NBIS, ANET, MRVL, TSM, ASML, SAP, DELL, SMCI, BABA, BIDU, QQQ, SOXX, KWEB, SIMO, SNDK, HNGE, NAVN]
+        history_days: 120
+    - type: news
+      connector_type: gdelt
+      config:
+        queries:
+          - {name: frontier_labs, query: '("OpenAI" OR "Anthropic" OR "Google DeepMind" OR "xAI" OR "Mistral AI" OR "DeepSeek")'}
+          - {name: compute_deals, query: '("data center" OR "compute deal" OR "GPU cluster") ("OpenAI" OR "Anthropic")'}
+        lookback_hours: 24
+      reliability: C
+    - type: site
+      connector_type: page_diff
+      config:
+        pages:
+          - {url: "https://epoch.ai/data/notable_ai_models.csv", mode: csv, csv_id_field: "Model", label: "Epoch notable models"}
+          - {url: "https://openrouter.ai/api/v1/models", mode: json, json_items_path: data, json_id_field: id, label: "OpenRouter models"}
+      reliability: B

@@ -1,0 +1,21 @@
+type: crunchbase
+auth: X-cb-user-key header (paid API licence)
+rate_limits:
+  - scope: per key
+    limit: "~200 calls/min"
+    tag: S
+    note: Licence-specific quotas; check your contract.
+fields:
+  - "field_ids and the raised_funding_rounds card follow the v4 docs [verify against your licence field list]"
+  - tag: U
+budget: monthly_request_cap (default 0 = disabled); one request per tracked org per run
+cursor: snapshot per org (seen round uuids, watched facts hash)
+backfill: none; first run stores existing rounds silently as the baseline
+cost: paid
+terms: >
+  Crunchbase API terms: licensed data for internal use under the subscriber's plan; no redistribution or public
+  display of raw records; attribute Crunchbase where shown. Store derived signals (round, amount, date) and the
+  entity URL.
+failure_modes:
+  - 401/403 -> AUTH (licence missing or field not licensed)
+  - unknown permalink -> 404, NOT_FOUND

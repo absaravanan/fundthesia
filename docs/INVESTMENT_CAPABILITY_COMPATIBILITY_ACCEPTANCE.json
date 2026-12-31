@@ -1,0 +1,51 @@
+{
+  "schema": "investment-capability-compatibility/v1",
+  "status": "passed_checkpointed_local_tool_and_api_workflow",
+  "verified_at": "2026-11-17T12:41:01.910557+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "sample_workspace": "ws_23b50239a0cd4ad4",
+    "main_workspace_revision": 6,
+    "deployment_performed": false
+  },
+  "checks": [
+    "generic workspace has no specialized defaults or investment methods; fixed labels normalize attempted renames; enabling Portfolio grants neither another member nor cross-workspace private records",
+    "enabled old pin/current disabled blocks shared policy, actual background invoke, direct investment reader and REST; unrelated Directory remains enabled",
+    "disabled old pin/current enabled cannot expand old work; originally enabled operation may proceed when current selection allows it",
+    "missing configuration pin fails closed; capability-free tools retain separate policy",
+    "UI/backend vocabulary agrees and legacy book/radar identities preserved",
+    "Main authorized Portfolio tool and frozen pilot report remain readable"
+  ],
+  "generic_workspace_restored_revision": 5,
+  "configuration_hashes": {
+    "1": "b3701796506d2db5eaeb9e43a7b345a68def41af79fd4e75e82313daf61fc13a",
+    "2": "aba99d41ad6a991357a384c6ba5dbf494f48732fb51817b80b4eedbf238ac88d",
+    "3": "1dee8084fe962a0b89702a96deb8f13ecdf7dd24055f13129b5ed38b43e392d1",
+    "4": "aba99d41ad6a991357a384c6ba5dbf494f48732fb51817b80b4eedbf238ac88d",
+    "5": "b3701796506d2db5eaeb9e43a7b345a68def41af79fd4e75e82313daf61fc13a"
+  },
+  "main_configuration_unchanged": true,
+  "fixture_corrections": [
+    "Nonmember configuration endpoint intentionally returns 404",
+    "Initial restore fixture read an unscoped raw legacy revision; the draft was rejected before publication. Final restoration selected this workspace\u2019s own revision explicitly and matched its neutral settings."
+  ],
+  "validation": [
+    "Targeted Ruff passed",
+    "Python compilation passed",
+    "Actual background harness, direct reader and HTTP checks passed",
+    "No frontend changes; no additional UI build required",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Specific local capability/neutral-default boundary; full P5 remains open",
+    "No claim of all-worker, deployed queue or whole compatibility matrix acceptance",
+    "No migration or deployment"
+  ],
+  "source_fingerprints": {
+    "backend/services/workspaces/capabilities.py": "2aa10e2eb09cc8e47e240b825411981676541e515b5f6e214a92e5b00707a419",
+    "backend/services/agents_v2/tools/investments.py": "519d6ee7d539d3b283bf008da1e0483dbec9055a276058c40e8d60e6fb57e66b",
+    "backend/services/workspaces/runtime.py": "50963100445a1ed29e2edd1f28a6d41bd3342f430b2d3df86dcda10ea17f7dc1",
+    "backend/services/workspaces/settings.py": "6abe78097c10773d064c22f02a5b1be4a07d978048d831f178193753c35d834c",
+    "ui/src/product.ts": "e4205cb5af233a2f63926b1827fdc3260427dcce05953c6e9d5b6ce5391fee37"
+  }
+}

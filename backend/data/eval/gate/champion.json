@@ -1,0 +1,14 @@
+{
+ "components": {
+  "agent:orchestrator": "262a56374db1",
+  "model:extract": "anthropic/claude-sonnet-5-5",
+  "prompt:filing_reader": "20c80f8e71f0",
+  "prompt:news_reader": "29d429a966a8",
+  "prompt:page_reader": "3869b73f5a92",
+  "prompt:post_reader": "9d6619f6df48",
+  "prompt:transcript_reader": "6e3d498fa212",
+  "rules:materiality": "49cb871226eb"
+ },
+ "ndcg_at_5": 1.0,
+ "source": "reference"
+}

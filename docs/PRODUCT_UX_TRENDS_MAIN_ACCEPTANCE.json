@@ -1,0 +1,17 @@
+{
+  "workspace_id": "frontier",
+  "focus_checks": [
+    {
+      "audience": "investment",
+      "trend_count": 1,
+      "scope_applied_before_counts": true
+    },
+    {
+      "audience": "ai_team",
+      "trend_count": 0,
+      "scope_applied_before_counts": true
+    }
+  ],
+  "current_visible_findings_only": true,
+  "periodic_default_grid_behavior_unchanged": true
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "review_id": "H0001",
+    "claim": "OpenAI partnered with the Frontier Model Forum and its member firms on a framework to help identify when bypassing AI safeguards could enable serious cyber harm and prioritize stronger protections.",
+    "investment_take": "If adopted broadly, the framework could inform how AI providers assess safeguard requirements; the passages do not establish commercial impact.",
+    "ai_team_take": "If the framework is accessible and applicable to the team's systems, it could help prioritize safeguard testing for serious cyber harm.",
+    "limitations": ["The passages do not provide evaluation criteria, implementation details, or measured protective effectiveness.", "The common-methodology quotation is incomplete."]
+  },
+  {
+    "review_id": "H0002",
+    "claim": "Qwen-Image-HD adapts Qwen-Image 2.0 using local training and blockwise autoregressive generation. On Qwen-Image-Bench at 4K, the authors report stronger overall evaluation performance than direct 4K generation with FLUX-3-Image-Klein.",
+    "investment_take": "If the reported quality and efficiency advantages reproduce in commercial workloads, the approach could improve high-resolution image-generation economics.",
+    "ai_team_take": "If high-resolution generation is relevant, test the tile-based approach against both direct generation and full-image fine-tuning at matched quality and hardware budgets.",
+    "limitations": ["Scores, uncertainty estimates, hardware, and absolute latency are not supplied.", "Lower training compute and higher inference efficiency are reported against full-image 4K supervised fine-tuning of the same backbone, not against FLUX-3-Image-Klein.", "The passages do not establish general superiority outside Qwen-Image-Bench at 4K or release availability."]
+  },
+  {
+    "review_id": "H0003",
+    "claim": "The authors report that four combined memory-management techniques train tested MoE models of 120B–667B parameters at 1M context length, reaching 8–32 times the context length and up to 10.4 times the throughput of a tuned FSDP2 baseline while preserving exact loss and gradients.",
+    "investment_take": "If these gains reproduce under comparable infrastructure constraints, the techniques could improve long-context MoE training economics.",
+    "ai_team_take": "If memory peaks constrain training, evaluate the combined techniques against a tuned FSDP2 baseline while checking peak allocations, throughput, and numerical equivalence.",
+    "limitations": ["The supplied passages do not substantiate Hugging Face authorship or the paper identifier.", "Hardware, model-by-model results, and detailed comparison settings are absent.", "The throughput gain is a reported maximum, not a uniform gain across models."]
+  },
+  {
+    "review_id": "H0004",
+    "claim": "Across four real-world manipulation tasks, the authors report that increasing robotized pretraining data raises overall completion from 51.5% to 80.3% and out-of-distribution completion under spatial and visual shifts from 34.9% to 72.2%.",
+    "investment_take": "If these gains generalize to deployment tasks at acceptable data-processing cost, robotized human video could be a useful robotics training input.",
+    "ai_team_take": "If the target tasks resemble the tested manipulation tasks, evaluate robotized observations with retargeted actions, including spatial and visual shift tests.",
+    "limitations": ["The HuRo dataset contains about 630K robotized episodes and 142M processed frames from five human-video sources; the passages do not give the data sizes used at each performance endpoint.", "Task identities, uncertainty estimates, and processing costs are not supplied.", "The four-task results do not establish general robotics performance."]
+  },
+  {
+    "review_id": "H0005",
+    "claim": "Player-1 learns game control through synthetic experience after supervised initialization. The authors report Player-1-9B reaching 38.33% success on MineDojo-300 versus 12.63% for the strongest evaluated baseline.",
+    "investment_take": "If synthetic training transfers to commercially relevant control tasks, this approach could broaden agent-training options; the reported game results alone do not establish that transfer.",
+    "ai_team_take": "If developing game-control agents, evaluate synthetic environment coverage after supervised initialization and compare against the strongest relevant baselines.",
+    "limitations": ["The supplied passages do not establish Hugging Face authorship.", "Initialization uses 6,044 curated gameplay trajectories, so the approach is not demonstration-free.", "Baseline identities, compute costs, and uncertainty estimates are not supplied."]
+  },
+  {
+    "review_id": "H0006",
+    "claim": "Across GDN, KDA, GDN2, Mamba-2, and RWKV-7, DAMI reportedly improves average RULER-style retrieval accuracy by 5.29–16.71 percentage points over corresponding random-initialization baselines; language modeling, commonsense reasoning, and 2K real-world retrieval remain broadly comparable to those baselines.",
+    "investment_take": "If the retrieval gains transfer to commercially relevant long-context tasks, initialization could be a useful optimization; the passages show no broad performance improvement across the other evaluated tasks.",
+    "ai_team_take": "If using these architectures, test DAMI against corresponding initialization baselines on both RULER-style and real-world retrieval. GDN-family calibration may be attractive if its small activation sample is practical.",
+    "limitations": ["The no-added-trainable-parameters statement applies to the GDN-family implementation calibrated with a small activation sample.", "Absolute accuracies, model sizes, uncertainty estimates, and calibration cost are not provided.", "RULER-style evaluation should not be assumed identical to the original benchmark."]
+  },
+  {
+    "review_id": "H0007",
+    "claim": "ReSPO replaces clipping with a smooth two-branch sequence-level kernel. On tested dense and MoE Qwen3 models under rollout reuse, the authors report faster early optimization and higher final training and held-out benchmark scores.",
+    "investment_take": "If reproducible gains persist at matched training cost, ReSPO could improve post-training efficiency; the supplied results do not quantify economic impact.",
+    "ai_team_take": "If rollout reuse creates clipping-related optimization problems, evaluate ReSPO against the current optimizer with matched rollout and compute budgets.",
+    "limitations": ["The performance quotation ends mid-phrase, leaving the rollout-reuse setup incomplete.", "Comparators, benchmark names, effect sizes, and uncertainty estimates are absent.", "The passages identify gradient starvation and propose a method but do not establish that it universally fixes the problem.", "Hugging Face hosting is not established by the verbatim passages."]
+  },
+  {
+    "review_id": "H0008",
+    "claim": "The supplied account says Gemini 4 Neon used archival photos in Antigravity to recreate Alan Turing's 1936 Cambridge study in interactive 3D, including Room X.8 at King's College with a running Universal Turing Machine.",
+    "investment_take": "If this demonstration reflects repeatable capabilities, it could be relevant to interactive reconstruction tools; a single account does not establish product demand or commercial readiness.",
+    "ai_team_take": "If considering comparable reconstruction workflows, test repeatability, historical fidelity, and the behavior of generated interactive components.",
+    "limitations": ["The passages provide no independent validation, accuracy measurements, or details about human intervention.", "The account does not establish general model capability or product availability."]
+  },
+  {
+    "review_id": "H0009",
+    "claim": "SARL trains models to recognize their search state without additional test-time assessment. The authors report a 24.3% relative improvement over the strongest baseline, with average gains of 35.9% on multi-hop reasoning and 27.9% on deep research benchmarks against the strongest per-benchmark baselines.",
+    "investment_take": "If these gains transfer to production research workloads without added inference scaffolding, SARL could improve search-agent usefulness; commercial impact remains unestablished.",
+    "ai_team_take": "If search-state errors affect agent performance, evaluate SARL's dual reward design on held-out search tasks, including extended horizons and matched inference budgets.",
+    "limitations": ["Benchmark names, metrics, absolute scores, uncertainty estimates, and baseline identities are not supplied.", "The 24.3% figure is relative improvement; the passages do not explicitly define the units of the 35.9% and 27.9% gains as relative improvements or percentage points.", "The supplied passages do not establish Hugging Face authorship."]
+  },
+  {
+    "review_id": "H0010",
+    "claim": "Using 200 questions and four rollouts each, Pivot-SD reportedly improves LLaDA-8B-Instruct over full-sequence SFT and budget-matched diffusion RL baselines across math and code benchmarks. Its offline self-distillation supervises selected high-impact commitments using an information-gain metric.",
+    "investment_take": "If the gains reproduce and the full training cost remains low, selective self-distillation could improve adaptation economics for the tested model family.",
+    "ai_team_take": "If adapting LLaDA-8B-Instruct for math or code, compare pivot-only supervision with full-sequence SFT and budget-matched diffusion RL, including the cost of selecting pivots.",
+    "limitations": ["Benchmark names, effect sizes, uncertainty estimates, and total compute costs are not supplied.", "The evidence concerns LLaDA-8B-Instruct on math and code benchmarks, not general improvement across models or tasks.", "The sample and rollout counts do not by themselves establish total training cost."]
+  }
+]

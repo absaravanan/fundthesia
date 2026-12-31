@@ -1,0 +1,40 @@
+.....F..                                                                 [100%]
+=================================== FAILURES ===================================
+___________ test_backfill_runs_batches_ingest_jobs_then_the_pipeline ___________
+
+db = <sqlalchemy.orm.session.WorkspaceSession object at 0x11088c440>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1108621e0>
+
+    async def test_backfill_runs_batches_ingest_jobs_then_the_pipeline(db, monkeypatch):
+        from services import cli
+        from services.ingest import discovery_jobs, form_d, fundamentals_sync
+        from services.workflow import engine
+
+        calls = []
+
+        def fake(name):
+            async def f(*a, **k):
+                calls.append(name)
+                return {"ok": name}
+            return f
+
+        monkeypatch.setattr(form_d, "ingest_form_d", fake("form_d"))
+        monkeypatch.setattr(fundamentals_sync, "sync_fundamentals", fake("fundamentals"))
+        monkeypatch.setattr(discovery_jobs, "run_discovery", fake("discovery"))
+
+        async def run_preset(pack, key, **kw):
+            calls.append(f"pipeline:{key}:{kw['params']}")
+            return {"id": "wf1", "status": "succeeded", "cost_usd": 0.0}
+
+        monkeypatch.setattr(engine, "run_preset", run_preset)
+        out = await cli._backfill(30, None, None)
+>       assert calls == ["form_d", "fundamentals", "discovery", "pipeline:frontier.events:{'skip_sync': True}"]
+E       assert ['form_d', 'f..., 'discovery'] == ['form_d', 'f...sync': True}"]
+E
+E         Right contains one more item: "pipeline:frontier.events:{'skip_sync': True}"
+E         Use -v to get more diff
+
+tests/test_m8_m10_gaps.py:671: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_m8_m10_gaps.py::test_backfill_runs_batches_ingest_jobs_then_the_pipeline
+1 failed, 7 passed in 13.59s

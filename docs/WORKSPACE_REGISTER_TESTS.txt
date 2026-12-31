@@ -1,0 +1,62 @@
+...F.................................FF..FFF....                         [100%]
+=================================== FAILURES ===================================
+__________ test_bulk_upserts_and_resolution_pairs_are_workspace_local __________
+tests/test_workspace_register_features.py:89: in test_bulk_upserts_and_resolution_pairs_are_workspace_local
+    with pytest.raises(WorkspaceScopeError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE WorkspaceScopeError
+________________ test_trend_radar_persists_trend_insight_as_of _________________
+tests/test_signals_products.py:126: in test_trend_radar_persists_trend_insight_as_of
+    res = trends.run(db, T)
+          ^^^^^^^^^^^^^^^^^
+services/insights/products/trends.py:96: in run
+    ev = put_evidence(db, producer="code:trend_radar", available_at=as_of, inputs=ev_in,
+services/insights/products/_common.py:47: in put_evidence
+    return evidence.put(db, kind="tool_result", value=value, producer=producer, available_at=available_at,
+services/evidence/store.py:95: in put
+    raise EvidenceError("all parent evidence must have an availability timestamp")
+E   services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+__________________ test_kpis_from_financing_and_daily_series ___________________
+tests/test_signals_products.py:144: in test_kpis_from_financing_and_daily_series
+    assert signals.update_kpis(db, fin) == 3
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/signals.py:43: in update_kpis
+    return kpis.from_financing(db, insight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/kpis.py:91: in from_financing
+    record(db, lab=lab, metric=metric_name, value=value, as_of=at, available_at=at, basis=basis,
+services/insights/products/kpis.py:39: in record
+    feat = fstore.put(db, entity=lab, name=metric, value=value, as_of=as_of, available_at=available_at, unit=unit,
+services/features/store.py:27: in put
+    ev = evidence.put(db, kind="feature", value={"entity": entity, "name": name, "value": value,
+services/evidence/store.py:95: in put
+    raise EvidenceError("all parent evidence must have an availability timestamp")
+E   services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+___________________ test_silence_entity_baseline_and_events ____________________
+tests/test_signals_products.py:252: in test_silence_entity_baseline_and_events
+    assert [s["key"] for s in quiet] == ["person:quiet"] and quiet[0]["median_gap_days"] == 3
+E   AssertionError: assert ([] == ['person:quiet']
+E
+E     Right contains one more item: 'person:quiet'
+E     Use -v to get more diff)
+__________________ test_hiring_intent_maps_themes_to_tickers ___________________
+tests/test_signals_products.py:277: in test_hiring_intent_maps_themes_to_tickers
+    ids = hiring.run(db, T, ["lab:a"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/hiring.py:82: in run
+    evs = [evidence.put(db, kind="quote", value=db.get(SourceItem, i).title or "job posting", source_item_id=i,
+services/evidence/store.py:81: in put
+    raise EvidenceError("quote does not match the pinned source text")
+E   services.evidence.store.EvidenceError: quote does not match the pinned source text
+______________________ test_frontier_snapshot_and_alerts _______________________
+tests/test_signals_products.py:301: in test_frontier_snapshot_and_alerts
+    assert "x/model-x" in snap["frontier"] and "anthropic/claude-sonnet-5-5" not in snap["frontier"]
+E   AssertionError: assert ('x/model-x' in [])
+=========================== short test summary info ============================
+FAILED tests/test_workspace_register_features.py::test_bulk_upserts_and_resolution_pairs_are_workspace_local
+FAILED tests/test_signals_products.py::test_trend_radar_persists_trend_insight_as_of
+FAILED tests/test_signals_products.py::test_kpis_from_financing_and_daily_series
+FAILED tests/test_signals_products.py::test_silence_entity_baseline_and_events
+FAILED tests/test_signals_products.py::test_hiring_intent_maps_themes_to_tickers
+FAILED tests/test_signals_products.py::test_frontier_snapshot_and_alerts - As...
+6 failed, 42 passed in 28.02s

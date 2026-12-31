@@ -1,0 +1,222 @@
+                                                                   BIT Defensive                                                               Statements as of 30.10.2026
+
+
+                                                                   Growth R-II (EUR)
+Factsheet | Marketing information                                  WKN: A3EKR3               ISIN: DE000A3EKR38
+
+
+
+
+Fund details                                                       Investment strategy
+                                                                   The BIT Defensive Growth fund is an actively and independently from a benchmark managed
+Fund assets                                     20.5 M EUR
+                                                                   equity fund that invests in technology companies globaly. Through investments in global
+Fund type / legal form                                  UCITS      technology stocks, the Fund aims to achieve positive performance over the recommended
+                                                                   investment horizon of at least five years. The flexible investment approach adapts to dynamic
+Fund domicile                                      Germany         market conditions in the Fund's relevant sectors. The Fund’s investment team works with a
+                                                                   structured investment process that incorporates classic, bottom-up fundamental analysis and
+Inception date                                  28.06.2024         innovative use of alternative data sources to assess the value of a stock. At any given time, the
+                                                                   Fund holds a small number of securities that the fund manager believes have the potential to
+Fund manager                            BIT Capital GmbH           multiply in value over the next few years. The portfolio is expanded with carefully selected
+                                                                   securities from our research longlist that exhibit positive correlation characteristics and uses a
+Fund admin                                   HANSAINVEST           hedge overlay with derivatives for risk management.
+
+Custodian                        DONNER & REUSCHEL
+
+Term                                              Open end
+
+SFDR classification                                   Article 8
+
+
+
+                                                                   Performance since inception1
+
+Conditions
+Minimum investment                                       None
+Min.top up
+                                                         None
+investment
+Registration for sale                            DE, AT, CH
+
+Restrictions                                             None
+
+Management fee                                    1.67% p.a.
+                               Up to 10% over a hurdle
+Performance fee                   rate of 7% with High
+                                       Watermark p.a.              Rolling 12-months performance1
+Ongoing costs                                      2.0% p.a.
+
+Liquidity                                                Daily
+
+Use of income                                Accumulating
+
+Subscription fee                                        5.00%
+
+Redemption fee                                           None
+
+
+
+
+SRI - Risk Indicator                                               Performance & Risk Metrics1
+Recommended holding                                    5 Years                         MTD           2026 YTD         1 Year         3 Years         5 Years     Since inception
+
+                                                                   Performance
+Typically lower return and lower risk                                                 -3.4%           -7.1%          -16.8%             -               -            27.3%
+                                                                   (cumulative)
+    1       2        3          4        5        6        7       Performance
+                                                                                         -              -               -               -               -            10.9%
+                         Typically higher return and higher risk   p.a.
+
+                                                                   Volatility p.a.    18.3%           23.1%           22.5%             -               -            20.1%
+
+                                                                   Sharpe ratio          -              -             neg.              -               -             0.4
+
+
+                                                                   1Source: HANSAINVEST, own calculations; notes: All data is provided in EUR as of the share class launch date.
+
+                                                                   Fund performance is reported after fees. Past performance is no guarantee of future results. Statements as
+                                                                   of 30.10.2026
+
+
+                                                                                                                                                                             1 |3
+                                            BIT Defensive                                                         Statements as of 30.10.2026
+
+
+                                            Growth R-II (EUR)
+Factsheet | Marketing information           WKN: A3EKR3             ISIN: DE000A3EKR38
+
+
+
+
+Portfolio details                           Commentary as of 31.10.2026
+Top 102                                     In October, concerns over the financing of the AI infrastructure build-out triggered a broad
+                                            rotation out of the sector and into safer assets. Investors focused on whether companies could
+Amazon                               8.5%   sustain the rapidly rising capital expenditure and debt required for data center expansion. The
+                                            rotation accelerated further as leading AI labs reported slowing growth rates. The market
+IREN                                 8.3%   showed little differentiation: highly leveraged companies with weaker funding profiles sold off
+                                            alongside fundamentally sound businesses. Safe-haven assets, by contrast, were in demand: the
+TSMC                                6.0%    yield on 10-year US Treasuries fell from 5.3% to 4.9%, the US dollar strengthened and defensive
+                                            consumer stocks advanced.
+Silicon Motion                       3.9%
+                                            Given our exposure across the AI infrastructure value chain, the fund was significantly affected
+PepsiCo                              3.4%   by this rotation, particularly through data center operators and memory manufacturers.
+                                            Positions in defensive consumer and healthcare stocks provided some stability. In addition, the
+Lumentum                             3.4%   systematic options overlay and stronger US dollar cushioned the decline, leaving the fund with a
+                                            smaller drawdown than the broader technology market.
+Walmart                              3.2%
+
+T-Mobile US                          3.1%   In our view, the lack of differentiation within the AI sector is creating opportunities. We are
+                                            selectively adding to positions where demand is underpinned by ongoing investment and funding
+Costco                               3.1%   is not reliant on favorable capital-market conditions. Over the coming months, we expect the
+                                            market to differentiate more clearly between these groups, while rising AI token consumption
+Automatic Data Processing            3.1%   continues to drive demand for compute, memory, networking and power.
+
+
+
+
+Asset classes2                              Region Allocation (excl. Cash & Derivatives)2
+Equity                              98.4%
+                                                                                         United States                 69.9%
+Cash & Derivatives                   1.6%                                                RoW                           23.9%
+                                                                                         Europe                         6.1%
+
+
+
+
+Currencies2                                 Sector Allocation (excl. Cash & Derivatives) 2
+USD                                 93.4%
+                                                                                         Information Technology        48.6%
+EUR                                 6.6%                                                 Consumer Staples              14.9%
+                                                                                         Consumer Discretionary         13.1%
+                                                                                         Health Care                   10.4%
+                                                                                         Communication Services         5.9%
+                                                                                         Financials                     4.0%
+                                                                                         Industrials                     3.1%
+
+
+
+
+Number of positions2                  48
+
+
+
+                                            2The values shown are subject to change and refer to 30.10.2026
+
+
+
+Source: BIT Capital GmbH
+                                                                                                                                         2|3
+                                                        BIT Defensive                                                       Statements as of 30.10.2026
+
+
+                                                        Growth R-II (EUR)
+Factsheet | Marketing information                       WKN: A3EKR3           ISIN: DE000A3EKR38
+
+
+
+
+Contact details                                         Opportunities & Risks
+sales@bitcap.com                                        Opportunities: Technology stocks have high return potential in the long term. With a successful
+                                                        selection of individual stocks, there is the opportunity to generate additional returns through
+                                                        active management.
+Disclaimer                                              Risks: The fund actively invests in high-growth technology companies and may therefore be
+This is a marketing material.                           subject to relevant fluctuations in value. The fund is managed independently from a benchmark.
+Please read the prospectus and the key                  The sector may underperform relative to the market. General, geographic and geopolitical
+information document (PRIIPs KID) before making a       country risks, as well as currency risks, may negatively impact performance. Although the fund
+final investment decision. Legal basis of the
+investment in the fund is the PRIIPs KID, the
+                                                        aims for positive performance, this cannot be guaranteed. The financial instruments explained
+currently valid prospectus, the most recent             in more detail in the fund documents involve significant risks up to the complete loss of the
+audited annual report and the most recent               invested capital. However, the investor's risk is limited to the amount invested. Investors should
+unaudited semi-annual report. The aforementioned        have understood these risks before making an investment decision to invest. Investments in this
+documents are available free of charge in German        fund are suitable for investors with a long investment horizon and a corresponding willingness
+from HansaInvest (Hanseatische Investment-              and ability to take risks. A Hedge-Overlay with derivatives can reduce the risks of the stock
+GmbH), Kapstadtring 8, 22297 Hamburg (check             portfolio. However, itself it bears costs, liquidity and basis risks. Furthermore, it can limit
+https://fondswelt.hansainvest.com/de/fondswelt/
+fondsuebersicht). Risks can be found in the
+                                                        potential gains and lead to losses.
+prospectus. The PRIIPs KID must be made available
+prior to the investment. The tax treatment depends      Please read the sales prospectus, mainly the risk information within the sales prospectus, to
+on the individual circumstances of each investor.       overview all opportunities and risks.
+This marketing material is for information purposes
+only and does not constitute a solicitation to buy or
+sell shares of the fund. In particular, the recipient
+is recommended, if necessary with the assistance
+of an advisor, to check the information with regard
+to its compatibility with one owns personal
+circumstances, legal, regulatory, tax and other
+consequences. No assurance can be made that the
+investment objectives will be achieved. This            BIT Capital - Berlin Investment Technologies
+marketing material is directed exclusively to
+interested parties in countries in which the fund is    BIT Capital is an asset manager combining the expertise of an industry leader in asset
+authorized for public distribution.                     management with the agility and drive of a young technology company. The actively managed
+                                                        equity and crypto funds empower investors to benefit from both mass-market potential of
+The fund was established under German law and is        established technologies and the high growth potential of emerging technologies and their
+authorized for distribution in Germany, Austria and
+                                                        adoption leaps. At BIT Capital analysts and algorithms wotk together as a team, where humans
+Switzerland. The fund may not be publicly offered
+for sale in the United States of America or for the     and technology complement and enhance each other.
+benefit of U.S. persons.                                The experienced BIT Capital team comprises 40 professionals includes a 20-person investment
+                                                        team made up of financial market experts, sector specialists, data engineers and software
+Past performance, simulations or forecasts are not      developers. With its investment products, BIT Capital offers investors the opportunitiy to
+a reliable indicator for future performance. The        participate in the future growth of an increasingly technologized world. Driven by our core
+gross performance according to the BVI method           philosophy "Ahead of the Curve" - we position ourselves to be where megatrends and major
+does not take into account the costs charged on
+                                                        investment opportunities of the future already taking shape.
+issuance and redemption of shares (subscription
+fee and redemption fee) and fees incurred during        In doing so, the BIT Capital Team navigates the constantly evolving landscape of complex
+the holding period (e.g. transaction costs). If an      technology sectors and identifies tomorrow's industry leaders at an early stage for its investors.
+investor wants to invest shares for EUR 1,000.00,
+with a subscription fee of 5% the investor must pay
+EUR 1,050.00. The investor may incur custody costs
+and other costs, which reduce the performance. It
+should be noted that the value of the acquired
+shares may fluctuate due to fluctuation in the
+underlying investments of the fund and the listing
+of the securities.
+
+
+
+
+                                                                                                                                                     3| 3
+

@@ -1,0 +1,8 @@
+name: frontier.morning_note
+description: PM and AI-team morning notes (note_writer over a prefetched evidence pack; lint; code footnotes).
+clock: {mode: live, window_days: 1}
+schedule: "0 6 * * 1-5"
+caps: {budget_usd: 0.5}
+steps:
+  - {id: investment, block: products.note, params: {audience: investment}}
+  - {id: ai_team, block: products.note, params: {audience: ai_team}}

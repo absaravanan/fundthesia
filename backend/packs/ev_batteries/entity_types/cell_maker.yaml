@@ -1,0 +1,4 @@
+name: cell_maker
+description: Battery cell manufacturer
+kg_node: private_company
+fields: {region: string, chemistries: list, capacity_gwh: number}

@@ -1,0 +1,15 @@
+{
+  "specialist_evidence_id": "ev-09302c74f49caa34740ce042d774f07c3a311535ad917ff11503088b65293366",
+  "authorized_operational_citations_readable": true,
+  "withdrawn_source_denied": true,
+  "source_restored_exactly": true,
+  "restored_read_succeeds": true,
+  "denial": {
+    "detail": {
+      "error": "evidence is unavailable under current source access",
+      "code": "not_found",
+      "retry": "never"
+    }
+  },
+  "synthetic_only": true
+}

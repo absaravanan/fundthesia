@@ -1,0 +1,142 @@
+{
+  "workspace_id": "ws_5d91ed4f0be14650",
+  "chat_id": "chat_1f6f265be8464786b5b4b64e01c8ddf9",
+  "draft_id": "draft_d5253b0572794597",
+  "chat_origin_and_focus_retained": true,
+  "actual_supervisor_answer": "The selected evidence states that, for the fictional quarter July\u2013September 2026, Fictional Company Alpha reports an operating margin of 16 percent, and it explicitly labels this as synthetic acceptance data rather than a real company result [ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1]. The prior expectation it is being compared against is **missing** from this selected evidence: no recorded prior operating-margin assumption, expectation record, or comparison value appears in the row, so the size and direction of any difference cannot be established from the selected context alone [ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1].",
+  "one_task_prompt_completed": true,
+  "private_draft_selected_source_ids": [
+    "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+  ],
+  "publication_performed": false,
+  "terminal_cancel_preserved": "completed",
+  "source_withdrawal_hides_context_and_answer": true,
+  "source_restoration_restores_context": true,
+  "other_owner_conversation_and_progress_denied": true,
+  "cross_workspace_context_denied": true,
+  "monitor_ids": [
+    "fu_ce08d320b9fb496f",
+    "fu_9c62876b50f5421a",
+    "mon_92f9f3ccc90842fb"
+  ],
+  "monitor_types": [
+    "finding_match",
+    "follow_up",
+    "structured_condition"
+  ],
+  "structured_condition_summary": {
+    "id": "mon_92f9f3ccc90842fb",
+    "type": "structured_condition",
+    "title": "[Sample data] UX dated event condition",
+    "definition": "[Sample data] Fictional Company Alpha: sample_ux_acceptance_event recorded as occurred effective no later than 2026-11-20T08:18:42.112405+00:00",
+    "lifecycle": "active",
+    "result": {
+      "rearm": false,
+      "reason": "missing_event_evidence",
+      "status": "unknown",
+      "input_ids": [],
+      "explanation": "No eligible recorded event evidence is available. Absence of evidence does not prove the event failed.",
+      "evidence_ids": [],
+      "sample_inputs": false
+    },
+    "privacy": "private",
+    "last_check": "2026-11-18T08:18:42.327863+00:00",
+    "next_check": null,
+    "cadence_due_at": "2026-11-18T09:18:42.327863+00:00",
+    "timing_note": "Cadence is a target; the next worker check is not guaranteed.",
+    "evidence": [],
+    "due_at": null,
+    "url": "/intel/watch?view=conditions&monitor_id=mon_92f9f3ccc90842fb"
+  },
+  "baseline": {
+    "as_of": "2026-11-18T08:18:42.472215+00:00",
+    "scope": "Your own workspace investigations only",
+    "contextual_investigations": 2,
+    "saved_finding_drafts_from_context": 1,
+    "published_selected_findings": 0,
+    "time_to_understand": null,
+    "evidence_inspection": null,
+    "action_predictability": null,
+    "privacy_understanding": null,
+    "monitor_semantics_understanding": null,
+    "numeric_targets": null,
+    "qualification": "Derived workflow counts are a baseline, not evidence of research value or comprehension. Time to understanding, evidence inspection and the three comprehension measures need observed usability sessions. No numeric target is set before those measurements. Saved reports and investment revisions have separate lifecycles and are not counted as finding drafts."
+  },
+  "provider_calls_during_api_verification": 0,
+  "unit_tests_run": false,
+  "schema_migration": false,
+  "optimizations": false,
+  "remaining_verification": [],
+  "retained_context_copy_masked_on_source_withdrawal": true,
+  "raw_source_quote_not_returned_when_withdrawn": true,
+  "source_metadata_restored_exactly": true,
+  "final_read_checks": {
+    "exact_turn_answer_projected": true,
+    "portfolio_origin_snapshot_and_back_link_preserved": true,
+    "filtered_empty_state_verified": true,
+    "historical_baseline_excludes_future_chats": true,
+    "configured_directory_record_read_model": true,
+    "directory_record_id": "organization:14df74fe",
+    "original_public_bit_chat_still_readable": true,
+    "main_preview_new_endpoints_served": true,
+    "liability_eur_minor": 344,
+    "cap_eur_minor": 1000,
+    "main_mode": "cache_only",
+    "no_schedules_or_collection_activated": true
+  },
+  "task_acceptance": "docs/PRODUCT_UX_TASK_ACCEPTANCE.json",
+  "status": "Locally implemented and functionally verified; human usability and broader release gates remain open.",
+  "browser_checks": [
+    "Grouped navigation in main and rehearsal with fixed section names",
+    "Finding to contextual Research with editable focus and private scope",
+    "Actual configured supervisor answer with a missing-input qualification",
+    "Selected quote saved to private draft; no publication",
+    "Native task result link and human summary",
+    "Generated Directory identifier hidden in Advanced; generic configured record created",
+    "Monitoring types, filters and creation chooser",
+    "Finding draft type filter",
+    "Report purpose/privacy/status and collapsed nonblocking checks",
+    "Legacy Directory URL and query filter preserved through settled browser Back/Forward",
+    "First-use guidance and private derived baseline",
+    "Main scoped Trends preview excluded an unrelated focus pattern"
+  ],
+  "screenshots": [
+    "/private/tmp/fundthesia-ux-private-draft.png",
+    "/private/tmp/fundthesia-product-ux-overview.png",
+    "/private/tmp/fundthesia-product-ux-research.png"
+  ],
+  "trends_acceptance": [
+    "docs/PRODUCT_UX_TRENDS_MAIN_ACCEPTANCE.json",
+    "docs/PRODUCT_UX_TRENDS_SYNTHETIC_ACCEPTANCE.json"
+  ],
+  "main_invariants": {
+    "original_frozen_report_hashes_preserved": true,
+    "workspace_configuration_revision": 7,
+    "mode": "cache_only"
+  },
+  "limitations": [
+    "The initial broad investigation hit the existing round limit; a fresh bounded selected-evidence run completed after the handoff fix. Unattended reliability is not claimed.",
+    "No shared finding was published during acceptance. Original verification/review/sharing controls were preserved; private save did not publish.",
+    "Usability/comprehension measures need observed human sessions; numeric targets remain unset.",
+    "Mobile viewport was not independently resized; browser verification used the existing desktop viewport.",
+    "No production deployment or broader PM release-gate completion is claimed."
+  ],
+  "production_ui_build": true,
+  "targeted_ruff": true,
+  "rendered_layout": {
+    "existing_viewport": "1280x720",
+    "response_viewport_height_px": 295.7109375,
+    "context_collapses_after_chat_starts": true,
+    "portfolio_controls_collapsible": true,
+    "response_and_save_action_visually_checked": true,
+    "original_multiline_ather_composer_preserved": true,
+    "outer_page_does_not_need_to_scroll_for_the_composer": true
+  },
+  "evidence_after_cutoff_denied": true,
+  "verification_scope": {
+    "other_owner_checks": "Original API service functions under an alternative actor scope; no new member/token or role was granted.",
+    "source_withdrawal": "Actual HTTP retrieval masked both context copies and assistant response, then restored access after exact fixture metadata restoration.",
+    "publication": "Private save verified; no shared publication or independent review was performed.",
+    "rendering": "Existing desktop viewport, real navigation/history and saved rendered screenshots."
+  }
+}

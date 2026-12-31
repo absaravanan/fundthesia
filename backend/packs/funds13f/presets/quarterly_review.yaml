@@ -1,0 +1,7 @@
+name: funds13f.quarterly_review
+description: Quarterly peer-fund review (13F by filing date) with the BIT position-change proxy.
+clock: {mode: live, window_days: 120}
+schedule: "0 8 16 2,5,8,11 *"
+steps:
+  - {id: ingest, block: funds13f.ingest}
+  - {id: review, block: funds13f.review, depends_on: [ingest]}

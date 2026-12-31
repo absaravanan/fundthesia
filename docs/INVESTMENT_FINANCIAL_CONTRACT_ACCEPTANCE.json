@@ -1,0 +1,54 @@
+{
+  "schema": "investment-financial-response-contract/v1",
+  "database": "fundthesia_investment_launcher_20261117",
+  "tag": "1055bab1",
+  "checks": [
+    "Real definition/observation/expectation/comparison writes and retries satisfy typed response models; monetary inputs and exact signed delta retain 12 decimal places as strings",
+    "Current metrics legacy array validates across 16 eligible rows",
+    "Current observations legacy array validates across 72 eligible rows",
+    "Current expectations legacy array validates across 45 eligible rows",
+    "Current comparisons legacy array validates across 17 eligible rows",
+    "Current observations cursor pages retain typed items, nullable cursor, acquired cutoff and unavailable count",
+    "Current expectations cursor pages retain typed items, nullable cursor, acquired cutoff and unavailable count",
+    "Current comparisons cursor pages retain typed items, nullable cursor, acquired cutoff and unavailable count",
+    "Exact readers retain revision/cutoff metadata; another administrator remains unable to read private monetary inputs",
+    "OpenAPI documents success models for all core financial read/write routes and serializes response decimals as strings"
+  ],
+  "records": {
+    "metric": "sample_contract_1055bab1",
+    "observation": "obs_28a6839e12fd44fc",
+    "expectation": "exp_ccfba32def284dd1",
+    "comparison": "cmp_85dc01eea98d4226"
+  },
+  "status": "passed",
+  "verified_at": "2026-11-17T16:52:47.126875+00:00",
+  "source_fingerprints": {
+    "backend/services/investments/metric_contracts.py": "1f0e597e46414fc14c52c0ea2e7afd52ce170e334f851bfab7172ef2b806e807",
+    "backend/api/intel/investment_metrics.py": "c7599815ddb7a591529f765c3fb9492a753d36864d701fafa347f9263284cc49",
+    "scripts/generate-investment-metric-types.py": "403064550ccb4b9b96ac51543e7b5b614d9f5a124c40bbecdc67924ab57a9241",
+    "ui/src/components/investments/metricContracts.ts": "6e171913296b2cd2cffab58b02ac5ff7b9ee1554cffb1fbcc315f229a4720d6d",
+    "ui/src/components/investments/FinancialMetrics.tsx": "ec8d3403d23a5fe89e6e0fd8b32ab75a8fd407bfdc924533e866ed6a68f2f2a1"
+  },
+  "validation": [
+    "Backend serialization schemas generate the committed TypeScript contracts",
+    "Generation --check confirms no contract drift",
+    "Production frontend build passed",
+    "Targeted Ruff passed",
+    "Actual typed API reads/writes, retries, exact decimal values and OpenAPI checked",
+    "No unit tests added or run"
+  ],
+  "live_pilot": {
+    "database": "fundthesia_investments_dev_20261116",
+    "migration_head": "0059_event_receipts",
+    "launcher_session": 32172,
+    "typed_routes_and_openapi_verified": true,
+    "original_reports_settings_financial_counts_unchanged": true,
+    "no_financial_mutations": true
+  },
+  "generation_command": "/private/tmp/ather-workspace-venv/bin/python scripts/generate-investment-metric-types.py --check",
+  "limits": [
+    "Core metric definition/observation/expectation/comparison success responses and their exact/legacy/page readers; finding-specific composite previews retain their separate response contract",
+    "Source authorization and compatibility remain checked by services before response validation",
+    "No financial formulas, accepted data, navigation or database schema changed"
+  ]
+}

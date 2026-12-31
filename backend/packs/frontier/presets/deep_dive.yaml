@@ -1,0 +1,9 @@
+name: deep_dive
+description: Deep-dive memo — orchestrated analysts (<=3, fan-out), bull/bear in shadow, memo writer with grader loop.
+clock: {mode: live, window_days: 30}
+caps: {max_fan_out: 3, budget_usd: 1.5}
+steps:
+  - {id: scope, block: dd.scope}
+  - {id: analysts, block: dd.analyst, input_from: scope, fan_out: true}
+  - {id: debate, block: dd.debate, input_from: analysts}
+  - {id: memo, block: dd.memo, input_from: debate}

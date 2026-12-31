@@ -1,0 +1,22 @@
+{
+  "workspace_id": "ws_72496b45594b4099",
+  "workspace_slug": "bit-public-agent-46ca631f",
+  "fund_id": "fund:bit_global_technology_leaders_r_i",
+  "fund_name": "BIT Global Technology Leaders R-I (EUR)",
+  "snapshot_id": "psn_078a4e89d9814bf0",
+  "thesis_id": "thesis:bit_public_coverage",
+  "finding_id": "ins_1a7c9e0c7c6c4819",
+  "evidence_ids": [
+    "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+  ],
+  "source_url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+  "original_pdf_sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "disclosure_as_of": "2026-10-30",
+  "known_weight_fraction": "0.561",
+  "provider_data": "Only public fund identifiers, ten holdings/weights, selected source cells and generated review text; no private main-workspace records or memories",
+  "provider_approval": "User explicitly approved public BIT data only to configured OpenRouter DeepSeek within EUR 10",
+  "cap_eur_minor": 1000,
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "navigation_defaults_unchanged": true,
+  "main_workspace_untouched": true
+}

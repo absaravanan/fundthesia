@@ -1,0 +1,4 @@
+name: miner
+description: Battery-metal miner or refiner
+kg_node: issuer
+fields: {region: string, chemistries: list, capacity_gwh: number}

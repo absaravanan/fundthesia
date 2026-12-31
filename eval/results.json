@@ -1,0 +1,39 @@
+{
+  "cohort_counts": {
+    "accepted_random30": 30,
+    "terminal_intake20": 20,
+    "unresolved10": 10,
+    "investment_top10": 10,
+    "investment_random10": 10,
+    "ai_team_top10": 10,
+    "ai_team_random10": 10
+  },
+  "unique_review_items": 94,
+  "top_random_overlap": {
+    "investment": [],
+    "ai_team": []
+  },
+  "status": "awaiting_review",
+  "review_provenance": null,
+  "metrics": null,
+  "format": "assignment-blinded-pilot/v1",
+  "inputs": {
+    "frozen": {
+      "path": "eval/frozen.json",
+      "sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c"
+    },
+    "selection": {
+      "path": "eval/private-selection.json",
+      "sha256": "c07c150db91503586fd5d4db6c08d076e2e2f1b01f363da53d9f036e8851fda5"
+    },
+    "labels": {
+      "path": "eval/labels.csv",
+      "sha256": "17e4c21128a626fac30b98243f89eb5c06b4e1390571c6efa58be9917158869f"
+    },
+    "protocol": {
+      "path": "eval/protocol.md",
+      "sha256": "627b429b9f58b499f753f7ad1a9e8c157e7be29c44c7b42c68e7327bd7078e99"
+    }
+  },
+  "scorer_sha256": "14efdd440f0edd18b3942137974f7ddb405a3524438ffe484db0db8204e7f0f4"
+}

@@ -1,0 +1,36 @@
+{
+  "format": "synthetic-scorer-contract-check/v1",
+  "scope": "Fabricated in-memory fixtures only; NOT research results, human labels, or measured model quality. No evaluation labels modified.",
+  "passed": true,
+  "checks": [
+    "blank template awaits review",
+    "support 27 supported /1 partly /1 unsupported /1 unclear gives 27/29 resolved and [27/30,28/30] bounds",
+    "NA actions excluded: 10 NA yields denominator0 and null rate",
+    "action yes/no/NA/unclear gives denominator3, resolved1/2, bounds[1/3,2/3]",
+    "zero random baseline yields null lift ratio and difference0",
+    "duplicate",
+    "missing",
+    "partial",
+    "invalid_value",
+    "mixed_provenance",
+    "tampered_seed",
+    "tampered_top",
+    "CLI tampered frozen-file SHA returns exit2/invalid/nullmetrics"
+  ],
+  "scorer_sha256": "14efdd440f0edd18b3942137974f7ddb405a3524438ffe484db0db8204e7f0f4",
+  "protocol_sha256": "627b429b9f58b499f753f7ad1a9e8c157e7be29c44c7b42c68e7327bd7078e99",
+  "blank_template_check": {
+    "review_rows": 94,
+    "all_ratings_blank": true,
+    "result_status": "awaiting_review",
+    "metrics": null,
+    "frozen_sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c",
+    "selection_seed_and_all_seven_cohorts_verified": true,
+    "render_only_rebind": "Validated again after verbatim source rendering; original review items and blank labels unchanged per rendering-correction.json."
+  },
+  "clean_archive_reproduction": {
+    "commit": "a3982fc5a2b9c9900f9f18aa6027ed60170dacbf",
+    "result": "identical awaiting_review result, all archived evaluation files byte-identical to working copies",
+    "scope": "Fresh temporary extraction of committed eval/ and scorer/sampler scripts; no database or model API used."
+  }
+}

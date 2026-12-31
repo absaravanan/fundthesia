@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "workflow_record": "evstudy_3aed71c46cb35eacf561cbfb",
+  "forecast_audit_record": "evstudy_b8affd2bac6aa3bc5d61e2d2",
+  "exact_artifacts_retained": true,
+  "human_observations_created": false,
+  "prospective_forecasts_created": false,
+  "return_backtest_run": false,
+  "reimport_created_records": 0,
+  "backend_tests_passed": 4,
+  "ui_tests_passed": 2,
+  "independent_scoring_checks_passed": 124,
+  "clean_runtime_build": "passed",
+  "admin_browser_verified": true,
+  "workflow_proxy_visible": true,
+  "forecast_blockers_visible": true,
+  "responsive_horizontal_overflow": false,
+  "clean_archive_reproduction": "eval/workflow/reproduction.json"
+}

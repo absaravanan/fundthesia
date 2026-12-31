@@ -1,0 +1,49 @@
+# Disposable browser-test API. The normal preview/database remain untouched.
+name: fundthesia-e2e
+services:
+  api:
+    image: fundthesia-backend:ui-preview
+    container_name: fundthesia-e2e-api
+    command: ["sh", "-c", "cd /source && alembic upgrade head && exec uvicorn main:app --app-dir /source --host 0.0.0.0 --port 8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier_e2e
+      INTERACTIVE_QUEUE: interactive
+      LLM_MODE: cache_only
+      EMBED_BACKEND: hash
+      BOOTSTRAP_ON_START: "0"
+      AUTH_COOKIE_SECURE: "0"
+      DATA_ROOT: /data/files
+      BLOB_DIR: /data/files/blobs
+    ports: ["127.0.0.1:8002:8000"]
+    volumes:
+      - ./backend:/source:ro
+      - ./data/e2e:/data
+    networks: [database]
+  worker:
+    image: fundthesia-backend:ui-preview
+    pull_policy: never
+    container_name: fundthesia-e2e-worker
+    command: ["sh", "-c", "cd /source && exec python worker.py"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier_e2e
+      INTERACTIVE_QUEUE: interactive
+      LLM_MODE: cache_only
+      EMBED_BACKEND: hash
+      BOOTSTRAP_ON_START: "0"
+      AUTH_COOKIE_SECURE: "0"
+      DATA_ROOT: /data/files
+      BLOB_DIR: /data/files/blobs
+      WORKER_QUEUES: interactive,pipelines
+      WORKER_CONCURRENCY: "2"
+      WORKER_MIGRATE: "0"
+    volumes:
+      - ./backend:/source:ro
+      - ./data/e2e:/data
+    networks: [database]
+    restart: unless-stopped
+    depends_on: [api]
+
+networks:
+  database:
+    external: true
+    name: ${APP_NETWORK_NAME:-frontier-intel_default}

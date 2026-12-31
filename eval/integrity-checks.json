@@ -1,0 +1,64 @@
+{
+  "status": "passed_with_documented_partial_blinding",
+  "frozen_sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c",
+  "database": "restored immutable public demo5435",
+  "unique_review_items": 94,
+  "findings_checked": 64,
+  "unique_sources_checked": 128,
+  "quote_checks": 374,
+  "full_text_and_source_hash_parity": true,
+  "status_revision_claim_entity_parity": true,
+  "quote_availability_within_cutoff": true,
+  "ranking": [
+    {
+      "audience": "investment",
+      "top10_matches_actual_api_ordered_subset": true,
+      "pages_read": 1,
+      "cohort_count": 1833,
+      "scope": "temporally eligible historical cohort, not global/live feed top10"
+    },
+    {
+      "audience": "ai_team",
+      "top10_matches_actual_api_ordered_subset": true,
+      "pages_read": 1,
+      "cohort_count": 1744,
+      "scope": "temporally eligible historical cohort, not global/live feed top10"
+    }
+  ],
+  "reviewer_watchlist_mutes_empty": true,
+  "human_quality_metrics": null,
+  "model_calls": 0,
+  "observed_at": "2026-11-29T08:20:29.878100+00:00",
+  "selection_sha256": "c07c150db91503586fd5d4db6c08d076e2e2f1b01f363da53d9f036e8851fda5",
+  "protocol_sha256": "627b429b9f58b499f753f7ad1a9e8c157e7be29c44c7b42c68e7327bd7078e99",
+  "scorer_sha256": "14efdd440f0edd18b3942137974f7ddb405a3524438ffe484db0db8204e7f0f4",
+  "structured_priority_score_rationale_membership_fields_absent": true,
+  "verbatim_action_parity": true,
+  "blinding_limitation": "Verbatim retained next actions may reveal routing destinations; no full free-text blinding claimed.",
+  "seeded_draws_independently_reproduced": true,
+  "cohort_sizes": {
+    "accepted_random30": 30,
+    "terminal_intake20": 20,
+    "unresolved10": 10,
+    "investment_top10": 10,
+    "investment_random10": 10,
+    "ai_team_top10": 10,
+    "ai_team_random10": 10
+  },
+  "labels_blank": true,
+  "metric_denominators": "30 accepted; 20 excluded; 10 unresolved; 10 top and 10 random separately for each audience. Overlap deduplicated to 94 review items, never pooled.",
+  "quality_status": "awaiting_human_review",
+  "source_only_publication_window_checked": true,
+  "immutable_source_capture_cutoff_checked": true,
+  "code_inventory_limitation": "Read-only sampler imported two disclosed dirty modules (verify/citations.py, workspaces/settings.py). Ranking common.py/feed.py byte-identical to clean 5b9fcde and actual clean API subset order verified.",
+  "metadata_rebind": {
+    "at": "2026-11-29T08:25:58.181003+00:00",
+    "prior_frozen_sha256": "827ec82c2d26526f0c1b24ff625a94bbf0448cd1770d117636ed7b468b790399",
+    "reason": "Rendering-only literal source blocks; original API/lineage audit timestamp retained.",
+    "review_items_sha256": "11eedba05dd2ef6be2e188f9f026273c4e3c78d062caa63aec73b1f206e330f4",
+    "review_items_hash_serialization": "json.dumps(review_items, sort_keys=True), default ASCII and separators",
+    "labels_sha256": "17e4c21128a626fac30b98243f89eb5c06b4e1390571c6efa58be9917158869f",
+    "literal_source_files_verified": 128,
+    "new_api_calls": 0
+  }
+}

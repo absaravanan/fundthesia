@@ -1,0 +1,14 @@
+type: postgres
+auth: username + password (encrypted); sessions are opened read-only with a 60s statement timeout
+rate_limits:
+  - scope: per database
+    limit: one connection per sync
+    tag: A
+cursor: per table, max(cursor column) committed after each batch
+catalog: tables, views, materialized views; columns, types, nullability, defaults, comments, primary/foreign keys, row estimates, size
+reads: opt-in per table (catalog streams start disabled)
+cost: free
+terms: >
+  Internal database owned by the operator: read-only sessions, least-privilege credentials kept in the Fernet
+  secret store. No third-party terms; the operator is responsible for the data's own licence and personal-data
+  basis.

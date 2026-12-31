@@ -1,0 +1,15 @@
+# Capability profile. C confirmed / O observed / S secondary / U unverified / A assumption.
+type: site_map
+auth: none
+rate_limits:
+  - scope: per host
+    limit: "1 req/s"
+    tag: A
+    note: robots.txt crawl-delay wins when larger; a sitemap diff is a handful of requests per week
+cursor: snapshot of path prefixes per domain
+backfill: none (first run is a silent baseline)
+cost: free
+terms: Obeys robots.txt (shared cache); bounded crawl only when no sitemap exists (depth 2, <= max_pages)
+failure_modes:
+  - no sitemap -> bounded same-host crawl
+  - robots disallow -> URL skipped

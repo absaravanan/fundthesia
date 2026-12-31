@@ -1,0 +1,7 @@
+id: albemarle_ir
+connector_type: rss
+entity: ev:albemarle
+trust: official
+schedule: "0 */6 * * *"
+enabled: true
+config: {feeds: ["https://investors.albemarle.com/rss/news-releases.xml"]}

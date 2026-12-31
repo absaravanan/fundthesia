@@ -1,0 +1,13 @@
+# Peer filers (13F). BIT Capital's own CIK is included for the position-change proxy (research/11 §4); `own: true`
+# marks it. Peers are well-known tech-heavy managers; CIKs are the filer CIKs on EDGAR (verify against
+# https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=<cik> before enabling a connection).
+- {id: fund:bit_capital_13f, type: fund, name: BIT Capital GmbH (13F), cik: "2053305", tier: 1, own: true,
+   channels: [{type: edgar, connector_type: edgar, config: {ciks: ["2053305"], thirteenf_ciks: ["2053305"], form_types: ["13F-HR", "13F-HR/A"]}}]}
+- {id: fund:ark_invest_13f, type: fund, name: ARK Investment Management LLC (13F), cik: "1697748", tier: 2,
+   channels: [{type: edgar, connector_type: edgar, config: {thirteenf_ciks: ["1697748"], form_types: ["13F-HR", "13F-HR/A"]}}]}
+- {id: fund:coatue_13f, type: fund, name: Coatue Management LLC (13F), cik: "1135730", tier: 2,
+   channels: [{type: edgar, connector_type: edgar, config: {thirteenf_ciks: ["1135730"], form_types: ["13F-HR", "13F-HR/A"]}}]}
+- {id: fund:tiger_global_13f, type: fund, name: Tiger Global Management LLC (13F), cik: "1167483", tier: 2,
+   channels: [{type: edgar, connector_type: edgar, config: {thirteenf_ciks: ["1167483"], form_types: ["13F-HR", "13F-HR/A"]}}]}
+- {id: fund:baillie_gifford_13f, type: fund, name: Baillie Gifford & Co (13F), cik: "1088875", tier: 2,
+   channels: [{type: edgar, connector_type: edgar, config: {thirteenf_ciks: ["1088875"], form_types: ["13F-HR", "13F-HR/A"]}}]}

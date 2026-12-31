@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-17",
+  "scope": "Reopenable research evaluation protocol context",
+  "url": "http://127.0.0.1:5186/w/frontier/admin/evals?tab=research&research_protocol=rep_1cc46aa7deb94865",
+  "verification": [
+    "Actual analyst selected the existing sample cited missed-development review in Quality & evaluation.",
+    "Selection wrote research_protocol in the workspace-qualified URL while preserving tab=research.",
+    "Reload retained the chooser value, protocol heading, finalized/locked labels, rubric/cohort and explicit sample/no-alpha qualifications.",
+    "Selected protocols outside the current list page retain a named chooser option once the authorized exact reader resolves.",
+    "Production TypeScript/Vite build passed."
+  ],
+  "limitations": [
+    "Off-page chooser fallback checked in code and compilation; browser fixture has fewer than 30 visible protocols.",
+    "No new evaluation, label, cohort or result was created."
+  ],
+  "screenshot": "/private/tmp/fundthesia-research-protocol-url.png",
+  "unit_tests": false
+}

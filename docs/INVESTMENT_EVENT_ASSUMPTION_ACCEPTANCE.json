@@ -1,0 +1,159 @@
+{
+  "schema": "investment-event-assumption-acceptance/v1",
+  "verified_at": "2026-11-17T16:24:10.095116+00:00",
+  "status": "passed",
+  "functional_workflow": {
+    "tag": "18572909",
+    "database": "fundthesia_investment_launcher_20261117",
+    "fund": "fund:sample_pilot_a_8262fc47",
+    "thesis": "thesis:sample_pilot_8262fc47",
+    "checks": [
+      "Structured event assumption saves idempotently with owner privacy and mutual-exclusion/date validation",
+      "Legacy no-event assumption request hash/retry remains compatible",
+      "Independent review freezes the event in approved payloads and shared thesis projection",
+      "Linked eq/ne monitors keep missing evidence unknown after deadline; cited delayed/occurred corrections change results",
+      "Recorded late occurrence fails the frozen deadline without treating missing evidence as a failure",
+      "Repeated met evaluation deduplicates occurrence; later correction preserves confirmed human review and supports recheck/replay",
+      "Report renderer v9 includes frozen event fields and numeric provenance; later assumption approval leaves report hash unchanged",
+      "Earlier approved event deadline remains frozen after a new revision; model/migration parity passes"
+    ],
+    "assumption_id": "asm_0a9fa58807234d17",
+    "assumption_body": {
+      "title": "[Sample data] Event assumption 18572909",
+      "fund_id": "fund:sample_pilot_a_8262fc47",
+      "thesis_id": "thesis:sample_pilot_8262fc47",
+      "statement": "The fictional release is expected to be recorded as occurred by its explicit deadline.",
+      "importance": "high",
+      "invalidation": "Cited evidence of a different status or a late occurrence requires human review.",
+      "event_expectation": {
+        "entity_id": "instrument:NVDA",
+        "event_key": "sample_release_18572909",
+        "expected_status": "occurred",
+        "not_after": "2026-11-16T16:13:07.439068+00:00"
+      },
+      "conviction": "medium",
+      "rationale": "[Sample data] Structured event assumption workflow only; no real investment judgment or prior-forecast claim.",
+      "evidence_ids": [
+        "ev-c1bba138a53e79c92d53a36f2aa749710f03c8df6abe0eb3ebd2b765fbd499b7"
+      ],
+      "review_due_at": "2026-11-24T16:13:08.022387+00:00",
+      "idempotency_key": "c8fdec0a-01ac-4d50-9c6f-07eaf173bc54"
+    },
+    "evidence_id": "ev-c1bba138a53e79c92d53a36f2aa749710f03c8df6abe0eb3ebd2b765fbd499b7",
+    "publication_id": "ipr_6903317d528d4094",
+    "monitor_id": "mon_1e0c743797b64587",
+    "different_monitor_id": "mon_a9972e3afb3842c4",
+    "occurrence_id": "moc_c77fd77c9ef841cb",
+    "report_id": "ibr_d73f4e31dd9946bb",
+    "report_hash": "e5f93d47065cd5783ff81a0427ab94e7f7a5542e961ab95b15956ec38bd05fc8",
+    "new_publication_id": "ipr_222e8d5412a34e8c",
+    "revision_id": "asm_d755c7231d684ecc",
+    "fixture_corrections": [
+      "Report assertion normalized Markdown underscore escaping; resumed the already saved report instead of creating another one."
+    ],
+    "status": "passed"
+  },
+  "browser": {
+    "assumption_id": "asm_8f83cfd0853f4681",
+    "event_expectation": {
+      "entity_id": "instrument:NVDA",
+      "event_key": "sample_browser_event_18572909",
+      "not_after": "2026-12-05T16:00:00Z",
+      "expected_status": "occurred"
+    },
+    "monitor_id": "mon_695471561f4a4ef0",
+    "status": "passed",
+    "checks": [
+      "Approved frozen event shown in Theses",
+      "Create linked condition prefills fund and exact approved publication",
+      "Event condition exposes only Equal to / Different from and no numeric rearm margin",
+      "Private event assumption saved using subject, event key, expected status and aware deadline; persisted values verified through database and reopened editor"
+    ],
+    "screenshots": [
+      "/private/tmp/fundthesia-event-linked-monitor-browser.jpg",
+      "/private/tmp/fundthesia-event-assumption-browser.jpg"
+    ]
+  },
+  "local_rollout": {
+    "database": "fundthesia_investments_dev_20261116",
+    "backup": "/private/tmp/fundthesia-before-event-assumptions-main-20261117",
+    "backup_relations": 178,
+    "backup_verified": true,
+    "before": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0057_workflow_measurements",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "after": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0058_event_assumptions",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "financial_counts_unchanged": true,
+    "model_schema_tables": 51,
+    "model_schema_differences": 0,
+    "launcher_session": 24528,
+    "ui": "http://127.0.0.1:5186",
+    "api": "http://127.0.0.1:8010",
+    "queue": "investment-local-0165c5819db1",
+    "checks": [
+      "Idle API/task preconditions before stopping identified launchers",
+      "Stopped-service backup independently verified before additive migration",
+      "Restarted API/UI/native worker on original loopback ports",
+      "All three original report hashes and revision-7 configuration retained",
+      "Original BIT accepted snapshot retains 10 published holdings",
+      "New structured event API contract available"
+    ]
+  },
+  "validation": [
+    "Actual API workflow and browser functional checks",
+    "Targeted Ruff passed",
+    "Frontend production build passed",
+    "All 51 domain tables match current models",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Developer samples do not establish manager acceptance or investment judgment",
+    "Missing event evidence remains Unknown after its deadline",
+    "A recorded event after the frozen deadline does not meet that expectation",
+    "No automatic change to conviction, decisions or financial inputs",
+    "The BIT public disclosure remains partial; no unavailable NAV/prices/FX/performance fabricated",
+    "No optimization or live-provider project added"
+  ],
+  "source_fingerprints": {
+    "backend/alembic/versions/0058_event_assumptions.py": "99598e2a0e5dc67901f6d5d01b5f0e1ec086a9eb1188b5eb5947fdbb6a6f6875",
+    "backend/db/investment_review_models.py": "19ccb0c1c4b3374945d3f9698df60db29a75358658ecca1ee1389a9e36190811",
+    "backend/services/investments/review_contracts.py": "d18156e9a97c8a08392dfef41b32f932d2e52cbb51255fcecba8ea55b093b1a8",
+    "backend/services/investments/reviews.py": "594ebbc69be33f2e659029efab6968fa94f6ef8b16dfd7eddcd725b09a49ebae",
+    "backend/services/investments/conditions.py": "ce0b2d8179d706aad84d7fa1e787c50e0d8779709d5c3461ca82be188c44ca02",
+    "backend/services/investments/assumption_reviews.py": "ccf8558d54736d1350e8fbbc174bb2a357627bf80e11786ed45431c97ae25e9c",
+    "backend/services/investments/report_render.py": "e6fc1475c9c4d15121b08b6cfbe60f813512d1991dd0871b0b23dd307fd5fa72",
+    "ui/src/components/investments/InvestmentRevisionEditor.tsx": "617570053eedc1ae4ebbf899ca3c7065362181cb50fa6dc38547b60837147658",
+    "ui/src/components/investments/InvestmentReviewWorkspace.tsx": "f5b5dc3269ae851ab99400f48a8ec094c7510f90367771b3939c74d1ddafbc80",
+    "ui/src/components/investments/AssumptionReviewPanel.tsx": "9ed994e41a719bd45bc6bf182d186e29a1a589da8a56b4abeda5a79647638266",
+    "ui/src/components/investments/StructuredMonitoring.tsx": "e5680ade59fbfbd9e59929fd3143adc7fb3fe300a569df1006471cee8ff96d71",
+    "ui/src/components/investments/reviewTypes.ts": "1bccf0066e89f19232de65dc2210f3bee88e011483c9977a76433354abd1a43f"
+  }
+}

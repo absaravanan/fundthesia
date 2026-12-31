@@ -1,0 +1,10 @@
+# Repair-mode block: code runs the crawl; on failure or output schema drift the pack_builder agent proposes a fixed
+# source recipe as a DRAFT (step.FAILURE_HOOKS → blocks.on_step_failure). Never changes live config.
+- block: sources.crawl_lab_news
+  input: None
+  output: "list[item]"
+  description: Crawl a lab news index with the recipe in sources/<repair.source>.
+  impl: {kind: deterministic, fn: insights.sync, mode: repair}
+  repair: {source: anthropic_news, agent: pack_builder}
+  output_schema: {type: object}
+  infrastructure: false

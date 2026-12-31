@@ -1,0 +1,38 @@
+{
+  "release": "product-review-20261116",
+  "backend_image": "fundthesia-backend:product-review-20261116",
+  "backend_image_id": "sha256:78d6551a97124f270a5314395c5491431c52e9651340d7a6ed91b2324d3c1824",
+  "ui_release": "/Users/abs/Documents/abs/projects/fundthesia/data/preview-ui/product-review-20261116",
+  "backup": "data/backups/product-review-20261116",
+  "validation": "Further testing deferred at user request; release assets compiled for deployment.",
+  "product_invariants": [
+    "Section names are identical across workspaces",
+    "Directory contains generic configured record types",
+    "Specialized panels are optional",
+    "Saved routes and record identities are retained"
+  ],
+  "changes": [
+    "Simplified research cards and overview",
+    "Consolidated console navigation with related-page tabs",
+    "Trends separated from technical model comparisons",
+    "Clear monitoring ownership and matching criteria",
+    "Personal preferences separated from research lessons",
+    "Friendly configuration fields with draft review and activation links",
+    "Explicit known sample-data and incomplete-coverage labels"
+  ],
+  "startup": {
+    "services": {
+      "fundthesia-ui-api": {
+        "status": "running",
+        "image_id": "sha256:78d6551a97124f270a5314395c5491431c52e9651340d7a6ed91b2324d3c1824"
+      },
+      "fundthesia-preview-worker": {
+        "status": "running",
+        "image_id": "sha256:78d6551a97124f270a5314395c5491431c52e9651340d7a6ed91b2324d3c1824"
+      }
+    },
+    "api_http_status": 200,
+    "served_ui_matches_release": true,
+    "ui_index_sha256": "e479451330c3274615b232f49c8965dbc659e32c5e48cfdf7eb734443228f5c0"
+  }
+}

@@ -1,0 +1,58 @@
+
+> fundthesia-ui@0.2.0 build
+> tsc -b && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 2674 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               1.04 kB │ gzip:   0.55 kB
+dist/assets/index-BIf9yMXQ.css               60.19 kB │ gzip:  12.42 kB
+dist/assets/WatchHistoryNotice-BL3s47zl.js    0.28 kB │ gzip:   0.24 kB
+dist/assets/StatusBanner-BHh6KoPc.js          0.76 kB │ gzip:   0.47 kB
+dist/assets/CitationChip-CTMId6IT.js          0.82 kB │ gzip:   0.52 kB
+dist/assets/CruxRow-hbUrZmuC.js               0.84 kB │ gzip:   0.49 kB
+dist/assets/PillarChip-B4TpJ9Dn.js            1.10 kB │ gzip:   0.57 kB
+dist/assets/Memory-CRr1Ygxp.js                1.27 kB │ gzip:   0.68 kB
+dist/assets/Corrections-MmardjBO.js           1.32 kB │ gzip:   0.58 kB
+dist/assets/Theses-C8PUI0c3.js                2.02 kB │ gzip:   0.88 kB
+dist/assets/Drafts-D9aEyAAl.js                2.19 kB │ gzip:   1.07 kB
+dist/assets/Workspaces-DdIycwhf.js            2.95 kB │ gzip:   1.27 kB
+dist/assets/ExposurePath-jDrd3B7Y.js          3.10 kB │ gzip:   1.37 kB
+dist/assets/RunTrace-fBTH6pdv.js              3.12 kB │ gzip:   1.27 kB
+dist/assets/Reports-DLnKV3lO.js               3.22 kB │ gzip:   1.29 kB
+dist/assets/Labs-hjVU4272.js                  3.23 kB │ gzip:   1.23 kB
+dist/assets/Person-B9W9u7JO.js                3.35 kB │ gzip:   1.23 kB
+dist/assets/Runs-Ccnogwi-.js                  3.37 kB │ gzip:   1.51 kB
+dist/assets/Radar-DFzE155L.js                 3.50 kB │ gzip:   1.57 kB
+dist/assets/Position-DLtYpkoC.js              3.81 kB │ gzip:   1.62 kB
+dist/assets/Login-DttnvNJu.js                 3.85 kB │ gzip:   1.54 kB
+dist/assets/Filtered-DuThiDyc.js              3.86 kB │ gzip:   1.49 kB
+dist/assets/Report-CMt9VrGn.js                3.99 kB │ gzip:   1.69 kB
+dist/assets/Inbox-BCC6eXZS.js                 4.11 kB │ gzip:   1.81 kB
+dist/assets/Thesis-CRzWN4oa.js                4.17 kB │ gzip:   1.44 kB
+dist/assets/Markdown-RJy4MWHS.js              4.29 kB │ gzip:   1.74 kB
+dist/assets/Run-jzfKX7bO.js                   4.67 kB │ gzip:   2.13 kB
+dist/assets/Schedules-BVAQof9V.js             4.70 kB │ gzip:   1.74 kB
+dist/assets/InsightCard-BFJLG8K7.js           5.03 kB │ gzip:   2.02 kB
+dist/assets/Ops-DycyKpH9.js                   5.45 kB │ gzip:   1.80 kB
+dist/assets/FeedbackBar-gF-L-8Sz.js           5.59 kB │ gzip:   2.35 kB
+dist/assets/DebatePanel-Dp-6BSwt.js           5.78 kB │ gzip:   2.24 kB
+dist/assets/Book-DzFtg35Y.js                  6.14 kB │ gzip:   2.47 kB
+dist/assets/Tasks-CwwTQwP7.js                 6.18 kB │ gzip:   2.52 kB
+dist/assets/Library-CkycIjAB.js               6.64 kB │ gzip:   2.62 kB
+dist/assets/Watch-JVGGweY3.js                 6.65 kB │ gzip:   2.52 kB
+dist/assets/Lab-Dc5gYzGb.js                   7.33 kB │ gzip:   2.68 kB
+dist/assets/Entities-BpZKk8YI.js              8.43 kB │ gzip:   2.87 kB
+dist/assets/Quality-DqAXQeW-.js               8.76 kB │ gzip:   2.47 kB
+dist/assets/Register-B2LByrke.js             11.65 kB │ gzip:   3.41 kB
+dist/assets/PublishInsight-Ud1y_BqF.js       12.18 kB │ gzip:   4.13 kB
+dist/assets/Collection-B6dgn6Va.js           12.47 kB │ gzip:   4.25 kB
+dist/assets/Today-kPDc9IyA.js                12.70 kB │ gzip:   4.27 kB
+dist/assets/ChatScreen-CHy_Kn9k.js           12.89 kB │ gzip:   5.31 kB
+dist/assets/Insight-BVFNn5qF.js              18.79 kB │ gzip:   5.89 kB
+dist/assets/WorkspaceSettings-wYeJubLR.js    26.08 kB │ gzip:   6.64 kB
+dist/assets/index-DeCJ7bCz.js               492.67 kB │ gzip: 160.04 kB
+
+✓ built in 351ms

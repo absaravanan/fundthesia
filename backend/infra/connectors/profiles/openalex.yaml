@@ -1,0 +1,18 @@
+type: openalex
+auth: api_key query parameter (mandatory since 2026-02-13)
+rate_limits:
+  - scope: free key
+    limit: "~$1/day of usage included; no key ~$0.10/day"
+    tag: C
+    note: Usage beyond the allowance is billed; per-call prices are on the OpenAlex pricing page.
+  - scope: request rate
+    limit: "~10 req/s"
+    tag: S
+budget: monthly_request_cap (default 0 = disabled) and cost_per_request_usd for estimates
+cursor: snapshots per author; works by publication date
+cost: paid beyond free tier
+terms: >
+  OpenAlex data is CC0. Polite pool: send a mailto contact; max 10 requests/second and 100k requests/day.
+failure_modes:
+  - missing api_key -> AUTH
+  - cap reached -> BudgetExceeded, sync stops cleanly after committed batches

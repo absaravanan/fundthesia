@@ -1,0 +1,48 @@
+{
+  "status": "scored",
+  "method": "AI-only offline Codex paired prompt check; not production replay or human validation",
+  "n": 10,
+  "counts": {
+    "before": {
+      "fully_supported": 8,
+      "qualifiers_preserved": 8,
+      "useful_core_preserved": 10,
+      "abstentions": 0,
+      "count": 10
+    },
+    "after": {
+      "fully_supported": 10,
+      "qualifiers_preserved": 10,
+      "useful_core_preserved": 10,
+      "abstentions": 0,
+      "count": 10
+    }
+  },
+  "paired_preferences": {
+    "before": 0,
+    "after": 2,
+    "tie": 8
+  },
+  "candidate_A_counts": {
+    "before": 0,
+    "after": 10
+  },
+  "input_hashes": {
+    "frozen.json": "68b88790bc26c91b703596f3bc806d66f71cdaef3801602767ec595508d91653",
+    "selection.json": "81d5de28610034571429b71dd11bbd2d03b56af23b7eac3bf8a6ca665bcc0559",
+    "protocol.md": "31fe1550c689b19452cf74c47a73cc194a443fdfabaf456360686a08970b718b",
+    "prompt-before.md": "1ea28ba1d16139403b419558860ffd387f837659b3af28c559fa94557df9c478",
+    "prompt-after.md": "190afcf48d0e484d4595721e84e0a58c6c7a1dc83ab058f09b716efc034e6073",
+    "output-before.json": "027eb4eb522c8eeb55a5f144b4bb12afa9706f2ee81fc8abac0ece5757f67fb9",
+    "output-after.json": "c108403687aadd37939e0c183ce6bf4f969ffbd1e5e0255144b9aabccd156109"
+  },
+  "judge_packet_sha256": "d9707aa2f12ac37fd830eb9a68254ce34af91c6523c7db1fb6c4297f623df8a0",
+  "judge_labels_sha256": "9940360dfa9ed1bb038968392576f1de096cc1bef98d62c702036566957b4d0a",
+  "scorer_sha256": "9cc787118b54388d9bc2161791452c801f78463b1b039d07e25e6d4f2a1c29b1",
+  "limitations": [
+    "One generation per arm and one AI judge; exact model snapshot unavailable.",
+    "The fixed shuffle happened to put the revised arm in position A for all ten pairs; position bias is confounded with prompt version. The issued packet was not changed after review.",
+    "Generic review request, not production support-judge feedback; accepted random cases are not restricted to repair-triggered cases.",
+    "No significance, human validation or production uplift claim. See raw labels for unclear ratings."
+  ]
+}

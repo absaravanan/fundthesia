@@ -1,0 +1,58 @@
+{
+  "objective": "ok do a deep investigation on IREN using our agents and actual data, give me a brief BIT Capital would find useful, quantify funding, delays and dilution risks. stay within the 10 euro budget, you can optmise modify improvve add any part of the system to reach this goal,",
+  "research_deliverable": "complete_with_disclosed_independent_corrections",
+  "requirements": [
+    {
+      "requirement": "Use the existing product supervisor and subagents",
+      "evidence": "IREN_AGENT_HARNESS_ACCEPTANCE.json: six retained root runs, actual provider receipts, financial and skeptical structured reviews",
+      "status": "verified"
+    },
+    {
+      "requirement": "Use actual public IREN and BIT data",
+      "evidence": "IREN_SOURCE_AND_CALCULATION_AUDIT.json: eight original raw-source hashes and fourteen filing-input checks; accepted BIT snapshot weight rechecked",
+      "status": "verified"
+    },
+    {
+      "requirement": "Deliver a BIT-oriented deep-investigation brief",
+      "evidence": "briefs/IREN_BIT_CAPITAL_RESEARCH_BRIEF.md: financing-scope finding, dated 8.7% holding, countercase, falsifiers, milestones and next research decision",
+      "status": "verified_with_novelty_and_PM_acceptance_unknown"
+    },
+    {
+      "requirement": "Quantify funding risk",
+      "evidence": "Brief: 6000m target / 15000m remaining capex =40%; 2300m remaining ATM /6000m target =38.33%; conditional funding distinguished from available cash",
+      "status": "verified"
+    },
+    {
+      "requirement": "Quantify delay risk",
+      "evidence": "Brief: (4000m target anchor minus1000m operating ARR) times1/12 or2/12 =250m or500m ARR-capacity timing proxy; not revenue or cash",
+      "status": "verified_under_explicit_scenario_assumptions"
+    },
+    {
+      "requirement": "Quantify dilution risk",
+      "evidence": "Brief: consistent outstanding-share series, 11.62% growth versus10.41% fixed-holder ownership reduction; four hypothetical remaining-ATM price scenarios with different denominators",
+      "status": "verified_under_explicit_scenario_assumptions"
+    },
+    {
+      "requirement": "Remain within total EUR10",
+      "evidence": "Direct database reconciliation:915 settled cents +43 uncertain cents +0 legacy cents =958 cents; no active chat turns or background tasks; no additional paid calls",
+      "status": "verified"
+    },
+    {
+      "requirement": "Improve the research path beyond bugs",
+      "evidence": "IREN_AGENT_HARNESS_IMPLEMENTATION_REPORT.md: source acquisition, ingestion, filtering, reading priority, retrieval, goals, planning, specialist modes, typed scenarios, provider contract and final-answer metadata",
+      "status": "implemented_with_live_autonomy_acceptance_gaps_disclosed"
+    },
+    {
+      "requirement": "Do not spend time on unit tests",
+      "evidence": "No unit tests written or run; scoped native integrations, static checks and independent source/math audits only",
+      "status": "verified"
+    }
+  ],
+  "not_claimed": {
+    "unattended_end_to_end_acceptance": false,
+    "agent_generated_final_draft_accepted": false,
+    "new_scenario_tool_fresh_live_agent_acceptance": false,
+    "BIT_PM_review_or_novelty": false
+  },
+  "authorship": "Agent-discovered and specialist-reviewed research; delivered narrative and scenarios independently corrected by the operator. No corrected operator output is represented as a successful unattended model answer."
+}

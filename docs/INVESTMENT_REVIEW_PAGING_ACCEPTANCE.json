@@ -1,0 +1,62 @@
+{
+  "schema": "investment-review-pages/v1",
+  "status": "passed_local_api_native_and_browser",
+  "verified_at": "2026-11-17T12:32:18.966714+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "sample_tag": "2eb89ba2",
+    "deployment_performed": false
+  },
+  "records": {
+    "record_id": "decision_4bdcdaacb94f4ecf",
+    "latest_revision": "idr_14b3ec67113841a7",
+    "submission": "irs_dcadb5a6dc844c91"
+  },
+  "checks": [
+    "28 revision history paged 25+3; later revision excluded from cursor snapshot; current heads chosen before paging; owner-scoped cursor rejected for another account",
+    "compact/list states equal legacy without nested history; 32 events paged 13+13+6 newest-first; a later append excluded; participant authorization and cursor cutoff/account guards enforced; list filters applied on server",
+    "native transition projection remains approved across outcome events and submitted before approval"
+  ],
+  "revision_api_pages": [
+    25,
+    3
+  ],
+  "review_event_api_pages": [
+    13,
+    13,
+    6
+  ],
+  "native_compact_legacy_parity": {
+    "records_across_actor_scopes": 28,
+    "states": {
+      "approved": 26,
+      "withdrawn": 2
+    }
+  },
+  "browser": {
+    "review_history_pages": [
+      25,
+      8
+    ],
+    "revision_history_pages": [
+      25,
+      4
+    ],
+    "evidence": "DOM-visible page counts and oldest event/revision content; viewport screenshots did not frame the history controls and are excluded as proof"
+  },
+  "limits": [
+    "Local sample and existing participant corpus only; no representative deployed-load certification",
+    "Legacy full-history API defaults remain available; callers must opt into compact views",
+    "Published-review catalogue, report selection catalogues and other remaining histories are outside this change",
+    "Fixture resumed after accounting for intentionally unavailable raw-page records, without deleting sample history",
+    "No unit tests, migration or deployment"
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/reviews.py": "068cbfbbeb160495d699faf2e049efa5f4813810117e8f5e05acfcb5acd7cc58",
+    "backend/api/intel/investment_reviews.py": "92fa1d32081d9eeff39acf25bf50733c027deb2955d4c2b105e0e898435186e1",
+    "ui/src/components/investments/InvestmentReviewWorkspace.tsx": "8e7c88603a70d3ce700bd94e314bcdb400dad3e7723edc0085792adaa93ad003",
+    "ui/src/components/investments/InvestmentReviewHistory.tsx": "f1e00a1fe0cbfd2b52d8945b8ef0c1bd3e9332f1c3d975bd4893256ee45e1a9c",
+    "ui/src/components/investments/reviewTypes.ts": "af908a57e8b40e312186c1129ca8ecd25365d8e805c577398fa315a200077f38"
+  }
+}

@@ -1,0 +1,7 @@
+id: catl_news
+connector_type: rss
+entity: ev:catl
+trust: official
+schedule: "0 */2 * * *"
+enabled: true
+config: {feeds: ["https://www.catl.com/en/news/rss.xml"]}

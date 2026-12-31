@@ -1,0 +1,48 @@
+{
+  "tag": "fe7bb459",
+  "database": "fundthesia_investment_launcher_20261117",
+  "checks": [
+    "Before withdrawal, actual native preview, generic task REST, bg_output tool and mounted files are readable",
+    "Source withdrawal denies investment-specific and generic task REST and the background-output tool",
+    "Task/evidence file read/glob/grep omit unavailable private artifacts",
+    "Previously captured file renderers recheck current rights instead of releasing stale content",
+    "Native output helper denies current withdrawn lineage; another owner remains isolated",
+    "Original task summary bytes remain unchanged and are not deleted"
+  ],
+  "source_id": "smp_task_file_retention_fe7bb459",
+  "evidence_id": "ev-bdabe3ffcf9ae737b1da68e6aa1af8caa088a869b35d147f3a660809603c004e",
+  "task_id": "bg_1c740c9db4f34182",
+  "review_item": "rri_b97565d89d4441f8",
+  "status": "passed",
+  "summary_sha256": "1e9d58b3f6c0ff166572059cd5d5a3f0f40ee0589360bac996a1efa12bc03d8d",
+  "schema": "investment-task-file-retention-acceptance/v1",
+  "verified_at": "2026-11-17T16:04:22.821823+00:00",
+  "environment": {
+    "database": "fundthesia_investment_launcher_20261117",
+    "data_kind": "labelled_sample_on_separate_restore",
+    "live_pilot_source_mutated": false
+  },
+  "live_refresh": {
+    "launcher_session": 50837,
+    "original_reports_and_settings_unchanged": true,
+    "eligible_existing_task_readers_work": true
+  },
+  "validation": [
+    "Actual PostgreSQL worker preview and network REST/tool checks passed",
+    "Mounted task/evidence read, glob, grep and previously captured renderer checks passed",
+    "Source and original summary bytes retained",
+    "Targeted Ruff/Python compilation passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Targeted generic task output and DataBackend private evidence/task files",
+    "Source-free task metadata and explicitly shared evidence retain their separate access policy",
+    "No new financial save, migration, provider grant or production deployment"
+  ],
+  "source_fingerprints": {
+    "backend/services/evidence/access.py": "19b5a5825f4dbcb84ef422d123a502af086821a624131f7d6f49834166cf945a",
+    "backend/services/background/runner.py": "d1d240f648e9967d9a281b80917f6047c84da02b1276ccee25fa337c168f10ac",
+    "backend/services/agents_v2/tools/bg.py": "3e9b4cfa8e8f1b3f5a94c08c1eb0ef17c9fcf9035d9e5ec2e7fc7cf0f6754ddb",
+    "backend/services/files/data_backend.py": "2092819c28292d5436b37c01d9267301c7f6271acbaf487ae9c9d2a6e788a50f"
+  }
+}

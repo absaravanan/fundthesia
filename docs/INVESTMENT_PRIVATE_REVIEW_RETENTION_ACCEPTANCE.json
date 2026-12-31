@@ -1,0 +1,66 @@
+{
+  "schema": "investment-private-review-retention/v1",
+  "status": "passed_checkpointed_local_api_tools_report_checks",
+  "verified_at": "2026-11-17T12:22:27.486653+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "sample_tag": "0de2b064",
+    "deployment_performed": false
+  },
+  "records": {
+    "assumption": "asm_f344b8bfaa844c14",
+    "decision": "idr_90d7239713eb4ef4",
+    "derived": "idr_4ed363f5e2414d14",
+    "agent": "idr_1d68b93525bd4df0",
+    "manual": "idr_f9bdc6af53974019",
+    "published": "ipr_b32b6f592c44414d",
+    "submission": "irs_dcadb5a6dc844c91"
+  },
+  "source": "smp_original_review_retention_0de2b064",
+  "private_report": "ibr_dbcfc04cacba4c0a",
+  "checks": [
+    "unsubmitted private revisions create no notifications",
+    "source refresh preserves original source-backed revisions",
+    "original write retries, new review selection, agent retry and retained agent output block withdrawn sources",
+    "report selection titles, new previews and saved private brief blocked; approved participant/publication lifecycle retained",
+    "source-free original remains readable only to owner; review notifications stay within consented participants and unrelated member sees no count or title",
+    "all four immutable private originals unchanged",
+    "exact, replay and mixed lists block private originals citing private, workspace and indirect evidence",
+    "new report preview from independently approved selection remains available after original-source withdrawal",
+    "both integrated pilot reports and legacy report retain valid readable output"
+  ],
+  "stored_private_original_fingerprints_unchanged": {
+    "assumption": "c35ea1e576faac8f4243d2daf2927a0cbac30ee0af8974561f950b408ec9389f",
+    "decision": "da94ed44b5e6bf96dfe14ac118455a0824269ee93c250ab61443c1102535fea7",
+    "derived": "ebc755b9a0a4465182eb8e6ac213355befdfcf8e4da18ddaac08a1e3f6222e8b",
+    "agent": "697cd212d9c405912be3d855d525a5c7e4ee231c6614a59b3c7948ca2cbb4a06"
+  },
+  "notification_counts_in_executing_scope": {
+    "demo-user": 1,
+    "admin": 1,
+    "reviewer": 0
+  },
+  "exact_agent_retry_request_verified": true,
+  "validation": [
+    "Targeted Ruff passed",
+    "Python compilation passed",
+    "Real API/tool/report and scoped PostgreSQL read checks passed",
+    "No frontend code changed; no additional UI build needed",
+    "No unit tests added or run"
+  ],
+  "limitations": [
+    "Private original readers and selected local workflows only; full P2 remains open",
+    "Consented participant selections and approved publications retain separate explicit lifecycles",
+    "Notifications checked for this new sample, not all legacy producers, logs or caches",
+    "Fixture resumed after source-guard ordering and temporary script/API/render-contract assertion corrections; no fixture history was erased",
+    "No migration, deployment or real manager acceptance"
+  ],
+  "source_fingerprints": {
+    "backend/services/investments/reviews.py": "f18040b1a9e4807c423d574c2f1dc3b95dd93c285c36af304e12a898aae0ddb7",
+    "backend/api/intel/investment_reports.py": "3527c6feb4fb066e1931c1074e9ea343786c0b869b384598f7b73bead180aaf8",
+    "backend/services/investments/metrics.py": "2e196aa77e51460a52b010df1b9f639b05e254ba97291740a281deb48c091be9",
+    "backend/services/evidence/access.py": "de6d795eca8eb594440440a913af991f50a6abd710ded33478763d12d377971a",
+    "backend/services/investments/report_inputs.py": "8fb1e86ec328c0f02b65f131bb1192801be12558de78d2b02ed8f7297054b2b1"
+  }
+}

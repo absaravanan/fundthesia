@@ -1,0 +1,6 @@
+name: funds13f
+title: Peer funds (13F)
+owner: investment
+description: Peer-fund holdings from SEC 13F by FILING date; deltas, overlap with our book, crowding; the BIT position-change proxy.
+status: shadow
+audiences: [investment]

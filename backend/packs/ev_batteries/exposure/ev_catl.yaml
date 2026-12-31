@@ -1,0 +1,3 @@
+entity: ev:catl
+edges:
+  - {ticker: TSLA, direction: customer, weight: 0.4, disclosed: true, note: "cell supply for Shanghai and Berlin"}

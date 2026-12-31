@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-11-17T15:41:18.170022+00:00",
+  "database": "fundthesia_investments_dev_20261116",
+  "queue": "investment-local-0165c5819db1",
+  "report_hashes": {
+    "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+    "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+    "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+  },
+  "checks": [
+    "Idle task/chat state and empty dedicated queue verified before stopping the two identified old process groups",
+    "Coordinated stopped-service database/blob/file backup created and independently verified at migration 0057",
+    "Native launcher starts on the original 8010/5186 loopback ports with its dedicated PostgreSQL worker",
+    "Original workspace configuration and all three saved report content hashes unchanged",
+    "Actual BIT holdings private preview completed through a linked succeeded native queue job",
+    "Accepted snapshots, decisions, valuations, scenarios and reports counts unchanged; no automatic financial acceptance/save"
+  ],
+  "financial_counts_before": {
+    "portfolio_snapshots": 28,
+    "investment_reports": 24,
+    "investment_decision_revisions": 42,
+    "investment_valuation_runs": 14,
+    "investment_portfolio_scenario_runs": 16
+  },
+  "task_id": "bg_95cc047f51f94c0f",
+  "job_id": 15,
+  "status": "passed",
+  "backup": "/private/tmp/fundthesia-local-native-cutover-20261117",
+  "migration_head": "0057_workflow_measurements",
+  "financial_data_unchanged": true,
+  "schema": "investment-local-native-cutover/v1",
+  "verified_at": "2026-11-17T15:44:43.317458+00:00",
+  "configuration_revision": 7,
+  "configuration_settings_sha256": "f9584c3e7dd3725aaa4023abc2a9d806cb68d28d73197337ef6d958a7ed1a60d",
+  "runtime": {
+    "api": "http://127.0.0.1:8010",
+    "ui": "http://127.0.0.1:5186",
+    "native_queue": "investment-local-0165c5819db1",
+    "launcher_session": 24539,
+    "boot_service_installed": false,
+    "scheduler_started": false,
+    "collector_started": false,
+    "delivery_worker_started": false
+  },
+  "browser": {
+    "fund": "BIT Global Technology Leaders R-I (EUR)",
+    "snapshot_id": "psn_0a38c3e2ad21428d",
+    "known_weight_percent": "56.1",
+    "undisclosed_weight_percent": "43.9",
+    "positions": 10,
+    "stale_holdings_label": true,
+    "unreconciled_price_fx_label": true
+  },
+  "validation": [
+    "Original idle-work and empty queue preconditions passed",
+    "Stopped-service backup of 178 relations and local stores independently verified",
+    "Original report hashes, workspace settings and financial counts unchanged",
+    "Actual BIT report preview completed through its persisted native queue job",
+    "Browser accepted-holdings reader verified on original link",
+    "Targeted Ruff/Python compilation passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Foreground local supervisor, not a machine boot service or unattended restart policy",
+    "No scheduled ingestion, automatic monitoring cron or external delivery process enabled",
+    "No new accepted holdings, model/scenario/decision/report or claims of manager acceptance"
+  ],
+  "source_fingerprints": {
+    "scripts/investment-local.py": "f80716cd96bb68ff2c8777054bfec9c330d7f1c7afda1276035f92a68f7f8779",
+    "backend/services/background/runner.py": "7184c628c98ae80f042d4b0e7816cd809bfa6776592a7213df5d8943d28acd41"
+  }
+}

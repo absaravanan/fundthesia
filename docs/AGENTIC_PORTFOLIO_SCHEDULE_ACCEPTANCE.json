@@ -1,0 +1,25 @@
+{
+  "schedule_id": "schedule_42d3a5d7d2fc4594",
+  "run_id": "1637744f-4f53-4f97-b8ba-53f2bd10aacd",
+  "status": "succeeded",
+  "inactive": true,
+  "conversation_id": "chat_schedule_978bfffe24af0df29774fcf6",
+  "answer": "**Snapshot read complete \u2014 one call, no further work performed.**\n\n**Fund / snapshot:** `fund:synthetic_agentic_039e2132` (\"[Sample data] Synthetic agentic fund\"), snapshot `psn_58a4735938144a63`, source \"[Sample data] Fictional complete portfolio\", scope `complete_snapshot`, effective 2026-11-17T20:01:18Z, recorded 2026-11-17T20:02:18Z, base currency USD, accepted by demo-user [1].\n\n**Coverage (as stated by the snapshot):**\n- Holdings scope: complete_snapshot; known weight fraction 1.000000000000; undisclosed weight fraction 0; gross and net exposure 1.000000000000 [1].\n- 2 positions, both equity, both USD: SYNTHA weight 0.600000000000, SYNTHB weight 0.400000000000 [1].\n- `sample_inputs: true` \u2014 this is sample data, not a live book; limitation recorded: \"Contains sample portfolio inputs\" [1].\n- Freshness status: current [1].\n\n**Missing / unreconciled (explicitly null or flagged, not inferred):**\n- NAV: `null` [1].\n- Priced weight fraction and unpriced weight fraction: both `null`; limitation recorded: \"Price and FX coverage has not been reconciled for this snapshot\" [1].\n- Per-position quantity and market value: `null` for both SYNTHA and SYNTHB [1].\n- No FX rate is present in the snapshot; both positions are USD-denominated against a USD base, so no conversion is available or applied [1].\n\n**Consequence:** weights are usable as relative exposure, but no dollar NAV, position market values, or price/FX-based valuation can be computed from this snapshot alone. Any valuation or scenario work would require separately cited price and FX observations \u2014 not requested here, so none were fetched.",
+  "idempotent_retry": {
+    "summary": "Scheduled review already retained",
+    "conversation_id": "chat_schedule_978bfffe24af0df29774fcf6",
+    "awaiting_approval": false,
+    "agent_run_id": "agr_2ee0c15d383e",
+    "cost_usd": 0.005988296,
+    "tokens_in": 88210,
+    "tokens_out": 796
+  },
+  "no_additional_llm_calls_on_retry": true,
+  "spend": {
+    "liability_eur_minor": 178,
+    "provider_cost_usd": 0.15221973787999998,
+    "calls": 174
+  },
+  "periodic_tick_started": false,
+  "setup_chat_id": "chat_d478bd08a26946b7b8bcb39ff218b9f5"
+}

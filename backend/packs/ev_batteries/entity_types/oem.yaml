@@ -1,0 +1,4 @@
+name: oem
+description: Vehicle maker buying cells
+kg_node: issuer
+fields: {region: string, chemistries: list, capacity_gwh: number}

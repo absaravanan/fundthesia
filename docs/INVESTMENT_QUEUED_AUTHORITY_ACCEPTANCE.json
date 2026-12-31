@@ -1,0 +1,45 @@
+{
+  "database": "fundthesia_investment_launcher_20261117",
+  "queue": "investment-local-authority-a5688af1",
+  "checks": [
+    "Queued native work rejects edit-access revocation before execution",
+    "Only matching task/job/owner metadata becomes terminal failed; no workflow/result/output or notification is created",
+    "Unaffected administrator control preview completes on the same dedicated worker",
+    "Original demo membership restored, and the restored owner sees a terminal task with generic explanation and no preview",
+    "Financial report count unchanged"
+  ],
+  "denied_task": "bg_573a43dbf7064c98",
+  "control_task": "bg_d58012596cbd4772",
+  "denied_job_id": 8,
+  "control_job_id": 9,
+  "status": "passed",
+  "schema": "investment-queued-authority-acceptance/v1",
+  "verified_at": "2026-11-17T15:52:36.000343+00:00",
+  "environment": {
+    "database": "fundthesia_investment_launcher_20261117",
+    "data_kind": "isolated_restore_copy",
+    "main_membership_changed": false
+  },
+  "live_refresh": {
+    "performed_after_idle_check": true,
+    "launcher_session": 14790,
+    "main_revision": 7,
+    "saved_report_hashes_unchanged": true
+  },
+  "validation": [
+    "Native denied/control queue jobs passed",
+    "Owner-readable failed state after membership restoration verified",
+    "No task workflow/result/output/notification for denied work",
+    "Targeted Ruff/Python compilation passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Pre-execution denial convergence for newly linked task/job records",
+    "Legacy records lacking a verifiable native job reference are not rewritten",
+    "Does not restore actor permissions, run blocked work or change financial data"
+  ],
+  "source_fingerprints": {
+    "backend/infra/jobs/runtime.py": "336b93575abfbf5c16c1765f07f0ab943ca89517c83346b6de27aa482b197c2f",
+    "backend/services/background/runner.py": "2671d16171e58fb8ea83b6b9a7219babb64faf626253a155d991afe7c1896a90"
+  }
+}

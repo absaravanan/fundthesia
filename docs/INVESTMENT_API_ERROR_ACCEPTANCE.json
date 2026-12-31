@@ -1,0 +1,46 @@
+{
+  "schema": "investment-api-error-contract/v1",
+  "verified_at": "2026-11-17T16:27:21.765274+00:00",
+  "rehearsal_database": "fundthesia_investment_launcher_20261117",
+  "status": "passed",
+  "checks": [
+    "Typed field failures return stable invalid_input and field locations without submitted private values/input/context",
+    "Malformed JSON validation retains safe legacy loc/msg/type detail without echoing request bytes",
+    "Concealed private-resource 404 retains its message and stable unavailable code",
+    "Workspace middleware membership denial uses the same concealed envelope",
+    "Authentication middleware returns authentication_required without changing HTTP status",
+    "Read-only writer dependency denial retains 403 and stable forbidden code",
+    "Replay writes return nonretryable conflict without financial mutation",
+    "Same-key changed-body retry returns nonretryable conflict without creating a revision",
+    "Unrelated legacy research endpoint retains its existing error shape",
+    "Investment OpenAPI documents typed error and field schemas on registered endpoints"
+  ],
+  "financial_mutations": 0,
+  "unit_tests_added_or_run": false,
+  "live_pilot": {
+    "database": "fundthesia_investments_dev_20261116",
+    "migration_head": "0058_event_assumptions",
+    "launcher_session": 24436,
+    "retained_state_unchanged": true,
+    "structured_error_and_openapi_verified": true,
+    "report_hashes": {
+      "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+      "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+      "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+    },
+    "configuration_revision": 7
+  },
+  "source_fingerprints": {
+    "backend/api/investment_errors.py": "365eef229efe49534ae0a47bc38f404d9fb7b9e46091f34e5512b0f9a5f409ac",
+    "backend/main.py": "575bc98177a7182f4f123a175b58c9700cafbe4cdd14d02b833730f2e260a4c2",
+    "backend/api/__init__.py": "a08615a6a52db935adcea7bc0a88111d27ca0ca6595d5944348e930f53a6bf34",
+    "backend/api/workspace_context.py": "cab34dba06345284102935fec5afd0c7afe4de44e61c94b191d6f43c54664f97",
+    "ui/src/api.ts": "dc791e0f17e70193ce6b99fd21f92756279131ae2ab715b501f2a4d8c5bdd77a"
+  },
+  "limits": [
+    "Default conflict code requires client reload or revised request; conflicts are never automatically retried",
+    "Services may include current_revision when known; it is not inferred from private records",
+    "Other research endpoints retain legacy error contracts",
+    "Unexpected server failures retain the existing server-error behavior"
+  ]
+}

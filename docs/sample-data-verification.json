@@ -1,0 +1,1263 @@
+{
+  "api": {
+    "integrity": {
+      "contracts": 32,
+      "linked": 32,
+      "evidence": 32
+    },
+    "checked": 218,
+    "failures": [],
+    "results": [
+      {
+        "path": "/intel/feed?days=90",
+        "status": 200,
+        "size": 7
+      },
+      {
+        "path": "/intel/feed?audience=ai_team&days=90",
+        "status": 200,
+        "size": 7
+      },
+      {
+        "path": "/intel/rail",
+        "status": 200,
+        "size": 4
+      },
+      {
+        "path": "/intel/book",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/radar",
+        "status": 200,
+        "size": 4
+      },
+      {
+        "path": "/intel/theses",
+        "status": 200,
+        "size": 14
+      },
+      {
+        "path": "/intel/labs",
+        "status": 200,
+        "size": 31
+      },
+      {
+        "path": "/intel/labs/contracts",
+        "status": 200,
+        "size": 25
+      },
+      {
+        "path": "/intel/labs/talent-flow",
+        "status": 200,
+        "size": 3
+      },
+      {
+        "path": "/intel/reports",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/reports/corrections",
+        "status": 200,
+        "size": 3
+      },
+      {
+        "path": "/intel/watch",
+        "status": 200,
+        "size": 19
+      },
+      {
+        "path": "/intel/catch-up",
+        "status": 200,
+        "size": 8
+      },
+      {
+        "path": "/intel/experiments",
+        "status": 200,
+        "size": 6
+      },
+      {
+        "path": "/system/register",
+        "status": 200,
+        "size": 2
+      },
+      {
+        "path": "/system/register/coverage",
+        "status": 200,
+        "size": 4
+      },
+      {
+        "path": "/system/register/changelog",
+        "status": 200,
+        "size": 100
+      },
+      {
+        "path": "/system/register/candidates",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/system/register/resolution-queue",
+        "status": 200,
+        "size": 6
+      },
+      {
+        "path": "/system/quality",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/system/quality/rules",
+        "status": 200,
+        "size": 4
+      },
+      {
+        "path": "/system/quality/trials",
+        "status": 200,
+        "size": 8
+      },
+      {
+        "path": "/system/quality/filtered",
+        "status": 200,
+        "size": 144
+      },
+      {
+        "path": "/system/runs",
+        "status": 200,
+        "size": 50
+      },
+      {
+        "path": "/system/schedules",
+        "status": 200,
+        "size": 11
+      },
+      {
+        "path": "/system/schedules/dlq",
+        "status": 200,
+        "size": 7
+      },
+      {
+        "path": "/system/ops",
+        "status": 200,
+        "size": 6
+      },
+      {
+        "path": "/system/ops/summary",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/system/tasks",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/insights/smp_ins_01",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_03",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_04",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_05",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_07",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_08",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_09",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_11",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_12",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_12u",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_13",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_14",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_15",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_16",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_17",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_18",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_18c",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_19",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_20",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_21",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_22",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_23",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_25",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_26",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_27",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_28",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_29",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_30",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_31",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_31r",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_32",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_33",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_34",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_001",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_002",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_003",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_004",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_005",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_006",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_007",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_008",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_009",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_010",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_011",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_012",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_013",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_014",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_015",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_016",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_017",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_018",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_019",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_020",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_021",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_022",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_023",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_024",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_025",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_026",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_027",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_028",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_029",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_030",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_031",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_cc_032",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_02",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_06",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_10",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/insights/smp_ins_24",
+        "status": 200,
+        "size": 10
+      },
+      {
+        "path": "/intel/reports/smp_prd_book_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_catchup_1",
+        "status": 200,
+        "size": 20
+      },
+      {
+        "path": "/intel/reports/smp_prd_dig_ai_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_dig_inv_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_dig_inv_2",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_memo_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_note_ai_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_note_inv_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_note_inv_2",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_note_inv_3",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_radar_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/intel/reports/smp_prd_thesis_1",
+        "status": 200,
+        "size": 21
+      },
+      {
+        "path": "/system/runs/smp_run_01",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_02",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_03",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_04",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_05",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_06",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_07",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_08",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_09",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_10",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_11",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_12",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_13",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_14",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_15",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_16",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_17",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_18",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_19",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_20",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_21",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_22",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_23",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_24",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_25",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_26",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_27",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_28",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_29",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_30",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_31",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_32",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_33",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_34",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_35",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_36",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_37",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_38",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_39",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_40",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_41",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_42",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_43",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_44",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_45",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_46",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_47",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_48",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_49",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_50",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_51",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_52",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/runs/smp_run_53",
+        "status": 200,
+        "size": 13
+      },
+      {
+        "path": "/system/tasks/smp_bg_00",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_01",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_02",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_03",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_04",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_05",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_06",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_07",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_08",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_09",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_10",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_11",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_12",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/system/tasks/smp_bg_13",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_technology_leaders",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_technology_leaders_active_ucits_etf",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_crypto_leaders",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_defensive_growth",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_multi_asset",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_leaders",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_aggressive_growth",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_crypto_core",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_global_technology_opportunities",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/book?fund=fund:bit_crypto_opportunities",
+        "status": 200,
+        "size": 5
+      },
+      {
+        "path": "/intel/labs/lab:aleph_alpha",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:amazon_agi",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:ami_labs",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:anthropic",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:baidu_ernie",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:black_forest_labs",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:bytedance_seed",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:deepseek",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:google_deepmind",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:h_company",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:hugging_face",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:lg_exaone",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:meta_ai",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:microsoft_ai",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:minimax",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:mistral",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:moonshot",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:naver_hyperclova",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:nvidia_research",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:openai",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:periodic_labs",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:poolside",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:qwen",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:reflection_ai",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:sakana",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:ssi",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:tencent_hunyuan",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:thinking_machines",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:tii_falcon",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:xai",
+        "status": 200,
+        "size": 12
+      },
+      {
+        "path": "/intel/labs/lab:zhipu",
+        "status": 200,
+        "size": 12
+      }
+    ]
+  },
+  "browser": {
+    "results": [
+      {
+        "path": "/intel",
+        "loadError": false
+      },
+      {
+        "path": "/intel/book",
+        "loadError": false
+      },
+      {
+        "path": "/intel/book/IREN",
+        "loadError": false
+      },
+      {
+        "path": "/intel/radar",
+        "loadError": false
+      },
+      {
+        "path": "/intel/theses",
+        "loadError": false
+      },
+      {
+        "path": "/intel/theses/thesis:T1",
+        "loadError": false
+      },
+      {
+        "path": "/intel/labs",
+        "loadError": false
+      },
+      {
+        "path": "/intel/labs/lab:openai",
+        "loadError": false
+      },
+      {
+        "path": "/intel/people/person:chris_olah",
+        "loadError": false
+      },
+      {
+        "path": "/intel/insight/smp_ins_cc_001",
+        "loadError": false
+      },
+      {
+        "path": "/intel/reports",
+        "loadError": false
+      },
+      {
+        "path": "/intel/reports/smp_prd_note_inv_1",
+        "loadError": false
+      },
+      {
+        "path": "/intel/reports/corrections",
+        "loadError": false
+      },
+      {
+        "path": "/intel/watch",
+        "loadError": false
+      },
+      {
+        "path": "/intel/ask",
+        "loadError": false
+      },
+      {
+        "path": "/system/register",
+        "loadError": false
+      },
+      {
+        "path": "/system/filtered",
+        "loadError": false
+      },
+      {
+        "path": "/system/quality",
+        "loadError": false
+      },
+      {
+        "path": "/system/runs",
+        "loadError": false
+      },
+      {
+        "path": "/system/runs/smp_run_01",
+        "loadError": false
+      },
+      {
+        "path": "/system/schedules",
+        "loadError": false
+      },
+      {
+        "path": "/system/ops",
+        "loadError": false
+      },
+      {
+        "path": "/system/tasks",
+        "loadError": false
+      }
+    ],
+    "errors": [],
+    "bad": []
+  },
+  "fund_selector": [
+    {
+      "id": "fund:bit_aggressive_growth",
+      "name": "BIT Aggressive Growth",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_crypto_core",
+      "name": "BIT Crypto Core",
+      "rows": 0,
+      "noDisclosure": true
+    },
+    {
+      "id": "fund:bit_crypto_opportunities",
+      "name": "BIT Crypto Opportunities",
+      "rows": 0,
+      "noDisclosure": true
+    },
+    {
+      "id": "fund:bit_defensive_growth",
+      "name": "BIT Defensive Growth",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_crypto_leaders",
+      "name": "BIT Global Crypto Leaders",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_leaders",
+      "name": "BIT Global Leaders",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_multi_asset",
+      "name": "BIT Global Multi Asset",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_technology_leaders",
+      "name": "BIT Global Technology Leaders",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_technology_leaders_active_ucits_etf",
+      "name": "BIT Global Technology Leaders UCITS ETF",
+      "rows": 10,
+      "noDisclosure": false
+    },
+    {
+      "id": "fund:bit_global_technology_opportunities",
+      "name": "BIT Global Technology Opportunities",
+      "rows": 0,
+      "noDisclosure": true
+    }
+  ]
+}

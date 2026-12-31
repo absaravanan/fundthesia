@@ -1,0 +1,19 @@
+{
+  "workspace_id": "ws_72496b45594b4099",
+  "chat_id": "chat_2e3252da83544d9dbb802db050b7d3e9",
+  "manual_portfolio_panel_removed": true,
+  "starter_and_first_answer_suggestions_verified_in_browser": true,
+  "fund_discovery_name_and_id_only": true,
+  "actual_greeting": "Hi \u2014 I'm the Fundthesia research assistant. What would you like to look into?",
+  "actual_fund_answer": "The available fund is **BIT Global Technology Leaders R-I (EUR)** [ev-c871ddc93ab9a3878808712d03476c5502b239f1601c2f39b7607db63fdd2b02].",
+  "fund_operation_completed": true,
+  "dynamic_form_and_action_approval_runtime": "Existing runtime retained; no new approval bypass",
+  "browser_proof": "/private/tmp/fundthesia-chat-suggestions.png",
+  "production_frontend_build": "passed",
+  "relevant_ruff": "passed",
+  "unit_tests_run": false,
+  "provider_liability_eur_minor": 349,
+  "budget_cap_eur_minor": 1000,
+  "main_configuration_and_reports": "Unchanged; original invariant check passed",
+  "scope": "Narrow local chat presentation and live permitted-fund discovery; no broad workflow rerun"
+}

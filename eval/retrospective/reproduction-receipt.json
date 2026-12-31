@@ -1,0 +1,14 @@
+{
+  "commit": "74bfd78",
+  "clean_git_archive_reproduction": "identical output hashes",
+  "outputs": {
+    "results.json": "3d17254158cae6f65694cc0e6254ade1d17ce3ec66634d9c9826727706577abf",
+    "trades.json": "2ca8f2f368bd82c37a444da010c49afff1cc1bca0b7aa563a062a39c7f40c07f",
+    "market-context.json": "7d66ddd1c61c6e41649e110f20ad19c6d1d97cdaca9785723e699c438d5ac00a"
+  },
+  "synthetic_tests_passed": 9,
+  "ui_tests_passed": 4,
+  "browser_study_badge_context_and_prior_audit_verified": true,
+  "import_repeat_created": false,
+  "application_model_api_calls": 0
+}

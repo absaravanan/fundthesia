@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@import "./frontier.css";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Ather component aliases share the Codex palette, including semantic intel colours. */
+:root {
+  --alias-background: var(--bg);
+  --alias-background-surface: var(--panel);
+  --alias-background-surface-secondary: var(--panel-2);
+  --alias-text---icons-primary: var(--fg);
+  --alias-text---icons-secondary: var(--muted);
+  --alias-text---icons-tertiary: var(--muted);
+  --alias-border-primary: var(--line);
+  --alias-border-subtle: var(--line);
+  --alias-surface-canvas: var(--bg);
+  --alias-text---icons-inverse: var(--bg);
+  --alias-surface-base: var(--panel);
+  --alias-surface-subtle: var(--panel-2);
+  --background: var(--bg); --foreground: var(--fg);
+  --card: var(--panel); --card-foreground: var(--fg);
+  --primary: var(--primary-bg); --primary-foreground: var(--primary-fg);
+  --secondary: var(--panel-2); --secondary-foreground: var(--fg);
+  --muted-foreground: var(--muted); --accent: var(--hover); --accent-foreground: var(--fg);
+  --destructive: var(--bear); --border: var(--line); --input: var(--line); --ring: var(--focus);
+  --radius: .75rem;
+}
+@theme inline {
+  --color-background: var(--bg); --color-foreground: var(--fg);
+  --color-card: var(--panel); --color-border: var(--line);
+  --color-primary: var(--primary-bg); --color-primary-foreground: var(--primary-fg);
+  --color-secondary: var(--panel-2); --color-secondary-foreground: var(--fg);
+  --color-card-foreground: var(--fg); --color-muted: var(--panel-2); --color-muted-foreground: var(--muted);
+  --color-accent: var(--hover); --color-accent-foreground: var(--fg);
+  --color-input: var(--line); --color-ring: var(--focus);
+  --color-popover: var(--panel); --color-popover-foreground: var(--fg);
+  --color-success: var(--agent); --color-destructive: var(--bear);
+}
+html, body, #root { height: 100%; }
+body { overflow: hidden; }
+.shell { height: 100dvh; display: grid; grid-template-columns: 272px minmax(0, 1fr); }
+.shell.collapsed { grid-template-columns: 64px minmax(0, 1fr); }
+.shell-sidebar { background: var(--sidebar); border-right: 1px solid var(--line); padding: 16px 12px; display: flex; flex-direction: column; min-height: 0; gap: 16px; }
+.shell-sidebar a { color: var(--fg); }
+.shell-sidebar nav { overflow-y: auto; min-height: 0; }
+.shell-link { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 8px; color: var(--muted) !important; font-size: 13px; }
+.shell-link:hover, .shell-link.active { background: var(--panel-2); text-decoration: none; color: var(--fg) !important; }
+.shell-link.active { font-weight: 600; }
+.shell-label { font-size: 12px; color: var(--muted); padding: 12px 12px 4px; }
+.shell-content { display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+.shell-header { min-height: 56px; flex-shrink: 0; border-bottom: 1px solid var(--line); padding: 8px 24px; display: flex; align-items: center; gap: 12px; }
+.shell-header .topbar { position: static; min-height: auto; border: 0; padding: 0; flex: 1; flex-wrap: wrap; }
+.shell-header .topbar .logo { display: none; }
+.shell-scroll { overflow: auto; flex: 1; min-height: 0; }
+main.main { max-width: 1560px; }
+.shell-footer { margin-top: auto; border-top: 1px solid var(--line); padding-top: 12px; }
+.shell-recents { flex: 1; overflow: auto; min-height: 100px; }
+.shell-recents .shell-link { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.sidebar-scrim { display: none; }
+.mobile-menu { display: none; }
+.chat-screen { display: flex; flex-direction: column; height: 100%; max-width: 900px; margin: auto; padding: 0 24px; }
+.chat-messages { flex: 1; min-height: 0; overflow: auto; padding: 24px 0; scrollbar-gutter: stable; }
+.chat-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; }
+.chat-empty h1 { font-size: 28px; font-weight: 600; letter-spacing: -.035em; }
+.chat-empty .starter-grid { max-width: 640px; }
+.chat-composer { position: static; background: var(--panel-2); border: 1px solid var(--line); border-radius: 20px; padding: 12px; display: flex; gap: 12px; align-items: flex-end; margin: 16px 0 8px; }
+.chat-composer textarea { background: transparent; border: 0; resize: none; min-height: 54px; max-height: 200px; flex: 1; }
+.chat-composer button { border-radius: 999px; }
+.chat-screen .msg.assistant .bubble { padding-inline: 0; }
+.chat-message-actions { display: flex; gap: 6px; margin-top: 10px; }
+.chat-message-actions button { padding: 4px 6px; min-height: 28px; }
+.chat-status { color: var(--muted); font-size: 12px; display: flex; gap: 8px; align-items: center; }
+.plan-steps { margin: 4px 0; padding-left: 0; list-style: none; font-size: 13px; }
+.plan-step { padding: 2px 0; }
+.plan-step.completed, .plan-step.done, .plan-step.skipped { color: var(--muted); }
+.plan-step.in_progress { font-weight: 600; }
+.goal-chip { gap: 6px; }
+.goal-chip p { margin: 0; }
+@media (max-width: 900px) {
+ .shell, .shell.collapsed { grid-template-columns: minmax(0, 1fr); }
+ .shell-sidebar { display: none; }
+ .shell.mobile-open .shell-sidebar { display: flex; position: fixed; inset: 0 auto 0 0; width: 272px; z-index: 51; }
+ .shell.mobile-open .sidebar-scrim { display: block; position: fixed; inset: 0; background: var(--overlay); z-index: 50; }
+ .mobile-menu { display: inline-flex; }
+ .shell-header { padding: 8px 12px; gap: 8px; }
+ .shell-header .topbar { gap: 6px; }
+ .shell-header .search-btn { min-width: 36px; }
+ .shell-header .search-btn > span:first-child { font-size: 0; }
+ .shell-header .search-btn > span:first-child::after { content: '⌕'; font-size: 18px; }
+ .chat-screen { padding: 0 16px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+.new-pill { top: 8px; }
+@media print { body { overflow: visible; } .shell { display: block; height: auto; } .shell-sidebar, .shell-header { display: none; } .shell-scroll, .shell-content { overflow: visible; } }
+
+.shell-footer .menu > button { width: 100%; justify-content: flex-start; overflow: hidden; }
+.shell-footer .menu-pop { left: 0; right: auto; width: 246px; }
+
+@media (max-width: 900px) { .desktop-collapse { display: none; } }

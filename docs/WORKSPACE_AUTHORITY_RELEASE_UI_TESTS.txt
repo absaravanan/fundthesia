@@ -1,0 +1,16 @@
+
+> fundthesia-ui@0.2.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /private/tmp/fundthesia-authority-release-20261116/ui
+
+
+ Test Files  24 passed (24)
+      Tests  113 passed (113)
+   Start at  15:36:21
+   Duration  6.68s (environment 42%, tests 36%, import 14%, transform 8%)
+
+Environment  jsdom was created 24 times · 16.83s total, 42% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

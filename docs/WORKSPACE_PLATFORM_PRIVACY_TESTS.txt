@@ -1,0 +1,151 @@
+....FFF.....                                                             [100%]
+=================================== FAILURES ===================================
+__________________ test_failing_run_retries_then_dead_letters __________________
+infra/scheduler/tests/test_platform_db.py:295: in test_failing_run_retries_then_dead_letters
+    dl = db.query(DeadLetter).filter(DeadLetter.source_ref == f"schedule:{sid}").one()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py:2872: in one
+    return self._iter().one()  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/sqlalchemy/engine/result.py:1421: in one
+    return self._only_one_row(
+lib/sqlalchemy/engine/_result_cy.py:539: in sqlalchemy.engine._result_cy.BaseResultInternal._only_one_row
+    ???
+E   sqlalchemy.exc.NoResultFound: No row was found when one was required
+------------------------------ Captured log call -------------------------------
+ERROR    procrastinate.worker:worker.py:240 Job scheduler.execute_run[11](run_id='cf9aff01-8cfe-4a6f-b22f-da2bc31eef07', _policy={'max_retries': 1, 'backoff_base_s': 1.0, 'backoff_max_s': 3600.0, 'jitter': 0.2, 'timeout_s': 30.0, 'dead_letter': True, 'no_retry_on': []}, _workspace_execution={'version': 1, 'workspace_id': 'frontier', 'user_id': None, 'configuration_revision': 1, 'configuration_hash': '4c8b600054984fd4d0abf0d3e8b2497aec12b519bca093bb84d8360416c9f3bb', 'pins': {}}) ended with status: Error, lasted 0.036 s
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 328, in _process_job
+    job_result.result = await middleware.compose(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 326, in run_job
+    return await ensure_async()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 303, in ensure_async
+    task_result = await middleware.compose(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 301, in run_async_task
+    return await task(*job_args, **job.task_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/tasks.py", line 47, in execute_schedule_run
+    return await _execute_schedule_run(context, run_id=run_id, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/tasks.py", line 57, in _execute_schedule_run
+    return await execute_run(run_id, attempts_done=attempts_done, policy=policy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/service.py", line 481, in execute_run
+    result = await asyncio.wait_for(_execute_target(sched, run, ctx), timeout=policy.timeout_s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/service.py", line 375, in _execute_target
+    result = await spec.func(ctx, **args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/tests/test_platform_db.py", line 221, in fail
+    raise RuntimeError("boom")
+RuntimeError: boom
+________________ test_platform_task_idempotency_and_dead_letter ________________
+infra/scheduler/tests/test_platform_db.py:331: in test_platform_task_idempotency_and_dead_letter
+    assert db.query(DeadLetter).filter(DeadLetter.source_ref == name).count() == 1
+E   AssertionError: assert 0 == 1
+E    +  where 0 = count()
+E    +    where count = <sqlalchemy.orm.query.Query object at 0x11141e4e0>.count
+E    +      where <sqlalchemy.orm.query.Query object at 0x11141e4e0> = filter(<sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x10e9580e0> == 'test.idem.bfb7c3')
+E    +        where filter = <sqlalchemy.orm.query.Query object at 0x1119a1610>.filter
+E    +          where <sqlalchemy.orm.query.Query object at 0x1119a1610> = query(<class 'db.platform_models.DeadLetter'>)
+E    +            where query = <sqlalchemy.orm.session.WorkspaceSession object at 0x111455550>.query
+E    +        and   <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x10e9580e0> = <class 'db.platform_models.DeadLetter'>.source_ref
+------------------------------ Captured log call -------------------------------
+WARNING  infra.jobs.runtime:runtime.py:223 Job test.idem.bfb7c3 attempt 1 failed (PermanentJobError: negative) — dead-lettered
+ERROR    procrastinate.worker:worker.py:240 Job test.idem.bfb7c3[14](x=-1, _workspace_execution={'version': 1, 'workspace_id': 'frontier', 'user_id': None, 'configuration_revision': 1, 'configuration_hash': '4c8b600054984fd4d0abf0d3e8b2497aec12b519bca093bb84d8360416c9f3bb', 'pins': {}}) ended with status: Error, lasted 0.004 s
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 328, in _process_job
+    job_result.result = await middleware.compose(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 326, in run_job
+    return await ensure_async()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 303, in ensure_async
+    task_result = await middleware.compose(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 301, in run_async_task
+    return await task(*job_args, **job.task_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/jobs/runtime.py", line 259, in runner
+    return await run_scoped(context, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/jobs/runtime.py", line 216, in run_scoped
+    result = await asyncio.wait_for(coro, timeout=job_policy.timeout_s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/tests/test_platform_db.py", line 315, in job
+    raise PermanentJobError("negative")
+infra.jobs.policy.PermanentJobError: negative
+___________________________ test_timeout_is_enforced ___________________________
+infra/scheduler/tests/test_platform_db.py:354: in test_timeout_is_enforced
+    dl = db.query(DeadLetter).filter(DeadLetter.source_ref == name).one()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py:2872: in one
+    return self._iter().one()  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^
+/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/sqlalchemy/engine/result.py:1421: in one
+    return self._only_one_row(
+lib/sqlalchemy/engine/_result_cy.py:539: in sqlalchemy.engine._result_cy.BaseResultInternal._only_one_row
+    ???
+E   sqlalchemy.exc.NoResultFound: No row was found when one was required
+------------------------------ Captured log call -------------------------------
+WARNING  infra.jobs.runtime:runtime.py:223 Job test.slow.bd4d1e attempt 1 failed (JobTimeout: test.slow.bd4d1e exceeded 0.2s) — dead-lettered
+ERROR    procrastinate.worker:worker.py:240 Job test.slow.bd4d1e[15](_workspace_execution={'version': 1, 'workspace_id': 'frontier', 'user_id': None, 'configuration_revision': 1, 'configuration_hash': '4c8b600054984fd4d0abf0d3e8b2497aec12b519bca093bb84d8360416c9f3bb', 'pins': {}}) ended with status: Error, lasted 0.212 s
+Traceback (most recent call last):
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/scheduler/tests/test_platform_db.py", line 347, in slow
+    await asyncio.sleep(5)
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/jobs/runtime.py", line 216, in run_scoped
+    result = await asyncio.wait_for(coro, timeout=job_policy.timeout_s)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 328, in _process_job
+    job_result.result = await middleware.compose(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 326, in run_job
+    return await ensure_async()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 303, in ensure_async
+    task_result = await middleware.compose(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ather-workspace-venv/lib/python3.12/site-packages/procrastinate/worker.py", line 301, in run_async_task
+    return await task(*job_args, **job.task_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/jobs/runtime.py", line 259, in runner
+    return await run_scoped(context, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/abs/Documents/ChatGPT/ather/fundthesia/backend/infra/jobs/runtime.py", line 218, in run_scoped
+    raise JobTimeout(f"{name} exceeded {job_policy.timeout_s}s") from exc
+infra.jobs.policy.JobTimeout: test.slow.bd4d1e exceeded 0.2s
+=========================== short test summary info ============================
+FAILED infra/scheduler/tests/test_platform_db.py::test_failing_run_retries_then_dead_letters
+FAILED infra/scheduler/tests/test_platform_db.py::test_platform_task_idempotency_and_dead_letter
+FAILED infra/scheduler/tests/test_platform_db.py::test_timeout_is_enforced - ...
+3 failed, 9 passed in 14.50s

@@ -1,0 +1,491 @@
+{
+  "checkpoint_only": false,
+  "model_calls": 0,
+  "feed": [
+    {
+      "audience": "investment",
+      "total": 1886,
+      "page_counts": [
+        100,
+        100
+      ],
+      "adjacent_overlap": 0,
+      "seconds": [
+        18.958,
+        9.006
+      ],
+      "row_keys": [
+        "id",
+        "sample",
+        "type",
+        "tier",
+        "priority_origin",
+        "claim",
+        "status",
+        "badges",
+        "entities",
+        "exposure",
+        "theses",
+        "take",
+        "verdict",
+        "forecast",
+        "why",
+        "sources",
+        "lead_days",
+        "revision",
+        "change_kind",
+        "available_at",
+        "debate"
+      ]
+    },
+    {
+      "audience": "ai_team",
+      "total": 1767,
+      "page_counts": [
+        100,
+        100
+      ],
+      "adjacent_overlap": 0,
+      "seconds": [
+        3.721,
+        4.734
+      ],
+      "row_keys": [
+        "id",
+        "sample",
+        "type",
+        "tier",
+        "priority_origin",
+        "claim",
+        "status",
+        "badges",
+        "entities",
+        "exposure",
+        "theses",
+        "take",
+        "verdict",
+        "forecast",
+        "why",
+        "sources",
+        "lead_days",
+        "revision",
+        "change_kind",
+        "available_at",
+        "debate"
+      ]
+    }
+  ],
+  "historical_findings": {
+    "caveated": 118,
+    "verified": 1818
+  },
+  "historical_reports": [
+    {
+      "id": "prd_13159a6f46fa4c03",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_a1baef623c4c4223",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_3871c42ddaab4ef0",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_78b1078e4059442f",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-09-12",
+      "has_verification": true
+    },
+    {
+      "id": "prd_595ee38026ef4eea",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-12",
+      "has_verification": true
+    },
+    {
+      "id": "prd_2514f06ec7bc4e0d",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-09-19",
+      "has_verification": true
+    },
+    {
+      "id": "prd_2edffe4c5ff649b3",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-19",
+      "has_verification": true
+    },
+    {
+      "id": "prd_bb4d2073ae084cd4",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-09-26",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f2b97727341d41d9",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-26",
+      "has_verification": true
+    },
+    {
+      "id": "prd_4b968b25ee044c92",
+      "status": "archived",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_36f6f0c22bb141ce",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_6a9c88be82dd4bc3",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_341d42e289994656",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-09-12",
+      "has_verification": true
+    },
+    {
+      "id": "prd_b6d182e5d87b49b1",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-09-12",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f2d071cf5f854fb6",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-10-03",
+      "has_verification": true
+    },
+    {
+      "id": "prd_322ecc93094c4c55",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-09-19",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f17a9fb41a6546a2",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-10-03",
+      "has_verification": true
+    },
+    {
+      "id": "prd_b3eace7c345e4b7e",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_436b1242ce9a4913",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f3728a4d87e3401e",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-10-17",
+      "has_verification": true
+    },
+    {
+      "id": "prd_4253e857758b4135",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-10-17",
+      "has_verification": true
+    },
+    {
+      "id": "prd_5d698dbf639a494c",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-24",
+      "has_verification": true
+    },
+    {
+      "id": "prd_28e167a44fb44dd4",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-10-24",
+      "has_verification": true
+    },
+    {
+      "id": "prd_ba84f9e2f43e484d",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-10-31",
+      "has_verification": true
+    },
+    {
+      "id": "prd_b5bbe306e5b14735",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_10ca6db9e51541a8",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-10-31",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f9f7e3e7d9664e19",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_fbd24c8e7f8a4e9c",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_24456c4e0cd843e2",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-11-21",
+      "has_verification": true
+    },
+    {
+      "id": "prd_eaceea3547c04552",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_4ba44a207f1648d4",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-11-27",
+      "has_verification": true
+    },
+    {
+      "id": "prd_ea3bb23c6c6241a9",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-21",
+      "has_verification": true
+    },
+    {
+      "id": "prd_365daba42b804ed4",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-27",
+      "has_verification": true
+    },
+    {
+      "id": "prd_5feeb3363b1c4534",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_916b2d3dccd54655",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_71208be756c7459b",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-24",
+      "has_verification": true
+    },
+    {
+      "id": "prd_a981363da1174e29",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_29d34c1dd22b4f0a",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_d0fb20f461454ed7",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_88245a7c0cdc41f2",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-11-27",
+      "has_verification": true
+    },
+    {
+      "id": "prd_e6a9c28d24974512",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-11-27",
+      "has_verification": true
+    },
+    {
+      "id": "prd_0d9619483a334e7d",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-24",
+      "has_verification": true
+    },
+    {
+      "id": "prd_cca40b0c843d41ff",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-09-26",
+      "has_verification": true
+    },
+    {
+      "id": "prd_36f020cb78c04144",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_dfd3d0a805594b60",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_9f4f5aa89e864e58",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_72f7611d51b04b71",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_5fdb4d8fa3ad4df2",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-10-24",
+      "has_verification": true
+    },
+    {
+      "id": "prd_f6a75f333381490a",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_355992842d79401d",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_e70a6c3bf50a4617",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-11-14",
+      "has_verification": true
+    },
+    {
+      "id": "prd_8f3d13e4c3c74371",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-11-27",
+      "has_verification": true
+    },
+    {
+      "id": "prd_3b7b1cdc468b4670",
+      "status": "published",
+      "audience": "investment",
+      "period": "2026-10-10",
+      "has_verification": true
+    },
+    {
+      "id": "prd_0546f5067a5549e5",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-11-07",
+      "has_verification": true
+    },
+    {
+      "id": "prd_c08d41099b084f43",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-11-21",
+      "has_verification": true
+    },
+    {
+      "id": "prd_1d8044a4b1724b88",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-11-21",
+      "has_verification": true
+    }
+  ],
+  "corrections": [
+    {
+      "id": "corr_5e6bcf2030994b28",
+      "citing_products": 40
+    },
+    {
+      "id": "corr_888011f4a4e44aac",
+      "citing_products": 0
+    },
+    {
+      "id": "corr_53e869e4f6fd4a9f",
+      "citing_products": 0
+    }
+  ],
+  "historical_workflows": 164
+}

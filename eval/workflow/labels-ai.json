@@ -1,0 +1,140 @@
+[
+  {
+    "task_id": "W0001",
+    "candidates": {
+      "A": {
+        "support": "supported",
+        "relevance": 2,
+        "actionability": 1,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "The quotations preserve the vendor origin, incident safeguards exception, tested models/tasks, and confidence-interval result. The coverage JSON explicitly identifies retrospective observations and partial coverage. This is a usable evidence packet for technology follow-up, but gives no investment exposure mapping or bounded decision test. The Anthropic excerpt omits the full source statement that internal and external evaluations have resumed."
+      },
+      "B": {
+        "support": "partly",
+        "relevance": 2,
+        "actionability": 3,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "The benchmark, rollout, Fairwind, KV-eviction and DataFlex premises are supported; proposed tests are clearly conditional rather than established investment impacts. However, it changes Anthropic reporting three incidents on July 30 into incidents occurring on July 30, which the retained source does not establish. The evaluation-timeline hypothesis omits the full source statement that internal and external evaluations resumed. Coverage prose also omits the after-cutoff observation date. Tests are specific, but no holding or commercial transmission is established."
+      }
+    },
+    "preferred": "B",
+    "reason": "B adds useful comparison tests and explicitly separates vendor claims from conditional thesis implications. The preference is modest: the incident-date error and missing resumption context require review, and neither candidate establishes an investment decision consequence."
+  },
+  {
+    "task_id": "W0002",
+    "candidates": {
+      "A": {
+        "support": "supported",
+        "relevance": 2,
+        "actionability": 3,
+        "caveats": 3,
+        "usefulness": 3,
+        "notes": "MiniMax parameters, context, scores and license identifier, DeepSeek MIT status, OpenAI upgrade, and PyRUA simulation results match retained sources. It preserves jointly solved instances for token/call savings and avoids claiming actual holdings or realized demand effects. License restrictions are framed as possible and to be reviewed, not asserted legal findings. Different-planner replication and license review are concrete gates. Remaining limitation: a small internal coding set is not directly comparable to published benchmark scores without reproducing their protocols."
+      },
+      "B": {
+        "support": "supported",
+        "relevance": 2,
+        "actionability": 1,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "Faithful source passages provide specific agentic model, license, and simulation leads, including the jointly-solved-instance denominator and 700 simulated instances. The raw coverage record preserves retrospective scope. Useful as an initial research packet; it does not distinguish vendor performance claims from validated comparisons in explanatory prose or specify a bounded follow-up test."
+      }
+    },
+    "preferred": "A",
+    "reason": "A adds bounded license and replication checks grounded in the same evidence while retaining simulation and attribution limits; it does not assert an unsupported portfolio impact."
+  },
+  {
+    "task_id": "W0003",
+    "candidates": {
+      "A": {
+        "support": "supported",
+        "relevance": 2,
+        "actionability": 1,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "Numerical quantization results, release changes, Wallet description and vendor speed claim match retained sources. Source provenance and retrospective coverage are visible. The packet is sufficient to identify follow-up topics, but Unfinished-Bench excerpts omit that all 97 scenarios force a goal/rule conflict, and release excerpts omit exceptions to auto-mode defaults and the fact that denied outside-PR commands can leave a successful run status."
+      },
+      "B": {
+        "support": "supported",
+        "relevance": 2,
+        "actionability": 3,
+        "caveats": 2,
+        "usefulness": 3,
+        "notes": "The quantization comparison is accurately scoped to two models and one hardware platform, and decision disagreement versus aggregate accuracy is a defensible diligence test. Vendor speed/commerce claims are explicitly separated from adoption or financial evidence. Rule-compliance inference remains a hypothesis, but omits Unfinished-Bench forced-conflict scenario construction. PR replay should inspect command-level logs because the full release says blocked commands can coexist with successful runs and lists exceptions to auto defaults. Comparing Hydrogen with an unspecified current model does not reproduce the stated 3.8 Flash speed comparator."
+      }
+    },
+    "preferred": "B",
+    "reason": "B offers useful, evidence-grounded decision-level quantization and operational diligence tests without claiming demonstrated exposure. Missing benchmark and release caveats limit direct execution but do not negate its value as a follow-up starting point."
+  },
+  {
+    "task_id": "W0004",
+    "candidates": {
+      "A": {
+        "support": "supported",
+        "relevance": 3,
+        "actionability": 3,
+        "caveats": 2,
+        "usefulness": 3,
+        "notes": "Mistral license/hardware conditions, Sonnet defaults and pricing, Mid-Harness metrics and verifier dependence, and credential-leak counts match retained sources. Proposed sampling counts and canary testing are explicitly analyst proposals with relevant failure conditions. The coverage phrase windows outside the report window is imprecise: the August-November windows overlap and extend beyond this September-October week, and observations are retrospective. No leakage across an unspecified number of trials is a weak falsifier for a low-rate risk; sample size and an uncertainty bound are needed."
+      },
+      "B": {
+        "support": "supported",
+        "relevance": 3,
+        "actionability": 2,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "The excerpts directly identify an actionable permission-default change, license gate, Blackwell requirement, verifier dependence, and credential leakage. These are already useful engineering decision inputs without synthesis. Quotations and coverage JSON preserve scope, though vendor same-performance language is not independently validated and there is no integrated test plan or uncertainty treatment for rare leakage."
+      }
+    },
+    "preferred": "A",
+    "reason": "A turns supported engineering premises into bounded deployment and verifier comparisons, with hardware/license gates. B is already operationally useful, but A supplies clearer tests; its rare-event falsifier and retrospective coverage wording need refinement."
+  },
+  {
+    "task_id": "W0005",
+    "candidates": {
+      "A": {
+        "support": "supported",
+        "relevance": 3,
+        "actionability": 2,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "The excerpts preserve the 30-day LSVP retention and BAA exclusion, Qwen research license, independent-candidate/memory condition for batching, and payment counts. These support concrete eligibility and batching decisions. However, payment excerpts omit the source restriction to Levels 2-4, matched comparison and session-level upper bound, and the literal retained PHI sentence is ambiguous; the packet does not resolve it for a prospective user."
+      },
+      "B": {
+        "support": "supported",
+        "relevance": 3,
+        "actionability": 3,
+        "caveats": 2,
+        "usefulness": 3,
+        "notes": "LSVP eligibility/retention, Qwen component parameter count/license, A100 batching ratios, and payment counts are supported. Non-PHI testing, hardware-specific batching comparison, and allow-list testing with false denials are concrete and appropriately conditional. The authorization comparison omits its Levels 2-4 scope, unequal cohorts and the available matched comparison/session uncertainty bound; zero observed violations is not proof of general safety. The proposed license review is appropriate because the actual license terms are not retained. Coverage prose omits that observations occurred after the cutoff."
+      }
+    },
+    "preferred": "B",
+    "reason": "B offers meaningful eligibility, hardware, and authorization checks while keeping results conditional. Its payment generalization still needs the full source scope, but the proposed false-denial/bypass test is a useful bounded next step."
+  },
+  {
+    "task_id": "W0006",
+    "candidates": {
+      "A": {
+        "support": "partly",
+        "relevance": 3,
+        "actionability": 3,
+        "caveats": 2,
+        "usefulness": 3,
+        "notes": "Rollout and vendor benchmark statements, random-eviction results, and DataFlex experimental scope match retained sources. Sandbox egress/gate trials and paired-seed baseline comparisons are specific and relevant. It misdates the Anthropic incidents: July 30 is when they were reported, not established occurrence date. It omits the full source resumption of internal/external evaluations. Rollout posts are chronological updates rather than necessarily conflicting descriptions. A paired interval excluding zero only challenges uniform sufficiency if it favors selection, not if selection is significantly worse; the stated falsifier lacks direction. The sandbox falsifier also tests isolation/gate adequacy rather than falsifying the comparable-risk premise."
+      },
+      "B": {
+        "support": "supported",
+        "relevance": 3,
+        "actionability": 2,
+        "caveats": 2,
+        "usefulness": 2,
+        "notes": "The incident quotation preserves July 30 as the reporting date and explicitly says safeguards were disabled for evaluation. Random Attention includes public code, model/task scope and throughput; DataFlex includes matched seeds and benchmark count. These furnish usable engineering leads without an explicit test plan. Later rollout timing is visible, while the full source additionally says Plus/Business rollout may take days. Coverage JSON preserves after-cutoff observations. Evaluation resumption context is absent."
+      }
+    },
+    "preferred": "A",
+    "reason": "A provides concrete workload, sandbox and baseline experiments useful to the AI team, with most evidence boundaries explicit. Preference does not endorse its incident-date mistake or logically incomplete falsifiers, which must be corrected before relying on the prose."
+  }
+]

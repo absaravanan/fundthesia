@@ -1,0 +1,669 @@
+........................................................................ [ 14%]
+............................................F..........................F [ 28%]
+.............F.......................................................... [ 42%]
+........................................................................ [ 56%]
+...........F..............................FF.F................F......... [ 71%]
+............................F................F.................F........ [ 85%]
+..............................................F................FF..FFF.. [ 99%]
+..                                                                       [100%]
+=================================== FAILURES ===================================
+_____________ test_one_operation_three_surfaces_one_audit_row_each _____________
+
+pack = <sqlalchemy.orm.session.Session object at 0x112262030>
+
+    async def test_one_operation_three_surfaces_one_audit_row_each(pack):
+        ctx = ToolContext(clock=Clock.live(), principal=ANALYST, surface="tool", tier="analyst")
+        ctx.loaded.add("kg_positions")
+        out_tool = await invoke("kg_positions", {}, ctx)
+        out_mcp = await call_as("mcp", "kg_positions", {}, ANALYST)
+        import main
+    
+        client = TestClient(main.app)
+        from services.auth import issue_token
+    
+        issue_token(pack, ANALYST.user_id, token="t-analyst") if False else None
+        from services.auth import create_user
+    
+        create_user(pack, user_id="u1", email="u1@x", role="analyst")
+        issue_token(pack, "u1", token="t-analyst")
+        pack.commit()
+        r = client.post("/api/ops/kg_positions", json={}, headers={"Authorization": "Bearer t-analyst"})
+        assert r.status_code == 200, r.text
+        assert out_tool["data"] == out_mcp["data"] == r.json()["data"]
+        rows = pack.query(AuditLog).filter(AuditLog.action == "op:kg_positions").all()
+        assert sorted(a.surface for a in rows) == ["mcp", "route", "tool"]
+        # a write is refused over MCP and for read-only users
+        with pytest.raises(Denied):
+            await call_as("mcp", "schedule_pause", {"schedule_id": "x"}, OPERATOR, tier="operator")
+        with pytest.raises(Denied):
+>           await call_as("route", "action_mute", {"scope": "lab", "value": "lab:x", "audience": "investment"},
+                          Principal(user_id="rev", role="analyst", read_only=True))
+
+services/agents_v2/tests/test_agents.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+services/agents_v2/operations.py:150: in call_as
+    return await invoke(name, args, ctx, approved=approved, approval_token=approval_token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/agents_v2/policy.py:165: in invoke
+    check_scope(ctx, args)
+services/agents_v2/scope.py:32: in check
+    deny("audience outside principal scope")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+message = 'audience outside principal scope'
+
+    def deny(message):
+>       raise ToolError(message, code="denied", retry="never")
+E       services.agents_v2.tools.base.ToolError: audience outside principal scope
+
+services/agents_v2/scope.py:27: ToolError
+_________________ test_data_mount_extracted_is_clock_filtered __________________
+
+frontier = <sqlalchemy.orm.session.Session object at 0x113f344d0>
+
+    def test_data_mount_extracted_is_clock_filtered(frontier):
+        from db.insight_models import Extraction
+        from services.files.mounts import composite_for
+    
+        t0 = datetime(2026, 10, 1, tzinfo=timezone.utc)
+        frontier.add(Extraction(id="ex1", story_id="st1", item_ids=["it1"], reader="page_reader", insight_type="release",
+                                output={"facts": [{"claim": "c", "quote": "q"}]}, status="ok", created_at=t0))
+        frontier.commit()
+        late = composite_for(tier="analyst", as_of=t0 + timedelta(days=1), author="a", packs=None, writable_packs=False)
+        early = composite_for(tier="analyst", as_of=t0 - timedelta(days=1), author="a", packs=None, writable_packs=False)
+        path = "/data/extracted/release/2026/10/01/it1.json"
+>       assert json.loads(late.read(path).file_data["content"])["output"]["facts"][0]["quote"] == "q"
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'NoneType' object is not subscriptable
+
+services/agents_v2/tests/test_security_runtime.py:273: TypeError
+_______________ test_data_files_hide_future_outputs_and_symlinks _______________
+
+tmp_path = PosixPath('/private/var/folders/1j/c5dgnxn51115bq3rlrtfwdmr0000gn/T/pytest-of-abs/pytest-57/test_data_files_hide_future_ou0')
+
+    def test_data_files_hide_future_outputs_and_symlinks(tmp_path):
+        import os
+    
+        from services.files.data_backend import DataBackend
+    
+        task_dir = tmp_path / "tasks" / "bg1"
+        task_dir.mkdir(parents=True)
+        past = task_dir / "past.json"
+        past.write_text('"past"')
+        future = task_dir / "future.json"
+        future.write_text('"future"')
+        outside = tmp_path / "secret"
+        outside.write_text("secret")
+        (task_dir / "link.json").symlink_to(outside)
+        cutoff = datetime(2026, 1, 1, tzinfo=timezone.utc)
+        os.utime(past, (cutoff.timestamp() - 1, cutoff.timestamp() - 1))
+        os.utime(future, (cutoff.timestamp() + 1, cutoff.timestamp() + 1))
+        fs = DataBackend(as_of=cutoff, data_root=tmp_path)
+>       assert fs.read("/data/tasks/bg1/past.json")["error"] is None
+E       AssertionError: assert 'file_not_found' is None
+
+services/agents_v2/tests/test_security_runtime.py:581: AssertionError
+_______________________ test_footnotes_strip_unknown_ids _______________________
+
+db = <sqlalchemy.orm.session.Session object at 0x113da5e50>
+
+    def test_footnotes_strip_unknown_ids(db):
+        iid, _ = _item(db)
+        q = store.put(db, kind="quote", value="$22m per MW", source_item_id=iid, producer="step:extract")
+        out = render.render_footnotes(db, f"IREN terms are priced [{q.id}] and also [ev-deadbeef].")
+        assert out["text"] == "" and out["stripped"] == ["ev-deadbeef"]
+        assert not out["cited"]
+>       assert "(2026-10-01)" in out["footnotes"][0]
+                                 ^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+services/evidence/tests/test_evidence.py:54: IndexError
+____________________ test_reference_stories_alert_in_replay ____________________
+
+frontier = <sqlalchemy.orm.session.Session object at 0x1140579b0>
+fake_llm = <services.llm.providers.FakeProvider object at 0x12197b8c0>
+
+    async def test_reference_stories_alert_in_replay(frontier, fake_llm):
+        db = frontier
+        fx.seed_items(db, extra=[fx.NOISE])
+        fake_llm.script = fx.script()
+        run = await _replay()
+        assert run["status"] == "succeeded", run["error"]
+        db.expire_all()
+        insights = db.query(Insight).all()
+        assert len(insights) == 5
+        tiers = {i.type: i.tier for i in insights}
+        assert tiers["compute_deal"] == "critical"  # IREN is held, source A
+        assert tiers["talent_move"] == "critical" and tiers["open_model"] == "high"
+        # every insight has why-flagged from the engine trace, verified citations and exposure paths
+        for i in insights:
+            wf = db.get(WhyFlagged, i.id)
+            assert wf.materiality["row"] and wf.materiality["rationale"] and wf.materiality["engine"] == "zen"
+            assert all(c["status"] == "ok" for c in i.citations) and i.evidence_ids
+        iren = next(i for i in insights if i.type == "compute_deal")
+        assert any(p["ticker"] == "IREN" and p["held"] for p in iren.exposure_paths)
+        alerts = db.query(Alert).all()
+        assert {a.audience for a in alerts} == {"investment", "ai_team"}
+        assert all(a.status == "sent" for a in alerts if a.hold_until is None)
+        assert {db.get(Insight, a.insight_id).type for a in alerts if a.audience == "investment"} >= {"financing", "compute_deal", "talent_move"}
+        # noise was filtered with a reason, before any LLM call
+        assert db.query(SuppressionLog).filter(SuppressionLog.rule == "prefilter").count() == 1
+        # quote verification measured
+        v = db.query(StepRun).filter(StepRun.run_id == run["id"], StepRun.step == "verify").one()
+        assert v.detail["quote_verification_rate"] >= 0.98
+        assert verify_insight_ledger(db) == (True, None)
+        assert db.query(InsightLedger).filter_by(event="published").count() >= 4
+        # a second replay is idempotent: no new insights, no duplicate sends, $0 from the cache
+        os.environ["LLM_MODE"] = "cache_only"
+        run2 = await _replay()
+        db.expire_all()
+        assert run2["status"] == "succeeded" and run2["cost_usd"] == 0
+>       assert db.query(Insight).count() == 5 and db.query(Alert).count() == len(alerts)
+E       assert (10 == 5)
+E        +  where 10 = count()
+E        +    where count = <sqlalchemy.orm.query.Query object at 0x1213813d0>.count
+E        +      where <sqlalchemy.orm.query.Query object at 0x1213813d0> = query(Insight)
+E        +        where query = <sqlalchemy.orm.session.Session object at 0x1140579b0>.query
+
+packs/frontier/tests/test_pipeline.py:72: AssertionError
+_______________________ test_fabricated_quote_is_struck ________________________
+
+frontier = <sqlalchemy.orm.session.Session object at 0x1225215e0>
+fake_llm = <services.llm.providers.FakeProvider object at 0x122551c70>
+
+    async def test_fabricated_quote_is_struck(frontier, fake_llm):
+        db = frontier
+        fx.seed_items(db, stories=[fx.STORIES[2]])
+        fake_llm.script = fx.script(fabricate="iren_terms")
+        run = await _replay()
+        assert run["status"] == "succeeded"
+        db.expire_all()
+        assert db.query(Insight).count() == 0
+        rules = {r.rule for r in db.query(SuppressionLog).all()}
+>       assert "t2_quote_not_verbatim" in rules and "t1_no_citation" in rules
+E       AssertionError: assert ('t2_quote_not_verbatim' in {'t1_no_citation', 't2_number_drift'})
+
+packs/frontier/tests/test_pipeline.py:84: AssertionError
+________________ test_revision_supersedes_and_correction_logged ________________
+
+frontier = <sqlalchemy.orm.session.Session object at 0x12189e930>
+fake_llm = <services.llm.providers.FakeProvider object at 0x1220f51f0>
+
+    async def test_revision_supersedes_and_correction_logged(frontier, fake_llm):
+        db = frontier
+        s = dict(fx.STORIES[1])
+        fx.seed_items(db, stories=[s])
+        fake_llm.script = fx.script(stories=[s])
+        await _replay()
+        s2 = {**s, "key": "openai_round_2", "title": "OpenAI round update", "url": s["url"],
+              "text": s["text"] + " The company later said the round could reach $25bn.",
+              "claim": "OpenAI's round could reach $25bn after an earlier cut to $20bn.", "at": fx.AS_OF - timedelta(hours=5)}
+        fx.seed_items(db, stories=[s2])
+        fake_llm.script = fx.script(stories=[s, s2])
+        await _replay()
+        db.expire_all()
+        revs = db.query(Insight).order_by(Insight.revision).all()
+>       assert [r.revision for r in revs] == [1, 2] and revs[1].supersedes_id == revs[0].id
+E       assert ([1] == [1, 2]
+E         
+E         Right contains one more item: 2
+E         Use -v to get more diff)
+
+packs/frontier/tests/test_pipeline.py:113: AssertionError
+____________________ test_number_badges_quoted_and_computed ____________________
+
+frontier = <sqlalchemy.orm.session.Session object at 0x1221d7230>
+fake_llm = <services.llm.providers.FakeProvider object at 0x110099490>
+agents = <class 'packs.frontier.tests.test_pipeline_gaps.agents.<locals>.A'>
+
+    async def test_number_badges_quoted_and_computed(frontier, fake_llm, agents):
+        from services.verify.badges import badges
+    
+        await _iren(frontier, fake_llm)
+        ins = frontier.query(Insight).one()
+        nums = {n["text"]: n for n in ins.citations[0]["numbers"]}
+        assert nums["$22m"]["badge"] == "quoted" and nums["$22m"]["ev"] in ins.evidence_ids
+        assert {b["badge"] for b in ins.field_status["numbers"]} == {"quoted"}
+        out = badges("Weight 9% and $22m and $99m", quotes=[("ev-1", "about $22m per MW")], computed=[9.0])
+>       assert [b["badge"] for b in out] == ["computed", "quoted", "unsupported"]
+E       AssertionError: assert ['unsupported...'unsupported'] == ['computed', ...'unsupported']
+E         
+E         At index 0 diff: 'unsupported' != 'computed'
+E         Use -v to get more diff
+
+packs/frontier/tests/test_pipeline_gaps.py:413: AssertionError
+________________ test_citations_strip_unknown_and_refuse_empty _________________
+
+    def test_citations_strip_unknown_and_refuse_empty():
+        assert citations.check([{"text": "x", "ev": ["ev-00000000"]}], []).refused
+        r = citations.check([{"text": "x [ev-deadbeef]", "ev": ["ev-12345678"]}], ["ev-12345678"])
+>       assert r.ok and r.stripped == ["ev-deadbeef"]
+E       AssertionError: assert (False)
+E        +  where False = CitationResult(ok=False, claims=[{'text': 'x [ev-deadbeef]', 'ev': ['ev-12345678'], 'status': 'struck', 'reason': None}], stripped=['ev-deadbeef'], refused=False, reason='no claim has a verified citation').ok
+
+tests/test_guardrails.py:82: AssertionError
+___ test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change ____
+
+world = <sqlalchemy.orm.session.Session object at 0x121890260>
+fake_llm = <services.llm.providers.FakeProvider object at 0x121dfbce0>
+offline_checks = None
+
+    async def test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change(world, fake_llm, offline_checks):
+        assert not (EV_DIR / "pack.yaml").exists()  # an example, not a seed: boot never imports it
+        files = _ev_files()
+        frontier_before = {(r.kind, r.key, r.version) for r in store.list_objects(world, "frontier")}
+    
+        def builder(req):
+            n = len(tool_msgs(req))
+            if n == 0:
+                return ProviderResponse(content="", finish_reason="tool_calls", tool_calls=[
+                    tc("pack_create", {"name": "ev_batteries", "title": "EV battery supply chain"})])
+            if n == 1:
+                return ProviderResponse(content="", finish_reason="tool_calls", tool_calls=[
+                    tc("write_file", {"file_path": path, "content": text}, i) for i, (path, text) in enumerate(files.items())])
+            if n == 1 + len(files):
+                srcs = [t for p, t in files.items() if "/sources/" in p]
+                import yaml
+    
+                calls = [tc("connector_test", {"source_config": {k: v for k, v in yaml.safe_load(t).items()
+                                                                 if k in ("connector_type", "config")}}, i)
+                         for i, t in enumerate(srcs)]
+                return ProviderResponse(content="", finish_reason="tool_calls",
+                                        tool_calls=[*calls, tc("config_test", {"pack": "ev_batteries", "sample": 5}, 9)])
+            return ProviderResponse(content="Drafted the ev_batteries pack (entity types, entities, sources, insight types,"
+                                            " exposure, alert rule); sources check out. Ready for your approval to "
+                                            "publish to shadow.", finish_reason="stop")
+    
+        fake_llm.script = builder
+        res = await runner.run_agent("pack_builder", "Track the EV battery supply chain", principal=ANALYST)
+        assert "approval" in res["answer"] and res["tool_calls"] == 1 + len(files) + 3
+        world.expire_all()
+        drafts = world.execute(select(ConfigObject).where(ConfigObject.pack == "ev_batteries",
+                                                          ConfigObject.status == "draft")).scalars().all()
+        kinds = {d.kind for d in drafts}
+        assert {"pack", "entity_type", "entity", "source", "insight_type", "exposure", "alert_rule"} <= kinds
+        assert all(d.author == "agent:pack_builder@user:u1" for d in drafts)
+        tested = [d for d in drafts if (d.eval_result or {}).get("dry_run")]
+>       assert tested and all(d.eval_result["dry_run"]["ok"] for d in tested if d.kind == "source")
+E       assert ([])
+
+tests/test_m7_gaps.py:131: AssertionError
+________________________ test_decide_non_inferior_mode _________________________
+
+db = <sqlalchemy.orm.session.Session object at 0x1223ed880>
+
+    def test_decide_non_inferior_mode(db):
+        from services.evals import trials
+    
+        t = trials.open_trial(db, hypothesis="h", config={"x": 1}, author="t")
+        assert trials.decide(db, t, metric="m", champion=[1.0] * 5, challenger=[1.0] * 5, mode="non_inferior",
+                             margin=0.02).decision == "promoted"
+        assert trials.decide(db, t, metric="m", champion=[1.0] * 5, challenger=[0.0] * 5, mode="non_inferior",
+                             margin=0.02).decision == "rejected"
+>       assert trials.decide(db, t, metric="m", champion=[0.5] * 5, challenger=[0.5] * 5).decision == "rejected"
+E       AssertionError: assert 'inconclusive' == 'rejected'
+E         
+E         - rejected
+E         + inconclusive
+
+tests/test_m8_m10_gaps.py:107: AssertionError
+__________ test_total_spend_includes_uncertain_and_fixed_liabilities ___________
+
+db = <sqlalchemy.orm.session.Session object at 0x122f25e20>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x121d12030>
+
+    def test_total_spend_includes_uncertain_and_fixed_liabilities(db, monkeypatch):
+        from services.llm.budget import BudgetError, reserve, settle, total_spend
+    
+        monkeypatch.setenv("TAKE_HOME_CAP_EUR_MINOR", "100")
+        fixed = reserve(db, estimate_usd=0.50, ref={}, category="hosting", receipt="receipt-1")
+        settle(db, fixed.id, cost_usd=0.50)
+        db.commit()
+>       pending = reserve(db, estimate_usd=0.40, ref={"workflow": "wf"})
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_review_v5.py:91: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlalchemy.orm.session.Session object at 0x122f25e20>, estimate_usd = 0.4
+ref = {'workflow': 'wf'}, category = 'llm', fx_usd_eur = 1.0, receipt = None
+
+    def reserve(db: Session, *, estimate_usd: float, ref: dict, category: str = "llm",
+                fx_usd_eur: float = 1.0, receipt: str | None = None) -> SpendReservation:
+        import math
+        import os
+    
+        amount = _money(estimate_usd)
+        if not math.isfinite(fx_usd_eur) or fx_usd_eur <= 0:
+            raise BudgetError("a positive USD/EUR conversion rate is required")
+        db.execute(text("select pg_advisory_xact_lock(:key)"), {"key": _SPEND_LOCK})
+        ensure_hard_budgets(db)
+        decision = check(db, ref, amount)
+        if decision.action:
+            raise BudgetError(f"{decision.action}: {decision.budget.scope} budget reached")
+        # Round UP to minor units, including pending and uncertain charges.
+        minor = math.ceil(amount * fx_usd_eur * 100 - 1e-12)
+        liability = int(db.execute(select(func.coalesce(func.sum(SpendReservation.eur_minor), 0)).where(
+            SpendReservation.status != "released")).scalar_one())
+        legacy_usd = float(db.execute(select(func.coalesce(func.sum(LLMCall.cost_usd), 0)).where(
+            LLMCall.spend_id.is_(None))).scalar_one())
+        liability += math.ceil(legacy_usd * fx_usd_eur * 100 - 1e-12)
+        cap = min(10000, int(os.getenv("TAKE_HOME_CAP_EUR_MINOR", "10000")))
+        routine_limit = max(0, cap - min(1500, int(os.getenv("SPEND_CONTINGENCY_EUR_MINOR", "1500"))))
+        if category in ("hosting", "fixed_commitment"):
+            routine_limit = cap
+        if cap < 0 or liability + minor > routine_limit:
+>           raise BudgetError("total take-home EUR budget reached")
+E           services.llm.budget.BudgetError: total take-home EUR budget reached
+
+services/llm/budget.py:224: BudgetError
+________________ test_trend_radar_persists_trend_insight_as_of _________________
+
+db = <sqlalchemy.orm.session.Session object at 0x121d134a0>
+
+    def test_trend_radar_persists_trend_insight_as_of(db):
+        n = 0
+        for w in range(12, 0, -3):  # sparse baseline: one item every 3 weeks
+            n += 1
+            _ins(db, f"b{n}", "research", T - timedelta(weeks=4 + w, days=1), ["lab:a"], themes=["kv_cache"],
+                 features={"novelty": 0.2})
+        for i, lab in enumerate(["lab:a", "lab:b", "lab:c", "lab:a", "lab:b", "lab:c"]):
+            _ins(db, f"r{i}", "research", T - timedelta(days=2 + 4 * i), [lab], themes=["kv_cache"],
+                 features={"novelty": 0.9}, exposure_paths=[{"ticker": "MU", "direction": "supplier"}])
+        _ins(db, "future", "research", T + timedelta(days=1), ["lab:d"], themes=["kv_cache"])
+        db.commit()
+        fired = signals.radar(db, T)
+        kv = next(r for r in fired if r["theme"] == "kv_cache")
+        assert kv["labs"] == ["lab:a", "lab:b", "lab:c"] and kv["z"] >= 2 and "lab:d" not in kv["lab_counts"]
+        assert not any(r["theme"] == "kv_cache" for r in signals.radar(db, T - timedelta(days=21)))
+>       res = trends.run(db, T)
+              ^^^^^^^^^^^^^^^^^
+
+tests/test_signals_products.py:126: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+services/insights/products/trends.py:96: in run
+    ev = put_evidence(db, producer="code:trend_radar", available_at=as_of, inputs=ev_in,
+services/insights/products/_common.py:47: in put_evidence
+    return evidence.put(db, kind="tool_result", value=value, producer=producer, available_at=available_at,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlalchemy.orm.session.Session object at 0x121d134a0>
+kind = 'tool_result'
+value = {'theme': 'research', 'z': 5.1, 'weekly': [0.0, 0.0, 0.6, 0.0, 0.0, 0.6, ...], 'labs': {'lab:c': 2, 'lab:b': 2, 'lab:a': 2}, ...}
+producer = 'code:trend_radar', source_item_id = None, span = None, unit = None
+url = None, published_at = None
+available_at = datetime.datetime(2026, 11, 2, 12, 0, tzinfo=datetime.timezone.utc)
+inputs = ['ev-r5', 'ev-r4', 'ev-r3', 'ev-r2', 'ev-r1', 'ev-r0'], run_id = None
+meta = {}
+
+    def put(db: Session, *, kind: str, value: Any, producer: str, source_item_id: str | None = None,
+            span: tuple[int, int] | None = None, unit: str | None = None, url: str | None = None,
+            published_at: datetime | None = None, available_at: datetime | None = None, inputs: Iterable[str] = (),
+            run_id: str | None = None, meta: dict | None = None) -> Evidence:
+        if kind not in KINDS:
+            raise EvidenceError(f"evidence kind {kind!r}")
+        inputs = list(inputs)
+        if source_item_id and (published_at is None or available_at is None or url is None):
+            item = db.get(SourceItem, source_item_id)
+            if item is not None:
+                published_at = published_at or item.published_at
+                available_at = available_at or item.available_at
+                url = url or item.url
+        meta = dict(meta or {})
+        if source_item_id:
+            item = db.get(SourceItem, source_item_id)
+            if item is None:
+                raise EvidenceError(f"unknown source item {source_item_id}")
+            from services.evidence.snapshots import as_of
+            from services.workflow.clock import CURRENT_CLOCK
+            item = as_of(db, item, CURRENT_CLOCK.get())
+            if item is None:
+                raise EvidenceError("source snapshot is not visible to this run")
+            if CURRENT_CLOCK.get() and CURRENT_CLOCK.get().is_replay:
+                published_at, available_at, url = item.published_at, item.available_at, item.url
+            text = item.text or ""
+            meta.update({"source_content_hash": item.content_hash, "raw_id": item.raw_id,
+                         "source_text_digest": sha256(text), "normalization_version": "quotes-nfkc-v1"})
+            if kind == "quote":
+                from services.verify.quotes import normalise
+    
+                pinned = normalise(text)
+                quote = normalise(value) if isinstance(value, str) else ""
+                if not quote or quote not in pinned:
+                    raise EvidenceError("quote does not match the pinned source text")
+                # Retain an immutable text representation and its quote span, even if SourceItem is refreshed.
+                start = pinned.index(quote)
+                meta["quote_snapshot"] = {"text": pinned, "digest": sha256(pinned), "start": start,
+                                          "end": start + len(quote), "normalization_version": "quotes-nfkc-v1"}
+                if span is not None and text[span[0]:span[1]] != value:
+                    raise EvidenceError("quote offsets do not match source text")
+                if span is None and value in text:
+                    start = text.index(value)
+                    span = (start, start + len(value))
+        if inputs:
+            parents = [db.get(Evidence, i) for i in inputs]
+            dates = [p.available_at for p in parents if p is not None and p.available_at is not None]
+            if len(dates) != len(inputs):
+>               raise EvidenceError("all parent evidence must have an availability timestamp")
+E               services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+
+services/evidence/store.py:84: EvidenceError
+__________________ test_kpis_from_financing_and_daily_series ___________________
+
+db = <sqlalchemy.orm.session.Session object at 0x122b6b470>
+
+    def test_kpis_from_financing_and_daily_series(db):
+        _node(db, "lab:a", "lab", "Lab A")
+        fin = _ins(db, "fin1", "financing", T - timedelta(days=5), ["lab:a"], tf={
+            "metric": "ARR", "value": "$5bn", "amount_usd": 2e9, "valuation_usd": "$60bn"},
+            features={"source_tier": "filing"})
+>       assert signals.update_kpis(db, fin) == 3
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_signals_products.py:144: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+services/insights/products/signals.py:43: in update_kpis
+    return kpis.from_financing(db, insight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/kpis.py:91: in from_financing
+    record(db, lab=lab, metric=metric_name, value=value, as_of=at, available_at=at, basis=basis,
+services/insights/products/kpis.py:39: in record
+    feat = fstore.put(db, entity=lab, name=metric, value=value, as_of=as_of, available_at=available_at, unit=unit,
+services/features/store.py:27: in put
+    ev = evidence.put(db, kind="feature", value={"entity": entity, "name": name, "value": value,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlalchemy.orm.session.Session object at 0x122b6b470>, kind = 'feature'
+value = {'entity': 'lab:a', 'name': 'arr_usd_bn', 'value': 5.0, 'as_of': '2026-10-28T12:00:00+00:00', ...}
+producer = 'feature:arr_usd_bn', source_item_id = None, span = None
+unit = 'USD bn', url = None, published_at = None
+available_at = datetime.datetime(2026, 10, 28, 12, 0, tzinfo=datetime.timezone.utc)
+inputs = ['ev-fin1'], run_id = None, meta = {}
+
+    def put(db: Session, *, kind: str, value: Any, producer: str, source_item_id: str | None = None,
+            span: tuple[int, int] | None = None, unit: str | None = None, url: str | None = None,
+            published_at: datetime | None = None, available_at: datetime | None = None, inputs: Iterable[str] = (),
+            run_id: str | None = None, meta: dict | None = None) -> Evidence:
+        if kind not in KINDS:
+            raise EvidenceError(f"evidence kind {kind!r}")
+        inputs = list(inputs)
+        if source_item_id and (published_at is None or available_at is None or url is None):
+            item = db.get(SourceItem, source_item_id)
+            if item is not None:
+                published_at = published_at or item.published_at
+                available_at = available_at or item.available_at
+                url = url or item.url
+        meta = dict(meta or {})
+        if source_item_id:
+            item = db.get(SourceItem, source_item_id)
+            if item is None:
+                raise EvidenceError(f"unknown source item {source_item_id}")
+            from services.evidence.snapshots import as_of
+            from services.workflow.clock import CURRENT_CLOCK
+            item = as_of(db, item, CURRENT_CLOCK.get())
+            if item is None:
+                raise EvidenceError("source snapshot is not visible to this run")
+            if CURRENT_CLOCK.get() and CURRENT_CLOCK.get().is_replay:
+                published_at, available_at, url = item.published_at, item.available_at, item.url
+            text = item.text or ""
+            meta.update({"source_content_hash": item.content_hash, "raw_id": item.raw_id,
+                         "source_text_digest": sha256(text), "normalization_version": "quotes-nfkc-v1"})
+            if kind == "quote":
+                from services.verify.quotes import normalise
+    
+                pinned = normalise(text)
+                quote = normalise(value) if isinstance(value, str) else ""
+                if not quote or quote not in pinned:
+                    raise EvidenceError("quote does not match the pinned source text")
+                # Retain an immutable text representation and its quote span, even if SourceItem is refreshed.
+                start = pinned.index(quote)
+                meta["quote_snapshot"] = {"text": pinned, "digest": sha256(pinned), "start": start,
+                                          "end": start + len(quote), "normalization_version": "quotes-nfkc-v1"}
+                if span is not None and text[span[0]:span[1]] != value:
+                    raise EvidenceError("quote offsets do not match source text")
+                if span is None and value in text:
+                    start = text.index(value)
+                    span = (start, start + len(value))
+        if inputs:
+            parents = [db.get(Evidence, i) for i in inputs]
+            dates = [p.available_at for p in parents if p is not None and p.available_at is not None]
+            if len(dates) != len(inputs):
+>               raise EvidenceError("all parent evidence must have an availability timestamp")
+E               services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+
+services/evidence/store.py:84: EvidenceError
+___________________ test_silence_entity_baseline_and_events ____________________
+
+db = <sqlalchemy.orm.session.Session object at 0x1229822a0>
+
+    def test_silence_entity_baseline_and_events(db):
+        for i in range(10):
+            _item(db, "tweet", T - timedelta(days=60 - 3 * i), ["person:quiet"])
+        for i in range(10):
+            _item(db, "tweet", T - timedelta(days=1 + i), ["person:busy"])
+        _item(db, "repo", T - timedelta(days=2), ["lab:a"], meta={"archived": True}, std={"full_name": "lab-a/x"},
+              std_kind="Repo")
+        _item(db, "post", T - timedelta(days=1), ["person:busy"], version=2)
+        for i in range(3):
+            _item(db, "job_removed", T - timedelta(days=i + 1), ["lab:a"])
+        sig = silence.signals(db, T)
+        quiet = [s for s in sig if s.get("kind") == "quiet"]
+>       assert [s["key"] for s in quiet] == ["person:quiet"] and quiet[0]["median_gap_days"] == 3
+E       AssertionError: assert ([] == ['person:quiet']
+E         
+E         Right contains one more item: 'person:quiet'
+E         Use -v to get more diff)
+
+tests/test_signals_products.py:252: AssertionError
+__________________ test_hiring_intent_maps_themes_to_tickers ___________________
+
+db = <sqlalchemy.orm.session.Session object at 0x123249d60>
+
+    def test_hiring_intent_maps_themes_to_tickers(db):
+        _item(db, "job_posted", T - timedelta(days=70), ["lab:a"], title="ASIC design engineer")
+        for i in range(6):
+            _item(db, "job_posted", T - timedelta(days=2 + i), ["lab:a"], title=f"Custom silicon / ASIC verification {i}")
+        _item(db, "job_posted", T - timedelta(days=3), ["lab:a"], title="Account executive, enterprise")
+        out = hiring.hiring_signals(db, "lab:a", T)
+        assert out["postings"] == 7 and out["themes"]["chips"] == 6
+        chips = next(r for r in out["intent"] if r["theme"] == "chips")
+        assert chips["rising"] and chips["recent"] == 6
+        assert {(t["ticker"], t["direction"]) for t in chips["tickers"]} >= {("AVGO", "long"), ("NVDA", "short")}
+        assert not next(r for r in out["intent"] if r["theme"] == "enterprise")["rising"]
+>       ids = hiring.run(db, T, ["lab:a"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_signals_products.py:277: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+services/insights/products/hiring.py:82: in run
+    evs = [evidence.put(db, kind="quote", value=db.get(SourceItem, i).title or "job posting", source_item_id=i,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlalchemy.orm.session.Session object at 0x123249d60>, kind = 'quote'
+value = 'Custom silicon / ASIC verification 5', producer = 'code:hiring_intent'
+source_item_id = 'it_34', span = None, unit = None, url = None
+published_at = datetime.datetime(2026, 10, 26, 12, 0, tzinfo=zoneinfo.ZoneInfo(key='Etc/UTC'))
+available_at = datetime.datetime(2026, 10, 26, 12, 0, tzinfo=zoneinfo.ZoneInfo(key='Etc/UTC'))
+inputs = [], run_id = None
+meta = {'source_content_hash': 'h34', 'raw_id': None, 'source_text_digest': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'normalization_version': 'quotes-nfkc-v1'}
+
+    def put(db: Session, *, kind: str, value: Any, producer: str, source_item_id: str | None = None,
+            span: tuple[int, int] | None = None, unit: str | None = None, url: str | None = None,
+            published_at: datetime | None = None, available_at: datetime | None = None, inputs: Iterable[str] = (),
+            run_id: str | None = None, meta: dict | None = None) -> Evidence:
+        if kind not in KINDS:
+            raise EvidenceError(f"evidence kind {kind!r}")
+        inputs = list(inputs)
+        if source_item_id and (published_at is None or available_at is None or url is None):
+            item = db.get(SourceItem, source_item_id)
+            if item is not None:
+                published_at = published_at or item.published_at
+                available_at = available_at or item.available_at
+                url = url or item.url
+        meta = dict(meta or {})
+        if source_item_id:
+            item = db.get(SourceItem, source_item_id)
+            if item is None:
+                raise EvidenceError(f"unknown source item {source_item_id}")
+            from services.evidence.snapshots import as_of
+            from services.workflow.clock import CURRENT_CLOCK
+            item = as_of(db, item, CURRENT_CLOCK.get())
+            if item is None:
+                raise EvidenceError("source snapshot is not visible to this run")
+            if CURRENT_CLOCK.get() and CURRENT_CLOCK.get().is_replay:
+                published_at, available_at, url = item.published_at, item.available_at, item.url
+            text = item.text or ""
+            meta.update({"source_content_hash": item.content_hash, "raw_id": item.raw_id,
+                         "source_text_digest": sha256(text), "normalization_version": "quotes-nfkc-v1"})
+            if kind == "quote":
+                from services.verify.quotes import normalise
+    
+                pinned = normalise(text)
+                quote = normalise(value) if isinstance(value, str) else ""
+                if not quote or quote not in pinned:
+>                   raise EvidenceError("quote does not match the pinned source text")
+E                   services.evidence.store.EvidenceError: quote does not match the pinned source text
+
+services/evidence/store.py:70: EvidenceError
+______________________ test_frontier_snapshot_and_alerts _______________________
+
+db = <sqlalchemy.orm.session.Session object at 0x1225caf30>
+
+    def test_frontier_snapshot_and_alerts(db):
+        _ins(db, "m1", "release", T - timedelta(days=3), ["lab:x"], tf={
+            "model": "x/model-x", "benchmarks": {"SWE_bench_verified": 78.0}, "usd_in": 1.0, "usd_out": 4.0,
+            "licence": "MIT"})
+        _ins(db, "m2", "open_model", T - timedelta(days=2), ["lab:y"], tf={
+            "model": "y/weak", "benchmarks": [{"name": "swe_bench_verified", "score": 50}], "usd_per_mtok": 2.0})
+        _ins(db, "p1", "pricing", T - timedelta(days=1), ["lab:y"], tf={"product": "y/weak", "new": "$0.5 in / $1.5 out"})
+        _item(db, "entity_changed", T - timedelta(days=1), [], title="OpenRouter models: DeepSeek X changed (pricing)",
+              text="pricing: {'prompt': '0.000001'} -> {'prompt': '0.000002', 'completion': '0.000008'}",
+              meta={"label": "OpenRouter models", "entity_id": "deepseek/x"})
+        assert frontier.ingest(db, T) == 4
+        or_row = db.execute(select(ModelBenchmark).where(ModelBenchmark.model == "deepseek/x")).scalar_one()
+        assert (or_row.usd_in, or_row.usd_out, or_row.lab) == (2.0, 8.0, "lab:deepseek")
+        snap = signals.frontier_snapshot(db, T)
+        assert snap["benchmark"] == "swe_bench_verified"
+>       assert "x/model-x" in snap["frontier"] and "anthropic/claude-sonnet-5-5" not in snap["frontier"]
+E       AssertionError: assert ('x/model-x' in [])
+
+tests/test_signals_products.py:301: AssertionError
+=========================== short test summary info ============================
+FAILED services/agents_v2/tests/test_agents.py::test_one_operation_three_surfaces_one_audit_row_each
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_mount_extracted_is_clock_filtered
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_files_hide_future_outputs_and_symlinks
+FAILED services/evidence/tests/test_evidence.py::test_footnotes_strip_unknown_ids
+FAILED packs/frontier/tests/test_pipeline.py::test_reference_stories_alert_in_replay
+FAILED packs/frontier/tests/test_pipeline.py::test_fabricated_quote_is_struck
+FAILED packs/frontier/tests/test_pipeline.py::test_revision_supersedes_and_correction_logged
+FAILED packs/frontier/tests/test_pipeline_gaps.py::test_number_badges_quoted_and_computed
+FAILED tests/test_guardrails.py::test_citations_strip_unknown_and_refuse_empty
+FAILED tests/test_m7_gaps.py::test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change
+FAILED tests/test_m8_m10_gaps.py::test_decide_non_inferior_mode - AssertionEr...
+FAILED tests/test_review_v5.py::test_total_spend_includes_uncertain_and_fixed_liabilities
+FAILED tests/test_signals_products.py::test_trend_radar_persists_trend_insight_as_of
+FAILED tests/test_signals_products.py::test_kpis_from_financing_and_daily_series
+FAILED tests/test_signals_products.py::test_silence_entity_baseline_and_events
+FAILED tests/test_signals_products.py::test_hiring_intent_maps_themes_to_tickers
+FAILED tests/test_signals_products.py::test_frontier_snapshot_and_alerts - As...
+17 failed, 489 passed in 393.67s (0:06:33)

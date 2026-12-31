@@ -1,0 +1,26 @@
+# Leaders (key rule (a)). The layer below — card contributors, top-decile output, alumni — is added by the
+# register agent from data (key rule (b)–(d)); this seed only anchors the leaders the brief names.
+- {id: person:sam_altman, type: person, name: Sam Altman, tier: 1, identities: {x: sama}, affiliations: [{org: lab:openai, role: CEO}]}
+- {id: person:jakub_pachocki, type: person, name: Jakub Pachocki, tier: 1, affiliations: [{org: lab:openai, role: Chief Scientist}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Jakub Pachocki"], max_pages: 2}}]}
+- {id: person:mark_chen, type: person, name: Mark Chen, tier: 1, affiliations: [{org: lab:openai, role: Chief Research Officer}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Mark Chen"], max_pages: 2}}]}
+- {id: person:dario_amodei, type: person, name: Dario Amodei, tier: 1, identities: {x: DarioAmodei}, affiliations: [{org: lab:anthropic, role: CEO}]}
+- {id: person:daniela_amodei, type: person, name: Daniela Amodei, tier: 1, affiliations: [{org: lab:anthropic, role: President}]}
+- {id: person:jared_kaplan, type: person, name: Jared Kaplan, tier: 1, affiliations: [{org: lab:anthropic, role: Chief Science Officer}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Jared Kaplan"], max_pages: 2}}]}
+- {id: person:jan_leike, type: person, name: Jan Leike, tier: 1, identities: {x: janleike}, affiliations: [{org: lab:anthropic, role: Alignment lead}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Jan Leike"], max_pages: 2}}]}
+- {id: person:chris_olah, type: person, name: Chris Olah, tier: 1, identities: {x: ch402, github: colah}, affiliations: [{org: lab:anthropic, role: Interpretability lead}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Chris Olah"], max_pages: 2}}]}
+- {id: person:demis_hassabis, type: person, name: Demis Hassabis, tier: 1, identities: {x: demishassabis}, affiliations: [{org: lab:google_deepmind, role: CEO}]}
+- {id: person:koray_kavukcuoglu, type: person, name: Koray Kavukcuoglu, tier: 1, affiliations: [{org: lab:google_deepmind, role: Chief AI Architect}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Koray Kavukcuoglu"], max_pages: 2}}]}
+- {id: person:alexandr_wang, type: person, name: Alexandr Wang, tier: 1, identities: {x: alexandr_wang}, affiliations: [{org: lab:meta_ai, role: Chief AI Officer}]}
+- {id: person:yann_lecun, type: person, name: Yann LeCun, tier: 1, identities: {x: ylecun}, affiliations: [{org: lab:ami_labs, role: Founder}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Yann LeCun"], max_pages: 2}}]}
+- {id: person:elon_musk, type: person, name: Elon Musk, tier: 1, identities: {x: elonmusk}, affiliations: [{org: lab:xai, role: Founder}]}
+- {id: person:arthur_mensch, type: person, name: Arthur Mensch, tier: 1, identities: {x: arthurmensch}, affiliations: [{org: lab:mistral, role: CEO}]}
+- {id: person:liang_wenfeng, type: person, name: Liang Wenfeng, tier: 1, affiliations: [{org: lab:deepseek, role: Founder}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Wenfeng Liang"], max_pages: 2}}]}
+- {id: person:yang_zhilin, type: person, name: Yang Zhilin, tier: 2, affiliations: [{org: lab:moonshot, role: Founder}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Zhilin Yang"], max_pages: 2}}]}
+- {id: person:mustafa_suleyman, type: person, name: Mustafa Suleyman, tier: 1, identities: {x: mustafasuleyman}, affiliations: [{org: lab:microsoft_ai, role: CEO}]}
+- {id: person:ilya_sutskever, type: person, name: Ilya Sutskever, tier: 1, identities: {x: ilyasut}, affiliations: [{org: lab:ssi, role: Co-founder}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Ilya Sutskever"], max_pages: 2}}]}
+- {id: person:mira_murati, type: person, name: Mira Murati, tier: 1, identities: {x: miramurati}, affiliations: [{org: lab:thinking_machines, role: CEO}]}
+- {id: person:misha_laskin, type: person, name: Misha Laskin, tier: 2, identities: {x: MishaLaskin}, affiliations: [{org: lab:reflection_ai, role: CEO}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Michael Laskin", "Misha Laskin"], max_pages: 2}}]}
+- {id: person:liam_fedus, type: person, name: Liam Fedus, tier: 2, identities: {x: LiamFedus}, affiliations: [{org: lab:periodic_labs, role: Co-founder}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["William Fedus", "Liam Fedus"], max_pages: 2}}]}
+- {id: person:bryan_catanzaro, type: person, name: Bryan Catanzaro, tier: 2, affiliations: [{org: lab:nvidia_research, role: VP Applied Deep Learning Research}], channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Bryan Catanzaro"], max_pages: 2}}]}
+- {id: person:clement_delangue, type: person, name: Clement Delangue, tier: 2, identities: {x: ClementDelangue}, affiliations: [{org: lab:hugging_face, role: CEO}]}
+- {id: person:andrej_karpathy, type: person, name: Andrej Karpathy, tier: 2, identities: {x: karpathy, github: karpathy}, watched_alumni: true, channels: [{type: arxiv, connector_type: arxiv, config: {authors: ["Andrej Karpathy"], max_pages: 2}}]}

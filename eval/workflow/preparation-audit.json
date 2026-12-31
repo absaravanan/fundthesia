@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "tasks": 6,
+  "audiences": {
+    "investment": 3,
+    "ai_team": 3
+  },
+  "report_position_counts": {
+    "A": 3,
+    "B": 3
+  },
+  "source_count": 30,
+  "prior_primary_pilot_source_overlap": 7,
+  "source_overlap_limitation": "Independent seeded report-level artifact comparison, not a fresh held-out source-selection or pipeline improvement test. Prior report/source review exposure may overlap.",
+  "word_counts": [
+    {
+      "report": 922,
+      "evidence_digest": 1094
+    },
+    {
+      "report": 734,
+      "evidence_digest": 912
+    },
+    {
+      "report": 944,
+      "evidence_digest": 1052
+    },
+    {
+      "report": 949,
+      "evidence_digest": 1006
+    },
+    {
+      "report": 908,
+      "evidence_digest": 996
+    },
+    {
+      "report": 980,
+      "evidence_digest": 1000
+    }
+  ],
+  "hashes": {
+    "eval/workflow/protocol.md": "b0379e2d6a8b11c59a1325515311beeee879225dd49e52eee84a3d7ea61531a5",
+    "eval/workflow/frozen.json": "6a2bd1aba869a2565cc9c6a842d8fb89e88dee1f4107ec3e0de5e57fe7087c23",
+    "eval/workflow/judge-packet.json": "76b93f59c3fb22a20e70e1089de5d98165210632ffaffd6a7faa2d3cf2280f35",
+    "eval/workflow/pairing-private.json": "d61896e7be1a093a0e6d46cbc8588c36dff22a97dfec3b3140d565a9362214e2"
+  },
+  "source_hashes_valid": true,
+  "seeded_selection_reproduced": true,
+  "candidate_hashes_valid": true,
+  "human_time_savings_measured": false,
+  "provider_calls": 0,
+  "database_mutations": 0
+}

@@ -1,0 +1,676 @@
+{
+  "source_url": "https://bitcap.com/en/investmentprodukte",
+  "retrieved_at": "2026-11-15",
+  "funds": [
+    {
+      "id": "fund:bit_global_technology_leaders",
+      "name": "BIT Global Technology Leaders",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-technology-leaders",
+      "isins": [
+        "DE000A2N8127",
+        "DE000A2N8168"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+          "file": "bit-global-technology-leaders.pdf",
+          "sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.094
+        },
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.087
+        },
+        {
+          "security_key": "MU",
+          "name": "Micron",
+          "ticker": "MU",
+          "asset_class": "Equity",
+          "weight": 0.061
+        },
+        {
+          "security_key": "HNGE",
+          "name": "Hinge Health",
+          "ticker": "HNGE",
+          "asset_class": "Equity",
+          "weight": 0.052000000000000005
+        },
+        {
+          "security_key": "TSM",
+          "name": "TSMC",
+          "ticker": "TSM",
+          "asset_class": "Equity",
+          "weight": 0.048
+        },
+        {
+          "security_key": "MSFT",
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "asset_class": "Equity",
+          "weight": 0.048
+        },
+        {
+          "security_key": "NAVN",
+          "name": "Navan",
+          "ticker": "NAVN",
+          "asset_class": "Equity",
+          "weight": 0.046
+        },
+        {
+          "security_key": "LITE",
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "asset_class": "Equity",
+          "weight": 0.045
+        },
+        {
+          "security_key": "SIMO",
+          "name": "Silicon Motion",
+          "ticker": "SIMO",
+          "asset_class": "Equity",
+          "weight": 0.043
+        },
+        {
+          "security_key": "BITCAP:EQUITY_FREEPORT",
+          "name": "Freeport",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.037000000000000005
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_global_technology_leaders_active_ucits_etf",
+      "name": "BIT Global Technology Leaders UCITS ETF",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-technology-leaders-active-ucits-etf",
+      "isins": [
+        "DE000A4231H9"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leader_UCITS_ETF_EN_ultimo.pdf",
+          "file": "bit-global-technology-leaders-active-ucits-etf.pdf",
+          "sha256": "4c4b2f2aa512d690df7e0fa1ba5b39a864217279f6eec79e375fc6ac51342b0a"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.094
+        },
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.087
+        },
+        {
+          "security_key": "MU",
+          "name": "Micron",
+          "ticker": "MU",
+          "asset_class": "Equity",
+          "weight": 0.061
+        },
+        {
+          "security_key": "HNGE",
+          "name": "Hinge Health",
+          "ticker": "HNGE",
+          "asset_class": "Equity",
+          "weight": 0.052000000000000005
+        },
+        {
+          "security_key": "TSM",
+          "name": "TSMC",
+          "ticker": "TSM",
+          "asset_class": "Equity",
+          "weight": 0.048
+        },
+        {
+          "security_key": "MSFT",
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "asset_class": "Equity",
+          "weight": 0.048
+        },
+        {
+          "security_key": "NAVN",
+          "name": "Navan",
+          "ticker": "NAVN",
+          "asset_class": "Equity",
+          "weight": 0.046
+        },
+        {
+          "security_key": "LITE",
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "asset_class": "Equity",
+          "weight": 0.045
+        },
+        {
+          "security_key": "SIMO",
+          "name": "Silicon Motion",
+          "ticker": "SIMO",
+          "asset_class": "Equity",
+          "weight": 0.043
+        },
+        {
+          "security_key": "BITCAP:EQUITY_FREEPORT",
+          "name": "Freeport",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.037000000000000005
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_global_crypto_leaders",
+      "name": "BIT Global Crypto Leaders",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-crypto-leaders",
+      "isins": [
+        "DE000A3CNGM3",
+        "DE000A3CNGL5"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Crypto_Leaders_I-I_EN_ultimo.pdf",
+          "file": "bit-global-crypto-leaders.pdf",
+          "sha256": "faeae95d8514c0bfe948d2759060cf5157cb89ce9d680469d867a0397eb3affb"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.094
+        },
+        {
+          "security_key": "BITCAP:EQUITY_HUT8",
+          "name": "Hut8",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.094
+        },
+        {
+          "security_key": "BITCAP:EQUITY_TERAWULF",
+          "name": "Terawulf",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.09300000000000001
+        },
+        {
+          "security_key": "BITCAP:EQUITY_RIOT",
+          "name": "Riot",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.086
+        },
+        {
+          "security_key": "BITCAP:CRYPTO_ASSETS_HYPE",
+          "name": "HYPE",
+          "ticker": null,
+          "asset_class": "Crypto Assets",
+          "weight": 0.048
+        },
+        {
+          "security_key": "BITCAP:EQUITY_CIPHER_MINING",
+          "name": "Cipher Mining",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.044000000000000004
+        },
+        {
+          "security_key": "BITCAP:EQUITY_COINBASE",
+          "name": "Coinbase",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.042
+        },
+        {
+          "security_key": "BITCAP:EQUITY_GALAXY_DIGITAL",
+          "name": "Galaxy Digital",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.042
+        },
+        {
+          "security_key": "BITCAP:UNSPECIFIED_BITWISE_NEAR",
+          "name": "Bitwise NEAR",
+          "ticker": null,
+          "asset_class": "Unspecified",
+          "weight": 0.038
+        },
+        {
+          "security_key": "BITCAP:EQUITY_APPLIED_DIGITAL",
+          "name": "Applied Digital",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.036000000000000004
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_defensive_growth",
+      "name": "BIT Defensive Growth",
+      "source_url": "https://bitcap.com/en/fonds/bit-defensive-growth",
+      "isins": [
+        "DE000A3EKR38",
+        "DE000A3EKR20"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Defensive_Growth_R-II_EN_ultimo.pdf",
+          "file": "bit-defensive-growth.pdf",
+          "sha256": "3b647e447306cfe337be8fab2e4dddc609afd3e2eda98651637a581d92c588f7"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.085
+        },
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.083
+        },
+        {
+          "security_key": "TSM",
+          "name": "TSMC",
+          "ticker": "TSM",
+          "asset_class": "Equity",
+          "weight": 0.06
+        },
+        {
+          "security_key": "SIMO",
+          "name": "Silicon Motion",
+          "ticker": "SIMO",
+          "asset_class": "Equity",
+          "weight": 0.039
+        },
+        {
+          "security_key": "BITCAP:EQUITY_PEPSICO",
+          "name": "PepsiCo",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.034
+        },
+        {
+          "security_key": "LITE",
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "asset_class": "Equity",
+          "weight": 0.034
+        },
+        {
+          "security_key": "BITCAP:EQUITY_WALMART",
+          "name": "Walmart",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.032
+        },
+        {
+          "security_key": "BITCAP:EQUITY_T_MOBILE_US",
+          "name": "T-Mobile US",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.031
+        },
+        {
+          "security_key": "BITCAP:EQUITY_COSTCO",
+          "name": "Costco",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.031
+        },
+        {
+          "security_key": "BITCAP:EQUITY_AUTOMATIC_DATA_PROCESSING",
+          "name": "Automatic Data Processing",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.031
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_global_multi_asset",
+      "name": "BIT Global Multi Asset",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-multi-asset",
+      "isins": [
+        "DE000A40J9Z0"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Multi_Asset_R-II_EN_ultimo.pdf",
+          "file": "bit-global-multi-asset.pdf",
+          "sha256": "bf275289b27993a734dbdd65923438eec0144bc4e7aa084c0c5241e2daa3eca5"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "BITCAP:FIXED_INCOME_BLACKROCK_ICS",
+          "name": "BlackRock ICS",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.06
+        },
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.025
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_COINBASE",
+          "name": "Coinbase",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.024
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_KLA",
+          "name": "KLA",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.024
+        },
+        {
+          "security_key": "MU",
+          "name": "Micron",
+          "ticker": "MU",
+          "asset_class": "Equity",
+          "weight": 0.024
+        },
+        {
+          "security_key": "BITCAP:PRECIOUS_METALS_XETRA_GOLD",
+          "name": "Xetra Gold",
+          "ticker": null,
+          "asset_class": "Precious Metals",
+          "weight": 0.023
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_NVIDIA",
+          "name": "Nvidia",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.022000000000000002
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_ASML",
+          "name": "ASML",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.02
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_INTEL",
+          "name": "Intel",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.02
+        },
+        {
+          "security_key": "BITCAP:FIXED_INCOME_APPLE",
+          "name": "Apple",
+          "ticker": null,
+          "asset_class": "Fixed Income",
+          "weight": 0.02
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_global_leaders",
+      "name": "BIT Global Leaders",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-leaders",
+      "isins": [
+        "DE000A2QDRW2",
+        "DE000A2QDRV4"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Leaders_R-I_EN_ultimo.pdf",
+          "file": "bit-global-leaders.pdf",
+          "sha256": "ef3791a332460b9d74fec76e9e3b00e3eab8caaad4083fa2c000313aa18f42ba"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.09699999999999999
+        },
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.094
+        },
+        {
+          "security_key": "000660.KS",
+          "name": "SK Hynix",
+          "ticker": "000660.KS",
+          "asset_class": "Equity",
+          "weight": 0.073
+        },
+        {
+          "security_key": "HNGE",
+          "name": "Hinge Health",
+          "ticker": "HNGE",
+          "asset_class": "Equity",
+          "weight": 0.063
+        },
+        {
+          "security_key": "TSM",
+          "name": "TSMC",
+          "ticker": "TSM",
+          "asset_class": "Equity",
+          "weight": 0.061
+        },
+        {
+          "security_key": "NVDA",
+          "name": "Nvidia",
+          "ticker": "NVDA",
+          "asset_class": "Equity",
+          "weight": 0.047
+        },
+        {
+          "security_key": "BITCAP:EQUITY_SAMSUNG",
+          "name": "Samsung",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.047
+        },
+        {
+          "security_key": "BITCAP:EQUITY_LEMONADE",
+          "name": "Lemonade",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.045
+        },
+        {
+          "security_key": "BITCAP:EQUITY_INFINEON",
+          "name": "Infineon",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.044000000000000004
+        },
+        {
+          "security_key": "NAVN",
+          "name": "Navan",
+          "ticker": "NAVN",
+          "asset_class": "Equity",
+          "weight": 0.039
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_aggressive_growth",
+      "name": "BIT Aggressive Growth",
+      "source_url": "https://bitcap.com/en/fonds/bit-aggressive-growth",
+      "isins": [
+        "DE000A2QJLA8"
+      ],
+      "factsheets": [
+        {
+          "url": "https://documents.anevis-solutions.com/bitcap/BIT_Aggressive_Growth_R-I_EN_ultimo.pdf",
+          "file": "bit-aggressive-growth.pdf",
+          "sha256": "f68c50912a12e18d0a9c6cfb732966f322c509c138bf813e335107769ec49562"
+        }
+      ],
+      "holdings": [
+        {
+          "security_key": "000660.KS",
+          "name": "SK Hynix",
+          "ticker": "000660.KS",
+          "asset_class": "Equity",
+          "weight": 0.098
+        },
+        {
+          "security_key": "IREN",
+          "name": "IREN",
+          "ticker": "IREN",
+          "asset_class": "Equity",
+          "weight": 0.095
+        },
+        {
+          "security_key": "AMZN",
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "asset_class": "Equity",
+          "weight": 0.092
+        },
+        {
+          "security_key": "SIMO",
+          "name": "Silicon Motion",
+          "ticker": "SIMO",
+          "asset_class": "Equity",
+          "weight": 0.055
+        },
+        {
+          "security_key": "BITCAP:EQUITY_COMPASS_PATHWAYS",
+          "name": "Compass Pathways",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.054000000000000006
+        },
+        {
+          "security_key": "BITCAP:EQUITY_FIGURE_TECHNOLOGY",
+          "name": "Figure Technology",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.051
+        },
+        {
+          "security_key": "TSM",
+          "name": "TSMC",
+          "ticker": "TSM",
+          "asset_class": "Equity",
+          "weight": 0.049
+        },
+        {
+          "security_key": "LITE",
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "asset_class": "Equity",
+          "weight": 0.047
+        },
+        {
+          "security_key": "BITCAP:EQUITY_SAMSUNG",
+          "name": "Samsung",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.044000000000000004
+        },
+        {
+          "security_key": "BITCAP:EQUITY_ZIJIN_MINING",
+          "name": "Zijin Mining",
+          "ticker": null,
+          "asset_class": "Equity",
+          "weight": 0.038
+        }
+      ],
+      "holdings_scope": "top_10",
+      "sample": false,
+      "holdings_as_of": "2026-10-30"
+    },
+    {
+      "id": "fund:bit_crypto_core",
+      "name": "BIT Crypto Core",
+      "source_url": "https://bitcap.com/en/fonds/bit-crypto-core",
+      "isins": [
+        "DE000A41EDR9"
+      ],
+      "factsheets": [],
+      "holdings": [],
+      "holdings_scope": "not_disclosed",
+      "sample": false
+    },
+    {
+      "id": "fund:bit_global_technology_opportunities",
+      "name": "BIT Global Technology Opportunities",
+      "source_url": "https://bitcap.com/en/fonds/bit-global-technology-opportunities",
+      "isins": [
+        "LU1640611676"
+      ],
+      "factsheets": [],
+      "holdings": [],
+      "holdings_scope": "not_disclosed",
+      "sample": false
+    },
+    {
+      "id": "fund:bit_crypto_opportunities",
+      "name": "BIT Crypto Opportunities",
+      "source_url": "https://bitcap.com/en/fonds/bit-crypto-opportunities",
+      "isins": [
+        "DE000A3CNGP6"
+      ],
+      "factsheets": [],
+      "holdings": [],
+      "holdings_scope": "not_disclosed",
+      "sample": false
+    }
+  ]
+}

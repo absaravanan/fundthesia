@@ -1,0 +1,39 @@
+# Sources: instances of existing connector types (v3 Packs as configuration). The register's channels are the
+# live ingestion path (reconciler → connections); these source objects are what compile/repair agents edit:
+# `block_repair(source=...)` proposes a fixed recipe as a DRAFT, `config_test` re-checks it, publish needs approval.
+- id: anthropic_news
+  connector_type: crawl
+  entity: lab:anthropic
+  trust: official
+  schedule: "*/30 * * * *"
+  enabled: true
+  config:
+    index_urls: ["https://www.anthropic.com/news"]
+    link_pattern: "/news/[^/]+$"
+    max_new_pages_per_run: 20
+- id: deepmind_blog
+  connector_type: crawl
+  entity: lab:google_deepmind
+  trust: official
+  schedule: "*/30 * * * *"
+  enabled: true
+  config:
+    index_urls: ["https://deepmind.google/discover/blog/"]
+    link_pattern: "/discover/blog/[^/]+/?$"
+    max_new_pages_per_run: 20
+- id: openai_news
+  connector_type: rss
+  entity: lab:openai
+  trust: official
+  schedule: "*/30 * * * *"
+  enabled: true
+  config:
+    feeds: ["https://openai.com/news/rss.xml"]
+- id: anthropic_pricing
+  connector_type: page_diff
+  entity: lab:anthropic
+  trust: official
+  schedule: "0 */6 * * *"
+  enabled: true
+  config:
+    pages: [{url: "https://www.anthropic.com/pricing", label: "Anthropic pricing"}]

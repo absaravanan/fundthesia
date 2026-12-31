@@ -1,0 +1,6 @@
+{"id": "compute_deal", "text": "A frontier AI lab signs a multi-year compute or data-centre capacity contract with a listed infrastructure supplier, with prepayments or take-or-pay terms."}
+{"id": "financing", "text": "A frontier AI lab raises, cuts or reprices a funding round, files for an IPO, or discloses slowing revenue growth in a registration statement."}
+{"id": "talent_move", "text": "A key researcher or executive leaves a frontier AI lab to found a startup or join a competitor."}
+{"id": "open_model", "text": "An open-weight model release with benchmark results close to leading closed models at a fraction of the inference cost."}
+{"id": "policy_power", "text": "A grid operator or regulator pauses data-centre connections or changes power rules, affecting AI infrastructure build-out."}
+{"id": "supplier_delay", "text": "A data-centre or GPU cloud supplier misses a delivery milestone for a hyperscaler or AI lab customer."}

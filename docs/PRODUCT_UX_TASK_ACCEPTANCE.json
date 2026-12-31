@@ -1,0 +1,11 @@
+{
+  "queued_task_id": "bg_c242c3d546a04ced",
+  "fixture": "Stored private queued metadata only; no worker job was dispatched or claimed.",
+  "active_count_increment_and_decrement": true,
+  "cancelled": true,
+  "historical_status_before_cancellation": "queued",
+  "future_output_hidden": true,
+  "background_type_preserved": true,
+  "cleared_context_not_resurrected": true,
+  "provider_calls": 0
+}

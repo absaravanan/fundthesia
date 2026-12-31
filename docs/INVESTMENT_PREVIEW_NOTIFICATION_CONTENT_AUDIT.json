@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-17",
+  "database": "fundthesia_investments_dev_20261116",
+  "scope": "Current investment-preview Inbox message content",
+  "investment_preview_notices_inspected": 91,
+  "all_match_generated_status_pattern": true,
+  "allowed_pattern": "Private (reports|valuation|scenarios) preview (succeeded|failed|cancelled|timed_out), cancellation requested, or cancelled; no result committed",
+  "unexpected_preview_messages": [],
+  "portfolio_import_notices_inventoried": 16,
+  "portfolio_import_content_not_certified_by_this_check": true,
+  "application_changes": false,
+  "financial_changes": false,
+  "unit_tests": false
+}

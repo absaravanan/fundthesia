@@ -1,0 +1,50 @@
+{
+  "database": "fundthesia_investments_dev_20261116",
+  "status": "passed",
+  "bit_currency": "EUR",
+  "bit_permitted_performance_sources": 0,
+  "sample_fund": "fund:sample_performance_pages_a4c32762",
+  "sample_permitted_performance_sources": 2,
+  "bit_mandate_configured": false,
+  "bit_benchmark_configured": false,
+  "independent_admin_reviewer_explicitly_enabled": true,
+  "readonly_reviewer_ineligible": true,
+  "state_unchanged": true,
+  "schema": "investment-console-browser-acceptance/v1",
+  "verified_at": "2026-11-17T17:06:30.667237+00:00",
+  "checks": [
+    "Live browser renders both explicitly enabled valuation methods and editable monitor caps without enabling new defaults",
+    "BIT relevance settings are explicitly baseline/uncalibrated, with priority separate from evidence and return claims",
+    "BIT mandate and benchmark remain explicitly unconfigured with required conventions and preview controls",
+    "Reviewer panel shows explicitly granted independent administrator, ungranted analyst and ineligible read-only members",
+    "Automations shows no schedules; reviewed manual sources remain disabled for collection",
+    "Portfolio import currency starts empty, shows last accepted EUR context and requires explicit source currency before preview",
+    "Real BIT performance source list contains no unrelated fund sources; correct empty-state guidance is visible",
+    "Sample performance fund retains exactly its two explicitly scoped provider options",
+    "Original demo-user analyst browser session restored; actual BIT reader retains ten positions, 56.1 percent known and 43.9 percent undisclosed",
+    "Source, benchmark, reviewer, workspace and financial configuration were not saved or changed"
+  ],
+  "validation": [
+    "Actual administrator and analyst browser navigation",
+    "Browser provider positive/negative scope checks",
+    "Live API provider/reviewer/mandate/benchmark state matches browser observations",
+    "Original workspace/report/financial fingerprints unchanged",
+    "Production UI build passed",
+    "No unit tests added or run"
+  ],
+  "screenshots": [
+    "/private/tmp/fundthesia-console-rules-audit.png",
+    "/private/tmp/fundthesia-console-reviewer-audit.png",
+    "/private/tmp/fundthesia-console-automations-audit.png",
+    "/private/tmp/fundthesia-console-audit-restored-portfolio.png"
+  ],
+  "limits": [
+    "Read-only combined configuration inspection plus local frontend fixes; previous checked API transitions supply mutation evidence",
+    "No provider/source/reviewer/schedule grant was created as an acceptance fixture on the real BIT fund",
+    "No manager investment judgment, live provider data or usefulness acceptance inferred"
+  ],
+  "source_fingerprints": {
+    "ui/src/components/admin/PortfolioImports.tsx": "8980e8cdb74b3893cf33b6fa2a5bb20b5307e50dbe454ead4f2f1092f76104b4",
+    "ui/src/components/admin/PerformanceConfiguration.tsx": "7296de502d15ed2d070b2c1f45a9e51e99574dcde49308f285feef83c9a1ceb7"
+  }
+}

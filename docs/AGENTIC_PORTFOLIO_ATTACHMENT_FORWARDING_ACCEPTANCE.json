@@ -1,0 +1,13 @@
+{
+  "knowledge_id": "kb_0f7e5f19ba654841b5e621e2846a0533",
+  "original_attachment_id": "attachment_c7236a5f2c6a43d2",
+  "bytes": 44,
+  "sha256": "f1d3b743319b3a947f657d4f3562b4f7c05d272a4f03334604658c4d88537c77",
+  "exact_original_bytes": true,
+  "visibility": "private",
+  "owner": "demo-user",
+  "invalid_requests_rejected": 3,
+  "original_endpoint_status": 201,
+  "provider_calls": 0,
+  "verification": "Actual authorized in-process adapter against isolated PostgreSQL/blob store; no model approval claimed."
+}

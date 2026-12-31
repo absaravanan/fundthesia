@@ -1,0 +1,25 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: gdelt
+auth: none
+rate_limits:
+  - scope: per IP
+    limit: "1 req / 5 s"
+    tag: O
+    note: Exceeding it returns plain text "Please limit requests to one every 5 seconds" (also reported by S sources).
+  - scope: maxrecords
+    limit: "max 250 per request"
+    tag: C
+  - scope: time window
+    limit: "rolling ~3 months of coverage"
+    tag: C
+cursor: per query last seendate; next window starts 15 min earlier, last 500 URL hashes dedupe the overlap
+backfill: up to ~3 months via lookback_hours / since
+gaps: sort=DateDesc with maxrecords cap; if a window has more matches than max_records, older ones are missed (A)
+cost: free
+published_at: seendate (GDELT first-seen time) = first-mainstream-coverage timestamp for lead-time eval
+terms: GDELT data is open; article content belongs to publishers, store URL + metadata only.
+failure_modes:
+  - non-JSON body (rate limit text, query syntax error) -> ConnectorError retryable / rate_limited
+  - empty object {} -> no articles
+  - OR terms must be parenthesised -> wrapped automatically

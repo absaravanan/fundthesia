@@ -1,0 +1,13 @@
+{
+  "version": "public-disclosure-refresh/v1",
+  "status": "failed",
+  "connection_id": "disclosure_6d5eb7334848dedc7680",
+  "connector_run_id": "e14bb2a9-3c1d-44f4-b9b3-40b9b8bf2e7f",
+  "fund_id": "fund:bit_global_technology_leaders",
+  "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+  "captured_at": "2026-11-28T12:17:37.061244+00:00",
+  "acceptance_performed": false,
+  "calls": [],
+  "cost_usd": 0.0,
+  "reason": "ConnectorError: robots.txt disallows https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf"
+}

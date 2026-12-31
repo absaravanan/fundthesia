@@ -1,0 +1,35 @@
+{
+  "status": "scored",
+  "authorized_method": "User explicitly selected an AI-only pilot, not human validation.",
+  "evaluator_id": "codex-ai-pilot-v1",
+  "evaluator_type": "ai",
+  "model": "Codex assistant; exact model snapshot not exposed in this session",
+  "method": "Three fresh-context review agents each assess disjoint opaque-ID shards using the unchanged frozen rubric, full retained source text and exact proposed actions. One judgment per item; agents are not independent human raters. No application model API calls.",
+  "frozen_sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c",
+  "protocol_sha256": "627b429b9f58b499f753f7ad1a9e8c157e7be29c44c7b42c68e7327bd7078e99",
+  "started_at": "2026-11-29T09:32:09.725747+00:00",
+  "human_labels_untouched": true,
+  "limitations": [
+    "AI proxy judgments may share biases and miss errors.",
+    "Verbatim actions can reveal routing cues; partial blinding.",
+    "No statistical independence or human ground-truth claim."
+  ],
+  "completed_at": "2026-11-29T09:35:56.170277+00:00",
+  "labels_sha256": "c00ab0e3fb499a7a40e39cbce9b02c688fc2e0dc1828f8bf2ff2de8f9df67c5a",
+  "shards": [
+    {
+      "path": "eval/ai/labels-1.csv",
+      "sha256": "45cf53cce3ff6e604435a91bc96f3e2fb87472081048292d48fb54e553e13b45"
+    },
+    {
+      "path": "eval/ai/labels-2.csv",
+      "sha256": "27fe1f4aa3c9d0c1f941d9e60c22402c4003316e63d4573819920b4f3d2ac129"
+    },
+    {
+      "path": "eval/ai/labels-3.csv",
+      "sha256": "51c0a007fe07bfdfc4c12dc07af8da2c4e674ed4d8f1d03371bfd2f18174b8ae"
+    }
+  ],
+  "results_sha256": "49c6fe3ccf8d5d8ad9b13b87ee4efc6d1bde9c4a1a0f17b97e6189084c8c73ce",
+  "human_results_status": "awaiting_review"
+}

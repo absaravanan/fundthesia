@@ -1,0 +1,25 @@
+..............................F...................F.............F....... [100%]
+=================================== FAILURES ===================================
+_____ test_chat_trace_opens_for_owner_without_exposing_another_users_chat ______
+tests/test_ui_workflows.py:21: in test_chat_trace_opens_for_owner_without_exposing_another_users_chat
+    assert client.get("/api/system/runs/agr_trace", headers=h("reviewer")).status_code == 200  # operator/admin audit access
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 404 == 200
+E    +  where 404 = <Response [404 Not Found]>.status_code
+E    +    where <Response [404 Not Found]> = get('/api/system/runs/agr_trace', headers={'Authorization': 'Bearer t-reviewer'})
+E    +      where get = <starlette.testclient.TestClient object at 0x110bab110>.get
+E    +      and   {'Authorization': 'Bearer t-reviewer'} = h('reviewer')
+_________________ test_data_mount_extracted_is_clock_filtered __________________
+services/agents_v2/tests/test_security_runtime.py:273: in test_data_mount_extracted_is_clock_filtered
+    assert json.loads(late.read(path).file_data["content"])["output"]["facts"][0]["quote"] == "q"
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'NoneType' object is not subscriptable
+_______________ test_data_files_hide_future_outputs_and_symlinks _______________
+services/agents_v2/tests/test_security_runtime.py:581: in test_data_files_hide_future_outputs_and_symlinks
+    assert fs.read("/data/tasks/bg1/past.json")["error"] is None
+E   AssertionError: assert 'file_not_found' is None
+=========================== short test summary info ============================
+FAILED tests/test_ui_workflows.py::test_chat_trace_opens_for_owner_without_exposing_another_users_chat
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_mount_extracted_is_clock_filtered
+FAILED services/agents_v2/tests/test_security_runtime.py::test_data_files_hide_future_outputs_and_symlinks
+3 failed, 69 passed in 43.25s

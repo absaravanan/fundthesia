@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-17",
+  "scope": "Private research-follow-up notification title retention, new producers, generic Inbox projection and search",
+  "before": {
+    "phase": "before",
+    "notification_id": "f41d340d-b278-4c03-82ce-6fee731ba033",
+    "review_item_id": "rri_ede4ec8dfb644f0e",
+    "source": "smp_event_assumption_18572909",
+    "follow_up_withdrawn_status": 404,
+    "notification_body_is_private_title": true,
+    "body_search_matches_private_title": 1,
+    "other_account_notification_absent": true,
+    "source_restored_exactly": true,
+    "all_follow_up_records_unchanged": 52
+  },
+  "after": {
+    "phase": "after",
+    "notification_id": "f41d340d-b278-4c03-82ce-6fee731ba033",
+    "review_item_id": "rri_ede4ec8dfb644f0e",
+    "source": "smp_event_assumption_18572909",
+    "follow_up_withdrawn_status": 404,
+    "notification_body_is_private_title": false,
+    "body_search_matches_private_title": 0,
+    "other_account_notification_absent": true,
+    "source_restored_exactly": true,
+    "all_follow_up_records_unchanged": 52
+  },
+  "controls": {
+    "new_item_id": "rri_bb88cba6753f417d",
+    "new_notification_id": "fa78556c-968f-45ab-b6a0-0405d2de67b6",
+    "new_stored_body_generic": true,
+    "consented_submission_notices_unchanged": 24,
+    "reassignment_stored_body_generic": true,
+    "reassignment_retry_no_duplicate": true,
+    "generic_body_search_works": true
+  },
+  "main_refresh": {
+    "before": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0059_event_receipts",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "after": {
+      "report_hashes": {
+        "ibr_70e0d7e3a62b4085": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+        "ibr_3e7714d0661147c3": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "ibr_92ce42a8819f4d15": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd"
+      },
+      "configuration_revision": 7,
+      "migration_head": "0059_event_receipts",
+      "financial_counts": {
+        "portfolio_snapshots": 28,
+        "investment_reports": 24,
+        "investment_decision_revisions": 42,
+        "investment_valuation_runs": 14,
+        "investment_portfolio_scenario_runs": 16
+      }
+    },
+    "private_inbox_rows_checked": 7,
+    "main_runtime_session": 18649
+  },
+  "change": [
+    "Private assignment/reassignment producers store a generic body rather than copying the private follow-up title.",
+    "Legacy private follow-up notices project the same generic body through a workspace/owner-scoped ORM relation; search matches the projected body so it cannot infer the copied private title.",
+    "Consented participant submissions remain under their explicit sharing lifecycle; public follow-up notices are not reclassified."
+  ],
+  "verification": [
+    "Actual source withdrawal hid the follow-up with 404 while its old Inbox body/search exposed the copied title; source restored exactly.",
+    "After the fix the owner Inbox body is generic, searching the private title yields zero and another account has no notification.",
+    "All 52 preexisting follow-up records unchanged during withdrawal checks. One labelled private follow-up and reassignment event retained only in rehearsal to verify new generic storage/idempotency.",
+    "24 consented submission notifications retained their authorized selected titles.",
+    "Actual main API checked seven legacy private follow-up notices; browser displays the generic message.",
+    "Targeted Ruff and Python compilation passed. No schema migration or unit tests."
+  ],
+  "limits": [
+    "Protects private follow-up title copies in notification feed/body search; it does not rewrite immutable follow-up content or grant access to it.",
+    "Notification activity counts remain visible to the intended owner; no copied private research title is returned.",
+    "Raw trusted database history is retained; source authorization is enforced on released views."
+  ],
+  "screenshot": "/private/tmp/fundthesia-private-inbox-fixed.png",
+  "source_hashes": {
+    "backend/infra/notifications.py": "03831c04b0cf8331a43ff7d2c3d7b56cb7c325587d708beb327c860a78855933",
+    "backend/services/investments/workqueue.py": "7c3fb747f4b16ae6abbdbb8716afe6e21d0530ee6b0c9db3335540c07b6c8950"
+  }
+}

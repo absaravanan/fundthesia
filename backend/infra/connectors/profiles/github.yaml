@@ -1,0 +1,38 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: github
+auth: bearer (optional fine-grained or classic token)
+rate_limits:
+  - scope: per token
+    limit: "5000 req/h"
+    tag: C
+    note: Primary REST limit for authenticated users.
+  - scope: per IP, unauthenticated
+    limit: "60 req/h"
+    tag: C
+    note: Too low for more than a few repos per hour; configure a token.
+  - scope: conditional requests
+    limit: "304 Not Modified does not count against the primary limit"
+    tag: C
+    note: Requires sending the stored ETag in If-None-Match (done per URL).
+  - scope: secondary limits
+    limit: "~900 points/min REST, 100 concurrent"
+    tag: S
+    note: Secondary limits are documented qualitatively; exact numbers vary.
+cursor: per-URL ETags, cached org/user repo lists, seen release ids per repo, seen repo names
+backfill: >
+  page 1 only (releases = latest 30 per repo; repos = latest 100 created per owner; no cursor paging yet).
+  With a backfill window (since), releases published and repos created before since are dropped (still
+  remembered as seen; daily repo_stats snapshots are unaffected), and a full page that is still newer
+  than since is reported as window_covered: false (window_uncovered lists the repo/owner) in
+  connector_runs.stats. A 304 (unchanged) list is not re-read and not re-evaluated.
+cost: free
+terms: >
+  GitHub Terms of Service and API terms: respect rate limits, authenticate with our own token, no scraping for
+  spam or resale; repository content keeps its own licence (store metadata, stats and links, not code). Personal
+  data of contributors (public profile fields only) falls under our GDPR note: work-related, self-published
+  data, 12-month retention.
+failure_modes:
+  - rate limit exhausted -> 403/429 with x-ratelimit-reset; classified AUTH on 403
+  - repo renamed/transferred -> 301 followed automatically
+  - repo_stats only emitted when the repo list changes (a 304 means no stat change since last poll)

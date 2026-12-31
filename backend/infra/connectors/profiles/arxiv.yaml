@@ -1,0 +1,22 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: arxiv
+auth: none
+rate_limits:
+  - scope: per client
+    limit: "1 req / 3 s"
+    tag: C
+    note: arXiv API terms of use ask for no more than one request every three seconds, single connection.
+  - scope: per request
+    limit: "max_results <= 2000, start + max_results <= 30000"
+    tag: C
+    note: API user manual paging limits; large slices should use OAI-PMH instead.
+cursor: last_published (v1 submission time) + last 500 seen versioned ids
+backfill: yes via `since` / backfill_days, bounded by max_pages * max_results_per_page
+cost: free
+schedule: daily after the ~20:00 ET announcement (default 01:30 UTC)
+terms: Metadata is CC0; abstracts may be stored. Do not bulk-download PDFs through the API.
+failure_modes:
+  - transient empty page (API returns 0 entries mid-paging) -> run stops early; next run resumes from the old watermark
+  - new versions keep the v1 `published` date; they are picked up only while still inside the paged window
+  - submittedDate sort lags announcement by up to a day -> overlap via seen_ids

@@ -1,0 +1,1267 @@
+{
+ "run_id": "idd_mu_20261118204608",
+ "ticker": "MU",
+ "workspace": "ws_72496b45594b4099",
+ "started_at": "2026-11-18T20:46:08.528904+00:00",
+ "stages": {
+  "register": {
+   "identity": {
+    "ticker": "MU",
+    "cik": 723125,
+    "legal_name": "MICRON TECHNOLOGY INC",
+    "former_names": [],
+    "fiscal_year_end": "0902",
+    "sic": "3674",
+    "sic_description": "Semiconductors & Related Devices",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "collision_names": [],
+    "filer_category": "Large accelerated filer"
+   },
+   "node_id": "instrument:MU",
+   "connection_id": "conn_0a3f6f79afae4b60",
+   "config": {
+    "ciks": [
+     "MU:723125"
+    ],
+    "form_types": [
+     "10-K",
+     "10-Q",
+     "20-F",
+     "40-F",
+     "8-K",
+     "6-K",
+     "424B2",
+     "424B3",
+     "424B4",
+     "424B5",
+     "424B7",
+     "S-3",
+     "S-3ASR",
+     "F-3",
+     "S-1"
+    ],
+    "lookback_days": 240,
+    "fetch_documents": true,
+    "fetch_exhibits": true,
+    "exhibit_types": [
+     "EX-99",
+     "EX-10",
+     "EX-4",
+     "EX-1"
+    ],
+    "max_exhibits_per_filing": 3,
+    "max_documents_per_run": 30
+   },
+   "seconds": 0.5
+  },
+  "ingest": {
+   "run_id": "cdefc392-7440-4b8e-8840-8e948810803d",
+   "status": "succeeded",
+   "fetched": 0,
+   "new": 0,
+   "updated": 0,
+   "errors": [],
+   "streams": {
+    "filings": {
+     "fetched": 0,
+     "new": 0,
+     "updated": 0,
+     "errors": 0,
+     "coverage_gap": "edgar/filings: no records for the requested window"
+    }
+   },
+   "seconds": 0.3
+  },
+  "extract": {
+   "documents": 20,
+   "facts_kept": 151,
+   "facts_rejected": 19,
+   "rejection_reasons": {
+    "amount quote": 10,
+    "dollar quote": 8,
+    "quote source": 1
+   },
+   "skipped_documents": [],
+   "per_document": [
+    {
+     "item_id": "f91bb378-a980-4888-86b6-de0203d43dd1",
+     "title": "MICRON TECHNOLOGY INC 10-Q 10-Q",
+     "form": "10-Q",
+     "exhibit_type": null,
+     "filing_date": "2026-06-25",
+     "chars": 216449,
+     "sent_chars": 34801,
+     "calls": 3,
+     "kept": 25,
+     "rejected": [
+      {
+       "calc_role": "milestone",
+       "subject": "Singapore HBM advanced packaging facility",
+       "quote": "we broke ground in January 2025 on an HBM advanced packaging facility to meaningfully expand our total advanced packaging capacity beginning in the first half of calendar 2027",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": "2025-01",
+       "target_date": "2027-H1",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "committed",
+       "is_total": null,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "4d27fc51-5dea-47c4-a595-ec6603af3ada",
+     "title": "MICRON TECHNOLOGY INC 10-K 10-K",
+     "form": "10-K",
+     "exhibit_type": null,
+     "filing_date": "2026-10-09",
+     "chars": 367662,
+     "sent_chars": 45218,
+     "calls": 4,
+     "kept": 45,
+     "rejected": [
+      {
+       "calc_role": "debt_principal",
+       "subject": "Revolving Credit Facility",
+       "quote": "As of September 3, 2026, no amounts were outstanding under the Revolving Credit Facility.",
+       "amount": 0.0,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 0.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "0e80fb44-4c7c-4594-8609-e2cbe09a68c2",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-10.20",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.20",
+     "filing_date": "2026-10-09",
+     "chars": 363796,
+     "sent_chars": 18084,
+     "calls": 2,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "ac05e786-1a15-4b36-8c0f-a6e2e2badcac",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-10.22 FORM 2025 AWARD AGREEMENTS FOR 2025 PLAN",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.22",
+     "filing_date": "2026-10-09",
+     "chars": 411670,
+     "sent_chars": 18083,
+     "calls": 2,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "5951141a-1c4b-44ef-b63e-f07d8f94afdc",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-10.1 AMENDMENT NO. 3 TO THE DIRECT FUNDING AGREEMENT (IDAHO)",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.1",
+     "filing_date": "2026-06-25",
+     "chars": 9813,
+     "sent_chars": 9825,
+     "calls": 1,
+     "kept": 4,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "c0ca0104-e449-4698-bf8f-0866c4eb2428",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-10.2 AMENDMENT NO. 3 TO THE DIRECT FUNDING AGREEMENT (NEW YORK)",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.2",
+     "filing_date": "2026-06-25",
+     "chars": 11679,
+     "sent_chars": 11691,
+     "calls": 1,
+     "kept": 4,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "c7e5d5a1-7df6-43e9-bc29-3b09af795dfd",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-11-05",
+     "chars": 3522,
+     "sent_chars": 3534,
+     "calls": 1,
+     "kept": 1,
+     "rejected": [
+      {
+       "calc_role": "other",
+       "subject": "Board size after retirement",
+       "quote": "Following Haynesworth\u2019s departure at the annual shareholders meeting, the Micron board will be comprised of eight directors.",
+       "amount": 8.0,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": null,
+       "target_date": "2027-01-14",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": null,
+       "is_total": null,
+       "note": "Director count, not a share count",
+       "reason": "amount 8.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "78eed6fd-130a-48ce-9b34-741e5de8df74",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-99.1 EARNINGS RELEASE",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-09-30",
+     "chars": 18205,
+     "sent_chars": 16623,
+     "calls": 2,
+     "kept": 13,
+     "rejected": [
+      {
+       "calc_role": "debt_principal",
+       "subject": "Current debt",
+       "quote": "Current debt491 582 560",
+       "amount": 491.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 491.0 not in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Long-term debt",
+       "quote": "Long-term debt4,688 5,140 14,017",
+       "amount": 4688.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 4688.0 not in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Customer contract liability deposits",
+       "quote": "Proceeds from customer contract liability deposits12,747 \u2014",
+       "amount": 12747.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "FY2026",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 12747.0 not in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Noncurrent customer contract liabilities",
+       "quote": "Noncurrent customer contract liabilities12,895 568 142",
+       "amount": 12895.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 12895.0 not in quote"
+      },
+      {
+       "calc_role": "buyback",
+       "subject": "Repurchase program",
+       "quote": "Repurchases of common stock - repurchase program(650)\u2014",
+       "amount": 650.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "FY2026",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role buyback without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Expenditures for property, plant, and equipment",
+       "quote": "Expenditures for property, plant, and equipment(30,712)(15,857)",
+       "amount": 30712.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "FY2026",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Expenditures for property, plant, and equipment",
+       "quote": "Expenditures for property, plant, and equipment(11,110)(7,826)(5,658)(30,712)(15,857)",
+       "amount": 30712.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": true,
+       "note": "Fiscal year ended September 3, 2026; quarterly figures 11,110 / 7,826 / 5,658 also shown",
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Expenditures for property, plant, and equipment",
+       "quote": "Expenditures for property, plant, and equipment(11,110)(7,826)(5,658)(30,712)(15,857)",
+       "amount": 11110.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-03",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": "Fourth quarter of fiscal 2026",
+       "reason": "dollar role capex_paid without a currency in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "b611fe89-cb68-4d30-87ce-f671099667c2",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-08-26",
+     "chars": 5438,
+     "sent_chars": 5450,
+     "calls": 1,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "460de27c-d803-47b6-a448-0772a3997860",
+     "title": "MICRON TECHNOLOGY INC exhibit EX-99.1 - PRESS RELEASE",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-06-24",
+     "chars": 17131,
+     "sent_chars": 17143,
+     "calls": 1,
+     "kept": 12,
+     "rejected": [
+      {
+       "calc_role": "capex_paid",
+       "subject": "Expenditures for property, plant, and equipment",
+       "quote": "Expenditures for property, plant, and equipment(7,826)(6,387)(2,938)",
+       "amount": 7826.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Expenditures for property, plant, and equipment nine months",
+       "quote": "Expenditures for property, plant, and equipment(19,602)(10,199)",
+       "amount": 19602.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Current debt",
+       "quote": "Current debt582 585 560",
+       "amount": 582.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 582.0 not in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Long-term debt",
+       "quote": "Long-term debt5,140 9,557 14,017",
+       "amount": 5140.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 5140.0 not in quote"
+      },
+      {
+       "calc_role": "buyback",
+       "subject": "Repurchase program",
+       "quote": "Repurchases of common stock - repurchase program(650)\u2014",
+       "amount": 650.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role buyback without a currency in quote"
+      },
+      {
+       "calc_role": "buyback",
+       "subject": "Withholdings on employee equity awards",
+       "quote": "Repurchases of common stock - withholdings on employee equity awards(762)(290)",
+       "amount": 762.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role buyback without a currency in quote"
+      },
+      {
+       "calc_role": "other",
+       "subject": "Proceeds from government incentives nine months",
+       "quote": "Proceeds from government incentives2,989 1,294",
+       "amount": 2989.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-05-28",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 2989.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "206caf72-3986-4206-b34b-4fa8acee1e55",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-06-09",
+     "chars": 3508,
+     "sent_chars": 3520,
+     "calls": 1,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "ef2ed8dc-4df6-4797-b793-04a648e978be",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99-1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-04-01",
+     "chars": 7399,
+     "sent_chars": 7411,
+     "calls": 1,
+     "kept": 10,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "6a242c63-f77b-4a66-a7d6-0740ebce1743",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99.2",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.2",
+     "filing_date": "2026-04-01",
+     "chars": 5047,
+     "sent_chars": 5059,
+     "calls": 1,
+     "kept": 14,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "5c9cb4d0-3b4b-40a3-926c-6fd5f3d536e7",
+     "title": "MICRON TECHNOLOGY INC exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-03-25",
+     "chars": 6597,
+     "sent_chars": 6609,
+     "calls": 1,
+     "kept": 8,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "4cbc49c3-2d3d-4c19-aac9-4ee1c1ab8d15",
+     "title": "MICRON TECHNOLOGY INC 8-K FORM 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-11-05",
+     "chars": 3134,
+     "sent_chars": 3146,
+     "calls": 1,
+     "kept": 1,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "fc9d004b-ff52-4966-b130-fee731974afa",
+     "title": "MICRON TECHNOLOGY INC 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-09-30",
+     "chars": 3728,
+     "sent_chars": 3740,
+     "calls": 1,
+     "kept": 1,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "f7841fe1-9a9c-42c2-ad6c-89a44e99225f",
+     "title": "MICRON TECHNOLOGY INC 8-K FORM 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-08-26",
+     "chars": 4617,
+     "sent_chars": 4629,
+     "calls": 1,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "6e7f21c1-2968-405e-87cc-239df43beed0",
+     "title": "MICRON TECHNOLOGY INC 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-06-24",
+     "chars": 3693,
+     "sent_chars": 3705,
+     "calls": 1,
+     "kept": 2,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "b9eabb76-d536-48fc-a9af-20aea282d9c8",
+     "title": "MICRON TECHNOLOGY INC 8-K FORM 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-06-09",
+     "chars": 4263,
+     "sent_chars": 4275,
+     "calls": 1,
+     "kept": 3,
+     "rejected": [
+      {
+       "calc_role": "other",
+       "subject": "Board of Directors",
+       "quote": "Following the appointment of Dr. Bj\u00f6rlin, the Board will have a total of nine directors, of which eight are determined to be independent under the Independence Rules.",
+       "amount": 9.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2026-06-09",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": null,
+       "is_total": true,
+       "note": "Total directors; eight independent.",
+       "reason": "amount 9.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "74aca6db-d02b-4ac2-a0e1-366fc4ef071f",
+     "title": "MICRON TECHNOLOGY INC 8-K FORM 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-04-01",
+     "chars": 3547,
+     "sent_chars": 3559,
+     "calls": 1,
+     "kept": 8,
+     "rejected": [],
+     "abstained": []
+    }
+   ],
+   "seconds": 20.6
+  },
+  "score": {
+   "facts_after_dedupe": 138,
+   "calculation_evidence": {
+    "funding": "ev-846330afe10164d7dfb14426048254efd5054d05cd3df6d808597286bec71b2f",
+    "dilution": "ev-cb2eb06358c03117830b7d523fe218fce8dee28ff19c8108d2df37e76857ebb9",
+    "delay": "ev-0ba29c12e186965945141e8f5bd335f3c83c301fcbb2604f930f869acbfd2395"
+   },
+   "levels": {
+    "funding": "low",
+    "dilution": "low",
+    "delay": "low"
+   }
+  },
+  "agent": {
+   "stopped": null,
+   "abstained": false,
+   "parsed": true,
+   "tool_calls": 9,
+   "cited_evidence": 23,
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "thread_id": "thr_09ec73705dea4077",
+   "seconds": 23.0,
+   "raw_answer": null
+  },
+  "brief": {
+   "model": "anthropic/claude-sonnet-5.5",
+   "lint": {
+    "cited_ids": 35,
+    "unknown_ids": [],
+    "unsupported_numbers": [
+     "46.48",
+     "61.2"
+    ],
+    "numbers_checked_against_citations": 27,
+    "misattributed_numbers": []
+   },
+   "seconds": 58.2
+  }
+ },
+ "cost": {
+  "by_model": [
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "calls": 1,
+    "input_tokens": 38027,
+    "output_tokens": 4535,
+    "cost_usd": 0.13884
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "calls": 35,
+    "input_tokens": 226300,
+    "output_tokens": 18818,
+    "cost_usd": 0.02138
+   }
+  ],
+  "cost_usd": 0.16022,
+  "eur_at_rate": 0.1522
+ },
+ "risk": {
+  "funding": {
+   "sources": {
+    "cash": [
+     {
+      "subject": "cash and marketable investments",
+      "amount": 73450000000.0,
+      "as_of": "2026-09-03",
+      "filing_date": "2026-10-09",
+      "evidence_id": "ev-97c3cf07b14b66ecd711655a52f74d53d833c4aab00f5d4310469670bdc00494"
+     }
+    ],
+    "undrawn_financing": [
+     {
+      "subject": "Revolving Credit Facility",
+      "amount": 2000000000.0,
+      "as_of": "2026-09-03",
+      "filing_date": "2026-10-09",
+      "evidence_id": "ev-78c98221640f5bca581182fd88bfe9b14aa9951d00b3908c92698ca30502c3f2"
+     }
+    ],
+    "prepayments": [
+     {
+      "subject": "strategic customer agreement deposits",
+      "amount": 12750000000.0,
+      "as_of": "2026",
+      "filing_date": "2026-10-09",
+      "evidence_id": "ev-17b8a512e45209784905f3ba861c6cd42c7fed0fd783fd63de1ce9af186abb28"
+     }
+    ],
+    "total": 88200000000.0
+   },
+   "uses": {
+    "capex_committed": 7110000000.0,
+    "capex_committed_basis": "sum of distinct items (may overlap)",
+    "capex_committed_facts": [
+     {
+      "subject": "purchase obligations for property, plant and equipment",
+      "amount": 2930000000.0,
+      "as_of": "2026-05-28",
+      "filing_date": "2026-06-25",
+      "evidence_id": "ev-f1f0dcb0567f579a5601d93f151929ec408a70c70bab64d414f5e921469d3f53"
+     },
+     {
+      "subject": "purchase obligations for property, plant and equipment",
+      "amount": 4179999999.9999995,
+      "as_of": "2026-09-03",
+      "filing_date": "2026-10-09",
+      "evidence_id": "ev-84685970ac1aa64d097f841483724d93475a152e6ffcb528e2e95d8790d8a17d"
+     }
+    ],
+    "capex_committed_other_items": [],
+    "capex_guided": 27000000000.0,
+    "capex_guided_facts": [
+     {
+      "subject": "capital expenditures 2026",
+      "amount": 27000000000.0,
+      "as_of": "2026-05-28",
+      "filing_date": "2026-06-25",
+      "evidence_id": "ev-8006007c260ffccb63e7fbc1bb2cb4db236c1f71d7cffee5b28db2ba4a3fbcad"
+     }
+    ],
+    "uses_used": 27000000000.0
+   },
+   "gap": -61200000000.0,
+   "gap_ratio": -0.6938775510204082,
+   "company_view": {
+    "stated_funded": 73480000000.0,
+    "as_of": "2026-09-03",
+    "evidence_id": "ev-c6987d8f60a0f087bb271be015b73f460026fbd1bb32a4a6677dbdfed7bc2e10",
+    "gap_vs_guided": -46480000000.0
+   },
+   "level": "low",
+   "missing_inputs": [],
+   "rule": "gap \u00f7 (cash + undrawn committed financing): \u22640 \u2192 low (funded); \u22640.5 \u2192 medium; >0.5 \u2192 high; unknown when no capex figure was extracted",
+   "evidence_ids": [
+    "ev-97c3cf07b14b66ecd711655a52f74d53d833c4aab00f5d4310469670bdc00494",
+    "ev-78c98221640f5bca581182fd88bfe9b14aa9951d00b3908c92698ca30502c3f2",
+    "ev-17b8a512e45209784905f3ba861c6cd42c7fed0fd783fd63de1ce9af186abb28",
+    "ev-f1f0dcb0567f579a5601d93f151929ec408a70c70bab64d414f5e921469d3f53",
+    "ev-84685970ac1aa64d097f841483724d93475a152e6ffcb528e2e95d8790d8a17d",
+    "ev-8006007c260ffccb63e7fbc1bb2cb4db236c1f71d7cffee5b28db2ba4a3fbcad",
+    "ev-c6987d8f60a0f087bb271be015b73f460026fbd1bb32a4a6677dbdfed7bc2e10"
+   ],
+   "caveat": "Point-in-time: only facts dated within ~one quarter of the newest are used. Committed obligations and guided capex overlap, so uses = the larger, never the sum. Operating cash flow and future customer prepayments are not netted in; the company's own funded-position figure is shown separately when stated.",
+   "calculation_evidence_id": "ev-846330afe10164d7dfb14426048254efd5054d05cd3df6d808597286bec71b2f"
+  },
+  "dilution": {
+   "basic_shares": 1143000000.0,
+   "basic_shares_as_of": "2026-09-03",
+   "basic_evidence": "ev-7a439a1c5fc1dad18e7fd6e3e6c3a5073cd494256a3b6648af206bac5a14673e",
+   "converts": [],
+   "converts_missing_terms": [],
+   "convertible_total_stated": [],
+   "conversion_share_reserve_stated": [],
+   "convert_shares_if_all_convert": 0,
+   "atm": [],
+   "awards": [
+    {
+     "subject": "restricted stock awards granted",
+     "amount": 7000000.0,
+     "as_of": "2026-05-28",
+     "filing_date": "2026-06-25",
+     "evidence_id": "ev-c4572b12049e6cb1fba240a1f3cfa65259c49e59c7570c6c4b0a03856fb441c1"
+    }
+   ],
+   "other_issuable": [],
+   "grid": [
+    {
+     "price": 5.0,
+     "convert_shares": 0,
+     "atm_shares": 0,
+     "award_shares": 7000000.0,
+     "other_issuable": 0.0,
+     "new_shares": 7000000.0,
+     "dilution_pct": 0.6124234470691163
+    },
+    {
+     "price": 10.0,
+     "convert_shares": 0,
+     "atm_shares": 0,
+     "award_shares": 7000000.0,
+     "other_issuable": 0.0,
+     "new_shares": 7000000.0,
+     "dilution_pct": 0.6124234470691163
+    },
+    {
+     "price": 25.0,
+     "convert_shares": 0,
+     "atm_shares": 0,
+     "award_shares": 7000000.0,
+     "other_issuable": 0.0,
+     "new_shares": 7000000.0,
+     "dilution_pct": 0.6124234470691163
+    },
+    {
+     "price": 50.0,
+     "convert_shares": 0,
+     "atm_shares": 0,
+     "award_shares": 7000000.0,
+     "other_issuable": 0.0,
+     "new_shares": 7000000.0,
+     "dilution_pct": 0.6124234470691163
+    },
+    {
+     "price": 75.0,
+     "convert_shares": 0,
+     "atm_shares": 0,
+     "award_shares": 7000000.0,
+     "other_issuable": 0.0,
+     "new_shares": 7000000.0,
+     "dilution_pct": 0.6124234470691163
+    }
+   ],
+   "level": "low",
+   "rule": "potential new shares \u00f7 basic shares at the middle price of the grid: <5% low; 5\u201315% medium; >15% high",
+   "caveat": "Converts count only at or above their conversion price; capped calls (flagged) and net-share settlement would reduce this. ATM shares assume the whole remaining programme is sold at each grid price. Compare convert shares with the stated conversion share reserve as a check.",
+   "calculation_evidence_id": "ev-cb2eb06358c03117830b7d523fe218fce8dee28ff19c8108d2df37e76857ebb9"
+  },
+  "delay": {
+   "projects": [
+    {
+     "subject": "first New York fab initial wafer output",
+     "first_target": "2030",
+     "first_seen": "2026-06-25",
+     "latest_target": "2030",
+     "latest_seen": "2026-10-09",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 3,
+     "evidence_ids": [
+      "ev-52361a2e5d4aac2df6aa86cbff2ecc376a5ed47353148f912de9927b516b95c5",
+      "ev-55e409b2def8960804f1e68f3395b5fddfc3f9aab283aede3afaa9299690b9d1",
+      "ev-a66446ec47baf45b7efc1e3c8ac33e94121f0c8221e08adb20fb3ee80bdbae10"
+     ]
+    },
+    {
+     "subject": "Boise, Idaho first DRAM fab",
+     "first_target": "2027-06",
+     "first_seen": "2026-06-25",
+     "latest_target": "2027-06",
+     "latest_seen": "2026-10-09",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 2,
+     "evidence_ids": [
+      "ev-6fec2ec807ab5973d5c0a4c9b1340fe1fa71d725e44ed211277afdedc1833855",
+      "ev-855d2ab1bea804c67cd5f62eff96341df026ab7cd6140fd6bd09813182dae052"
+     ]
+    },
+    {
+     "subject": "second Idaho fab",
+     "first_target": "2028-Q4",
+     "first_seen": "2026-06-25",
+     "latest_target": "2028-Q4",
+     "latest_seen": "2026-06-25",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-0b28e73a25fd0054d63d54b7938582b4d62d6bb6b8e6ed766cde5b78f0094719"
+     ]
+    },
+    {
+     "subject": "Singapore advanced wafer fab facility",
+     "first_target": "2028-H2",
+     "first_seen": "2026-06-25",
+     "latest_target": "2028-H2",
+     "latest_seen": "2026-06-25",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-e2a2d3ff05e16497dbd9cfc6a0f0ab1cf80b800c1fd69363053e46b505ef6591"
+     ]
+    },
+    {
+     "subject": "Tongluo, Taiwan fab shipments",
+     "first_target": "2027-06",
+     "first_seen": "2026-06-25",
+     "latest_target": "2027-06",
+     "latest_seen": "2026-06-25",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-32c6c5521c3adc34cffd3c68fe84efe14aa0dc373b39d8e2007e439028bcebac"
+     ]
+    },
+    {
+     "subject": "India Gujarat assembly and test facility",
+     "first_target": "2026",
+     "first_seen": "2026-06-25",
+     "latest_target": "2026",
+     "latest_seen": "2026-06-25",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-3c416c2e01603d49b8c5edf003af15fab4c18cd261c017c8fe111cfe075077a6"
+     ]
+    },
+    {
+     "subject": "HBM4E volume production",
+     "first_target": "2027",
+     "first_seen": "2026-06-24",
+     "latest_target": "2027",
+     "latest_seen": "2026-06-24",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-5a2595c9e78dcff3d6d94c95e9a7924943c810b0cf5f047efc51a9d11f8d7891"
+     ]
+    },
+    {
+     "subject": "Tongluo site shipments",
+     "first_target": "2027-06",
+     "first_seen": "2026-10-09",
+     "latest_target": "2027-06",
+     "latest_seen": "2026-10-09",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-30669123547431250177671444e9ed0e7fc62dec852cd1cb36da73a1718176ea"
+     ]
+    }
+   ],
+   "stated_delays": [],
+   "max_drift_days": 0,
+   "level": "low",
+   "rule": "largest target-date slip for one project across filings: none \u2192 low; \u226490 days \u2192 medium; >90 days \u2192 high; an explicit delay statement raises low to medium",
+   "caveat": "Drift needs the same project in at least two filings; single observations show the current target only. Subjects are matched by name tokens and years.",
+   "calculation_evidence_id": "ev-0ba29c12e186965945141e8f5bd335f3c83c301fcbb2604f930f869acbfd2395"
+  },
+  "fact_count": 138
+ },
+ "findings": {
+  "ticker": "MU",
+  "as_of_filing": "10-K FY2026, filed 2026-10-09 (period 2026-09-03)",
+  "funding": {
+   "level": "low",
+   "summary": "Filing: cash and marketable investments $73.45B at 2026-09-03, up from $11.94B a year earlier; $2.00B revolver available; $12.75B strategic customer deposits; FY27 capex guided at ~$11.5B in Q1 and ~$25B in H1, higher in H2. Calculator (re-run): gap -$63.2B, ratio -0.72 \u2192 low. Company states liquidity covers at least 12 months.",
+   "numbers": [
+    {
+     "label": "cash and marketable investments",
+     "value": "$73.45B",
+     "evidence_ids": [
+      "ev-97c3cf07b14b66ecd711655a52f74d53d833c4aab00f5d4310469670bdc00494"
+     ]
+    },
+    {
+     "label": "revolver available",
+     "value": "$2.00B",
+     "evidence_ids": [
+      "ev-78c98221640f5bca581182fd88bfe9b14aa9951d00b3908c92698ca30502c3f2"
+     ]
+    },
+    {
+     "label": "customer agreement deposits",
+     "value": "$12.75B",
+     "evidence_ids": [
+      "ev-17b8a512e45209784905f3ba861c6cd42c7fed0fd783fd63de1ce9af186abb28"
+     ]
+    },
+    {
+     "label": "capex guided, H1 FY27",
+     "value": "$25B",
+     "evidence_ids": [
+      "ev-5e9e98f7152272f3ee332af2ef7d8417cc32e60329f287f1d0822567f6ba411f"
+     ]
+    },
+    {
+     "label": "capex guided, Q1 FY27",
+     "value": "$11.5B",
+     "evidence_ids": [
+      "ev-331605091b63a2523f71d9ca31507a20fc3b76b1c6794990e44c8d03e52a9206"
+     ]
+    },
+    {
+     "label": "PP&E purchase obligations",
+     "value": "$4.18B",
+     "evidence_ids": [
+      "ev-84685970ac1aa64d097f841483724d93475a152e6ffcb528e2e95d8790d8a17d"
+     ]
+    }
+   ],
+   "watch": [
+    "Cash is a peak-cycle balance; calculator does not net operating cash flow or future prepayments",
+    "Revolver cut from $3.50B to $2.00B on 2026-05-06",
+    "$5.12B of cash sits in foreign subsidiaries",
+    "H2 FY27 capex guided 'higher' with no figure"
+   ]
+  },
+  "dilution": {
+   "level": "low",
+   "summary": "Calculator: no converts, no ATM in verified facts; only 7M restricted stock awards, 0.61% of 1,143M diluted weighted-average shares, flat across the $5\u2013$75 grid. Filing balance sheet shows 1,131M shares outstanding and 146M treasury. Low dilution, but the grid is thin: no ATM capacity or share-reserve facts were extracted.",
+   "numbers": [
+    {
+     "label": "diluted weighted-average shares",
+     "value": "1,143,000,000 shares",
+     "evidence_ids": [
+      "ev-7a439a1c5fc1dad18e7fd6e3e6c3a5073cd494256a3b6648af206bac5a14673e"
+     ]
+    },
+    {
+     "label": "restricted stock awards granted",
+     "value": "7,000,000 shares",
+     "evidence_ids": [
+      "ev-c4572b12049e6cb1fba240a1f3cfa65259c49e59c7570c6c4b0a03856fb441c1"
+     ]
+    },
+    {
+     "label": "dilution at grid midpoint",
+     "value": "0.61%",
+     "evidence_ids": [
+      "ev-335fa0540d6b0455ce29ba942963b88ddf25810092c60ae646b4a7f06603c49d"
+     ]
+    }
+   ],
+   "watch": [
+    "No ATM programme or remaining capacity in verified facts",
+    "Award fact is one quarter's grants, not total unvested overhang",
+    "No convertibles found in 10-K search; absence not proof",
+    "Buybacks could offset: 146M treasury shares held"
+   ]
+  },
+  "delay": {
+   "level": "low",
+   "summary": "Calculator (re-run): max drift 0 days, no stated delays. Boise first DRAM fab still mid-2027 across the 10-Q and 10-K; New York first fab initial wafer output 2030; second Idaho fab late 2028; Singapore H2 2028; HBM4E volume 2027. Most projects have a single observation, so drift is unproven rather than absent.",
+   "numbers": [
+    {
+     "label": "max target-date drift",
+     "value": "0 days",
+     "evidence_ids": [
+      "ev-335fa0540d6b0455ce29ba942963b88ddf25810092c60ae646b4a7f06603c49d"
+     ]
+    },
+    {
+     "label": "Boise first DRAM fab output",
+     "value": "mid-2027",
+     "evidence_ids": [
+      "ev-855d2ab1bea804c67cd5f62eff96341df026ab7cd6140fd6bd09813182dae052",
+      "ev-6fec2ec807ab5973d5c0a4c9b1340fe1fa71d725e44ed211277afdedc1833855"
+     ]
+    },
+    {
+     "label": "New York first fab initial output",
+     "value": "2030",
+     "evidence_ids": [
+      "ev-a66446ec47baf45b7efc1e3c8ac33e94121f0c8221e08adb20fb3ee80bdbae10"
+     ]
+    },
+    {
+     "label": "second Idaho fab output",
+     "value": "late 2028",
+     "evidence_ids": [
+      "ev-0b28e73a25fd0054d63d54b7938582b4d62d6bb6b8e6ed766cde5b78f0094719"
+     ]
+    },
+    {
+     "label": "HBM4E volume production",
+     "value": "2027",
+     "evidence_ids": [
+      "ev-5a2595c9e78dcff3d6d94c95e9a7924943c810b0cf5f047efc51a9d11f8d7891"
+     ]
+    },
+    {
+     "label": "remaining performance obligations",
+     "value": "$134B",
+     "evidence_ids": [
+      "ev-ec167bd5021f160029c8c7a13fef2c4fa5e5a39c708cd527efee6e5b38352c28"
+     ]
+    }
+   ],
+   "watch": [
+    "Boise mid-2027 is the nearest hard milestone; no capacity figures attached",
+    "New York 2030 is a long-dated, single-observation target",
+    "RPO jumped from ~$5B to ~$134B in one quarter \u2014 verify composition",
+    "No explicit delay language found in FY26 10-K"
+   ]
+  },
+  "excluded_facts": [
+   {
+    "evidence_id": "ev-8006007c260ffccb63e7fbc1bb2cb4db236c1f71d7cffee5b28db2ba4a3fbcad",
+    "reason": "FY2026 capex guide ($27B) superseded by FY27 H1 guide in the newer 10-K"
+   },
+   {
+    "evidence_id": "ev-f1f0dcb0567f579a5601d93f151929ec408a70c70bab64d414f5e921469d3f53",
+    "reason": "May-2026 PP&E purchase obligations superseded by the 2026-09-03 figure"
+   },
+   {
+    "evidence_id": "ev-0f5fbe90e5fe41df119bd26e3ccc04f59423f080a238ba4d2972b09bde5f98fd",
+    "reason": "Duplicate revolver capacity ($2.00B) already captured by the 2026-09-03 fact"
+   },
+   {
+    "evidence_id": "ev-f852ea085ef1a9bd016d480d6a8a675afa75eb565753e93d1b0ec8bf82f03798",
+    "reason": "Duplicate revolver capacity from the older 10-Q"
+   },
+   {
+    "evidence_id": "ev-1413fe6ee8ca6395dd29fb83056c020c9598e1cf789da98758361301fd9b75ac",
+    "reason": "Q3 FY26 basic share count superseded by FY26 diluted count"
+   },
+   {
+    "evidence_id": "ev-52361a2e5d4aac2df6aa86cbff2ecc376a5ed47353148f912de9927b516b95c5",
+    "reason": "New York fab milestone duplicated by the 10-K fact; also misclassified as 'completed'"
+   },
+   {
+    "evidence_id": "ev-32c6c5521c3adc34cffd3c68fe84efe14aa0dc373b39d8e2007e439028bcebac",
+    "reason": "Tongluo milestone duplicated by the 10-K fact"
+   },
+   {
+    "evidence_id": "ev-55e409b2def8960804f1e68f3395b5fddfc3f9aab283aede3afaa9299690b9d1",
+    "reason": "Groundbreaking event, not a delivery milestone; duplicated by 10-K fact"
+   }
+  ],
+  "missing_inputs": [
+   "ATM programme capacity and usage",
+   "Total unvested equity award overhang and shares issuable",
+   "FY27 full-year capex guide (H2 stated only as 'higher')",
+   "Operating cash flow / FCF for FY27",
+   "Convertible debt terms (none found in 10-K search)"
+  ],
+  "questions_for_management": [
+   "What is the full-year FY27 capex number behind 'higher in the second half'?",
+   "How much of the $12.75B customer deposits is cash received versus contracted?",
+   "What drove RPO from ~$5B to ~$134B, and over what duration?",
+   "Is any ATM or equity issuance programme authorised and unused?",
+   "What is total unvested equity award overhang?",
+   "Why was the revolver reduced from $3.50B to $2.00B?"
+  ],
+  "pm_takeaways": [
+   "Funding risk is low: $73.45B cash against ~$25B H1 FY27 capex, gap ratio -0.72 (ev-97c3cf07b14b66ecd711655a52f74d53d833c4aab00f5d4310469670bdc00494, ev-5e9e98f7152272f3ee332af2ef7d8417cc32e60329f287f1d0822567f6ba411f)",
+   "Dilution risk is low at 0.61% on the calculator grid, but the grid lacks ATM and full award overhang inputs",
+   "Delay risk is low with zero drift, though most projects have only one observation \u2014 treat as unproven, not proven",
+   "The $134B RPO and $12.75B deposits are the real thesis swing factors, not balance-sheet liquidity",
+   "At 6.1% of fund weight, MU is a large position; monitor capex intensity and memory pricing rather than financing risk"
+  ]
+ },
+ "finished_at": "2026-11-18T20:47:51.617458+00:00",
+ "brief_path": "/Users/abs/Documents/abs/projects/fundthesia/docs/briefs/MU_risk_brief_2026-11-18.md"
+}

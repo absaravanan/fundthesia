@@ -1,0 +1,46 @@
+{
+  "ports": {
+    "api": [
+      {
+        "mode": "ingress",
+        "host_ip": "127.0.0.1",
+        "target": 8000,
+        "published": "8002",
+        "protocol": "tcp"
+      }
+    ],
+    "postgres": [
+      {
+        "mode": "ingress",
+        "host_ip": "127.0.0.1",
+        "target": 5432,
+        "published": "5435",
+        "protocol": "tcp"
+      }
+    ],
+    "ui": [
+      {
+        "mode": "ingress",
+        "host_ip": "127.0.0.1",
+        "target": 80,
+        "published": "5174",
+        "protocol": "tcp"
+      }
+    ],
+    "worker": []
+  },
+  "networks": {
+    "default": {
+      "name": "fundthesia-demo_default",
+      "ipam": {}
+    }
+  },
+  "volumes": {
+    "pgdata": {
+      "name": "fundthesia-demo_pgdata"
+    }
+  },
+  "llm_mode": "cache_only",
+  "demo_users_enabled": "1",
+  "note": "Resolved configuration only; runtime smoke follows final sanitized export. No network-airgap claim."
+}

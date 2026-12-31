@@ -1,0 +1,25 @@
+name: frontier.events
+description: Frontier pack event pipeline (HARNESS flow A), every step config-driven.
+clock: {mode: live, window_days: 1}
+caps: {max_fan_out: 150, budget_usd: 3.0, max_rounds: 60}
+schedule: "*/30 * * * *"
+steps:
+  - {id: sync, block: insights.sync}
+  - {id: normalise, block: insights.normalise, depends_on: [sync]}
+  - {id: cluster, block: insights.cluster, input_from: normalise}
+  - {id: prefilter, block: insights.prefilter, input_from: cluster}
+  - {id: triage, block: insights.triage, input_from: prefilter}
+  - {id: extract, block: insights.extract, input_from: triage, fan_out: true}
+  - {id: verify, block: insights.verify, input_from: extract}
+  - {id: rate, block: insights.rate, input_from: verify}
+  - {id: features, block: insights.features, input_from: [rate, verify]}
+  - {id: gates_tier, block: insights.gates_tier, input_from: features}
+  - {id: judge, block: insights.judge, input_from: gates_tier}
+  - {id: revise, block: insights.revise, input_from: judge}
+  - {id: analyse, block: insights.analyse, input_from: revise}
+  - {id: publish_gate, block: insights.publish_gate, input_from: analyse}
+  - {id: post, block: insights.post, input_from: publish_gate}
+  - {id: route, block: insights.route, input_from: post}
+  - {id: alert, block: insights.alert, input_from: route}
+  - {id: send, block: insights.send, input_from: alert}
+  - {id: decision_log, block: insights.decision_log, input_from: send}

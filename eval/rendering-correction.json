@@ -1,0 +1,10 @@
+{
+  "change": "Render source passages, source excerpts and full retained source text as verbatim fenced blocks; escape source titles. Source-origin relative links/images are literal review evidence, not navigable packet links.",
+  "render_only": true,
+  "resampled": false,
+  "labels_changed": false,
+  "review_items_unchanged_sha256": "11eedba05dd2ef6be2e188f9f026273c4e3c78d062caa63aec73b1f206e330f4",
+  "labels_unchanged_sha256": "17e4c21128a626fac30b98243f89eb5c06b4e1390571c6efa58be9917158869f",
+  "previous_frozen_sha256": "827ec82c2d26526f0c1b24ff625a94bbf0448cd1770d117636ed7b468b790399",
+  "frozen_sha256": "95607a909b08899d8c5d6a54da7e6b53f5515daa31e47384b4f25e727ba3277c"
+}

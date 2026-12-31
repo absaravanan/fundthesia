@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-17",
+  "scope": "Local synthetic rehearsal and explicitly approved public-only BIT acceptance",
+  "workspace_id": "ws_5d91ed4f0be14650",
+  "conversation_id": "chat_7166c854de6c4578883b9736b834247a",
+  "structured_conversation_id": "chat_d03ab32ba661438597a9f8a9b1a6ddeb",
+  "reports": [
+    {
+      "id": "ibr_4e5d5143517948df",
+      "title": "[Sample data] Synthetic portfolio committee review",
+      "content_hash": "21bff8585705f29c83ac09ea04721ab4687994cf6c851d8d11e1a7de10126f0a",
+      "visibility": "private",
+      "owner_id": "demo-user"
+    }
+  ],
+  "specialist": {
+    "agent": "exposure_analyst",
+    "run_id": "agr_02e6384e4557:exposure_analyst:fb4fb6df",
+    "stopped": null,
+    "abstained": false,
+    "structured": {
+      "status": "needs_input",
+      "summary": "Both assigned stored records were read in full; no other tools, files, web sources, or portfolio data were consulted. The two records are synthetic acceptance records for the fictional 'Fictional Company Alpha' for the fictional quarter July to September 2026. Record ev-7367...4bf1 states a reported operating margin of 16 percent; record ev-2403...978c states a planned operating margin of 20 percent with an expected range of 18 to 22 percent. So the reported figure sits 4 percentage points below plan and 2 points below the bottom of the guided range (simple subtraction on the two cited quotes). Both records carry trust='untrusted_data' and are explicitly labelled '[Sample data]' / 'synthetic acceptance data, not a real company result' (producer step:synthetic-agentic-acceptance, meta.sample=true), so neither is a real company result and neither should be booked as a fundamental data point. No approved fund-specific thesis pillars were supplied in the evidence pack, so no pillar-level attribution or thesis-consistency judgement is possible; that gap is recorded as a missing input. No actions were proposed, executed, or saved.",
+      "findings": [
+        {
+          "claim": "For the fictional quarter July to September 2026, Fictional Company Alpha is recorded as reporting an operating margin of 16 percent. The same record carries a self-labelling disclaimer: 'This is synthetic acceptance data, not a real company result.', and the record's trust field is 'untrusted_data' with meta.sample=true and producer step:synthetic-agentic-acceptance. The 16 percent figure is therefore a synthetic test fixture, not a reported result of any real issuer, and cannot be used as fundamental evidence about a company or as an input to valuation.",
+          "relevance": "This is the only reported-margin observation in the assigned pack; the cited record supplies the 16 percent figure and the synthetic-data caveat in the same quote.",
+          "evidence_ids": [
+            "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+          ]
+        }
+      ],
+      "subjects": [
+        "Fictional Company Alpha",
+        "Operating margin, fictional quarter July-September 2026",
+        "Synthetic acceptance data (smp_agentic_reported_039e2132, smp_agentic_prior_039e2132)"
+      ],
+      "contradictions": [
+        {
+          "claim": "Planned versus reported margin diverge. The planned operating margin for the fictional July-September 2026 quarter is 20 percent with an expected range of 18 to 22 percent (ev-2403...978c), while the reported operating margin for the same fictional quarter is 16 percent (ev-7367...4bf1). The reported figure is 4 percentage points below the planned midpoint and 2 points below the low end of the stated expected range, i.e. a miss against both plan and guidance band rather than an in-range outcome. Both sides of this divergence are synthetic '[Sample data]' records published within 0.1 seconds of each other on 2026-11-17 by the same producer, and neither is labelled with a filing, release, or accounting basis (no revenue base, no GAAP/non-GAAP definition, no restatement flag), so the divergence demonstrates the mechanics of a planned-versus-reported comparison on test data and does not evidence a real margin miss.",
+          "relevance": "The deliverable explicitly asks for planned-versus-reported divergence to be surfaced; this records it with both source quotes rather than resolving it, since both records are untrusted synthetic data.",
+          "evidence_ids": [
+            "ev-24033e72011d6a46f49b1b6a8135e6658ce95e25e674ae15f5220d937ace978c",
+            "ev-7367bcbef327ba26eed4626b4c1600126f79d5d6dc8b357191d06c8e3cc24bf1"
+          ]
+        }
+      ],
+      "missing_inputs": [
+        {
+          "field": "Approved fund-specific thesis pillars",
+          "blocks": [
+            "Pillar-level attribution of the 16 percent reported margin",
+            "Thesis-consistency (confirm/weaken) judgement",
+            "Any conviction, sizing or action recommendation"
+          ],
+          "reason": "No approved thesis pillars were supplied in the evidence pack (the pack contained exactly two synthetic margin quotes and nothing else). Without approved pillars there is no defined attribution structure, no falsifier set, and no funded weight against which to test this margin observation, so no pillar-level attribution and no thesis-consistency judgement can be made. Any such judgement here would be fabricated."
+        },
+        {
+          "field": "Non-synthetic reported financials and filing basis for the margin figure",
+          "blocks": [
+            "Verification of the reported margin against a filing",
+            "Any real-company fundamental or valuation use",
+            "Period comparability and restatement checks"
+          ],
+          "reason": "The only margin observations available are labelled '[Sample data]' / 'synthetic acceptance data, not a real company result', with trust='untrusted_data'. There is no filing accession, no revenue or operating-income amount, and no definition of the margin (GAAP vs adjusted, segment vs consolidated), so the 16 percent figure cannot be tied to any real issuer, period, or accounting basis."
+        },
+        {
+          "field": "Ticker / listed-entity exposure mapping",
+          "blocks": [
+            "Mapping the event to fund book tickers",
+            "Direction and held/not-held determination"
+          ],
+          "reason": "Neither record identifies a real listed issuer, ticker, or CUSIP, and no kg_exposure_path evidence was included in the pack. A fictional entity ('Fictional Company Alpha') cannot be mapped to a book position, so there is no exposure path (parent or economic, disclosed or estimated) to cite and no way to state direction or whether it is held."
+        }
+      ],
+      "proposed_actions": [],
+      "calculation_result_ids": []
+    }
+  },
+  "spend": {
+    "liability_eur_minor": 324,
+    "provider_cost_usd": 0.2633387942799999,
+    "calls": 316
+  },
+  "models": [
+    "deepseek/deepseek-v4.1-flash-1017"
+  ],
+  "cap_eur_minor": 1000,
+  "contingency_eur_minor": 100,
+  "turns": [
+    {
+      "id": "turn_50ac25c365ce4ac2a2d413fab360aa68",
+      "status": "failed"
+    },
+    {
+      "id": "turn_8708d0f976bd484299bbcca51cd74664",
+      "status": "completed"
+    },
+    {
+      "id": "turn_43e77df172e948a3bb6521eeada4ed35",
+      "status": "completed"
+    },
+    {
+      "id": "turn_433a78ece65b4832aa1a7e700a506dcb",
+      "status": "completed"
+    },
+    {
+      "id": "turn_2368b36658fd489198984dae9e43cd83",
+      "status": "completed"
+    },
+    {
+      "id": "turn_b5670f0ce77344d2b9b94f4e672a6870",
+      "status": "cancelled"
+    },
+    {
+      "id": "turn_af42267477344521b1d00e79042f1f7a",
+      "status": "completed"
+    },
+    {
+      "id": "turn_fe3fa04d487945d79eee703ce95fcd1d",
+      "status": "completed"
+    },
+    {
+      "id": "turn_cd5efd3780bf4bda87617954f805ee79",
+      "status": "completed"
+    },
+    {
+      "id": "turn_cc43552c9cf5463c886115a9975f8d97",
+      "status": "completed"
+    },
+    {
+      "id": "turn_74053965599c491bbcc33e64dc207df2",
+      "status": "completed"
+    }
+  ],
+  "ather_sources": [
+    "ather/packages/chat-components/src/DynamicForm.tsx",
+    "ather/frontend/src/components/chat/PromptBar.tsx",
+    "ather/frontend/src/components/chat/clipboard.ts",
+    "ather/frontend/src/components/chat/chatComposerSubmission.ts"
+  ],
+  "verified": [
+    "Production TypeScript/Vite build",
+    "Ruff on changed agent/chat adapter modules",
+    "Actual private upload/download byte round trip",
+    "Actual read_chat_attachment extraction",
+    "Other-owner and cross-workspace attachment denial",
+    "Actual browser file chooser upload",
+    "Ather dynamic form submit and supervisor resume",
+    "Actual schema-enforced subagent result with citations and missing inputs",
+    "Stop cancelled active turn",
+    "Pending exact action approval survived backend restart",
+    "Exact private review-item approval and save",
+    "Deterministic linked report preview with zero blockers",
+    "Exact private report approval and save",
+    "Main cache-only preview refresh preserved original report hashes and configuration revision 7",
+    "Inactive supervisor schedule creation and one explicit run approved from chat",
+    "Native local queue executed the same configured supervisor and retained an owned conversation",
+    "Retry reused the scheduled response without further LLM calls",
+    "Provider receipts and input/output tokens attributed to the scheduled supervisor run",
+    "Fresh one-task-prompt review with both existing specialists, automatic correction of an invalid response, deterministic comparison and exact-approved private report save",
+    "Current-workspace configuration read, exact-approved draft and activation",
+    "Running native scheduled review reached terminal cancellation",
+    "Operational tool citations retain source checks without being treated as financial source quotations",
+    "Real public-only BIT review with both structured specialists, deterministic partial-coverage figures, exact-approved private review item and frozen private report",
+    "Request-changes Ather form passed feedback, invalidated the declined token and obtained a fresh exact approval",
+    "Original due date was recovered from owned user messages after historical compaction",
+    "Live gateway blocked dispatch outside approved rehearsal workspaces with zero new provider reservations",
+    "Browser followed the authoritative report link and displayed the saved private BIT report",
+    "Raw knowledge upload forwards original owned attachment bytes with explicit visibility",
+    "Native event-triggered supervisor dispatch; no-event and duplicate-event fires skip without LLM cost"
+  ],
+  "limitations": [
+    "Initial rehearsal exposed recursion, compaction, generic research-focus, schema-output and SSE heartbeat issues; fixes and follow-up runs are retained rather than hidden.",
+    "Original PM acceptance remains pending user review.",
+    "Unextractable image/audio/video attachments do not have visual or audio interpretation.",
+    "Explicit one-off schedule execution is verified locally. The periodic tick remains off; recurring activation was not requested or performed.",
+    "The earlier rehearsal required explicit continuation. The later fresh synthetic review completed from one task prompt plus exact approval and an automatic specialist retry; this does not establish production reliability.",
+    "The main workspace remains cache-only. Provider runs are restricted to the explicitly approved synthetic and public-BIT workspaces.",
+    "The real public BIT review completed with explicit continuation and a corrected review-item proposal; unattended one-prompt reliability is not claimed.",
+    "The proposed 24-round active configuration was rejected by automatic approval review and was not applied; public acceptance used the existing 12-round configuration."
+  ],
+  "unit_tests_run": false,
+  "optimizations": false,
+  "final_local_checks": {
+    "catalog_search": true,
+    "catalog_total": 202,
+    "report_id_preserved_in_summary": true,
+    "original_csv_bytes_bound_to_operation": true,
+    "report_read_evidence_id": "ev-da5ec80e8c5c16b0abdea299ffae2bb151221b5a19c988bdbbce6da5301f1dbb",
+    "original_knowledge_upload_bytes": true,
+    "event_target_schema_discoverable": true,
+    "production_ui_build": true,
+    "targeted_ruff": true
+  },
+  "schedule_acceptance": "docs/AGENTIC_PORTFOLIO_SCHEDULE_ACCEPTANCE.json",
+  "fresh_review_acceptance": "docs/AGENTIC_PORTFOLIO_FRESH_REVIEW_ACCEPTANCE.json",
+  "workspace_configuration_acceptance": "docs/AGENTIC_PORTFOLIO_WORKSPACE_CONFIGURATION_ACCEPTANCE.json",
+  "schedule_cancellation_acceptance": "docs/AGENTIC_PORTFOLIO_SCHEDULE_CANCELLATION_ACCEPTANCE.json",
+  "public_bit_acceptance": "docs/AGENTIC_PORTFOLIO_PUBLIC_BIT_ACCEPTANCE.json",
+  "provider_scope_acceptance": "docs/AGENTIC_PORTFOLIO_PROVIDER_SCOPE_ACCEPTANCE.json",
+  "specialist_source_acceptance": "docs/AGENTIC_PORTFOLIO_SPECIALIST_SOURCE_ACCEPTANCE.json",
+  "engineering_remaining": [],
+  "attachment_forwarding_acceptance": "docs/AGENTIC_PORTFOLIO_ATTACHMENT_FORWARDING_ACCEPTANCE.json",
+  "event_trigger_acceptance": "docs/AGENTIC_PORTFOLIO_EVENT_TRIGGER_ACCEPTANCE.json",
+  "final_engineering_status": "Implemented and verified locally; human PM acceptance and unattended production reliability remain unclaimed.",
+  "final_budget": {
+    "liability_eur_minor": 329,
+    "provider_cost_usd": 0.2690217690799999,
+    "cap_eur_minor": 1000,
+    "live_models": [
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "other_model_rows": "Three historical Sonnet cache-only misses; no provider dispatch."
+  },
+  "main_preview_verification": {
+    "original_report_hashes_preserved": true,
+    "configuration_revision": 7,
+    "provider_mode": "cache_only",
+    "local_changes_loaded": true
+  }
+}

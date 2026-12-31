@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-17",
+  "scope": "Frontend useApi result isolation after detected workspace/principal authority changes",
+  "change": "Read key includes workspace/user/role/read-only/audiences/permissions and configuration revision/catalog hash in addition to URL/token/as-of; changed keys synchronously hide earlier data and stale request completions are ignored.",
+  "environment": "fundthesia_investment_launcher_20261117, API 8012 / UI 5188, migration head 0059",
+  "verification": [
+    "Actual loaded saved scenario as demo-user Analyst with revision and preview controls.",
+    "Temporarily narrowed only isolated rehearsal membership to Viewer after current_database assertion.",
+    "Existing configuration polling detected Viewer without page reload; server logs show new Portfolio catalog, snapshot, revision, run and risk requests; browser showed Viewer and no preview/revise actions.",
+    "Restored exact original membership from retained JSON; existing polling returned Analyst and preview controls without page reload.",
+    "Production TypeScript/Vite build passed."
+  ],
+  "limitations": [
+    "Client refresh begins when existing configuration polling/focus detects changed authority; backend request authorization remains authoritative.",
+    "Does not add a provider-entitlement revision signal or certify all source-withdrawal surfaces.",
+    "A duplicate-choice React warning appeared; read-only inspection did not establish its cause. No speculative backend change retained."
+  ],
+  "screenshots": [
+    "/private/tmp/fundthesia-authority-viewer.png",
+    "/private/tmp/fundthesia-authority-restored.png"
+  ],
+  "unit_tests": false,
+  "financial_writes": false,
+  "main_pilot_membership_changed": false,
+  "rehearsal_membership_restored": true
+}

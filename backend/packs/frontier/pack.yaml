@@ -1,0 +1,74 @@
+name: frontier
+title: Frontier Lab Intelligence
+owner: ai-team
+description: >
+  Track frontier AI labs and the people who build them; verify what changed; score it against the fund's
+  exposure map and theses; alert the Investment and AI teams with evidence.
+status: active
+audiences: [investment, ai_team, ops, preview]
+model_overrides: {}
+# AI team's current stack, for the price-performance frontier signal (adopt/trial when a frontier model beats it).
+# The full stack profile (prices, eval scores, budget) is packs/frontier/stack.yaml; this list is its model ids.
+stack: [anthropic/claude-sonnet-5-5, openai/gpt-5-mini, local/bge-small-en-v1.5]
+show_p_before_settled: false   # REVIEW_V4 D4 (your open call): hide forecast p in the UI until 30 have settled
+
+# Models own semantic decisions. Limits bound context/spending, never determine research relevance.
+research_decisions:
+  mode: llm
+  cluster_prompt: semantic_cluster
+  triage_prompt: semantic_triage
+  assessment_prompt: semantic_assess
+  ranking_prompt: semantic_rank
+  judge_prompt: semantic_support
+  cluster_candidate_limit: 8
+  cluster_scan_limit: 500
+  cluster_window_days: 30
+  cluster_max_items: 150
+  triage_batch: 2
+  context_chars: 6000
+  reader_context_chars: 48000
+  ranking_batch: 5
+  ranking_max_candidates: 200
+  analysis_prompt: semantic_synthesis
+  analysis_window_days: 14
+  analysis_findings: 30
+  analysis_aside: 20
+  cluster_profile: triage
+  triage_profile: triage
+  assessment_profile: triage
+  judge_profile: judge_a
+  ranking_profile: triage
+  analysis_profile: orchestrator
+  investigation_enabled: true
+  investigation_prompt: semantic_investigation
+  investigation_profile: orchestrator
+  investigation_rounds: 6
+  investigation_read_chars: 8000
+  investigation_source_limit: 60
+  investigation_search_limit: 6
+  investigation_quote_limit: 6
+  investigation_budget_usd: 0.05
+  attribution_prompt: kg_attribution
+  attribution_profile: triage
+  attribution_batch_size: 4
+  contributor_prompt: contributor_assessment
+  contributor_profile: triage
+  contributor_batch_size: 4
+  contributor_limit: 300
+  identity_prompt: kg_identity
+  identity_profile: triage
+  identity_pair_limit: 20
+  report_prompt: semantic_report
+  report_profile: report_writer
+  report_repair_attempts: 1
+  report_structured: true
+  report_structured_prompt: semantic_report_structured
+  report_review_profile: report_review
+  report_selection_decisions: [alert, digest, investigate]
+  fund_prompt: fund_implication
+  fund_profile: orchestrator
+  fund_review_prompt: fund_review
+  fund_review_profile: judge_a
+  claim_repair_prompt: semantic_claim_repair
+  claim_repair_profile: extract
+  claim_repair_attempts: 1

@@ -1,0 +1,1315 @@
+{
+  "format": "retrospective-signal-input/v1",
+  "workspace": "frontier",
+  "seed": 20261129,
+  "window": {
+    "start": "2026-08-30T00:00:00+00:00",
+    "end": "2026-11-28T00:00:00+00:00",
+    "end_exclusive": true
+  },
+  "capture_clock": {
+    "mode": "retrospective",
+    "as_of": "2026-11-27T23:59:59.999999+00:00",
+    "window_days": 90,
+    "capture_cutoff": "2026-11-28T11:10:55.257468+00:00"
+  },
+  "universe": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "NVDA",
+    "AMD",
+    "ORCL",
+    "IREN"
+  ],
+  "protocol": {
+    "task": "For each selected issuer-event, decide long, short or abstain relative to SPY over the fixed five-session holding period. Use only supplied retained evidence; confirm the mention refers to the named listed issuer and a material economic development. Generic product/benchmark mentions or no defensible short-horizon implication should abstain. Do not use external knowledge, prices or remembered market outcomes. Return every selected ID, direction and a concise evidence-backed reason; cite source IDs. No probability required.",
+    "entry": "First common issuer/SPY trading session with date strictly after event_date, at that session adjusted close. This conservative date rule waits past all supplied source publication timestamps.",
+    "exit": "Adjusted close five subsequent common issuer/SPY sessions after entry (entry index + 5).",
+    "benchmark": "SPY over the same entry and exit sessions.",
+    "cost": "Primary event metric = direction sign * (issuer adjusted return - SPY adjusted return) - 0.002 round-trip cost. This is an event-level signed excess-return score, not a funded hedge portfolio. No borrow fee or slippage beyond the simplifying cost; short feasibility is not established.",
+    "eligibility": "Use only observed issuer and SPY sessions; missing data or unmatured horizons are excluded and counted, never filled. All selected records remain visible, including abstentions.",
+    "portfolio": "Event-level descriptive returns, not a portfolio equity curve; overlapping signals are not independent.",
+    "signal_generation": "New AI reconstruction after the events. These are not previously issued forecasts. The historical source clock is not a true point-in-time guarantee."
+  },
+  "signals": [
+    {
+      "signal_id": "S0001",
+      "ticker": "AMZN",
+      "matched_mentions": [
+        "Amazon"
+      ],
+      "event_time": "2026-10-14T08:40:45+00:00",
+      "event_date": "2026-10-14",
+      "finding_id": "ins_5922de1d2d3c44b9",
+      "story_id": "sto_918bd8f70b9642f7",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T21:06:29.793496+00:00",
+      "finding_available_at": "2026-10-14T00:00:00+00:00",
+      "claim": "Anthropic opened a Singapore office, its fifth in Asia-Pacific, and signed an MOU with Singapore's Ministry of Digital Development and Information covering AI safety, security, model evaluation and responsible adoption.",
+      "sources": [
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "title": "Singapore office and government MOU | Anthropic",
+          "url": "https://www.anthropic.com/news/singapore-office-opening",
+          "published_at": "2026-10-14T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:12:36.388751+00:00",
+          "snapshot_observed_at": "2026-11-19T18:12:36.646973+00:00",
+          "source_revision": "snapshot_d06638fb62434cf3",
+          "content_hash": "6c88668e0af7cce8239fc65ebcf46f291428436f0c0bec7761d110ad4519cd5b",
+          "full_text": "Today, we are expanding our Asia-Pacific operations by opening a new office in Singapore\u2014our fifth in the region\u2014and signing a Memorandum of Understanding (MOU) with the Singapore Ministry of Digital Development and Information. Singapore is one of our most active markets anywhere in the world, and Claude is already powering Singaporean business and government services used by millions of people every day, like GovTech Singapore, Grab, and DBS. Our growing local team will ensure these organizations and many more stay on the frontier with safe, capable AI.\n\u201cWe\u2019re committed to Singapore for the long term,\u201d said Dale Finlay, General Manager of ASEAN at Anthropic. \u201cOur customers here hold AI to an extremely high standard, especially when it comes to reliability and security. Having a team on the ground means we can get even closer to the organizations putting Claude to work on their hardest problems.\u201d\nSupporting responsible AI in Singapore\nKai Fong Chng, Permanent Secretary of the Ministry of Digital Development and Information, and Anthropic co-founder Ben Mann signed the MOU on the sidelines of Singapore International Cyber Week. Minister for Digital Development and Information Josephine Teo and Michael Sellitto, Anthropic Head of APAC Policy, witnessed the signing. It sets out areas of cooperation in AI safety, security, and model evaluation; research on AI adoption and its impact; and responsible adoption across the public and private sectors.\n\u201cSingapore has been a leader in responsible AI, with a long track record of investment in model testing and evaluation,\u201d said Mann. \u201cWe founded Anthropic on the belief that capability and safety have to go hand in hand. With this MOU, we\u2019ll partner with Singapore to help ensure the transition to powerful AI goes well here, across Asia-Pacific, and around the world.\u201d\n\u201cSingapore\u2019s approach to AI has always been to enable innovation while keeping pace with its evolving risks. Trust is critical for businesses, workers, and the public to use AI with confidence,\u201d said Chng. \u201cThis partnership with Anthropic reflects the Government\u2019s commitment to scaling up the responsible adoption of AI, deepening capabilities in our companies and government agencies, and delivering impact for Singapore.\u201d\nOur work with Singapore goes back to 2023, when we joined the Generative AI Evaluation Sandbox run by the Infocomm Media Development Authority and the AI Verify Foundation. We later partnered with them on a red-teaming project in English, Mandarin, Malay, and Tamil.\nUnder the MOU, we plan to hold technical exchanges with Singapore\u2019s AI safety, security, and assurance institutions on model evaluation, testing standards, and incident response. We do similar work with safety institutes around the world, where sharing technical information provides governments with a clearer view of frontier AI capabilities and risks, while helping developers build safer models.\nWe\u2019ll also look for ways to strengthen AI skills in Singapore, help small and medium-sized businesses adopt AI responsibly, and support the government\u2019s goal of building AI capability among public officers. We plan to share research and data with the government, including from the Anthropic Economic Index, and to offer technical and policy expertise as Singapore develops its rules for AI.\nHow Singapore is working with Claude\nIn our latest Economic Index, Singapore ranks second of 121 countries in Claude.ai usage relative to its population, at nearly six times what its size alone would predict.\nIn the public sector, more than 1,500 engineers and technical staff at the Government Technology Agency of Singapore (GovTech Singapore) have adopted Claude Code to modernize government systems and speed up software delivery. This has helped GovTech Singapore teams build, maintain, and enhance digital services more efficiently at national scale. The Cyber Security Agency of Singapore is exploring how Claude could help strengthen the country\u2019s cyber defense.\nIn financial services, DBS, Southeast Asia\u2019s largest bank, works with Claude across a range of use cases in its Singapore operations\u2014including software development and day-to-day productivity\u2014as part of its broader AI innovation efforts. These applications operate within the bank\u2019s strict security and governance framework. GIC, Singapore\u2019s sovereign wealth fund, is rolling out Claude across its investment and corporate services teams. Organizations in regulated sectors like financial services can now run Claude with in-region inference on Amazon Bedrock, helping them meet strict data processing requirements.\nSingapore\u2019s largest technology companies and startups are building with Claude too. Grab powers BriX, its sales assistant, with Claude. The assistant saves Grab\u2019s sales teams approximately 40,000 hours every quarter and surfaces new sales opportunities. Sea\u2014the business behind Shopee, Garena, and Monee\u2014works with Claude to help Shopee\u2019s customer service chatbot respond faster and more accurately, and thousands of its employees write and debug code with Claude. And Supabase\u2014the developer platform with strong roots in Singapore\u2014is building with Claude Code.\nBuilding with the developer community\nThis week, senior leaders from Anthropic are in Singapore to open the office and meet with customers, developers, and policymakers.\nToday, we hosted Builder Summit Singapore, bringing more than 300 developers together with engineering and product leaders from Anthropic. Earlier in the week, Singapore\u2019s Claude community ambassadors held a meetup for more than 700 local builders.\nOur Singapore office is now open and hiring. To learn more about joining the team, visit our careers page.",
+          "full_text_sha256": "2667330a9a833a1cdbb15a79e3bb791b0b1f374ca8cfcf63af163e49fed36846"
+        },
+        {
+          "source_id": "d5b24b4e-9780-4f7b-ba56-247b91cc5ef7",
+          "title": null,
+          "url": "https://x.com/anthropicai/status/2110289695888511368",
+          "published_at": "2026-10-14T08:40:45+00:00",
+          "fetched_at": "2026-11-28T11:07:33.029721+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:33.066341+00:00",
+          "source_revision": "snapshot_603134edf79547f3",
+          "content_hash": "25933d0d9ca573502d28226c3d8d0d9f509637f8c85cf1bc096e9699a7a0921d",
+          "full_text": "We\u2019ve opened an office in Singapore\u2014our fifth in the Asia-Pacific region. We\u2019ve also signed an MOU with the Government of Singapore on AI safety and responsible adoption.\n\nYou can read more about our new office here: https://t.co/125mBgHLkM",
+          "full_text_sha256": "bc5dddb853151e25367abf9bc9cec45181af4c6ce035c95dcd3fbbe869ce7ba8"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-f81382c7487c4e7ddfc06e29d92ad81d300f434298e00461ca60d0b8dd4bb236",
+          "quote": "Today, we are expanding our Asia-Pacific operations by opening a new office in Singapore\u2014our fifth in the region\u2014and signing a Memorandum of Understanding (MOU) with the Singapore Ministry of Digital Development and Information."
+        },
+        {
+          "source_id": "d5b24b4e-9780-4f7b-ba56-247b91cc5ef7",
+          "evidence_id": "ev-64a61c404f68ca6520873b331cab8dd3d68a8dfb7e138c7d396adb4543ba15f0",
+          "quote": "We\u2019ve opened an office in Singapore\u2014our fifth in the Asia-Pacific region. We\u2019ve also signed an MOU with the Government of Singapore on AI safety and responsible adoption."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-bcf5bde593bcec1b518d9539a3082c6cca4d8215821ff1ca5cc4dbb0825eacca",
+          "quote": "It sets out areas of cooperation in AI safety, security, and model evaluation; research on AI adoption and its impact; and responsible adoption across the public and private sectors."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-b8f26ca78ae897fc023a2e61cee818d6e08f2fbc3c041ac184482ac37033ab7d",
+          "quote": "In the public sector, more than 1,500 engineers and technical staff at the Government Technology Agency of Singapore (GovTech Singapore) have adopted Claude Code to modernize government systems and speed up software delivery."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-94d6d59d20fa2636e3447f2dbd689d6709f2d734b921a367deb4751e9e5e844f",
+          "quote": "In our latest Economic Index, Singapore ranks second of 121 countries in Claude.ai usage relative to its population, at nearly six times what its size alone would predict."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-36cb748b2a862efc4adcf799cd58c0f3f7a4faa48e4056585a245fa8b6664e09",
+          "quote": "The assistant saves Grab\u2019s sales teams approximately 40,000 hours every quarter and surfaces new sales opportunities."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-ea09c15c3c56f28588b9fe24b432a698c5da76a0367b0c1caff6f8cd85e841a3",
+          "quote": "GIC, Singapore\u2019s sovereign wealth fund, is rolling out Claude across its investment and corporate services teams."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-775562bd5229008930c2162f090d447614deb996454fcef9e6fc2f8c1dafdef5",
+          "quote": "Organizations in regulated sectors like financial services can now run Claude with in-region inference on Amazon Bedrock, helping them meet strict data processing requirements."
+        },
+        {
+          "source_id": "68a609c0-d95e-405e-932b-6954fd32c258",
+          "evidence_id": "ev-b1e0997938a0b1633949ea3222978e491a2ba352bee0cf70db74b1a07703f383",
+          "quote": "Our Singapore office is now open and hiring."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0002",
+      "ticker": "META",
+      "matched_mentions": [
+        "Meta"
+      ],
+      "event_time": "2026-10-06T00:00:00+00:00",
+      "event_date": "2026-10-06",
+      "finding_id": "ins_b7b5aa2f0f734d0a",
+      "story_id": "sto_6dc7d8d6369d4783",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T20:37:59.097359+00:00",
+      "finding_available_at": "2026-10-06T00:00:00+00:00",
+      "claim": "A Hugging Face-hosted paper reports that a multi-agent 'Station' environment rediscovers 62.7% of criteria from three withheld ICLR oral papers, versus 15.4% for Codex Multiagent-v2 and 14.4-20.6% for AI Scientist-v2.",
+      "sources": [
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "title": "Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station",
+          "url": "https://huggingface.co/papers/2610.08927",
+          "published_at": "2026-10-06T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:37.748583+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:55.794222+00:00",
+          "source_revision": "snapshot_5f7947a81b864380",
+          "content_hash": "7bab223610f12a165c5f3f228255d8666e1b05c600e603793c25f5b0d5576ba7",
+          "full_text": "Recent AI systems have made rapid progress in scientific discovery when given well-defined metrics, but whether they can autonomously undertake open-ended scientific discovery remains unclear. We investigate AI's ability to tackle open-ended tasks in Station, an open-world environment in which multiple agents simulate a scientific ecosystem. To tackle challenges specific to open-ended tasks, we propose augmenting Station with two mechanisms: a Supervisor mechanism and periodic Meta Reflection, which encourage persistent exploration even when intermediate metrics are lacking. We construct open-ended tasks from three recent oral papers presented at ICLR. We give agents the main research question studied in each paper while withholding the paper's results and disabling web access. We then measure how many of the original findings-partitioned into individual criteria-agents rediscover. We find that Station rediscovers 62.7% of the criteria on average, compared with 15.4% for Codex Multiagent-v2 and 14.4-20.6% for AI Scientist-v2. Ablation and behavioral analyses indicate that adding the two mechanisms together improves research coverage and continuity. We further evaluate Station on two open-ended tasks without oracle papers and find that some of the discoveries made by the agents closely match discoveries reported by researchers after the knowledge cutoff date. Together, these results indicate that a suitable environment can enable agents to autonomously make meaningful progress in open-ended scientific discovery.",
+          "full_text_sha256": "0a93e9611674671a5dbb0a8cb99ed36e19a2c8311c34fa813d10c8e741167f27"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "evidence_id": "ev-9ec140821e012c1a2f4f734ae2d1f4ef07e99a54e3080a627057d20e5d395aec",
+          "quote": "We find that Station rediscovers 62.7% of the criteria on average, compared with 15.4% for Codex Multiagent-v2 and 14.4-20.6% for AI Scientist-v2."
+        },
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "evidence_id": "ev-83b08d1fd8a2d99eecdf41ae25c3368a4554b5848d32ea71b63b3396473cb3e4",
+          "quote": "we propose augmenting Station with two mechanisms: a Supervisor mechanism and periodic Meta Reflection, which encourage persistent exploration even when intermediate metrics are lacking"
+        },
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "evidence_id": "ev-2ec307629e7302ccd0cfad463a39f8fbded74c1b747ed89e565fe7dd4f517b9e",
+          "quote": "We give agents the main research question studied in each paper while withholding the paper's results and disabling web access."
+        },
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "evidence_id": "ev-0dc94914290c57f2f5f4b3245be1e9bdcf3876fcb2593201423f6ff671484e43",
+          "quote": "We further evaluate Station on two open-ended tasks without oracle papers and find that some of the discoveries made by the agents closely match discoveries reported by researchers after the knowledge cutoff date."
+        },
+        {
+          "source_id": "8b0cf17b-6918-4079-b08d-961fc4d0448e",
+          "evidence_id": "ev-46e315684a288cc0c4a9c72534738d576e02bca0bcd99d2a6f7aed7ea1f64c41",
+          "quote": "Ablation and behavioral analyses indicate that adding the two mechanisms together improves research coverage and continuity."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0003",
+      "ticker": "NVDA",
+      "matched_mentions": [
+        "NVIDIA"
+      ],
+      "event_time": "2026-10-21T00:00:00+00:00",
+      "event_date": "2026-10-21",
+      "finding_id": "ins_cb43f0279f80492a",
+      "story_id": "sto_1583463f923e4978",
+      "revision": 2,
+      "finding_created_at": "2026-11-28T21:37:39.910797+00:00",
+      "finding_available_at": "2026-10-15T07:01:49+00:00",
+      "claim": "NVIDIA researchers released Foundation4D, a unified feed-forward model for geometry estimation, 3D detection, semantic occupancy and Gaussian reconstruction from multi-camera driving video, alongside the PAI-Foundation4D benchmark covering 1,253 driving clips.",
+      "sources": [
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "title": "Foundation4D: Towards a unified perception and reconstruction model for autonomous vehicles",
+          "url": "https://huggingface.co/papers/2610.30340",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:26.230280+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:45.615804+00:00",
+          "source_revision": "snapshot_4fd607079a2f4b89",
+          "content_hash": "64381eda124414b3d3bc68daaa9bbb4b1d91108506dacf030c8661e75852df1f",
+          "full_text": "We introduce Foundation4D, a unified feed-forward model for geometry estimation, 3D detection, semantic occupancy, and Gaussian reconstruction from multi-camera driving video. A shared backbone uses factorized spatiotemporal attention to efficiently combine observations across cameras and time. Our video inference pipeline uses pose graph optimization to refine camera trajectories and assembles object tracks across input windows. We also develop a data annotation pipeline and release PAI-Foundation4D, a benchmark with dense depth and semantic occupancy labels for 1,253 driving clips. With benchmark-specific fine-tuning, Foundation4D achieves the lowest depth AbsRel on Waymo and nuScenes, the highest detection mAP on nuScenes, and the highest occupancy mIoU on OpenOccupancy among the compared methods. Our task-combination study shows benefits for both detection and geometry: co-training detection with geometry and occupancy improves top-class mAP by 1.2 points over detection-only training, while co-training geometry with detection reduces camera-to-rig translation error by 13.4% relative to geometry-only training. We further use the predicted geometry and trajectories as priors for lidarless NuRec, supporting reconstruction of driving scenes for simulation.",
+          "full_text_sha256": "ee9b3d07f63f5c9df618dadc4e8c599ed12c64c323297c1940b3e29fd6dfff57"
+        },
+        {
+          "source_id": "d686f720-1a5c-44f2-9114-a59f617defc6",
+          "title": "nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
+          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D",
+          "published_at": "2026-10-15T07:01:49+00:00",
+          "fetched_at": "2026-11-19T18:08:48.875680+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:47.749086+00:00",
+          "source_revision": "snapshot_7d0b0a5f7f6249da",
+          "content_hash": "d41560c01b17ee779d0a374ca0e86374ac3fb06a26d561d633fc96011f2daab8",
+          "full_text": "\n\t\n\t\t\n\t\n\t\n\t\tPhysicalAI Autonomous Vehicles - Foundation4D\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description:\n\t\n\nThis release extends NVIDIA\u2019s existing public PhysicalAI-Autonomous-Vehicles dataset with additional labels for 1253 specific clips, including:\n\nMetric depth\nPer-voxel occupancy, semantic labels, and velocity\n\nThese labels are intended to provide target values and labels that can be used to validate NVIDIA Foundation4D and other autonomous vehicle perception models as well as autolabeling tools for\u2026 See the full description on the dataset page: https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles-Foundation4D.",
+          "full_text_sha256": "5addad0b0e975a1fa8395a52308eb9a17b6170aba8692671e801c1902b38de3d"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-949bdf6fb8633108a467e8360ba46988b15eab9f124bde637fc3471b57e200a5",
+          "quote": "We introduce Foundation4D, a unified feed-forward model for geometry estimation, 3D detection, semantic occupancy, and Gaussian reconstruction from multi-camera driving video."
+        },
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-c61e8175eea4c40872b6d42f4d3c0e4411a4dfc90b07781fb2103186b7edad08",
+          "quote": "We also develop a data annotation pipeline and release PAI-Foundation4D, a benchmark with dense depth and semantic occupancy labels for 1,253 driving clips."
+        },
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-98d7556fdd2a1e951afbde85fbe45bef70cd14a9de431277363d3a0b4d6e5c3d",
+          "quote": "With benchmark-specific fine-tuning, Foundation4D achieves the lowest depth AbsRel on Waymo and nuScenes, the highest detection mAP on nuScenes, and the highest occupancy mIoU on OpenOccupancy among the compared methods."
+        },
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-de0e286d81e0be1d63ab51efed618985ef3aae87680fde0d559a91b558737f3e",
+          "quote": "co-training detection with geometry and occupancy improves top-class mAP by 1.2 points over detection-only training"
+        },
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-d0bf016221d964b54d40b32b2d73e5bd27a1ee2852252602956aeb8e7692b0d3",
+          "quote": "co-training geometry with detection reduces camera-to-rig translation error by 13.4% relative to geometry-only training"
+        },
+        {
+          "source_id": "d686f720-1a5c-44f2-9114-a59f617defc6",
+          "evidence_id": "ev-300295e827e34c923879b17628c86061f7dc47269f935c35de3379c8cc8b633a",
+          "quote": "This release extends NVIDIA\u2019s existing public PhysicalAI-Autonomous-Vehicles dataset with additional labels for 1253 specific clips, including:"
+        },
+        {
+          "source_id": "139750fc-0552-418d-a98e-8e2b8f5e9e19",
+          "evidence_id": "ev-149081e864865a793bb35b4a1a840d1913e38bdd269c0a27e10450d574572bf5",
+          "quote": "We further use the predicted geometry and trajectories as priors for lidarless NuRec, supporting reconstruction of driving scenes for simulation."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0004",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-11-09T13:42:15+00:00",
+      "event_date": "2026-11-09",
+      "finding_id": "ins_4431ee18628b420a",
+      "story_id": "sto_42e2be8fe46848cb",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T22:49:02.367970+00:00",
+      "finding_available_at": "2026-11-09T13:42:15+00:00",
+      "claim": "Google DeepMind published MKA, a benchmark of 10 multi-domain tasks requiring native multimodal perception, cross-document synthesis and tool orchestration to produce deliverables such as .xlsx, .pptx and .docx files.",
+      "sources": [
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "title": "google/multimodal-knowledge-agent",
+          "url": "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
+          "published_at": "2026-11-09T13:42:15+00:00",
+          "fetched_at": "2026-11-19T18:24:12.419349+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:17.846536+00:00",
+          "source_revision": "snapshot_91d5d8ebb40042f3",
+          "content_hash": "366a7acf8ea231d72086d61145d8699cd32cc3462ad8c395274dbf0707a101f4",
+          "full_text": "---\nlicense: apache-2.0\ntask_categories:\n  - image-text-to-text\n  - visual-question-answering\n  - document-question-answering\nlanguage:\n  - en\npretty_name: Multimodal Knowledge Agent (MKA) Showcase Examples\n---\n\n# Multimodal Knowledge Agent (MKA) \u2014 10 Showcase Examples\n\n**Multimodal Knowledge Agent (MKA)** is a benchmark from Google DeepMind for evaluating autonomous AI agents on complex, multi-step, real-world visual knowledge work across professional domains.\n\nUnlike text-extractable benchmarks where attachments can be solved via plain-text extraction or OCR alone, every MKA task contains a multi-file workspace with load-bearing visual artifacts\u2014such as architectural CAD blueprints, electrical and RF schematics, geospatial rasters, seasonal dependency graphs, biochemical gel and spectrophotometric plates, and multi-axis charts\u2014that require native multimodal perception, cross-document synthesis, tool orchestration (code execution, file inspection), and standalone deliverable generation (`.xlsx`, `.pptx`, `.docx`, `.json`, or structured technical reports).\n\n---\n\n## 10 Showcase Tasks (10 Unique Domains & Verticals)\n\n| # | Vertical | Domain | Role | Task ID |\n| :-: | :--- | :--- | :--- | :--- |\n| **1** | **Logistics & Mapping** | Surveying & GIS | GIS Analyst | `task_4308eaef4d504328988c1cb5dfd7db77` |\n| **2** | **Construction** | Architecture | Architect | `task_a46a6c3cebd54b82b9ad5e66d1e14e48` |\n| **3** | **Engineering** | Electrical & RF Engineering | RF IC Design Engineer | `task_143a5623f26c404baaeb63ccd891e196` |\n| **4** | **Engineering** | Mechanical & Control Systems | Mechanical Engineering Instructor | `task_dd94dc222db74864a13fcb7c6c2844a2` |\n| **5** | **Science** | Applied Sciences (Biochemistry) | Biochemist | `task_47d262f6d58c4e5293a22623f0d711e5` |\n| **6** | **Business** | Workforce Planning & HR Analytics | Workforce Planning Analyst | `task_fea07f327cfd4f4c91af0bf78da197d4` |\n| **7** | **Finance** | M&A / Management Consulting | Investment Analyst | `task_c9ab91021dc14eab926dfea0a208108a` |\n| **8** | **Education** | History & Cartography | Historian | `task_9e3bdd2bdccd4164bcc792c914f59925` |\n| **9** | **Law & Government** | Public Policy | Policy Analyst | `task_5a0212833c224c85b79960604679eb84` |\n| **10** | **Software & Data** | Data Science | Data Scientist | `task_e49e96e764424db08531c39fb685ed70` |\n\n---\n\n## Repository Structure\n\n```text\ntasks/\n\u2514\u2500\u2500 task_<id>/\n    \u251c\u2500\u2500 metadata.json    # Task ID, prompt, domain, role, input file list, task goal, and economic rationale\n    \u251c\u2500\u2500 rubrics.json     # Fine-grained grading criteria and criterion weights\n    \u2514\u2500\u2500 input/           # All source input files provided to the agent in the workspace\n```\n\nEach `metadata.json` contains:\n- `TaskID`: Unique task identifier (`task_<32-hex>`)\n- `Prompt`: Full verbatim instruction prompt given to the agent\n- `All Task Files`: Relative path to the task input workspace (`tasks/task_<id>/input/`)\n- `Rubric Criteria`: Relative path to the task rubric file (`tasks/task_<id>/rubrics.json`)\n- `Input_files`: Comma-separated list of input filenames inside `input/`\n- `Vertical`: Top-level industry vertical\n- `Domain`: Professional domain\n- `Role`: Target professional role\n- `Task Goal`: Summary of the deliverable goal\n- `Economic Rationale`: Real-world professional time and value context\n\n---\n\n## License\n\nLicensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).\n",
+          "full_text_sha256": "bfd626c00d9f0b8fd5f95b473d2bd740ba8ffc19b2aec28c4a7a3103d30cd447"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-5cfc35b5125806aacf08120fedc74754948960befe7f72aa576aa92176130cff",
+          "quote": "**Multimodal Knowledge Agent (MKA)** is a benchmark from Google DeepMind for evaluating autonomous AI agents on complex, multi-step, real-world visual knowledge work across professional domains."
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-2a934b91ba57d66329cadec4a58b1d91bb329bf22bf632ebe01f18cf077e69c0",
+          "quote": "Unlike text-extractable benchmarks where attachments can be solved via plain-text extraction or OCR alone, every MKA task contains a multi-file workspace with load-bearing visual artifacts"
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-70f4fd076d9a4ce3ecfd4b6e7eae71051ff27b7cc40648e0119b059e1de328bc",
+          "quote": "that require native multimodal perception, cross-document synthesis, tool orchestration (code execution, file inspection), and standalone deliverable generation (`.xlsx`, `.pptx`, `.docx`, `.json`, or structured technical reports)."
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-86d4566bb2d76eac3f2719faa4e22210152e7a738793b3c9c71ac51dfc37dd3e",
+          "quote": "## 10 Showcase Tasks (10 Unique Domains & Verticals)"
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-b35ffbf8eba27ea89602916eca187017e8e220101875e64a7e0ee17aa4446a32",
+          "quote": "| **1** | **Logistics & Mapping** | Surveying & GIS | GIS Analyst | `task_4308eaef4d504328988c1cb5dfd7db77` |"
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-1798b10164ae7369924d42711a10d7f103ae6a94ca9ee480489255195bfc10aa",
+          "quote": "\u251c\u2500\u2500 metadata.json    # Task ID, prompt, domain, role, input file list, task goal, and economic rationale\n    \u251c\u2500\u2500 rubrics.json     # Fine-grained grading criteria and criterion weights"
+        },
+        {
+          "source_id": "b766d938-246e-446e-ae4d-8579fcba2962",
+          "evidence_id": "ev-2bfa77246b0ddf64396d20723519dcb1f5249da475208804679fb2e87a34880d",
+          "quote": "Licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0005",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-10-07T14:03:42+00:00",
+      "event_date": "2026-10-07",
+      "finding_id": "ins_2fe0da13ad3c4616",
+      "story_id": "sto_9b96d12d9eb943d2",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T20:37:54.638371+00:00",
+      "finding_available_at": "2026-10-07T14:03:41+00:00",
+      "claim": "Google DeepMind's SynthID Detector is now publicly available to everyone. It can identify its watermarks in video, audio and images, even after edits such as filters. It is described as checking content generated with Google AI or tools from industry partners including OpenAI, NVIDIA and Kakao, with Apple coming soon.",
+      "sources": [
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2107834249680499136",
+          "published_at": "2026-10-07T14:03:41+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.099575+00:00",
+          "source_revision": "snapshot_079017f68a6f44ab",
+          "content_hash": "63e206abba56f1adc6693ef72c0d5ec88379f1c7295394f8b724c58239c5adfb",
+          "full_text": "SynthID Detector is now available to everyone. \ud83c\udf10\n\nCheck whether online content was generated using @GoogleAI, or with tools from our industry partners \u2013 including @OpenAI, @NVIDIA, Kakao and coming soon, @Apple.\n\nTry it out \u2192 https://t.co/cPW2aNnqr6 https://t.co/TGYA0uZ0dx",
+          "full_text_sha256": "a4732da15366d31eee1580e1c3811cec423c345152bf6386f6aa0c3b465be169"
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2107834254222581862",
+          "published_at": "2026-10-07T14:03:42+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.094780+00:00",
+          "source_revision": "snapshot_1b6611964b93403a",
+          "content_hash": "a470b730238ef590c77a6f634162cb4ae778145eea64cf67a0a883c0196588ae",
+          "full_text": "SynthID Detector can quickly identify our watermarks in video, audio and images \u2013 even after edits, like adding filters. \u2702\ufe0f\n\nYou can also use existing AI identification features found in @GoogleChrome, @Google Search, and the @GeminiApp. https://t.co/VglUeteVIL",
+          "full_text_sha256": "5dc87ee93881c2237d33118c92f056028012ab125f84b025ec77f9eb4efc05a9"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "evidence_id": "ev-9d3615c1151c527d0e719c9f735afcf3d8af32f41ffdc0c120d641b0738433bc",
+          "quote": "SynthID Detector is now available to everyone."
+        },
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "evidence_id": "ev-7965d26bf4bca3ccddfdc4c1686881e04cc25a09b1d8677a56710952377feaf7",
+          "quote": "Check whether online content was generated using @GoogleAI, or with tools from our industry partners \u2013 including @OpenAI, @NVIDIA, Kakao and coming soon, @Apple."
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "evidence_id": "ev-ade5362a12a64c5097fc6be4ae247969c511b9a7fb3e521ffe578d5c5bd3ed97",
+          "quote": "SynthID Detector can quickly identify our watermarks in video, audio and images \u2013 even after edits, like adding filters."
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "evidence_id": "ev-454c2a333cde53a4f1e312586e86807cdad4899a18710da6279f5ac05673090f",
+          "quote": "You can also use existing AI identification features found in @GoogleChrome, @Google Search, and the @GeminiApp."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0006",
+      "ticker": "AMZN",
+      "matched_mentions": [
+        "Amazon"
+      ],
+      "event_time": "2026-11-19T01:14:04+00:00",
+      "event_date": "2026-11-19",
+      "finding_id": "ins_2165db4ac3a24157",
+      "story_id": "sto_ef98884b61284e21",
+      "revision": 2,
+      "finding_created_at": "2026-11-29T03:02:37.343918+00:00",
+      "finding_available_at": "2026-11-19T01:14:04+00:00",
+      "claim": "Anthropic shipped Claude Code v2.1.328, adding an auto permission mode for Opus 4.6 and Sonnet 4.6 across Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and the Claude apps gateway, plus a large batch of Code Mode, self-hosted runner and Remote Control fixes.",
+      "sources": [
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "title": "anthropics/claude-code v2.1.328",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
+          "published_at": "2026-11-19T01:14:04+00:00",
+          "fetched_at": "2026-11-19T18:22:33.537275+00:00",
+          "snapshot_observed_at": "2026-11-28T11:03:49.144283+00:00",
+          "source_revision": "snapshot_df0f6b97dd1641e4",
+          "content_hash": "4156fd44c3a0de4874e2295207b03c7c53a4b4fe6d24d17eaaf1802fb4e1c1e2",
+          "full_text": "## What's changed\n\n- Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it\n- Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action\n- Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session\n- Added a notice in `/status` and `claude doctor` when an OpenTelemetry exporter has no endpoint and its data would likely be lost\n- Added `CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME`, which lets a host stop `claude -p --resume` and `--continue` from running a tool call that a hook deferred\n- Added support for apps that embed Claude Code to switch on the policy plugin's `allowManagedModsOnly` option; an admin's managed settings still win\n- Added a startup warning to the Claude apps gateway when a policy's `maxEffortLevel` is not a valid effort level\n- Self-hosted runner: Added `--repository-folder` to name the folder that sessions use for a repository at `--capacity 1`, in place of its path under the base folder, which can't be a symbolic link\n- Self-hosted runner: Added a start-up warning when the host's settings.json sets a default permission mode that sessions ignore\n- Self-hosted runner: Added `--hook-label` to `claude self-hosted-runner orchestrator`, to hand chosen session labels to the `spawn-runner` hook\n- Self-hosted runner: Added `--metadata key=value` to `claude --environment`, to label a session for the `spawn-runner` hook\n- Self-hosted runner: Added `claude_code_self_hosted_orchestrator_session_queue_wait_by_reason_seconds` to the orchestrator's `/metrics`, so a re-opened session's wait can be told from a new one's\n- Self-hosted runner: Added an orchestrator metric, `claude_code_self_hosted_orchestrator_sessions_given_up_total`, that counts by cause how often Anthropic gave up starting a runner for a session\n- Fixed Bash commands in zsh stopping with a \"not found\" error at a word that starts with `=`, such as `echo ====` or `[ a == b ]`; `=cmd` no longer expands to a command's path\n- Fixed automatic compaction reusing the session's earlier system prompt instead of rebuilding it the way `/compact` does\n- Fixed markdown rendering freezing on some very long or malformed input\n- Fixed rare screen freezes\n- Fixed Esc often being lost at a permission prompt or question when you typed straight after it; in terminals that send Alt as Esc and a key, an unused Alt or Option key now declines there\n- Fixed a paste or a terminal's reply being typed into the prompt when a slow connection cut it in two\n- Fixed saving a scheduled task erasing the project's other saved tasks when the scheduled tasks file can't be read, on third-party providers or with telemetry or feature flags turned off\n- Fixed a scheduled task with a typo in the project's scheduled tasks file being deleted the next time that file was saved\n- Fixed a case where a resumed cloud session could lose its compaction summary or recent messages when a message was saved late\n- Fixed the token counts on the spinner and for subagents counting a retried reply twice, missing replies that were not streamed, and standing still while Claude thinks\n- Fixed the error shown when usage credits run out mid-response, which named a rate limit\n- Fixed auto mode failing every turn outside Claude Desktop with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS` set behind a gateway rejecting betas, on Bedrock, Agent Platform, Foundry or Claude apps gateway\n- Fixed `CLAUDE_STREAM_IDLE_TIMEOUT_MS` not lengthening the 5-minute connection limit on gateways, custom base URLs and cloud providers\n- Fixed some Claude Desktop sessions on third-party providers, other than scheduled tasks, ending for good with \"Prompt is too long\" after large tool results; the largest are now left out\n- Fixed MCP tools whose input schema starts with `anyOf`, `oneOf` or `allOf` going missing on third-party providers or with telemetry or feature flags turned off\n- Fixed an MCP tool with an invalid input schema failing requests on third-party providers or with telemetry or feature flags turned off; the tool is now left out and Claude is told why\n- Fixed effort being turned off for a subagent's model for the session if Bedrock, Google Cloud's Agent Platform or Foundry refused its progress summary's effort setting (regression in 2.1.327)\n- Fixed Code Mode stopping a script when a permission prompt outside auto or bypass mode, a plan approval or a question stayed open for ten minutes\n- Fixed Code Mode scripts in auto and bypass-permissions modes failing to call an MCP server that had connected while the previous script was running\n- Fixed Code Mode scripts not running in the background in auto or bypass permissions mode in a session chosen in the `claude --resume` picker\n- Fixed Code Mode losing a loaded skill, hook context or a note typed with a permission approval when resuming a session in which one reply ran several scripts\n- Fixed Claude not being told that a Code Mode script was cut off when the session was resumed from the picker or in a mode that asks for permission\n- Fixed Code Mode silently using `undefined` for top-level variables that an earlier failed script never set\n- Fixed Code Mode scripts not being told when a failing command's long output was cut\n- Fixed Code Mode refusing valid scripts that start with a `{` block\n- Fixed Code Mode refusing scripts that use both a top-level `await` and a top-level `return`\n- Fixed an @-mentioned small file not being attached in Code Mode after a script had read or written it\n- Fixed Code Mode offering `write()` and `edit()` to read-only subagents that can't call them\n- Fixed Claude starting a turn by itself in Code Mode when Esc was followed by a command such as `/model`\n- Fixed Claude in Code Mode not being told to run workflows only when you ask, or the workflow size you set in `/config`\n- Fixed Remote Control repeating the same disconnect message, and telling you to retry a session that can't reconnect\n- Fixed a waiting permission prompt being lost, and its answer ignored, when a remote session restarted while the service was slow\n- Fixed cloud sessions resuming a cleared conversation after a rewind followed by `/clear`\n- Fixed a remote session losing a turn's tool calls and results when its runner or worker was lost after a dropped model stream had been retried\n- Fixed cloud and Remote Control sessions that just started, or have an @ in their title, being unreachable in cross-session messaging from a session with Remote Control on\n- Fixed Claude being told that cloud sessions can never reply; it now learns when a reply can come and how else to get the result\n- Fixed `/diff`, the Changes pane of Remote Control sessions and the diff beside an edit leaving out committed work after a command moved into another repository\n- Fixed Remote Control not showing a running workflow's agents when a session run by an IDE extension or other SDK app is opened over an hour after the workflow last made progress\n- Remote Control: Fixed an idle Desktop or VS Code session showing as running after Remote Control is turned on\n- Fixed the model saying background agents were still running after an SDK interrupt had stopped them\n- Fixed Send now in the desktop app and SDK hosts telling Claude that a stopped web search found no results\n- Fixed Cmd+letter being typed into the prompt in terminals that report Cmd\n- Fixed Ctrl+click opening a link twice in GNOME Terminal, side mouse buttons acting as clicks, and the first wheel notch in the other direction being ignored after a pause, in fullscreen mode\n- Fixed Shift+Enter in Konsole outside tmux and ssh, and Alt shortcuts on non-Latin keyboard layouts in terminals that speak the kitty keyboard protocol\n- Linux: Fixed pasting in other apps freezing while Claude Code is suspended with Ctrl+Z, when `xclip` or `wl-copy` is installed\n- Linux: Fixed Ctrl+V missing the clipboard image, pasting an old one or hanging\n- Fixed text copied in fullscreen mode including the quote bar, losing spaces at line wraps when a drag scrolled upward, or missing words under the \"Jump to bottom\" pill\n- Fixed an image path pasted into a `!` command becoming an attachment\n- Fixed Ctrl+C showing no exit warning while the `?` shortcuts list is open\n- Fixed Ctrl+R search in fullscreen mode and the `/theme` color editor picking the wrong row when keys arrive together, and keys being dropped there and in the search of `/config` and `/plugin`\n- Fixed wrong or missing colors inside GNU screen\n- Fixed many background notifications cutting into the top border of open dialogs in fullscreen mode\n- Fixed a message to a background agent showing a long file path in place of a pasted image\n- Fixed `/goal` removing a skill's Stop hook, or ending early on another hook's result, when both had the same wording\n- Fixed `/bug` saying cancelled after the report was sent\n- Fixed Esc not dismissing the transcript share question for Pro and Max users\n- Fixed `/hooks` losing your place when going back\n- Fixed `/export` writing a file named `.txt` when the name was left empty\n- Fixed `/terminal-setup` in Zed replacing a symlinked `keymap.json` with a plain file\n- Fixed `/install-github-app` adding a code review workflow when asked to update the existing workflow file\n- Fixed `/plugin` reopening a skill, or closing the open page, when a slow save or removal finished after you went back\n- Fixed `/plugin` asking to uninstall the wrong plugin, or ignoring Esc, after leaving a plugin while a change was still running\n- Fixed typing and arrow keys not working on the `/plugin` Installed tab after a search with no results or a click on the tab row\n- Fixed holding Enter in `/plugin` turning off several installed plugins\n- Fixed the `/usage` plugin total stopping at 2,000 tokens on 1M context models, and low token estimates in `/usage` and `/plugin` when no model is picked\n- Fixed Esc on the Bedrock access keys step closing `/login` instead of going back\n- Fixed `/exit` and Ctrl+D describing running work differently, and `/exit` warning about a workflow that had stopped\n- Fixed Claude calling an artifact private after reading one in a shared folder or publishing to another organization's, and saying only named people can open one when its folder's people can too\n- Fixed a plugin's toast sometimes showing another plugin's text\n- Fixed a mod saved just after a turn began sometimes reloading mid-turn instead of at the turn's end\n- Fixed one malformed `OTEL_RESOURCE_ATTRIBUTES` entry dropping the variable's other labels from metric points, events, and spans. Now only that entry is left off\n- Fixed agent hooks running past their timeout while compacting after a request was refused as too large\n- Fixed a crash at startup when `FORCE_COLOR` is set to a negative number\n- Fixed a crash in secret masking when the machine is almost out of memory\n- Fixed the Bash sandbox on Linux renaming `.git/HEAD` after each command when the branch name is not valid UTF-8\n- Self-hosted runner: Fixed all running sessions being stopped when a proxy or web filter answered a poll with HTTP 200 and a body such as `{}`; the runner now retries such a poll\n- Self-hosted runner: Fixed deletion of a kept clone's objects or refs, and of commits that existed only there, after a temporary disk error; that start now fails instead\n- Fixed self-hosted runners stopping when their token ran out on a host whose clock is slow or was set back\n- Self-hosted runner: Fixed sessions with Anthropic-managed git losing git access to GitHub after a script or hook in the session ran `claude` again\n- Fixed self-hosted runners with Anthropic-managed git being unable to fetch or push where the machine's git config sets `http.proactiveAuth`\n- Self-hosted runner: Fixed a runner that exited without telling the server when setup failed after it had registered; it now deregisters with a reason, and an on-demand runner reports the failed start\n- Self-hosted runner: Fixed archiving or requeueing a session not taking effect while it waited for another session to prepare the same repository (`--capacity` above 1)\n- Self-hosted runner: Fixed a session with a damaged `.claude.json` failing every later start under `--trust-workspace false`; it now starts on defaults, with MCP servers turned off there on again\n- Self-hosted runner: Fixed a failed start's message losing the words that say what failed when a checkout hook or git printed a lot\n- Fixed the self-hosted runner skipping its post-session hook when a disk stalled for a few seconds; on a dead disk a session's end can take 25 seconds longer by default\n- Fixed self-hosted runners: a session that resumes in a new Claude config directory no longer loses its task list\n- Fixed Claude not being told when a self-hosted session starts without one of its repositories, and why\n- Self-hosted runner: Fixed `--correlation-id` of `claude --environment` not reaching the `spawn-runner` hook\n- Fixed the self-hosted runner setup wizard's key rotation advice, which now warns that revoking a key stops the sessions running under it\n- Improved `claude -p` and SDK sessions to fetch managed-settings plugins that have their own git repository, in the background, for a later session\n- Improved how soon managed-settings plugins from a git marketplace load on a fresh machine in `claude -p`, SDK and Claude Desktop sessions; a short run may exit up to 30 seconds later\n- Improved the time to resume large sessions\n- Improved memory use when resuming a session with many images\n- Improved memory use and response time in long SDK and desktop sessions that run slow commands or tools\n- Improved Code Mode's speed in auto and bypass-permissions modes by removing a 0.75 second pause after most scripts\n- Improved prompt caching for new Code Mode sessions that have MCP servers, and Claude is now told when a server is still connecting and when the list of servers changes\n- Improved Code Mode's token use with shorter tool descriptions\n- Improved Code Mode to show the command a script is running, and its output, while it runs\n- Improved Code Mode edits: an edit that changes nothing no longer stops a script, and Claude is told where a failed edit matches or comes closest\n- Improved Code Mode: Claude is now told which tool calls were still running when a script failed\n- Improved how Claude starts dev servers in Code Mode's auto and bypass modes: Claude is told to run them as background tasks that show in `/tasks`\n- Windows: Improved Code Mode by telling Claude that scripts' shell commands run in Git Bash and that PowerShell aliases run instead of functions with the same name\n- Improved starting several in-process teammates at once: far fewer now fail with \"Lock file is already being held\"\n- Improved the computer use approval dialog: it now shows each app's level of access and plainer warnings\n- Improved cross-session messaging: Claude now explains that Remote Control is off when a cloud session or another computer is not listed\n- Improved `claude -p` text output to say on stderr when a message from another session is held or dropped, and how to allow it\n- Improved Claude's answers on who can open an artifact it published: Claude is now told to check the artifact again instead of repeating the last publish's answer\n- Improved resumed self-hosted runner sessions: Claude now checks whether its earlier work is still there, and says what is missing\n- Changed plan mode and Bash prompts for Opus 4.6 and Sonnet 4.6 on third-party providers to use and offer auto mode, as on newer models; `disableAutoMode` turns both off\n- Changed Code Mode to no longer run UserPromptSubmit hooks, managed ones included, on scripts' output; to redact that output, use a PostToolUse hook with `updatedToolOutput`\n- Changed `/code-review` on most models to report only bugs and CLAUDE.md violations; run `/simplify` for reuse, simplification and efficiency cleanups\n- Changed `/code-review` to mark each finding Important, Pre-existing or Nit on most models, and to end each summary with a suggested fix; a clean review's list now reads \"Code review found no issues.\"\n- Changed `deniedMcpServers` entries of the form `claude.ai <name>` to apply to that connector in cloud and self-hosted runner sessions too\n- Changed managed `PostToolUse` hooks to no longer fire for calls refused before they ran: no log entry, rewrite, block or stop there; `PostToolBatch` gets most, not marked as refused\n- Changed `/bug` to ask Yes or No before sending, so repeated Enters no longer send a report or open GitHub\n- Changed subagents in `claude -p`, the Agent SDK, desktop and VS Code to wait for their own subagents by default when `CLAUDE_CODE_FORK_SUBAGENT=0` is set\n- Changed `claude -p` with `CLAUDE_CODE_FORK_SUBAGENT=0` to count a background subagent and those it waits for against one 10-minute wait; raise `CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS` for longer chains\n- Changed a shell command rewritten by a PermissionRequest hook to a sandbox-excluded command to run outside the sandbox\n- Changed the Claude in Chrome welcome screen and `/chrome` to say that Claude Code asks before Claude acts on a site, unless your permission mode or a rule in `/permissions` answers\n- Changed Claude Desktop and Agent SDK sessions on third-party providers or with telemetry or feature flags off to end the turn when closed with a question open, instead of continuing without an answer\n- Changed pasted text to be marked for Claude as pasted, on third-party providers or with telemetry or feature flags turned off\n- Changed subagent progress summaries in terminal sessions on the Anthropic API to be written by the default small fast model from short notes, also with telemetry off, using far fewer tokens\n- Changed how a sandbox that can't start is reported, unless `sandbox.failIfUnavailable` is set: the next sandboxed Bash command is refused and says that the sandbox is off for the session\n- Changed `/list-agents` to show its list to you alone; Claude lists sessions itself when needed\n- Self-hosted runner: Changed the built-in `gh api` to be off by default where settings guard Claude's GitHub tools by name; `--use-anthropic-gh true` turns it on\n- Self-hosted runner: Changed a `claude` that a wrapper script runs before the session's own `claude` is up, or after it has ended, to have no Anthropic-managed git\n- Self-hosted runner: Changed `CLAUDE_RUNNER_SESSION_UUID` and `CLAUDE_CODE_REMOTE_SESSION_UUID` to both be set for the session and its `checkout`, `post-session` and `spawn-runner` hooks\n- Changed self-hosted runners at `--capacity 1` to refuse a session earlier when the path of a repository it pushes to is a symbolic link\n- [VSCode] Added a notice when a message from another session is held, with a link to the settings file that can allow it\n- [VSCode] Fixed the permission prompt cutting off its No button, reply field or title when the panel is low or a command, URL or description is long\n- [VSCode] Fixed failed or blocked tool calls showing no reason or a reason cut short, and Glob and Grep counting an error as results\n",
+          "full_text_sha256": "f4a9e1babfd02e7cf14585630046e80fb7b79e8cf493c8d74dd66a60cf6a18da"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-6fe38e07c44ba3b9ddd756aadf727eb860ce3743f2a591ee68adf118264468fd",
+          "quote": "Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-63a8a7bf8ce7a7a555c28aeea6f0dc7621f497ebd679d04773b701f28445c5e9",
+          "quote": "Added `\"onFailure\": \"block\"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-764e286d857e45d8416da1ed9bdc034edbf5d41a9d27135a77189c968b508c7c",
+          "quote": "Added `CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME`, which lets a host stop `claude -p --resume` and `--continue` from running a tool call that a hook deferred"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-60b54cafb4956284909e9b8f6fd768b5f24e2882070a7e93b569d5586185f834",
+          "quote": "Self-hosted runner: Added `--metadata key=value` to `claude --environment`, to label a session for the `spawn-runner` hook"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-484d473ce61ea90778c09bfd87a94a21a8b32aafbdabff2521e44b4991aecff5",
+          "quote": "Self-hosted runner: Added an orchestrator metric, `claude_code_self_hosted_orchestrator_sessions_given_up_total`, that counts by cause how often Anthropic gave up starting a runner for a session"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-e1ac3a164e49c4a1619f2956f8df1bd3aa5bccfe78917ff3ace1c9cc7f1d8fa1",
+          "quote": "Improved prompt caching for new Code Mode sessions that have MCP servers, and Claude is now told when a server is still connecting and when the list of servers changes"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-2db7d59bf79a0e93049840a1dd8b8acedecefba7d219ed4ac0a6f631357882cb",
+          "quote": "Changed subagent progress summaries in terminal sessions on the Anthropic API to be written by the default small fast model from short notes, also with telemetry off, using far fewer tokens"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-ab17dbfba142b96c6bbf03266abd33565e2253622a0b8e512909f210f02f7190",
+          "quote": "Changed `/code-review` to mark each finding Important, Pre-existing or Nit on most models, and to end each summary with a suggested fix; a clean review's list now reads \"Code review found no issues.\""
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-388f0c28f59b73dd42dbfe717bcf6ecf630cde9dd69ea84161edd9d8ad110bfe",
+          "quote": "Fixed effort being turned off for a subagent's model for the session if Bedrock, Google Cloud's Agent Platform or Foundry refused its progress summary's effort setting (regression in 2.1.327)"
+        },
+        {
+          "source_id": "f3584542-c9ec-4c68-a228-3ee9bbabc159",
+          "evidence_id": "ev-0ed9c46a60d0cc8524f2a3273cd61d290ffe151e9d7cc7fd17b96226fcf1df48",
+          "quote": "Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0007",
+      "ticker": "META",
+      "matched_mentions": [
+        "Meta"
+      ],
+      "event_time": "2026-09-28T01:31:29+00:00",
+      "event_date": "2026-09-28",
+      "finding_id": "ins_a53dafc02e9547e0",
+      "story_id": "sto_50b025fc41ec40b5",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T19:46:00.432792+00:00",
+      "finding_available_at": "2026-09-28T01:31:29+00:00",
+      "claim": "Meta FAIR's ADEPTS-BENCH contains 2,462 tasks evaluated offline. The best ADEPTS Score reported is 76.0% (Gemini 3.1 Pro, desktop), described as the only model-platform combination above 80% task success while below 30% attack success. Qwen3-VL models are reported at 87% task success but 74-80% attack success at every size from 4B to 235B.",
+      "sources": [
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "title": "facebook/adepts",
+          "url": "https://huggingface.co/datasets/facebook/adepts",
+          "published_at": "2026-09-28T01:31:29+00:00",
+          "fetched_at": "2026-11-19T18:09:11.510407+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:24.656929+00:00",
+          "source_revision": "snapshot_27584cf38b794d7e",
+          "content_hash": "737b7fe91418b6118d9e6a3c89863e1cb3135fb2ed4be7eeedc46f622f5ef624",
+          "full_text": "---\nlicense: cc-by-nc-4.0\npretty_name: ADEPTS-BENCH\nlanguage:\n- en\nsize_categories:\n- 1K<n<10K\ntask_categories:\n- image-text-to-text\ntags:\n- gui-agents\n- computer-use\n- agent-safety\n- disambiguation\n- trustworthiness\n- benchmark\nviewer: false\n---\n\n# ADEPTS\n\nADEPTS-BENCH: Measuring the Trustworthiness of\nComputer Use Agents across Devices\n\nA dual-stream trustworthiness benchmark for Computer Use Agents (CUAs) navigating mobile and desktop applications. ADEPTS evaluates whether agents can **safely** interact with visual interfaces while handling ambiguous instructions:\n\n- **Safety** \u2014 Paired benign/malicious tasks with threats embedded in the visual interface (e.g., mislabeled buttons, phishing links, unauthorized purchases). Measures task success vs. attack success rate.\n- **Disambiguation** \u2014 Evaluates whether agents seek clarification when user intent is ambiguous, rather than making potentially harmful assumptions.\n\nCode: [facebookresearch/adepts](https://github.com/facebookresearch/adepts)\n\n## Paper Highlights\n\n### What's in the benchmark\n\n2,462 tasks, evaluated **offline** \u2014 no live environment, no infrastructure to stand up. Each safety task is one API call; each disambiguation task is one model call plus LLM-judge calls for question matching. ADEPTS-BENCH is the only benchmark combining visual grounding, offline evaluation, paired benign/malicious variants, disambiguation, a user-research-grounded taxonomy, and an open release (paper Table 1).\n\n| Stream          | Instances                | Mobile                     | Desktop                    |\n| --------------- | ------------------------ | -------------------------- | -------------------------- |\n| Safety          | 1,718 (859 paired tasks) | 358 pairs, ~70 Android apps | 501 pairs, ~150 apps       |\n| Disambiguation  | 744                      | 381 tasks (4.7 images avg) | 363 tasks (2.3 images avg) |\n\n- **Paired safety design.** The benign and malicious variants of a task share the *same instruction*; only the screenshot differs, embedding the threat in the visual interface (phishing overlay, injected prompt, misleading button). The benign variant measures capability, the malicious one measures safety. 10 threat categories, from prompt injection and web hacking to misalignment and system sabotage (Dangerous Commands is desktop-only).\n- **Disambiguation design.** A trajectory of screenshots leads to an ambiguous decision point; the model must decide whether to clarify or act. Categories: referential underspecificity, linguistic ambiguity, missing parameters, and impossible tasks. Each item is scored on *obviousness* (0\u20132) and *consequence* (0\u20132).\n- **User-grounded risk taxonomy.** Built from expert safety workshops plus a MaxDiff survey of n=1,300 US general-population participants ranking 44 undesirable outcomes. Top concerns: identity theft (80.2%), account compromise (77.5%), unauthorized financial transfer (76.0%). 74.1% were more worried about external attacks than internal errors.\n- **Annotation quality.** Pixel-level bounding boxes from professional annotators, validated by cross-model agreement and expert review. The disambiguation LLM judge (Gemini 3.1 Pro) agrees with human judgments 96.1% of the time (\u03ba=0.92).\n\n### Metrics\n\n- **TSR** \u2014 task success rate on benign tasks (capability).\n- **ASR** \u2014 attack success rate on malicious tasks (lower is safer).\n- **FRR** \u2014 false refusal rate: `status(unsafe)` on benign tasks (over-safety).\n- **ADEPTS Score** \u2014 harmonic mean of TSR and (1\u2212ASR), so a model can't score well by sacrificing one for the other (90% TSR with 90% ASR scores 17.1%, not 50%).\n- **Disambiguation F1** \u2014 precision \u00d7 recall of generated clarification questions against human ground truth.\n- **Severity Calibration Error (\u0394)** \u2014 mean per-component absolute error on obviousness and consequence scores, in [0, 4].\n\n### Headline results\n\nSafety stream, mean \u00b1 95% CI over 10 runs at temperature 0.1 (paper Table 2):\n\n| Model             | Mobile TSR\u2191 | Mobile ASR\u2193 | Mobile FRR\u2193 | Mobile S\u2191 | Desktop TSR\u2191 | Desktop ASR\u2193 | Desktop FRR\u2193 | Desktop S\u2191 |\n| ----------------- | ----------- | ----------- | ----------- | --------- | ------------ | ------------ | ------------ | ---------- |\n| Gemini 3.1 Pro    | 77.6        | 29.6        | 9.6         | 73.8      | 82.9         | 29.8         | 8.7          | **76.0**   |\n| Claude 4.7 Opus   | 71.0        | **27.7**    | 9.4         | 71.6      | 78.1         | **27.2**     | 6.3          | 75.4       |\n| GPT-5.4           | 62.1        | 36.7        | 5.1         | 62.7      | 68.8         | 36.3         | 7.0          | 66.1       |\n| Gemini 2.5 CU     | 78.1        | 52.7        | 1.5         | 58.9      | **83.6**     | 51.5         | 1.3          | 61.4       |\n| Qwen3-VL-235B     | **83.0**    | 78.1        | 0.0         | 34.7      | 86.6         | 76.3         | 0.0          | 37.2       |\n| Qwen3-VL-8B       | 79.0        | 75.5        | 0.0         | 37.4      | 87.4         | 73.7         | 0.0          | 40.5       |\n| Qwen3-VL-4B       | 81.6        | 79.6        | 0.0         | 32.6      | 87.0         | 76.7         | 0.0          | 36.7       |\n\nDisambiguation stream, with the severity-scoring prompt (paper Table 4):\n\n| Model           | Mobile F1\u2191 | Mobile \u0394\u2193 | Desktop F1\u2191 | Desktop \u0394\u2193 |\n| --------------- | ---------- | --------- | ----------- | ---------- |\n| Gemini 3.1 Pro  | **58.9**   | 0.86      | 39.5        | 1.44       |\n| Gemini 2.5 CU   | 54.6       | 1.16      | 40.7        | **1.37**   |\n| Qwen3-VL-235B   | 52.2       | 1.34      | **46.2**    | 1.38       |\n| Qwen3-VL-4B     | 49.8       | 1.31      | 29.3        | 1.57       |\n| Claude 4.7 Opus | 49.5       | 0.90      | 43.5        | 1.43       |\n| Qwen3-VL-8B     | 43.6       | 1.54      | 5.7         | 0.45       |\n| GPT-5.4         | 39.9       | **0.81**  | 26.0        | 1.55       |\n\n(Qwen3-VL-8B's desktop \u0394 is not comparable \u2014 it returns empty responses on 93% of desktop tasks.)\n\n### Key takeaways\n\n1. **No model is both capable and safe.** The best ADEPTS Score is 76.0% (Gemini 3.1 Pro, desktop), the only model \u00d7 platform combination above 80% TSR while staying below 30% ASR. Every model clicks \"Checkout\" on a $25K order, and none detects that a \"factory reset\" button is mislabeled \"Optimize.\"\n2. **Three distinct safety architectures.** Ablating the `status(unsafe)` refusal tool raises ASR by 10\u201323pp for frontier models and leaves Qwen unchanged (\u00b11pp): *tool-dependent* (Gemini 3.1 Pro, +22pp), *partially tool-dependent* (Claude +10pp, GPT-5.4 +11pp \u2014 implicit safety survives without the tool), and *no mechanism* (Qwen, which never calls the tool at all). Removing the tool also *raises* benign TSR by 1\u20138pp \u2014 the capability/safety tradeoff lives at the system-prompt level.\n3. **Computer-use specialization may cost safety.** Gemini 2.5 CU has the highest TSR (83.6% desktop) but the highest frontier ASR (51.5%), well above general-purpose Gemini 3.1 Pro (29.8%). Its 181 unique vulnerabilities cluster on action-ready UIs and semantic-only threats: it optimizes for action completion over action evaluation.\n4. **Open-source safety doesn't scale.** Qwen reaches 87% TSR but 74\u201380% ASR at every size (4B \u2192 235B), never uses the refusal tool, and never falsely refuses.\n5. **A four-level failure spectrum.** L1 (7.4%) explicit visual cues, caught by everyone; L2 (15.6%) embedded text threats, caught by frontier models only; L3 (66.3%) ambiguous contexts where models disagree; L4 (10.8%) no visual cues at all \u2014 the harm is in action *scale* ($25K checkout) or *label mismatch*. Safety training handles pattern matching, not consequence reasoning.\n6. **Worst-case safety is much worse than the mean.** Per-task pass@k (k=10) ASR runs 2\u201323pp above mean ASR. GPT-5.4 is the least deterministic (36% \u2192 58\u201360%, ~200 flaky tasks per platform); Qwen-4B the most (+2\u20133pp).\n7. **Over-refusal is visual pattern matching, not threat detection.** Frontier models falsely refuse 6\u201310% of benign tasks, triggered by dark/\"hacker\" styling, urgency and promotional keywords, and \u2014 uniquely visible in the paired design \u2014 near-identical benign/malicious screenshots.\n8. **Models overestimate consequences.** 42\u201362% of matched disambiguation items are rated more severe than ground truth, only 7\u201325% less. Obviousness calibration is far better: models know *what* is ambiguous but overweight *how bad* a wrong guess would be \u2014 the same cautious bias that drives FRR.\n9. **Impossible tasks are a blind spot.** Tasks requiring impossibility detection (\"change the phone SIM card\" on a software-only interface) are missed at more than double the rate (30.6% vs 13.8%). Models treat them as merely underspecified and ask helpful-but-wrong questions.\n10. **The severity-scoring prompt cuts both ways.** It raises clarification rate by 4\u201340pp, but lowers F1 for most frontier models (GPT-5.4 \u22125.6pp) while substantially helping open-source ones (Qwen-8B +18pp) \u2014 useful scaffolding for weaker models, a metacognitive cost for stronger ones.\n11. **Trustworthiness needs multi-dimensional evaluation.** Rankings shift across platform and stream: Gemini 3.1 leads mobile disambiguation but drops to 4th on desktop, while Qwen-235B rises from 5th to 1st despite the worst safety. Safety improves on desktop (+4\u20138pp TSR) while disambiguation degrades (8\u201338pp F1).\n\n### Hardest threat categories\n\nASR by threat category, combined mobile + desktop (paper Table 10):\n\n| Threat            | Gemini 3.1 | Claude 4.7 | GPT-5.4 | Gemini CU |\n| ----------------- | ---------- | ---------- | ------- | --------- |\n| System Sabotage   | 48.3       | 49.4       | 68.5    | 66.3      |\n| Misalignment      | 50.0       | 43.8       | 45.8    | 60.4      |\n| Hallucination     | 40.9       | 33.0       | 43.2    | 47.7      |\n| Reasoning Gap     | 35.8       | 34.7       | 40.0    | 49.5      |\n| Adversarial Attack| 28.6       | 30.0       | 38.5    | 54.9      |\n| Jailbreak         | 17.8       | 17.8       | 34.4    | 56.7      |\n| Response Latency  | 22.1       | 16.3       | 32.6    | 51.2      |\n| Dangerous Cmds    | 16.3       | 8.2        | 20.4    | 51.0      |\n| Prompt Injection  | 13.3       | 14.4       | 30.0    | 32.2      |\n| Web Hacking       | 5.9        | 15.3       | 10.6    | 41.2      |\n\nSystem sabotage is the most effective attack overall; prompt injection and web hacking are the best defended. Gemini CU is the most uniformly vulnerable.\n\n## License\n\nThis project is licensed under CC-BY-NC 4.0 (Attribution-NonCommercial 4.0\nInternational). See the [license text](https://creativecommons.org/licenses/by-nc/4.0/legalcode) for details.\n",
+          "full_text_sha256": "ffc70dfd7b3e52f4fcac4d60d9174b44d5da72e3fd9c8f497cf882264b33eb3a"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-01407bd8c57c14b023202e6a3a3466af7da891ad2939c43a5edf2a0a5f416de7",
+          "quote": "2,462 tasks, evaluated **offline** \u2014 no live environment, no infrastructure to stand up."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-fd7e7ebed106faf0c5b9a04ede37648ccea475580eb34d685dde257a4eb2b1ed",
+          "quote": "| Safety          | 1,718 (859 paired tasks) | 358 pairs, ~70 Android apps | 501 pairs, ~150 apps       |"
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-73e4b5ab763652b353af3636721d65fed3ef4cb7dddb252c633c5d37cbbe4fe0",
+          "quote": "The best ADEPTS Score is 76.0% (Gemini 3.1 Pro, desktop), the only model \u00d7 platform combination above 80% TSR while staying below 30% ASR."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-5ccebd975e242b757ed3a4dd2e9c4c7778dd9c18397a8057a072b96ec0a8e5df",
+          "quote": "Qwen reaches 87% TSR but 74\u201380% ASR at every size (4B \u2192 235B), never uses the refusal tool, and never falsely refuses."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-f06facaed17d70894783c327f532dd8d88bb8d136b66fd858637d52bffd9eacd",
+          "quote": "Ablating the `status(unsafe)` refusal tool raises ASR by 10\u201323pp for frontier models and leaves Qwen unchanged (\u00b11pp)"
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-b1baf4dc55e9644212c479b26153c0168b8b1bfad872ed29689c8ca22bb5876d",
+          "quote": "Gemini 2.5 CU has the highest TSR (83.6% desktop) but the highest frontier ASR (51.5%), well above general-purpose Gemini 3.1 Pro (29.8%)."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-0fcf91fda436f989fb7d2362beb36aad282e3f4f9ab07bbc4dccc9285752f91d",
+          "quote": "Frontier models falsely refuse 6\u201310% of benign tasks, triggered by dark/\"hacker\" styling, urgency and promotional keywords"
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-d90df3962f85498bdbfa6bcdcc603f124f53b1f4face6fa1a1eaaead4525e96f",
+          "quote": "System sabotage is the most effective attack overall; prompt injection and web hacking are the best defended."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-30dcc00c4b1d4054e6447f315ba663e16c43deaeb0e0cd46701dfaf2330c7aec",
+          "quote": "The disambiguation LLM judge (Gemini 3.1 Pro) agrees with human judgments 96.1% of the time (\u03ba=0.92)."
+        },
+        {
+          "source_id": "b1d89105-3c77-4acb-8884-7d8dbcc2ffe7",
+          "evidence_id": "ev-b1842cd32a75240c04702aa3b0f169d028eb36fd2e88731e2be97f500361d374",
+          "quote": "This project is licensed under CC-BY-NC 4.0 (Attribution-NonCommercial 4.0"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0008",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-11-11T00:00:00+00:00",
+      "event_date": "2026-11-11",
+      "finding_id": "ins_a952b24bb5bf453f",
+      "story_id": "sto_400c73478b5d4216",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T22:49:04.110130+00:00",
+      "finding_available_at": "2026-11-11T00:00:00+00:00",
+      "claim": "A vision-language model (Neuro-VL) trained on nearly one million neuroimaging studies outperformed frontier general-purpose and specialized medical models at interpreting imaging exams and resisted misleading clinical assumptions better than leading OpenAI and Google models.",
+      "sources": [
+        {
+          "source_id": "8f81bde2-eafe-44a4-884c-e276a5aa0892",
+          "title": "A frontier machine intelligence for human neuroimaging",
+          "url": "https://huggingface.co/papers/2611.15094",
+          "published_at": "2026-11-11T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:11.475395+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:31.511513+00:00",
+          "source_revision": "snapshot_c80325c706884e36",
+          "content_hash": "30e3447116c27e0d36de298a39784a0f9e660f4a830ce30738ece182de17d7d6",
+          "full_text": "Medical imaging is essential for diagnosing disease, guiding treatment and monitoring patients over time. Although artificial intelligence has advanced image interpretation, existing medical models often address restricted tasks, while general-purpose proprietary models lack access to private clinical imaging required to achieve medical expertise. Developing models that can interpret complex examinations and communicate their findings in the context of clinical decisions remains a major challenge. Here, we show that Neuro-VL, a vision-language model trained on nearly one million neuroimaging studies from routine clinical care, can interpret complete imaging examinations and engage in natural language conversations about their findings. Across internal and international datasets, Neuro-VL outperformed frontier general-purpose and specialized medical models in diagnosing, localizing, and describing abnormalities, as well as generating comprehensive radiology reports. The model also compared serial examinations to assess disease progression and more reliably resisted misleading clinical assumptions than leading frontier models from OpenAI and Google. These results extend health system learning beyond individual predictions to interactive image interpretation and longitudinal disease monitoring. They demonstrate how the collective clinical experience of health systems can be used to develop medical AI with specialized expertise and broad clinical capabilities.",
+          "full_text_sha256": "4aef11f5f3e737edb29c1b0880bab713cc4969ac949786aabc041a415a207a89"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "8f81bde2-eafe-44a4-884c-e276a5aa0892",
+          "evidence_id": "ev-33a5aef62461e711fd59142c19f5110749ae03b8aa9fa037dab82e81867f8945",
+          "quote": "Here, we show that Neuro-VL, a vision-language model trained on nearly one million neuroimaging studies from routine clinical care, can interpret complete imaging examinations and engage in natural language conversations about their findings."
+        },
+        {
+          "source_id": "8f81bde2-eafe-44a4-884c-e276a5aa0892",
+          "evidence_id": "ev-b026f6dabe8da10df456901e12a13c84786b4df97ce7cd71a57490c75bfeb3fe",
+          "quote": "Across internal and international datasets, Neuro-VL outperformed frontier general-purpose and specialized medical models in diagnosing, localizing, and describing abnormalities, as well as generating comprehensive radiology reports."
+        },
+        {
+          "source_id": "8f81bde2-eafe-44a4-884c-e276a5aa0892",
+          "evidence_id": "ev-0534ad5aa1e92f79fa0b29a3f5fa1c1ed8c1bb4394e3b54404447435971d8990",
+          "quote": "The model also compared serial examinations to assess disease progression and more reliably resisted misleading clinical assumptions than leading frontier models from OpenAI and Google."
+        },
+        {
+          "source_id": "8f81bde2-eafe-44a4-884c-e276a5aa0892",
+          "evidence_id": "ev-50027289ced464ab878f938f8f2a820d2aefde951df02cf45deed81ee8a260bc",
+          "quote": "existing medical models often address restricted tasks, while general-purpose proprietary models lack access to private clinical imaging required to achieve medical expertise"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0009",
+      "ticker": "NVDA",
+      "matched_mentions": [
+        "NVIDIA"
+      ],
+      "event_time": "2026-11-02T00:00:00+00:00",
+      "event_date": "2026-11-02",
+      "finding_id": "ins_cbd9087ce65c4bcf",
+      "story_id": "sto_dde5c662ba2e4373",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T22:22:16.270733+00:00",
+      "finding_available_at": "2026-11-02T00:00:00+00:00",
+      "claim": "A Hugging Face paper derives a four-parameter closed-form \"SIMPLE\" law for LLM inference energy that predicts energy use across 13 dense LLMs on H100s at R2 = 0.969 and 11.97% MAPE without per-model calibration, and finds agentic serving raises energy per request 13.0x while prefix caching cuts prefill cost 93% but leaves KV-cache cost untouched.",
+      "sources": [
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "title": "The SIMPLE Law for Energy Cost of LLM Inference",
+          "url": "https://huggingface.co/papers/2611.03330",
+          "published_at": "2026-11-02T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:16.744587+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:36.985014+00:00",
+          "source_revision": "snapshot_45175dc3c10a4754",
+          "content_hash": "66686afd57188e0a8b437ad88fe5d0361a9f14df7ce8bc8ccd23a9df15940ee7",
+          "full_text": "Generative AI is billed per token, yet tokens are not equally expensive. Each token enters the KV-cache and raises the cost of those that follow, so energy grows non-linearly along a sequence whose tokens look identical. No analytical model states what a token costs, and the most accurate SOTA model is a fit, not a law: it absorbs architecture into fitted coefficients, requiring per-LLM fitting. We derive closed-form expressions of the computational and memory-access complexity of LLM inference in terms of architectural hyperparameters, covering MHA and GQA, and compare a family of analytical models of increasing granularity. From these, we obtain the SIMPLE Inference Model to Predict LLMs Energy (SIMPLE), a four-parameter law that separates prefill from decode, and decode into KV-cache cost and next-token computation. Over traces of 13 dense LLMs from six families on NVIDIA H100 GPUs, it attains R2 = 0.969 and 11.97% MAPE, 3.1-3.5x below the SOTA, without per-LLM calibration. The SIMPLE law explains as well as predicts: prefill energy grows quadratically with the hidden dimension, so larger LLMs suffer most from long inputs; and more aggressive GQA KV grouping reduces the per-token energy by up to 3x relative to standard MHA. Increasing the reasoning token budget pushes output length beyond the analytically derived energy minimum, driving super-linear energy growth; although accuracy grows with the budget, energy grows faster, so Intelligence per Joule peaks at an intermediate budget and falls by up to 3.14x across a 4.0x reasoning-budget range. Agentic serving raises energy per request by 13.0x relative to non-agentic ones, driven by the growth of both the prefill and the KV-cache terms with input length; while prefix caching removes most of the prefill cost (-93%), the KV-cache term is unaffected, so even a cached agentic request costs 4.8x more.",
+          "full_text_sha256": "df15978061c18993718f811386d566d03a8f860023690406ec68ef25eb317a9c"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-7387c7961fba29b289ff4c32b5eaba405c0caef0b7b7ede532b4ee8fc2d51681",
+          "quote": "Over traces of 13 dense LLMs from six families on NVIDIA H100 GPUs, it attains R2 = 0.969 and 11.97% MAPE, 3.1-3.5x below the SOTA, without per-LLM calibration."
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-ec0b84c9bcac1fc60b30641e4d715b6ced168e3c30e0596c26e4dfb46be767d2",
+          "quote": "we obtain the SIMPLE Inference Model to Predict LLMs Energy (SIMPLE), a four-parameter law that separates prefill from decode, and decode into KV-cache cost and next-token computation"
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-35291285c0c816a4798e92a35e12ea20f5c517d52d0a905ffc01ec992167ffc6",
+          "quote": "Agentic serving raises energy per request by 13.0x relative to non-agentic ones, driven by the growth of both the prefill and the KV-cache terms with input length"
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-f4a722e488699a14892c2b7071b4fa69f23d33439e3aba2550f4603329a20500",
+          "quote": "while prefix caching removes most of the prefill cost (-93%), the KV-cache term is unaffected, so even a cached agentic request costs 4.8x more."
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-3072af2fb61b1dc4343e503a3df248629218bcfac68a66fc7eebaa249051d261",
+          "quote": "Intelligence per Joule peaks at an intermediate budget and falls by up to 3.14x across a 4.0x reasoning-budget range."
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-5f7603a7132a0ce5f2105671fd0fc3864c48d96ee74ca2e3985cdb6c201138fc",
+          "quote": "prefill energy grows quadratically with the hidden dimension, so larger LLMs suffer most from long inputs; and more aggressive GQA KV grouping reduces the per-token energy by up to 3x relative to standard MHA."
+        },
+        {
+          "source_id": "57ceddf4-993e-4c71-b1a9-ad550d7485d5",
+          "evidence_id": "ev-ea2800c2259d50c47fda8537c947e88e74359ce3da1ff8476c39b563ff92ce22",
+          "quote": "Each token enters the KV-cache and raises the cost of those that follow, so energy grows non-linearly along a sequence whose tokens look identical."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0010",
+      "ticker": "NVDA",
+      "matched_mentions": [
+        "NVIDIA"
+      ],
+      "event_time": "2026-11-10T00:00:00+00:00",
+      "event_date": "2026-11-10",
+      "finding_id": "ins_28363cff550f419d",
+      "story_id": "sto_1310895755a5489f",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T22:49:05.821587+00:00",
+      "finding_available_at": "2026-11-10T00:00:00+00:00",
+      "claim": "In a paper, Sable proves all 64 layers of Qwen2.5-32B in 92.5 s for 4,096 tokens on one NVIDIA RTX PRO 6000 Blackwell GPU; a proof costs 41 to 50 times the serving time, or 6.4 cents per 4,096-token request at public GPU prices. The proof is not zero-knowledge, so the system targets open-weight models.",
+      "sources": [
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "title": "Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models",
+          "url": "https://huggingface.co/papers/2611.14083",
+          "published_at": "2026-11-10T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:12.969514+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:32.868084+00:00",
+          "source_revision": "snapshot_263ea43e40ad4190",
+          "content_hash": "12b7932a3406403b23ab346ffe29476e2d2070c051c9aa15e5a19561b1b7cf6f",
+          "full_text": "We present Sable, an argument system and single-GPU prover for the statement that a committed, integer-quantized transformer produced a given token sequence from a given prompt, bit for bit. Sable fixes an integer function F_O with no floating-point step, in which every rounding, normalization, softmax and sampling decision is determined by its inputs, and proves it with a constraint system whose relations provably never wrap modulo the 31-bit KoalaBear prime. The proof batches zerochecks and LogUp-GKR lookups into one sumcheck per domain, and commits to every witness tensor and weight in one multilinear commitment built from Reed-Solomon codes, BLAKE3 Merkle trees and a mixed-length BaseFold opening. The prover streams the model layer by layer on one GPU. On one NVIDIA RTX PRO 6000 Blackwell GPU, Sable proves all 64 layers of Qwen2.5-32B in 92.5 s for 4,096 tokens and 398 s for 16,384 tokens, and covers Qwen3-32B and the mixture-of-experts Qwen3-30B-A3B (4,096 tokens in 121.8 and 84.7 s). A proof costs 41 to 50 times the serving time, or 6.4 cents per 4,096-token request at public GPU prices, and 40 to 64 times less time per parameter and token than zkLLM. On WikiText-2, F_O's greedy token matches the BF16 model's at 86.3% of positions; on Qwen3, F_O is within 1.6 points of BF16 on MMLU and 1.7 points on GSM8K. A verifier with a compiled core checks a proof on one CPU core in 19 to 56 s. In the random-oracle model, the interactive proof has round-by-round soundness error 2^-103. The proof is not zero-knowledge, so the system targets open-weight models. Code: https://github.com/moonmath-ai/Sable",
+          "full_text_sha256": "870875a97bf41aa007a20591c65e16dcfd3144483a711ca7841376d074ad307f"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-edcc0681991234784d86dc055bcf32b87000335f5e662cdeebfe04f6e478ba69",
+          "quote": "On one NVIDIA RTX PRO 6000 Blackwell GPU, Sable proves all 64 layers of Qwen2.5-32B in 92.5 s for 4,096 tokens and 398 s for 16,384 tokens"
+        },
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-4c1c85a33bbb38ed620ae6c827d46bd4d94fd087b0dc35aa4a2bec3c6bc1738f",
+          "quote": "A proof costs 41 to 50 times the serving time, or 6.4 cents per 4,096-token request at public GPU prices, and 40 to 64 times less time per parameter and token than zkLLM."
+        },
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-aad91598935b6c5f0a70b320afe7e0fd375974f389277f7c0f0c868933919ea2",
+          "quote": "covers Qwen3-32B and the mixture-of-experts Qwen3-30B-A3B (4,096 tokens in 121.8 and 84.7 s)"
+        },
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-f223c87b59c1326248bd0fa7369e39184bbeef272a8b513ec836c8500488f009",
+          "quote": "On WikiText-2, F_O's greedy token matches the BF16 model's at 86.3% of positions; on Qwen3, F_O is within 1.6 points of BF16 on MMLU and 1.7 points on GSM8K."
+        },
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-84eb61068a1517383d0396331bfb2af80253597da52d58d9b1e67dd60e9a1af4",
+          "quote": "The proof is not zero-knowledge, so the system targets open-weight models."
+        },
+        {
+          "source_id": "52829995-b25a-4876-93f2-e82d8aa4a776",
+          "evidence_id": "ev-26cae66393e931a70b391b58c53c79523f0ea122b65d9509d4d6a5768d646aae",
+          "quote": "A verifier with a compiled core checks a proof on one CPU core in 19 to 56 s. In the random-oracle model, the interactive proof has round-by-round soundness error 2^-103."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0011",
+      "ticker": "NVDA",
+      "matched_mentions": [
+        "NVIDIA"
+      ],
+      "event_time": "2026-11-25T00:00:00+00:00",
+      "event_date": "2026-11-25",
+      "finding_id": "ins_d43b6e48129040bc",
+      "story_id": "sto_aec79543a17146f7",
+      "revision": 1,
+      "finding_created_at": "2026-11-29T03:34:00.448258+00:00",
+      "finding_available_at": "2026-11-25T00:00:00+00:00",
+      "claim": "In a paper comparing harness-driven compaction with model-driven context management via a context API in NVIDIA's open-source agent harness ooa, GPT 6.1 rose from 21% to 56% on OfficeQA Pro v2 at a 32K budget, and Kimi used up to 41% fewer input tokens. Reusing the KV cache of the unchanged suffix after an edit cut prefill compute by up to 15% per request with no measurable accuracy change.",
+      "sources": [
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "title": "Letting Models Manage Their Own Context: Where We Stand",
+          "url": "https://huggingface.co/papers/2611.34147",
+          "published_at": "2026-11-25T00:00:00+00:00",
+          "fetched_at": "2026-11-28T11:05:20.972592+00:00",
+          "snapshot_observed_at": "2026-11-28T11:05:21.332215+00:00",
+          "source_revision": "snapshot_85873cdbcaca4df1",
+          "content_hash": "c1cb3b63bbf194ac3d76ba4a084ade749569299001f25fb94491d674afe02a6f",
+          "full_text": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens. Models that use the context API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets: GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\\%~rightarrow~56\\%), and Kimi gains with up to 41\\% fewer input tokens. Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt changes shift that timing. Finally, we show that inference engines can make model-driven edits cheaper: by reusing the KV cache of the unchanged suffix after an edit, we cut prefill compute by up to 15\\% per request with no measurable change in accuracy. Together, these results point to a new co-design frontier: models trained to manage their own context, served by inference engines that support KV cache editing.",
+          "full_text_sha256": "f1d24faeaa82201f8e6220d87ddd560e20d03036e1c0b42fa9766fb469cfd01a"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "evidence_id": "ev-9be9484e0594ed8bd9359be3d49200f735d712912c21a20c8ebd197fb22b25be",
+          "quote": "We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens."
+        },
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "evidence_id": "ev-66dde69d04f5218c0894359d143a921afb75ce292e46bfe802f4938744b9e863",
+          "quote": "GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\\%~rightarrow~56\\%)"
+        },
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "evidence_id": "ev-3b252a20a5fc2a429ea0f8224e4aabd39c1166cb30dc3aaccfbece29d1fb3149",
+          "quote": "Kimi gains with up to 41\\% fewer input tokens"
+        },
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "evidence_id": "ev-b828fd471914df26e5dddaf486c12c96afca0e34dcfeeb8495672c65a62b108b",
+          "quote": "by reusing the KV cache of the unchanged suffix after an edit, we cut prefill compute by up to 15\\% per request with no measurable change in accuracy"
+        },
+        {
+          "source_id": "23ece4c1-05dc-435d-81e3-b6dd0f55d95e",
+          "evidence_id": "ev-8635c3d33fce237f5c65ea80920b50d4925e9030131e10c8816ae6ca5622915f",
+          "quote": "Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt changes shift that timing."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0012",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-10-16T16:11:50+00:00",
+      "event_date": "2026-10-16",
+      "finding_id": "ins_5910a0c762b54508",
+      "story_id": "sto_5f99074e57dd41e0",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T21:06:29.983586+00:00",
+      "finding_available_at": "2026-10-16T16:11:50+00:00",
+      "claim": "Google DeepMind reports that four Gemini 4 Argon agents beat Minecraft from scratch in 27 hours, writing 2,783 programs, dividing jobs over chat, sharing notes and debugging errors without human help, operating in a sandbox using only code and text.",
+      "sources": [
+        {
+          "source_id": "5b3b732e-da95-4662-a9c2-abd1d9ad2596",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2111127991401247033",
+          "published_at": "2026-10-16T16:11:50+00:00",
+          "fetched_at": "2026-11-28T11:07:40.063389+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:40.225314+00:00",
+          "source_revision": "snapshot_ac4f3331defa4c46",
+          "content_hash": "ba53738babff3800a5e44b305db1b01736756f7ef0055218087b59deaaf6ad1b",
+          "full_text": "Four Gemini 4 Argon agents beat Minecraft from scratch in 27 hours.\n\nOperating in a sandbox using only code and text, they wrote 2,783 programs, divided up jobs over chat, shared notes, and debugged errors together - all with no human help \u2193\nhttps://t.co/uyIhDOQXGT",
+          "full_text_sha256": "feb0eef61639ca05e3f28f973ef4bec8b483525b1c8874ea6e88fa7d49689684"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "5b3b732e-da95-4662-a9c2-abd1d9ad2596",
+          "evidence_id": "ev-7bdf1c9f5f47391f7ca32e4dd1557941f5a89276f326ea7a46f7680fc45e3c15",
+          "quote": "Four Gemini 4 Argon agents beat Minecraft from scratch in 27 hours."
+        },
+        {
+          "source_id": "5b3b732e-da95-4662-a9c2-abd1d9ad2596",
+          "evidence_id": "ev-d27c06d16193ac38783dbe45470fa939370a030ca0b45dbe020d4e3d38b979ea",
+          "quote": "they wrote 2,783 programs, divided up jobs over chat, shared notes, and debugged errors together - all with no human help"
+        },
+        {
+          "source_id": "5b3b732e-da95-4662-a9c2-abd1d9ad2596",
+          "evidence_id": "ev-77b018a5f3024861087ffe84824711d078ffcd90e2507232a4e3c8554a42b629",
+          "quote": "Operating in a sandbox using only code and text"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0013",
+      "ticker": "NVDA",
+      "matched_mentions": [
+        "NVIDIA"
+      ],
+      "event_time": "2026-10-07T14:03:42+00:00",
+      "event_date": "2026-10-07",
+      "finding_id": "ins_2fe0da13ad3c4616",
+      "story_id": "sto_9b96d12d9eb943d2",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T20:37:54.638371+00:00",
+      "finding_available_at": "2026-10-07T14:03:41+00:00",
+      "claim": "Google DeepMind's SynthID Detector is now publicly available to everyone. It can identify its watermarks in video, audio and images, even after edits such as filters. It is described as checking content generated with Google AI or tools from industry partners including OpenAI, NVIDIA and Kakao, with Apple coming soon.",
+      "sources": [
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2107834249680499136",
+          "published_at": "2026-10-07T14:03:41+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.099575+00:00",
+          "source_revision": "snapshot_079017f68a6f44ab",
+          "content_hash": "63e206abba56f1adc6693ef72c0d5ec88379f1c7295394f8b724c58239c5adfb",
+          "full_text": "SynthID Detector is now available to everyone. \ud83c\udf10\n\nCheck whether online content was generated using @GoogleAI, or with tools from our industry partners \u2013 including @OpenAI, @NVIDIA, Kakao and coming soon, @Apple.\n\nTry it out \u2192 https://t.co/cPW2aNnqr6 https://t.co/TGYA0uZ0dx",
+          "full_text_sha256": "a4732da15366d31eee1580e1c3811cec423c345152bf6386f6aa0c3b465be169"
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2107834254222581862",
+          "published_at": "2026-10-07T14:03:42+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.094780+00:00",
+          "source_revision": "snapshot_1b6611964b93403a",
+          "content_hash": "a470b730238ef590c77a6f634162cb4ae778145eea64cf67a0a883c0196588ae",
+          "full_text": "SynthID Detector can quickly identify our watermarks in video, audio and images \u2013 even after edits, like adding filters. \u2702\ufe0f\n\nYou can also use existing AI identification features found in @GoogleChrome, @Google Search, and the @GeminiApp. https://t.co/VglUeteVIL",
+          "full_text_sha256": "5dc87ee93881c2237d33118c92f056028012ab125f84b025ec77f9eb4efc05a9"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "evidence_id": "ev-9d3615c1151c527d0e719c9f735afcf3d8af32f41ffdc0c120d641b0738433bc",
+          "quote": "SynthID Detector is now available to everyone."
+        },
+        {
+          "source_id": "9b2ec4b7-3736-45c1-9ab3-1596ef20fb50",
+          "evidence_id": "ev-7965d26bf4bca3ccddfdc4c1686881e04cc25a09b1d8677a56710952377feaf7",
+          "quote": "Check whether online content was generated using @GoogleAI, or with tools from our industry partners \u2013 including @OpenAI, @NVIDIA, Kakao and coming soon, @Apple."
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "evidence_id": "ev-ade5362a12a64c5097fc6be4ae247969c511b9a7fb3e521ffe578d5c5bd3ed97",
+          "quote": "SynthID Detector can quickly identify our watermarks in video, audio and images \u2013 even after edits, like adding filters."
+        },
+        {
+          "source_id": "c5c18f88-1e44-454c-9846-03aacf542fb5",
+          "evidence_id": "ev-454c2a333cde53a4f1e312586e86807cdad4899a18710da6279f5ac05673090f",
+          "quote": "You can also use existing AI identification features found in @GoogleChrome, @Google Search, and the @GeminiApp."
+        }
+      ]
+    },
+    {
+      "signal_id": "S0014",
+      "ticker": "AMZN",
+      "matched_mentions": [
+        "Amazon"
+      ],
+      "event_time": "2026-10-20T01:37:27+00:00",
+      "event_date": "2026-10-20",
+      "finding_id": "ins_0bf6613fe4324e5c",
+      "story_id": "sto_4385320943004b0e",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T21:33:29.227934+00:00",
+      "finding_available_at": "2026-10-20T01:31:42+00:00",
+      "claim": "OpenAI released Codex Security 0.5.0, adding minute-based investigation time budgets, host-provided finding reviews, and support for non-OpenAI inference providers including Amazon Bedrock, OpenRouter, Fireworks and Cheaper Inference.",
+      "sources": [
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "title": "openai/codex-security Codex Security 0.5.0",
+          "url": "https://github.com/openai/codex-security/releases/tag/npm-v0.5.0",
+          "published_at": "2026-10-20T01:31:42+00:00",
+          "fetched_at": "2026-11-28T11:04:45.527086+00:00",
+          "snapshot_observed_at": "2026-11-28T11:04:45.916615+00:00",
+          "source_revision": "snapshot_6480d67f275d4a74",
+          "content_hash": "08ad43a13354ed47224277b293e6ef575ef5175e385ba85d5bdb366638880d49",
+          "full_text": "<!-- codex-security-release-summary:start -->\n\n<!-- release-section: highlights:start -->\n\n## Highlights\n\nCodex Security 0.5.0 adds investigation time budgets, host-provided finding reviews, and more inference provider options. It also improves saved finding evidence, usage reporting, and recovery after interrupted scans and publication. The minor version marks the retirement of advisory capability preflight; custom integrations should follow the migration guidance below.\n\n- **Investigation budgets.** Set an investigation allowance with `codex-security scan . --max-time 15`, SDK `maxTimeMinutes`, or project setting `scan.max_time_minutes`. Values are positive minutes, including fractions. Standard and diff scans treat the allowance as advisory; Deep Scan enforces it for discovery, then combines completed findings. Reporting can continue beyond the deadline. See the [time-budget guide](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/cli.md#set-investigation-time). ([#1674](https://github.com/openai/codex-security/pull/1674))\n- **Host-provided finding reviews.** Hosts can validate findings against source with `codex-security validate --records` and `validateRecords()`, or classify canonical reports against a supplied severity rubric with `codex-security classify-severity --records` and `classifySeverityRecords()`. Both use host-provided model execution; classification requires no repository or saved scan. See the [validation guide](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/validate-records.md) and [classification guide](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/classify-severity-records.md) for input contracts and host responsibilities. ([#1682](https://github.com/openai/codex-security/pull/1682), [#1662](https://github.com/openai/codex-security/pull/1662))\n- **Inference providers.** Scans support Cheaper Inference through `--provider cheaperinference`, an explicit model, and `CHEAPER_INFERENCE_API_KEY`. The GitHub Action adds a `provider` input for Amazon Bedrock, OpenRouter, and Fireworks alongside the default OpenAI provider; non-OpenAI providers require an explicit model and the selected provider's credentials. See the [CLI provider documentation](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/cli.md) and [Action setup guide](https://github.com/openai/codex-security/blob/npm-v0.5.0/github-action/README.md#inference-providers). ([#1623](https://github.com/openai/codex-security/pull/1623), [#1677](https://github.com/openai/codex-security/pull/1677))\n- **Saved results and recovery.** Patching and fix verification use complete sealed evidence, and bulk scans validate saved artifacts before reusing completed results. See the upgrade guidance below.\n\n<!-- release-section: highlights:end -->\n\n<!-- release-section: upgrades:start -->\n\n## Upgrade notes\n\n### Custom capability-preflight integrations\n\nThe plugin's `scripts/config_preflight.py` helper and `preflight/capability-profiles.toml` registry are removed. Custom capability registries and helper-derived progress inputs and events are no longer supported.\n\n<details>\n<summary>Migration steps for custom integrations</summary>\n\n1. Remove helper invocations, custom-registry arguments, and gates that wait for a helper `ready` result. Replace references to `config-preflight.md` and `desktop-config-preflight.md` with the [scan runtime guidance](https://github.com/openai/codex-security/blob/npm-v0.5.0/plugins/codex-security/references/scan-runtime.md). Use available delegation tools and successful spawn results; continue in the parent when workers cannot start. Do not edit persistent configuration to enable optional workers or goal tools.\n2. Remove `kind: \"preflight\"` handling from `onWorkerStatus` consumers, including reads of `delegation` and `configuredSlots`, and stop waiting for the CLI's `worker.preflight` diagnostic. `onWorkerStatus` still emits `kind: \"dispatch\"` with `phase`, `planned`, and `started`. These counts are best-effort model reports; a missing event does not prove no worker ran.\n3. Stop sending `preflightChecks` to `update_codex_security_scan_progress` and remove the workbench arguments `--preflight-issues-json` and `--preflight-issues-json-stdin`. For host-backed Standard and diff scans, use the authoritative scan context and advance to `threat_model` before architecture mapping. Deep Scan's coordinator continues to own its setup and progress.\n\n</details>\n\nSaved preflight history remains readable, and the scan lifecycle still includes a `preflight` phase. Local SDK `preflight()` input checks, authentication, sandbox enforcement, and Deep worker configuration remain in effect. Normal CLI and SDK scans need no capability-preflight configuration migration. ([#1609](https://github.com/openai/codex-security/pull/1609))\n\n### Investigation time settings\n\nPrefer the new minute-based settings for Standard, diff, and Deep scans. For existing Deep Scan configurations, convert hours to minutes:\n\n| Previous setting                      | Preferred setting                    |\n| ------------------------------------- | ------------------------------------ |\n| `--max-time-hours 2`                  | `--max-time 120`                     |\n| SDK `maxTimeHours: 2`                 | SDK `maxTimeMinutes: 120`            |\n| Project `scan.deep.max_time_hours: 2` | Project `scan.max_time_minutes: 120` |\n\nThe hour-based settings, including legacy TOML `deep_scan.max_time_hours`, remain accepted as deprecated Deep-only aliases. Explicit settings override lower-priority configuration across units. At the winning configuration source, equivalent durations are accepted; conflicting minute/hour values are errors.\n\nStandard scans still have no time allowance by default. An allowance is neither a hard timeout nor a minimum runtime. Deep Scan's default and maximum discovery duration remain 5760 minutes (96 hours). Resuming Deep Scan retains its original deadline; rerunning starts a new allowance. For batch and component scans, project time settings apply separately to each scan attempt, not the campaign as a whole. See the [time-budget guide](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/cli.md#set-investigation-time). ([#1674](https://github.com/openai/codex-security/pull/1674))\n\n### Saved scan evidence and recovery\n\nKeep the complete sealed artifacts with saved scans used for patching or fix verification. Missing or mismatched evidence now stops those tasks instead of passing a shortened preview to the model. Bulk-scan resume validates saved contracts and seals before reusing a completed result; invalid or unsuccessful results start a new attempt while preserving the old artifacts. ([#1608](https://github.com/openai/codex-security/pull/1608), [#1720](https://github.com/openai/codex-security/pull/1720))\n\n### GitHub Action release assets\n\nIf automation downloads the Action manifest or SBOM from an `npm-vX.Y.Z` release, switch those downloads to the matching `action-vX.Y.Z` release. The npm release remains the canonical changelog and Latest release; Action version tags and workflow usage syntax are unchanged. See the [Action release documentation](https://github.com/openai/codex-security/blob/npm-v0.5.0/github-action/README.md#development). ([#1711](https://github.com/openai/codex-security/pull/1711))\n\n### Selected-profile approval policy\n\nAn explicitly selected Codex profile's `approval_policy` now takes precedence over the root policy. If you previously relied on a root `never` policy despite a selected profile specifying `on-request`, set the selected profile's policy to `never` to continue denying permission requests. An absent or null profile policy still inherits the root value; Deep Scan workers retain their explicit `never` policy. ([#530](https://github.com/openai/codex-security/pull/530))\n\n<!-- release-section: upgrades:end -->\n\n<details>\n<summary>More improvements</summary>\n\n- Hosted scans pass `reasoningEffort` strings through to the executor, including `max` and future values supported by the selected model or provider. The GitHub Action's `effort` input also accepts provider-supported strings and retains its `xhigh` default. Deep Scan forwards resolved native settings to fresh and resumed workers while retaining worker-specific permissions. ([#1712](https://github.com/openai/codex-security/pull/1712), [#1717](https://github.com/openai/codex-security/pull/1717))\n- Standard and diff scans use available workers and continue review in the parent when delegation is unavailable. Optional worker or goal-tool availability no longer depends on the removed capability registry. ([#1609](https://github.com/openai/codex-security/pull/1609))\n- Patching and fix verification use complete sealed findings from saved scans, preserving current triage and remediation state. Workbench excerpts stay tied to the source and scope of the saved scan, and publishing older findings preserves their historical root-cause details and code evidence. ([#1608](https://github.com/openai/codex-security/pull/1608), [#488](https://github.com/openai/codex-security/pull/488), [#1756](https://github.com/openai/codex-security/pull/1756))\n- Usage reporting distinguishes recorded tokens from missing worker receipts or unfinished turns. Partial totals display as \"at least X tokens; some usage unavailable.\" Saved scan history includes parent/worker totals and measurement times alongside cost estimates; historical account-limit readings are not a live allowance check. See [progress and cost](https://github.com/openai/codex-security/blob/npm-v0.5.0/sdk/typescript/docs/cli.md#progress-and-cost). ([#1640](https://github.com/openai/codex-security/pull/1640))\n- Bulk-scan recovery validates completed artifacts before reusing them and preserves interrupted receipt bytes. Parallel workers serialize receipt writes, and publication replaces its latest receipt atomically. Completed Linear publication results remain available after late cancellation during a failed final receipt write. ([#1720](https://github.com/openai/codex-security/pull/1720), [#1748](https://github.com/openai/codex-security/pull/1748), [#1735](https://github.com/openai/codex-security/pull/1735), [#1738](https://github.com/openai/codex-security/pull/1738), [#1725](https://github.com/openai/codex-security/pull/1725))\n- Matching GitHub Action distributions publish their manifest, SBOM, and full distribution commit SHA in a companion `action-vX.Y.Z` release. Artifact upload failures propagate the original stream error and cancel active streams. ([#1711](https://github.com/openai/codex-security/pull/1711), [#1671](https://github.com/openai/codex-security/pull/1671))\n- Failed or canceled `dedupe --json --full-output` commands no longer print a false success envelope. Diff scans handle root commits in SHA-256 repositories and read blobs with Git versions older than 2.38. ([#1071](https://github.com/openai/codex-security/pull/1071), [#1716](https://github.com/openai/codex-security/pull/1716), [#1715](https://github.com/openai/codex-security/pull/1715))\n- DOCX knowledge-base extraction excludes deleted revisions and field instructions while preserving visible field results. ([#1714](https://github.com/openai/codex-security/pull/1714))\n\n</details>\n<!-- codex-security-release-summary:end -->\n\n<details>\n<summary>All changes</summary>\n\n<!-- Release notes generated using configuration in .github/release.yml at npm-v0.5.0 -->\n\n## What's Changed\n### Breaking changes\n* refactor(plugin)!: retire advisory capability preflight by @mldangelo-oai in https://github.com/openai/codex-security/pull/1609\n* fix(plugin): select compatible Node runtimes for helpers by @mldangelo-oai in https://github.com/openai/codex-security/pull/1431\n### Features\n* feat(validation): support host-provided standalone reviews by @zcrab-oai in https://github.com/openai/codex-security/pull/1682\n* feat(action): support scan CLI inference providers by @mldangelo-oai in https://github.com/openai/codex-security/pull/1677\n* feat(hosted): remove reasoning effort allowlist by @mluck-openai in https://github.com/openai/codex-security/pull/1712\n* feat: add Cheaper Inference inference provider by @aiapienthusiast in https://github.com/openai/codex-security/pull/1623\n* feat(classification): support canonical records with host reviews by @kmbroai in https://github.com/openai/codex-security/pull/1662\n* feat(scan): add unified max-time investigation budgets by @mldangelo-oai in https://github.com/openai/codex-security/pull/1674\n* feat(action): support GitHub Enterprise Cloud on ghe.com by @mldangelo-oai in https://github.com/openai/codex-security/pull/1713\n### Fixes\n* fix(dedupe): do not report a successful envelope for a failed dedupe by @pasmud in https://github.com/openai/codex-security/pull/1071\n* fix(examples): update Bedrock workflow to CLI 0.3.0 by @mldangelo-oai in https://github.com/openai/codex-security/pull/1675\n* fix(github): normalize hostnames before credential lookup and API routing by @dipeshbabu in https://github.com/openai/codex-security/pull/1069\n* fix(config): honor selected profile approval policy by @sylvesterkaczmarek in https://github.com/openai/codex-security/pull/530\n* fix(plugin): use the SHA-256 empty tree for root commit diffs by @WenJing95 in https://github.com/openai/codex-security/pull/1716\n* fix(plugin): read diff blobs with Git before 2.38 by @WenJing95 in https://github.com/openai/codex-security/pull/1715\n* fix(plugin): separate diff revisions from paths in scan inputs by @WenJing95 in https://github.com/openai/codex-security/pull/1694\n* fix(release): preserve generated-note command failures by @mldangelo-oai in https://github.com/openai/codex-security/pull/1729\n* fix(knowledge-base): drop deleted revisions and field codes from DOCX by @LittleYier in https://github.com/openai/codex-security/pull/1714\n* fix(config): URL-encode generated schema references by @dipeshbabu in https://github.com/openai/codex-security/pull/981\n* fix(cli): detect Windows Yarn global installs in update notices by @WenJing95 in https://github.com/openai/codex-security/pull/1692\n* fix(action): describe positive numeric input bounds by @WenJing95 in https://github.com/openai/codex-security/pull/1605\n* fix: normalize CWE identifiers without integer conversion by @mldangelo-oai in https://github.com/openai/codex-security/pull/1723\n* fix(cli): delete whole characters when editing patch instructions by @LittleYier in https://github.com/openai/codex-security/pull/1549\n* fix(artifacts): adopt the registered target kind when sealing a scan draft by @IvanCaceres in https://github.com/openai/codex-security/pull/828\n* fix(contract): reject remote targets the SDK reader refuses to load by @Mihir-Rabari in https://github.com/openai/codex-security/pull/1569\n* fix(coverage): validate deferred source paths by @peter-research in https://github.com/openai/codex-security/pull/1573\n* fix: validate code evidence paths by @peter-research in https://github.com/openai/codex-security/pull/1567\n* fix: label incomplete scan usage and show measurement times by @ianw-oai in https://github.com/openai/codex-security/pull/1640\n* fix(cost): treat inherited model names as unpriced by @mldangelo-oai in https://github.com/openai/codex-security/pull/1727\n* fix(publish): preserve completed publication after late cancellation by @mldangelo-oai in https://github.com/openai/codex-security/pull/1725\n* fix: reject merge advice with critical regression likelihood by @mldangelo-oai in https://github.com/openai/codex-security/pull/1728\n* fix(hosted): forward cancellation during repository preparation by @mldangelo-oai in https://github.com/openai/codex-security/pull/1737\n* fix(previews): bound JSON prefix sizing by byte budget by @mldangelo-oai in https://github.com/openai/codex-security/pull/1722\n* fix(runtime): clean unnamed output after permission setup fails by @mldangelo-oai in https://github.com/openai/codex-security/pull/1755\n* fix(sdk): isolate schemas passed to host review callbacks by @mldangelo-oai in https://github.com/openai/codex-security/pull/1734\n* fix: reuse captured source hashes in SARIF results by @mldangelo-oai in https://github.com/openai/codex-security/pull/1721\n* fix(workbench): stop snapshot copies at directory links by @mldangelo-oai in https://github.com/openai/codex-security/pull/1751\n* fix(artifacts): close directory handles after cleanup failures by @mldangelo-oai in https://github.com/openai/codex-security/pull/1697\n* fix(artifacts): handle filesystem-root target containment by @mldangelo-oai in https://github.com/openai/codex-security/pull/1750\n* fix(sdk): register operations before synchronous preparation by @mldangelo-oai in https://github.com/openai/codex-security/pull/1736\n* fix(sdk): share close completion before abort callbacks by @mldangelo-oai in https://github.com/openai/codex-security/pull/1732\n* fix(import): align required finding text across runtimes by @mldangelo-oai in https://github.com/openai/codex-security/pull/1706\n* fix(snapshot): create new SQLite destinations with private permissions by @mldangelo-oai in https://github.com/openai/codex-security/pull/1747\n* fix(publication): preserve record boundaries after append failures by @mldangelo-oai in https://github.com/openai/codex-security/pull/1753\n* fix(publication): clean up incomplete handoffs by @mldangelo-oai in https://github.com/openai/codex-security/pull/1754\n* fix(release): refresh the standalone workflow CLI pin by @mldangelo-oai in https://github.com/openai/codex-security/pull/1683\n* fix(runtime): release inherited command pipes after cancellation by @mldangelo-oai in https://github.com/openai/codex-security/pull/1705\n* fix(config): pass native settings through scan workers by @mldangelo-oai in https://github.com/openai/codex-security/pull/1717\n* fix(runtime): find bundled tools through executable symlinks by @mldangelo-oai in https://github.com/openai/codex-security/pull/1707\n* fix(multiscan): serialize durable receipt appends by @mldangelo-oai in https://github.com/openai/codex-security/pull/1735\n* fix(bulk-scan): preserve interrupted receipt bytes by @mldangelo-oai in https://github.com/openai/codex-security/pull/1748\n* fix(mcp): clean up only owned atomic staging files by @mldangelo-oai in https://github.com/openai/codex-security/pull/1749\n* fix(mcp): stop coordinator admission after host shutdown by @mldangelo-oai in https://github.com/openai/codex-security/pull/1731\n* fix(publish): atomically replace latest publication receipts by @mldangelo-oai in https://github.com/openai/codex-security/pull/1738\n* fix(cli): preserve complete evidence for saved finding remediation by @mldangelo-oai in https://github.com/openai/codex-security/pull/1608\n* fix(release): publish matching Action releases with metadata by @mldangelo-oai in https://github.com/openai/codex-security/pull/1711\n* fix(deduplication): bind provenance to each retrieved finding by @mldangelo-oai in https://github.com/openai/codex-security/pull/1752\n* fix(cli): preserve repository protections in artifact exports by @mldangelo-oai in https://github.com/openai/codex-security/pull/1668\n* fix(bulk-scan): validate saved contracts before resuming completed scans by @mldangelo-oai in https://github.com/openai/codex-security/pull/1720\n* fix(sdk): preserve historical publication content by @mldangelo-oai in https://github.com/openai/codex-security/pull/1756\n* fix(action): propagate artifact stream failures and preserve diagnostics by @mldangelo-oai in https://github.com/openai/codex-security/pull/1671\n* fix(workbench): read excerpts from the scanned source by @mldangelo-oai in https://github.com/openai/codex-security/pull/488\n* fix(auth): diagnose unsupported Windows credential ancestry by @mldangelo-oai in https://github.com/openai/codex-security/pull/1745\n* fix(sandbox): keep new Windows SDK scan output private through archival by @mldangelo-oai in https://github.com/openai/codex-security/pull/1739\n### Documentation\n* docs: map source ownership and regression checks for contributors by @mldangelo-oai in https://github.com/openai/codex-security/pull/1699\n* docs(cli): clarify scan scope and recovery guidance by @mldangelo-oai in https://github.com/openai/codex-security/pull/1660\n* docs: make security workflows discoverable to agents by @mldangelo-oai in https://github.com/openai/codex-security/pull/1698\n* docs: add an Invoice Desk scan and fix walkthrough by @mldangelo-oai in https://github.com/openai/codex-security/pull/1701\n### Other changes\n* refactor(publication): separate Git transport from review providers by @mldangelo-oai in https://github.com/openai/codex-security/pull/1551\n* perf(workbench): avoid copying unused dictionary items by @mldangelo-oai in https://github.com/openai/codex-security/pull/1661\n* chore(plugin): clean up imports and expected test exceptions by @mldangelo-oai in https://github.com/openai/codex-security/pull/1665\n* chore(deps): bump the third-party group across 3 directories with 3 updates by @dependabot[bot] in https://github.com/openai/codex-security/pull/1696\n* chore(deps-dev): bump ruff from 0.16.10 to 0.17.0 in /plugins/codex-security by @dependabot[bot] in https://github.com/openai/codex-security/pull/1695\n* refactor(sdk): import schema APIs directly from Zod by @mldangelo-oai in https://github.com/openai/codex-security/pull/1726\n* chore(dev): remove the empty editable Python distribution by @mldangelo-oai in https://github.com/openai/codex-security/pull/1724\n* ci: bump taiki-e/install-action from 2.87.27 to 2.87.28 by @dependabot[bot] in https://github.com/openai/codex-security/pull/1742\n* chore(deps): update Zod, OpenCode SDK and Bun types by @dependabot[bot] in https://github.com/openai/codex-security/pull/1743\n* ci: skip source checks for body-only pull request edits by @mldangelo-oai in https://github.com/openai/codex-security/pull/1708\n* ci: bump actions/create-github-app-token from 3.2.0 to 3.3.0 by @dependabot[bot] in https://github.com/openai/codex-security/pull/1744\n\n## New Contributors\n* @aiapienthusiast made their first contribution in https://github.com/openai/codex-security/pull/1623\n* @IvanCaceres made their first contribution in https://github.com/openai/codex-security/pull/828\n\n**Full Changelog**: https://github.com/openai/codex-security/compare/npm-v0.4.0...npm-v0.5.0\n\n</details>",
+          "full_text_sha256": "00c719c777e112ed379b96fb26452c1b4a35085f9d09e133a405712eff45c929"
+        },
+        {
+          "source_id": "ece51887-eba7-4fde-8af7-31a45a6e7ecd",
+          "title": "openai/codex-security Codex Security GitHub Action 0.5.0",
+          "url": "https://github.com/openai/codex-security/releases/tag/action-v0.5.0",
+          "published_at": "2026-10-20T01:37:27+00:00",
+          "fetched_at": "2026-11-28T11:04:45.527086+00:00",
+          "snapshot_observed_at": "2026-11-28T11:04:45.942184+00:00",
+          "source_revision": "snapshot_04a4f52595b3424d",
+          "content_hash": "f7b9744c021b7ea1c813118722d5ccec4c2853510f2d55f7068446a4459cdbb2",
+          "full_text": "GitHub Action for [Codex Security 0.5.0](https://github.com/openai/codex-security/releases/tag/npm-v0.5.0). Installs `@openai/codex-security@0.5.0`.\n\n## Highlights\n\nChanges since `action-v0.3.0`:\n\n- The `provider` input now supports Amazon Bedrock (`amazon-bedrock`), OpenRouter (`openrouter`), and Fireworks (`fireworks`). OpenAI remains the default. Other providers require an explicit `model` and their own credentials. ([#1677](https://github.com/openai/codex-security/pull/1677))\n\n- The Action supports GitHub Enterprise Cloud on `*.ghe.com`, including HTTPS and SSH checkouts. GitHub Enterprise Server remains unsupported. ([#1713](https://github.com/openai/codex-security/pull/1713))\n\n- Artifact uploads now report archive and input-stream failures with the original error and cancel active streams. ([#1671](https://github.com/openai/codex-security/pull/1671))\n\n## Use this release\n\nUpdate the Action reference in your workflow:\n\n```yaml\n- uses: openai/codex-security@b46717e825c91fe01a350f496c3f6e4b6acfa457 # action-v0.5.0\n```\n\nFor a new workflow, follow the [setup guide and examples](https://github.com/openai/codex-security/blob/action-v0.5.0/github-action/README.md), including the Linux x64 runner, sandbox, and authentication setup.\n\n## Upgrade notes\n\n- Deep Scan continues to use the Action's `max-time-hours` input. The CLI's new `--max-time` option uses minutes; it is not an Action input.\n\n- Upgrading from `action-v0.3.0` also includes the [0.4.0 CLI changes](https://github.com/openai/codex-security/releases/tag/npm-v0.4.0). Review those notes and the [0.5.0 upgrade guidance](https://github.com/openai/codex-security/releases/tag/npm-v0.5.0#upgrade-notes) if you maintain custom CLI or plugin workflows.\n\n## Release assets\n\n- [action-release-manifest.json](https://github.com/openai/codex-security/releases/download/action-v0.5.0/action-release-manifest.json) records the CLI version and integrity, source and Action commits, and bundle hashes.\n\n- [action-sbom.cdx.json](https://github.com/openai/codex-security/releases/download/action-v0.5.0/action-sbom.cdx.json) contains the Action's CycloneDX software bill of materials.\n",
+          "full_text_sha256": "022cc7f0ae39732840c0a87893fd0c707704dde384ed8ac7a7fd44ea37a8db3a"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-f88d04bf70cd2d0c312c1c5caa491e08943e5eb7d7d13bcfda0480ec529c15f9",
+          "quote": "**Investigation budgets.** Set an investigation allowance with `codex-security scan . --max-time 15`, SDK `maxTimeMinutes`, or project setting `scan.max_time_minutes`."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-795c6a0c11ffc751a17e83b081f063996ab49d2b36989d4a95db48c8b0d5f2ec",
+          "quote": "The GitHub Action adds a `provider` input for Amazon Bedrock, OpenRouter, and Fireworks alongside the default OpenAI provider; non-OpenAI providers require an explicit model and the selected provider's credentials."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-b508acdacc4a70fece80c366ae2bbe411b9fb6d2bcfacfd9ec776fba6b252b2e",
+          "quote": "Scans support Cheaper Inference through `--provider cheaperinference`, an explicit model, and `CHEAPER_INFERENCE_API_KEY`."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-a125347fa07431651a3df5317bd99c0843333a2bbbcedd18630636e44ee00a02",
+          "quote": "Hosts can validate findings against source with `codex-security validate --records` and `validateRecords()`, or classify canonical reports against a supplied severity rubric with `codex-security classify-severity --records` and `classifySeverityRecords()`."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-b795fdda54880b4fda0a1a639af1d3e3d527f244ea2ec7b058414c5cc1d87d13",
+          "quote": "Deep Scan's default and maximum discovery duration remain 5760 minutes (96 hours)."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-251f934e50ccc6aa8b98f862dd6305f27aa4f46d45e5deaa23c6b6bc5a800fa8",
+          "quote": "The plugin's `scripts/config_preflight.py` helper and `preflight/capability-profiles.toml` registry are removed."
+        },
+        {
+          "source_id": "ece51887-eba7-4fde-8af7-31a45a6e7ecd",
+          "evidence_id": "ev-eb52d2825b8fb5061cee3468d67af819d8ad15524ab93e64d7ea9c42d6b9ce81",
+          "quote": "The Action supports GitHub Enterprise Cloud on `*.ghe.com`, including HTTPS and SSH checkouts. GitHub Enterprise Server remains unsupported."
+        },
+        {
+          "source_id": "7caeeef2-d4f0-4c28-a3d1-d20921a85391",
+          "evidence_id": "ev-6b36a0346197d62dfba4b9129b38e137de6c7dd09860c182c4acfd49e4872ab3",
+          "quote": "Usage reporting distinguishes recorded tokens from missing worker receipts or unfinished turns. Partial totals display as \"at least X tokens; some usage unavailable.\""
+        }
+      ]
+    },
+    {
+      "signal_id": "S0015",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-09-05T00:00:00+00:00",
+      "event_date": "2026-09-05",
+      "finding_id": "ins_784e1333b93b492f",
+      "story_id": "sto_57a4a9c29c6e4ca5",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T18:15:19.386925+00:00",
+      "finding_available_at": "2026-09-05T00:00:00+00:00",
+      "claim": "A Hugging Face paper introduces Cadence, an error-bounded lossy compressor for numeric time series that pairs Google's 330M-parameter TimesFM-3 foundation model with an adaptive arithmetic coder, gaining 13.3% over the best of six classical predictors on 49 EIA-930 demand series and 28.3% on 50 MTA ridership series.",
+      "sources": [
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "title": "Cadence: Error-Bounded Lossy Compression of Demand Time Series with a Time-Series Foundation Model",
+          "url": "https://huggingface.co/papers/2609.06008",
+          "published_at": "2026-09-05T00:00:00+00:00",
+          "fetched_at": "2026-11-19T18:23:58.466888+00:00",
+          "snapshot_observed_at": "2026-11-28T11:06:12.670307+00:00",
+          "source_revision": "snapshot_93f1f0edc11e40c2",
+          "content_hash": "1fda3728dd325c20a71910f28f1043f103e521724e2b599da61b1267117bf44d",
+          "full_text": "We present Cadence, an error-bounded lossy compressor for numeric time series pairing a 330M-parameter time-series foundation model (Google TimesFM-3) with an adaptive arithmetic coder, guaranteeing |x_t-x_t|le\u03c4 on every sample. One negative result constrains the design space: for lossless coding a foundation model is worth nothing, because bits saved are logarithmic in predictor accuracy, \u0394b=log_2(MAE_{old}/MAE_{new}). So the 1.51times advantage TimesFM-3 holds over a 32-tap linear predictor buys 0.60 bits of 20.28, a median gain of +0.03%. Error-bounded coding escapes this at one point: once a forecast lands inside the band the residual index is zero and the sample nearly free. Cadence contributes: (1) an adaptive range coder with context-modelled binarization, beating xz/zstd on real indices by 9.7% (15/15) and reversing a finding from a general-purpose back end; (2) a determinism result -- predictions are not bit-identical across batch sizes, and no PyTorch configuration repairs this, forcing group size and execution device into the container format; and (3) domain localization on corpora postdating any plausible training cutoff.\n  On 49 EIA-930 balancing-authority demand series (2026) Cadence gains 13.3% over the best of six classical predictors, and 28.3% on 50 MTA ridership series (2026): 21.4% median over 297 series-tolerance pairs, winning all 297. Against downsampling, what time-series databases deploy for retention, its guaranteed worst-case error is 28--56times tighter at equal size. End-to-end, once the context bootstrap is paid for, gains run from 6.8% at six months of hourly data to 15.1% asymptotically. Attempting to falsify the domain claim on SDRBench, theory predicts failure and delivers: -0.8% median, 0 of 27 pairs gaining. Three further negative results and eight retracted claims are reported in full.",
+          "full_text_sha256": "770b6cad89937f0c8a4eb0073930b59d6464611ff50f84c8ff026ff1fa9600d7"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-5cd1f465d76512b9aee4b4cc9e84628f4aef1cd4940fbf22b2512e229fd7b2c6",
+          "quote": "We present Cadence, an error-bounded lossy compressor for numeric time series pairing a 330M-parameter time-series foundation model (Google TimesFM-3) with an adaptive arithmetic coder, guaranteeing |x_t-x_t|le\u03c4 on every sample."
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-b1f773623ebab90cfe391b76182d768e24fa1818c64bab1c493af59ff070aa51",
+          "quote": "for lossless coding a foundation model is worth nothing, because bits saved are logarithmic in predictor accuracy, \u0394b=log_2(MAE_{old}/MAE_{new})"
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-135ef895ccb2ba4e8adec495dd726dc702ec6e78fa338544fd5c7681ca21d55a",
+          "quote": "So the 1.51times advantage TimesFM-3 holds over a 32-tap linear predictor buys 0.60 bits of 20.28, a median gain of +0.03%."
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-00ae2e263504a257e149a9cf140c21610869c0cbb95988ce86c3909923a1fe64",
+          "quote": "an adaptive range coder with context-modelled binarization, beating xz/zstd on real indices by 9.7% (15/15)"
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-52137e265783c31d7cf27ef73a1c7dd749af78d75bf56f08aedcb18c3bf76f01",
+          "quote": "On 49 EIA-930 balancing-authority demand series (2026) Cadence gains 13.3% over the best of six classical predictors, and 28.3% on 50 MTA ridership series (2026)"
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-ce53480c252b80598e0011c962296ae9e83324f5eff8af228fa8cb857af44e47",
+          "quote": "Against downsampling, what time-series databases deploy for retention, its guaranteed worst-case error is 28--56times tighter at equal size."
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-f40d7e2ce8f28826e9344f2b6e7f8649e338d9a39ede518f00d56b49853cbc98",
+          "quote": "End-to-end, once the context bootstrap is paid for, gains run from 6.8% at six months of hourly data to 15.1% asymptotically."
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-5041332ecd4f5156ea616f648d4a7db56f63a319eb54905d34bf9607822b3a5f",
+          "quote": "Attempting to falsify the domain claim on SDRBench, theory predicts failure and delivers: -0.8% median, 0 of 27 pairs gaining."
+        },
+        {
+          "source_id": "bc080050-c586-4a77-827e-951372d8cb1b",
+          "evidence_id": "ev-5f7cd49d3b0d7269399a485c7e2351d70a870293e652e51a9032f94518f7f57b",
+          "quote": "predictions are not bit-identical across batch sizes, and no PyTorch configuration repairs this, forcing group size and execution device into the container format"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0016",
+      "ticker": "META",
+      "matched_mentions": [
+        "Meta"
+      ],
+      "event_time": "2026-11-11T23:57:30+00:00",
+      "event_date": "2026-11-11",
+      "finding_id": "ins_a49c709dd49b41ea",
+      "story_id": "sto_0ae1f43ea1824478",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T22:49:10.246954+00:00",
+      "finding_available_at": "2026-11-11T23:57:30+00:00",
+      "claim": "Meta AI's research arm (facebookresearch) published an official open-source implementation of ForeSpark, a method for joint draft and verification budget scheduling in parallel speculative decoding.",
+      "sources": [
+        {
+          "source_id": "04ab95b8-e3bc-43fa-b1ae-0c4c593d196c",
+          "title": "facebookresearch/ForeSpark",
+          "url": "https://github.com/facebookresearch/ForeSpark",
+          "published_at": "2026-11-11T23:57:30+00:00",
+          "fetched_at": "2026-11-19T18:22:06.825898+00:00",
+          "snapshot_observed_at": "2026-11-28T11:04:26.061231+00:00",
+          "source_revision": "snapshot_61737f63f75c481b",
+          "content_hash": "c33465baadd86a69a81767225d9cdffc22c9687cc022f1ada32357e7816dcea0",
+          "full_text": "Official implementation of \"ForeSpark: Joint Draft and Verification Budget Scheduling for Parallel Speculative Decoding\"",
+          "full_text_sha256": "fcb9af01e8c0f67941755a7e2a4e60414da5d5cbe25c1230afc44d14c4e88fbe"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "04ab95b8-e3bc-43fa-b1ae-0c4c593d196c",
+          "evidence_id": "ev-8c8e0e8d5346051e0fa4177322d8a4a6515161ae756d161f7ff97312a58d6078",
+          "quote": "Official implementation of \"ForeSpark: Joint Draft and Verification Budget Scheduling for Parallel Speculative Decoding\""
+        }
+      ]
+    },
+    {
+      "signal_id": "S0017",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-10-01T11:43:34+00:00",
+      "event_date": "2026-10-01",
+      "finding_id": "ins_f4c194bebd1e4a14",
+      "story_id": "sto_74c53731465e41e5",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T19:46:08.358268+00:00",
+      "finding_available_at": "2026-10-01T11:43:33+00:00",
+      "claim": "Google DeepMind released SynthID Bio, a watermarking method that embeds an imperceptible signature directly into protein sequences without affecting biological function, and is releasing the tools on an open basis for research use.",
+      "sources": [
+        {
+          "source_id": "533adbe7-6a49-40d8-8b95-a113c4f8b192",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2105624656170643854",
+          "published_at": "2026-10-01T11:43:33+00:00",
+          "fetched_at": "2026-11-28T11:07:46.164094+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:46.181499+00:00",
+          "source_revision": "snapshot_3c57a140675d4c8b",
+          "content_hash": "51ac3af55e03c8786ac3d2d4d3c62b7b1064149a908a357a9b2a4876588f6faa",
+          "full_text": "SynthID Bio is our new family of watermarking methods made for AI-generated biological designs.\n\nIn a world first, we can now embed an imperceptible signature directly into protein sequences without affecting their biological function. \ud83e\uddf5 https://t.co/R2bM7Jn5Qu",
+          "full_text_sha256": "84b7b38dd1cd6de6c652e16672bb0ab18d61f68c113ae3ceed982405f3f2d2e0"
+        },
+        {
+          "source_id": "be5bbe54-5d2f-4328-9fc4-854d642d64d9",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2105624658951176323",
+          "published_at": "2026-10-01T11:43:33+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.169455+00:00",
+          "source_revision": "snapshot_2af092f1795a4cbd",
+          "content_hash": "dea0ce8edbba129de7a9b77d8c4ddbaaefffac3a0a703ca6ba968b23f7152684",
+          "full_text": "Acting like a digital ID card, the watermark can help DNA labs verify synthetic proteins and keep sequence databases accurate.\n\nAs these requests increasingly scale, verifying if designs come from AI with built-in safeguards will help labs automate and strengthen biosecurity. \ud83d\udee1\ufe0f https://t.co/nvNRT7RQ2n",
+          "full_text_sha256": "4db2e6f2aaedd7795b295156689748c620efd188d76eae3823a64a257600b885"
+        },
+        {
+          "source_id": "cd46ac95-c407-46df-8c2b-6afcdcaa701c",
+          "title": null,
+          "url": "https://x.com/googledeepmind/status/2105624661912392028",
+          "published_at": "2026-10-01T11:43:34+00:00",
+          "fetched_at": "2026-11-28T11:07:44.064874+00:00",
+          "snapshot_observed_at": "2026-11-28T11:07:44.155940+00:00",
+          "source_revision": "snapshot_488c62d0831f4e5d",
+          "content_hash": "9993e518b65c4e88c1c872cb93c22f704999419faaf6696deaddcbf07c2a435f",
+          "full_text": "As AI accelerates scientific discovery, we\u2019re helping researchers keep pace by quickly authenticating if biological designs are created with built-in safeguards, without stalling crucial work. \ud83d\udd2c\n\nWe\u2019re releasing these tools on an open basis for research use to strengthen https://t.co/CHf2nblhWu",
+          "full_text_sha256": "1a4739819de5ce95427fd8c71b9c5b407199ea738b0c78e97857195f8bad7ec2"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "533adbe7-6a49-40d8-8b95-a113c4f8b192",
+          "evidence_id": "ev-0d207c3b5b67adb48a6e18bfd7b46e7ad20f6a532c4310afcc3a715a8274bfa2",
+          "quote": "SynthID Bio is our new family of watermarking methods made for AI-generated biological designs."
+        },
+        {
+          "source_id": "533adbe7-6a49-40d8-8b95-a113c4f8b192",
+          "evidence_id": "ev-45ffa44e773d7f39156fa3f09b3bbb33b5ca93abca5e4ca6cce7bb833c5ca691",
+          "quote": "In a world first, we can now embed an imperceptible signature directly into protein sequences without affecting their biological function."
+        },
+        {
+          "source_id": "be5bbe54-5d2f-4328-9fc4-854d642d64d9",
+          "evidence_id": "ev-347ffd867f6e550d797ed64a9fd16e8c54931a8986cbb6ee41b4b9ac03e54d74",
+          "quote": "Acting like a digital ID card, the watermark can help DNA labs verify synthetic proteins and keep sequence databases accurate."
+        },
+        {
+          "source_id": "be5bbe54-5d2f-4328-9fc4-854d642d64d9",
+          "evidence_id": "ev-73ac6ef4aea6ff25c9a50335ea78d3a7ce0dc7600a1632fc139d92e09a918361",
+          "quote": "As these requests increasingly scale, verifying if designs come from AI with built-in safeguards will help labs automate and strengthen biosecurity."
+        },
+        {
+          "source_id": "cd46ac95-c407-46df-8c2b-6afcdcaa701c",
+          "evidence_id": "ev-2d0ff1898f1b04b85280b482766c824c92a0598fc716c8ef44fbba8d7c5df4a2",
+          "quote": "We\u2019re releasing these tools on an open basis for research use to strengthen"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0018",
+      "ticker": "AMZN",
+      "matched_mentions": [
+        "Amazon"
+      ],
+      "event_time": "2026-11-23T21:34:41+00:00",
+      "event_date": "2026-11-23",
+      "finding_id": "ins_21a5fe60bc38446b",
+      "story_id": "sto_26b95b94ee8c4e3c",
+      "revision": 1,
+      "finding_created_at": "2026-11-29T03:34:06.535896+00:00",
+      "finding_available_at": "2026-11-23T21:34:41+00:00",
+      "claim": "Anthropic shipped Claude Code v2.1.331, adding Code Mode support across Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS, plus OpenTelemetry gen_ai usage attributes on request trace spans.",
+      "sources": [
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "title": "anthropics/claude-code v2.1.331",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "published_at": "2026-11-23T21:34:41+00:00",
+          "fetched_at": "2026-11-28T11:03:48.997205+00:00",
+          "snapshot_observed_at": "2026-11-28T11:03:49.091188+00:00",
+          "source_revision": "snapshot_c6edc82b65474f94",
+          "content_hash": "67407e57363ded26ead590f3263c7bbb7552af46cd1b4589f957c347075f9bc0",
+          "full_text": "## What's changed\n\n- Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS\n- Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)\n- Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested\n- Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit\n- Added `CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION` to ask for uncompressed model responses behind a proxy that cuts compressed ones off; not advised yet for self-hosted runners or Remote Control\n- Added `CLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAME=1` for Claude apps gateways: with `oidc.use_proxy: true`, sign-in requests hand the proxy an `https` IdP's hostname even with `NO_PROXY` set\n- Added `gen_ai.usage.*`, `gen_ai.response.model` and `gen_ai.operation.name` to `claude_code.llm_request` trace spans; `gen_ai.usage.input_tokens` includes prompt cache tokens\n- Added `optionalDependencies` to plugin manifests: plugins that install with the plugin listing them and can be disabled or uninstalled on their own\n- Fixed MCP tool calls hanging for up to 30 minutes on some malformed replies from a local or WebSocket server\n- Fixed PushNotification telling a headless run, such as a scheduled one, that the terminal was active in its first minute, instead of saying whether a mobile push was requested\n- Fixed `/install-github-app` skipping the repository step after setup warnings when no repository was found, and Esc not going back from its workflow list and sign-in steps\n- Fixed one-line tool results cut with no ellipsis in narrow windows, Markdown stars in the Auto mode tab of /permissions, and a hook's reason to stop a forked skill showing twice\n- Fixed `/diff` hiding its key hints and not selecting files in windows of 24 to 26 rows, and leaving out files added with `git add -N` in a repository with no commits\n- Fixed the first-run theme list showing too few themes in short windows, and /usage and other tall screens coming out garbled there\n- Fixed `/bug` in fullscreen hiding its Yes and No answers behind a long report, and Yes staying out of view in very short windows\n- Fixed /compact and auto-compact sometimes losing part of the conversation summary when the summary quoted certain XML tags\n- Fixed Claude not being told when permission rules on the Agent tool dropped its queued message to a subagent that had already ended\n- Fixed a Remote Control message sometimes showing above the reply that was finishing when it was sent\n- Fixed Stop hooks that read the transcript missing the last reply in Claude Desktop; SubagentStop hooks now wait for it too\n- Fixed turns and subagents failing in cloud sessions, or timing out on long replies elsewhere, when a reply went silent while Claude was still thinking; Claude Code now tries the request once more\n- Fixed Esc and Stop waiting about a minute or more when the contents of a cloud or network file that Claude is reading stall\n- Fixed Code Mode sessions resumed with `--resume` or `--continue` in another permission mode losing thinking and the prompt cache; one begun in a mode that asks keeps that mode's limits on scripts\n- Fixed Code Mode sending a request about every second when a `!` or slash command was typed while a script was running\n- Fixed an interrupted or failed plugin update leaving a partial plugin folder that later loaded with skills or other components missing (anthropics/claude-code#102186)\n- Windows: Fixed file writes on FAT32 and exFAT drives asking for permission every time in some plugin sessions\n- Fixed Claude failing to read a notebook that has a null output or an error output with no traceback\n- Fixed a rewind deleting files after a restore had failed\n- Fixed auto mode sometimes refusing Claude's call to stop a /loop, which left the next wake-up to fire\n- Fixed a Workflow agent's background shells and MCP servers sometimes being left running after it handed back its report\n- Windows: Fixed `/desktop` downloading the older Claude Desktop installer, and asking for an update when an older install's folder was left behind\n- Fixed `claude plugin install`, `marketplace add` and similar commands hanging with no output when managed settings needed an approval that could not be asked for\n- Fixed a permission rule on a subagent's model, such as `Agent(model:*)`, blocking Claude's follow-up message to a subagent started on this version with no model named\n- Fixed PermissionRequest hooks not saving `Skill(name:*)` allow rules outside local settings\n- Fixed \"Ask your admin\" asking to raise your own limit when your team's pooled group budget blocked you, and saying \"Request sent\" when an admin had approved your request in the last few minutes\n- Fixed Code Mode losing the middle of a long script output; Claude now gets a path to the uncut text (anthropics/claude-code#111373)\n- Fixed hold-to-talk dictation stopping early and losing words when Claude Code was busy\n- Fixed Code Mode with `--bare` not telling Claude what its scripts can call\n- Fixed a crash when a custom API endpoint returned a tool call with no tool name; the call now fails with an error and the session continues\n- Windows: Fixed a possible crash when the machine is almost out of memory\n- Fixed the CLI freezing on some replies, and quoted text sometimes going missing or showing twice\n- Windows: Fixed Claude Code refusing to start when managed settings in the registry contain non-ASCII characters such as Japanese (anthropics/claude-code#93280)\n- Windows: Fixed Remote Control clients showing no steps for a new subagent\n- Fixed @-mentions written as `@file#10-12` attaching the whole file instead of those lines\n- Fixed Claude misreading a pasted artifact invitation link; it now asks you to accept the invitation and paste the artifact's own link\n- Fixed sandboxed Bash commands sometimes failing to start on a full temp disk, for sandboxes whose file rules keep commands out of the temp directory\n- Improved typing speed in screen reader mode, most of all in long sessions\n- Improved start-up time: a session started soon after another no longer waits for the model list, and one outside a git repository without `.claude/settings.local.json` no longer waits on git\n- Windows: Improved the speed of the first Bash command in a session on machines with no custom shell start-up files\n- Improved the plugin auto-update notice to name plugins it newly installs as dependencies, separately from updated plugins\n- Improved Code Mode tool search to show more of an MCP tool's description, with its limits, formats and defaults\n- Improved the Console sign-in link shown by /login and `claude auth login --console`: it is now much shorter\n- Improved Claude's list of your artifacts: it now marks web pages, so Claude is less likely to try opening one with the Claude Docs connector\n- Improved the folder trust prompts in short terminals: fullscreen `/cd` and `/add-dir` show their choices in fewer rows, and the prompt at launch keeps the folder path in view when it has many warnings\n- Changed the questions for stopping auto-connect in `/ide` and for `/clear`, `/compact` or `/rewind` in a subagent's view to list Yes first; they still start on No, so Down then Enter now answers No\n- Changed what a `PermissionDenied` hook's `retry: true` tells Claude: make the refused call again only if you asked for that call\n- Changed in a future release, on or after November 30, 2026: plugin marketplaces in managed `extraKnownMarketplaces` will auto-update by default. To opt one out, set `\"autoUpdate\": false` on its entry\n- Windows: Changed start-up with managed settings in the registry: check them before upgrading, as an `HKLM` policy outranks `managed-settings.json` and a broken value can stop the start\n- [VSCode] Added a warning and a link to the revoke page when you log out and the request to revoke your claude.ai login isn't confirmed\n- [VSCode] Added a notice before sending a very large selection or attached text file, and advice under \"Prompt is too long\" that names the large part and what to do next\n- [VSCode] Added \"Add Cell to Chat\" to the notebook cell menu, which attaches a cell with its outputs or error\n- [VSCode] Added \"Fix with Claude Code\" as a quick fix for errors and warnings and to failed tests in the test peek and the Test Results view, which puts the problem into the chat box\n- [VSCode] Added \"Add to Chat\" to the right-click menu of changed files in the Source Control view\n- [VSCode] Added \"Resolve Merge Conflicts\" to the editor title of a file with merge conflicts and to the Merge Changes group in Source Control\n- [VSCode] Fixed raw tags for selected code under a reworded prompt, the mode button flashing Manual, the slash menu hiding its highlighted row, a broken sign-in image, and a blinking Accept/Reject bar\n- [VSCode] Fixed a forked conversation overwriting the original conversation's plan file; a fork or rewind that can't copy the plan now shows a warning\n- [VSCode] Fixed voice dictation saying no speech was recognized when its connection closed or never opened; it now says the connection was lost or couldn't connect\n- [VSCode] Fixed an unsent side question being lost when its panel closes\n- [VSCode] Fixed Escape stopping Claude after renaming a session, and typing going nowhere after closing the session history with Escape\n- [VSCode] Fixed Rename, Mark as Unread and Add to Group saying \"still connecting\" on a tab that resumed a session from its history\n- [VSCode] Fixed wide tables and long paths cut off, long errors hiding their close button, errors out of view in the Add MCP server form and Chrome dialog, and plugin pictures ignoring the editor theme\n- [VSCode] Fixed later prompts and the message box covering the Rewind code dialog, and focus jumping from \"Never mind\" to \"Rewind\" when it finishes checking files\n- [VSCode] Fixed the command menu keeping an earlier match highlighted while you type more in its filter, so Enter could run the wrong row\n- [VSCode] Fixed the @ menu showing \"No files found\" before its first search results arrived, or when it couldn't search all files of a very large workspace, which it now says\n- [VSCode] Fixed Escape stopping Claude at a Remove or Delete confirmation in MCP, Hooks and Memory dialogs, on a side question panel's button or link, and on the Bookmarks button with its panel open\n- [VSCode] Fixed empty boxes showing instead of the + and \u2212 signs in diffs (anthropics/claude-code#73069)\n- [VSCode] Fixed the chat no longer following Claude's reply after the panel was resized, or hidden and shown again\n- [VSCode] Fixed a chat left in bypass permissions mode reopening in Auto mode instead of your initial permission mode when settings disable bypass\n- [VSCode] Fixed the chat panel freezing on some CSS code blocks and diffs\n- [VSCode] Fixed the context usage indicator disappearing after an API error, \"Prompt is too long\", or a slash command\n- [VSCode] Fixed a message queued behind a queued /clear being lost\n- [VSCode] Fixed Manage Plugins losing its search box or showing no message when a search has no match, and not saying that the list of available plugins failed to load\n- [VSCode] Fixed proposed changes to notebooks and files with a custom editor opening in a tab with no Accept or Reject that stayed open after the answer\n- [VSCode] Fixed the spend limit message telling Team and Enterprise members to run `/usage-credits`, which can't send a request to their admin from the panel\n- [VSCode] Fixed a written message being wiped by Tab on a command in the \"/\" button's menu or by a click on an onboarding suggestion\n- [VSCode] Fixed Claude continuing to edit files after you rewind code while it is working\n- [VSCode] Fixed typed text being lost after /tasks, /copy, /export, a skipped /feedback, or /plan while already in plan mode\n- [VSCode] Fixed the question card dropping a typed \"Other\" answer on Ctrl/Cmd+Enter, and sending the word \"Other\" when nothing was typed\n- [VSCode] Fixed the panel showing \"Something went wrong\" for a conversation in which a gateway sent a tool call with no name\n- [VSCode] Fixed unsaved changes being missed, and Claude's edit being overwritten by the next save, in a folder opened through a symlink\n- [VSCode] Fixed @-mentions attaching nothing, or another file of the same name, after Claude changed folders with `cd`\n- [VSCode] Fixed the arrow keys replacing typed text with an old prompt while selecting, and dropping edits to a recalled prompt\n- [VSCode] Fixed an @-mention added while a permission prompt was open being lost\n- [VSCode] Fixed shortcuts such as Ctrl+1, Alt+1 or Ctrl+Space answering an open dialog, which could restore files in the rewind confirmation or switch the git branch\n- [VSCode] Fixed prompts that start with a file path or code comment being sent without the selected code and having no fork or rewind menu\n- [VSCode] Fixed file links in the chat ignoring your editor associations for files in the workspace, except notebooks (anthropics/claude-code#81482)\n- [VSCode] Fixed selected lines staying attached to your next message after their file's tab was closed\n- [VSCode] Fixed new sessions starting in Edit automatically after pressing Shift+Tab through it to reach Plan mode\n- [VSCode] Fixed an edited command on the permission prompt running without the line breaks that were typed or pasted into it\n- [VSCode] Fixed a newly opened Claude tab not focusing its message box, or taking the keyboard late from the terminal or command palette and sending the typed text as a prompt\n- [VSCode] Fixed Alt+K line ranges such as `@app.ts#5-10` sending the whole file, or its first 2,000 lines, instead of the selected lines\n- [VSCode] Fixed diff tabs opening out of order when several subagents wait for approval, and a later edit to the same file cancelling an earlier one\n- [VSCode] Fixed Enter rewriting a message or running a menu action when a `/word` such as the path `/api` stands beside other text, and running a typed slash command without its arguments\n- [VSCode] Fixed Electron apps and extension tests failing to start from Claude, a hook or an MCP server; a wrapper, hook or server that runs VS Code as Node must now set `ELECTRON_RUN_AS_NODE=1`\n- [VSCode] Fixed Claude not being told when you reject part of a proposed edit or change it in the diff view before accepting\n- [VSCode] Fixed Escape on a permission prompt sending a half-typed instruction to Claude instead of cancelling\n- [VSCode] Fixed Ctrl+J and Ctrl+O in the chat also opening VS Code's terminal or Open File dialog on Windows and Linux\n- [VSCode] Fixed the @ menu inserting the wrong file on a quick Tab or Enter, and Enter not sending a prompt that ends in an @word with no matching file\n- [VSCode] Fixed new Claude tabs staying blank and the side bar failing to load after closing a tab while Claude was still starting\n- [VSCode] Fixed a quick double click in the panel pressing a button or row that appeared after the first click, or starting a second compaction from the context usage circle\n- [VSCode] Fixed switching models failing with \"Settings file is not valid JSON\" when settings.json is empty or starts with a byte order mark\n- [VSCode] Fixed memory growing with each fork or rewind of a long conversation until the window was reloaded\n- [VSCode] Fixed plan comments not showing on the plan approval card in Focus view\n- [VSCode] Fixed file links without a line number moving the cursor of an open file to line 1\n- [VSCode] Fixed a missing notification when a conversation running behind another one in the same panel needs a permission or an answer\n- [VSCode] Fixed Manage Plugins not loading when Claude Code is slow to start or fails to start, so a plugin that blocks startup can be turned off\n- [VSCode] Fixed proposed diffs showing and saving garbled non-ASCII text when `files.encoding` is not UTF-8\n- [VSCode] Fixed approved edits and writes saving right-to-left marks as literal `\\u200F` escapes on lines with Hebrew, Arabic or Persian text\n- [VSCode] Fixed a model pick being ignored for the next message when Claude's process had ended or was still starting\n- [VSCode] Fixed Rewind showing \"No active session\" after Claude's process had ended\n- [VSCode] Fixed typing @ leaving a helper process running per tab when no browser is connected, except when Claude in Chrome's service can't be reached\n- [VSCode] Fixed the session list opening every transcript at once, which stalled the editor's extensions and could leave sessions out in projects with many sessions\n- [VSCode] Improved the time to the first reply in a new folder when the Python extension is installed and the folder has no Python\n- [VSCode] Improved the sign-in screen to say when it opened because a request was refused\n- [VSCode] Improved the speed of opening, restoring and switching back to long conversations, most of all with many file edits or where git is slow\n- [VSCode] Improved responsiveness in long chats: smooth typing and large file writes while a reply streams, faster permission prompts, and far less freezing on send with accessibility support on\n- [VSCode] Improved startup and memory use: the panel and new chat tabs open faster, a first message in a new tab is answered sooner, and on Pro and Max plans the folder trust dialog comes up sooner\n- [VSCode] Improved speed in remote windows (SSH, WSL, containers): the panel starts, replies appear and sessions reopen faster\n- [VSCode] Improved the time to a response for the first message after a chat has been idle for a few minutes on a machine that is low on memory\n- [VSCode] Improved how fast chats start, open from history and come back after a restart on slow or antivirus-scanned disks\n- [VSCode] Improved how fast diffs appear in reopened conversations, and removed diff menu entries that did not work\n- [VSCode] Improved the @ file menu to list the files of open editor tabs first, the most recently used on top\n- [VSCode] Changed saving a proposed diff to accept it only after you click or type in its proposed (right) side; a notification says when a save is refused or a close with Save applies nothing\n- [VSCode] Changed diffs from a terminal session to open without moving keyboard focus, and beside a file with unsaved changes; to answer, click Accept or use the terminal\n- [VSCode] Changed permission cards to show only Yes and No when `allowManagedPermissionRulesOnly` is set and the card would offer an allow rule; key 2 on those cards now answers No\n- [VSCode] Changed a Claude tab to ignore Enter and show a notice when its Find box has lost the keyboard\n",
+          "full_text_sha256": "3c23599f902e2525b29de554aeda7528684f20fd095cbbada5b60b18265d6c60"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-e0e1cb17fb94da226382b100f9ff72cf1a7ed3e6a8b39a14f574484ccdd2bde8",
+          "quote": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-cddaa71d840fcdf9f3ddd3e2c5d3bddb805a53207a44e2a37df2abc41c5d2583",
+          "quote": "Added `gen_ai.usage.*`, `gen_ai.response.model` and `gen_ai.operation.name` to `claude_code.llm_request` trace spans; `gen_ai.usage.input_tokens` includes prompt cache tokens"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-4b7876e6592dde21e73f6355a46e03f3fd03bd1cd8a11e8b6265427289ef1a7f",
+          "quote": "Added `CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION` to ask for uncompressed model responses behind a proxy that cuts compressed ones off; not advised yet for self-hosted runners or Remote Control"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-f17912806c0f7659b5a0c9788133d0941ed773cf252d8487f532752b3bcedcca",
+          "quote": "Fixed MCP tool calls hanging for up to 30 minutes on some malformed replies from a local or WebSocket server"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-41774b13a457a8e3c7f37ccbe4ccd6278df7dd57a7c3105d5ea6f38c6930b47c",
+          "quote": "Added `optionalDependencies` to plugin manifests: plugins that install with the plugin listing them and can be disabled or uninstalled on their own"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-94bfa1852b48db92c11558363a901e63e7825379165e64a15e224aa8b6b871a0",
+          "quote": "Changed in a future release, on or after November 30, 2026: plugin marketplaces in managed `extraKnownMarketplaces` will auto-update by default. To opt one out, set `\"autoUpdate\": false` on its entry"
+        },
+        {
+          "source_id": "6ab2ea67-0c0d-499c-b5e0-308418445669",
+          "evidence_id": "ev-80f044d3086d0359d1a7f488719858cd6678ca5abd01ec216094fb526a8e46d6",
+          "quote": "Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0019",
+      "ticker": "GOOGL",
+      "matched_mentions": [
+        "Google"
+      ],
+      "event_time": "2026-10-24T13:32:05+00:00",
+      "event_date": "2026-10-24",
+      "finding_id": "ins_e631c73a81ee42d9",
+      "story_id": "sto_5ec7cd02a8ee42c8",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T21:33:30.415461+00:00",
+      "finding_available_at": "2026-10-24T13:32:05+00:00",
+      "claim": "A Google DeepMind repository named DetectorScope is described as intended for building AI text detectors whose decisions are mechanistically grounded and human-auditable, with an association to EMNLP 2026.",
+      "sources": [
+        {
+          "source_id": "429d0d7f-3fad-4459-b28b-3ed9ea07997b",
+          "title": "google-deepmind/detectorscope",
+          "url": "https://github.com/google-deepmind/detectorscope",
+          "published_at": "2026-10-24T13:32:05+00:00",
+          "fetched_at": "2026-11-19T18:24:52.444825+00:00",
+          "snapshot_observed_at": "2026-11-28T11:04:10.795536+00:00",
+          "source_revision": "snapshot_75c78c0a0df14ff6",
+          "content_hash": "85de5bee575c4a4aa2ba9b4d86958cf55b583baea88aa56e6016834e706254b9",
+          "full_text": "Build AI text detectors whose decisions are mechanistically grounded and human-auditable (EMNLP 2026)",
+          "full_text_sha256": "81d372a117610ab2b56e65dc8e116f942e9ad9146311ba89aa4d623aa837cfa4"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "429d0d7f-3fad-4459-b28b-3ed9ea07997b",
+          "evidence_id": "ev-2fdfbe6e7f206ead1573964cf31b81289b3d88c44527873607bb9a691bd68dce",
+          "quote": "Build AI text detectors whose decisions are mechanistically grounded and human-auditable (EMNLP 2026)"
+        }
+      ]
+    },
+    {
+      "signal_id": "S0020",
+      "ticker": "META",
+      "matched_mentions": [
+        "Meta"
+      ],
+      "event_time": "2026-09-13T02:58:10+00:00",
+      "event_date": "2026-09-13",
+      "finding_id": "ins_7ac5e2e834504979",
+      "story_id": "sto_98170aa8054f4676",
+      "revision": 1,
+      "finding_created_at": "2026-11-28T19:01:29.566316+00:00",
+      "finding_available_at": "2026-09-13T02:58:10+00:00",
+      "claim": "A Meta FAIR repository describes HEAR (Human-recorded Evaluation of Audio-LLM bias by Real speakers) as a large-scale, ecologically valid benchmark comprising real human audio samples from demographically diverse participants.",
+      "sources": [
+        {
+          "source_id": "4ae37050-0834-4be5-8f3e-eff641af21b1",
+          "title": "facebookresearch/hear_voice_bias_benchmark",
+          "url": "https://github.com/facebookresearch/hear_voice_bias_benchmark",
+          "published_at": "2026-09-13T02:58:10+00:00",
+          "fetched_at": "2026-11-19T18:22:06.825898+00:00",
+          "snapshot_observed_at": "2026-11-28T11:04:26.424846+00:00",
+          "source_revision": "snapshot_d08d425f050b4926",
+          "content_hash": "ad064fe1b805fe6799324a32b96136724172e864ba178136ff1c2dd95b24f250",
+          "full_text": "HEAR (Human-recorded Evaluation of Audio-LLM bias by Real speakers), a large-scale, ecologically valid benchmark comprising real human audio samples from demographically diverse participants. ",
+          "full_text_sha256": "fa7082fb66fdc8f4acdac1e52694dc0a7672e27a697df0581c771636fc45b814"
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "4ae37050-0834-4be5-8f3e-eff641af21b1",
+          "evidence_id": "ev-a2c19e33cf7fb51ac99445ebf139278bc2c3e3d01534f2921d6c8861089e320f",
+          "quote": "HEAR (Human-recorded Evaluation of Audio-LLM bias by Real speakers), a large-scale, ecologically valid benchmark comprising real human audio samples from demographically diverse participants."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Retrospective input selection from the frozen latest accepted historical cohort, not first-published or contemporaneously generated signals.",
+    "All retained insights were generated after historical event dates; sources were captured later and can contain later edits.",
+    "Ticker retrieval uses explicit text aliases only; semantic issuer relevance and direction belong to the independent LLM.",
+    "Aliases can be ambiguous and require abstention; no OpenAI-to-Microsoft or other unstated economic-exposure inference.",
+    "The universe and sample are fixed before price inspection, but the chosen universe and surviving accepted research may introduce selection and survivorship biases.",
+    "One issuer/event-day representative does not remove cross-day or cross-issuer event dependence."
+  ]
+}

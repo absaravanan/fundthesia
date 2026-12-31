@@ -1,0 +1,54 @@
+{
+  "schema": "investment-directory-compatibility/v1",
+  "status": "passed_local_api_and_browser",
+  "verified_at": "2026-11-17T12:50:15.726089+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "sample_workspace": "ws_23b50239a0cd4ad4",
+    "main_workspace": "frontier",
+    "deployment_performed": false
+  },
+  "regression_confirmed_before_change": "Canonical Directory record read succeeded while legacy lab/person API routes returned 404; removed UI routes were identified in App source",
+  "checks": [
+    "scoped and bare legacy aliases preserve record IDs; flat detail and person payloads equal canonical research; collection remains an array; configured KPI/signals/contracts/talent match canonical panels at the same cutoff",
+    "generic configured record works through both old nouns without specialized defaults; missing panels and pre-creation replay fail closed; nonmember cannot enter workspace",
+    "disabling Directory blocks every canonical and legacy read alias through the actual API",
+    "alias capability matching respects path boundaries, workspace prefixes and archived read-only policy; generic settings restored and main configuration unchanged"
+  ],
+  "records": {
+    "legacy_lab": "lab:openai",
+    "legacy_person": "person:alexandr_wang",
+    "generic_sample": "organization:sample_alias_8eda20ed"
+  },
+  "restored_generic_revision": 7,
+  "browser": {
+    "legacy_collection_to_directory": true,
+    "legacy_record_to_same_id": true,
+    "legacy_person_to_same_id": true,
+    "workspace_prefix_preserved": true,
+    "query_and_fragment_preserved": true,
+    "product_directory_navigation_visible": true,
+    "screenshot": "/private/tmp/fundthesia-directory-legacy-link.jpg"
+  },
+  "validation": [
+    "Actual API canonical/alias parity at one cutoff",
+    "Actual disabled-Directory and nonmember denial checks",
+    "Browser redirects and record headings verified",
+    "Production UI build passed",
+    "Targeted Ruff and Python compilation passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Compatibility aliases use configured generic Directory types/panels; legacy URL nouns do not enable domain defaults",
+    "Historical access uses the existing current capability/panel policy",
+    "No complete legacy graph/deep-link inventory or large-Directory performance certification",
+    "No migration or deployment"
+  ],
+  "source_fingerprints": {
+    "ui/src/App.tsx": "2a5eb44cda34500d62f936eb4878e60f19bb62117c573929082e6d1b66a7e0ac",
+    "ui/src/navigation.ts": "30d0ebf864cb9d130132c01e40ddce8f3ff9a775df2a9e80e79f63c97c27e261",
+    "backend/api/intel/directory_compat.py": "bac1ab87845cf505100862eff4cab138e2b41730fa7570822a987d0ef9394903",
+    "backend/api/__init__.py": "b6a0e45f705059d67ad6b3e6b05a79d007f0b538eda3f4ff818b3be3f53ebec5",
+    "backend/services/workspaces/capabilities.py": "bb47e5d04da71c42ee5d2f202cdca687c46167392bd9336069d24cd3236bf7c6"
+  }
+}

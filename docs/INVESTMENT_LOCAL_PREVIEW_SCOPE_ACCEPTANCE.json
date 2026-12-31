@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-17",
+  "scope": "Local unsaved scenario, valuation and report preview state bound to detected authority and replay context",
+  "implementation": [
+    "Shared useAuthorityScopeKey includes historical cutoff, token, workspace/principal, role/read-only, audiences/permissions and configuration revision/catalog hash.",
+    "useApi and the scenario/report contents plus valuation workspace use the same scope identity. A changed identity remounts local preview/editor state; late callbacks target the discarded component.",
+    "Saved record IDs remain URL-owned; accepted history is not rewritten."
+  ],
+  "verification": [
+    "Production TypeScript/Vite build passed.",
+    "Actual isolated rehearsal opened a complete unsaved scenario preview with Save frozen scenario run visible.",
+    "After a DB-asserted temporary Analyst-to-Viewer narrowing, existing polling updated the open page; Exact scenario preview and its Save action disappeared.",
+    "Exact original rehearsal membership restored from retained values.",
+    "Fresh server configuration confirms restored Analyst role after exact DB restoration."
+  ],
+  "limitations": [
+    "Scenario removal verified through browser. Report/valuation wrappers compile but were not each exercised through a role transition in this pass.",
+    "Authority detection uses existing polling/focus behavior; backend requests continue to enforce current permissions.",
+    "Last browser observation preceded the next role-restoration poll and still showed Viewer; no claim that this pass observed restored Analyst controls or a post-restoration preview state."
+  ],
+  "screenshots": [
+    "/private/tmp/fundthesia-preview-authority-cleared.png"
+  ],
+  "unit_tests": false,
+  "saved_financial_result": false,
+  "main_pilot_modified": false
+}

@@ -1,0 +1,426 @@
+{
+  "date": "2026-11-18",
+  "status": "evaluated_with_quality_gaps",
+  "workspace_id": "ws_72496b45594b4099",
+  "source_scope": "Public BIT factsheet and public issuer filings, expressly approved for OpenRouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "cap_eur_minor": 1000,
+  "metadata": {
+    "workspace_id": "ws_72496b45594b4099",
+    "connection_id": "conn_8fb43d8395ce4b92",
+    "source_url": "https://data.sec.gov/submissions/",
+    "config": {
+      "user_agent": "Fundthesia Research <user-supplied contact configured>",
+      "ciks": [
+        "AMZN:1018724",
+        "MSFT:789019",
+        "IREN:1878848"
+      ],
+      "form_types": [
+        "10-Q",
+        "10-K",
+        "8-K",
+        "6-K",
+        "20-F"
+      ],
+      "backfill_days": 60
+    },
+    "model_calls": 0,
+    "scheduled": false,
+    "check": {
+      "ok": true,
+      "message": "Read 2 record(s)"
+    },
+    "first_sync": {
+      "run_id": "5a224885-82e9-4af4-a04f-3854137e631c",
+      "status": "succeeded",
+      "batches": 3,
+      "fetched": 9,
+      "new": 9,
+      "updated": 0,
+      "unchanged": 0,
+      "dead_lettered": 0,
+      "requests": 3,
+      "streams": {
+        "filings": {
+          "fetched": 9,
+          "new": 9,
+          "updated": 0,
+          "errors": 0
+        }
+      },
+      "errors": []
+    },
+    "items": [
+      {
+        "id": "9d6cb059-3f17-412f-930b-05727fbf1bce",
+        "title": "AMAZON COM INC 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.092615+00:00"
+      },
+      {
+        "id": "94ce74a4-c154-40c2-92c2-6522bf777d11",
+        "title": "MICROSOFT CORP 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.302225+00:00"
+      },
+      {
+        "id": "3529f8a4-6e0c-4161-9996-ecfe1af1bd52",
+        "title": "AMAZON COM INC 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "text_length": 4,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.092615+00:00"
+      },
+      {
+        "id": "272dfacb-2313-49f7-b433-350a6a4e28bf",
+        "title": "MICROSOFT CORP 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.302225+00:00"
+      },
+      {
+        "id": "f8a7dbbd-8674-4b67-bfba-666633ab24d2",
+        "title": "MICROSOFT CORP 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.302225+00:00"
+      },
+      {
+        "id": "7f5f2d41-0034-4d71-ae7a-3cf9cddbb58d",
+        "title": "MICROSOFT CORP 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "text_length": 4,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.302225+00:00"
+      },
+      {
+        "id": "3fd1f8b7-4525-4f21-bfbe-eb1db6d96937",
+        "title": "MICROSOFT CORP 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.302225+00:00"
+      },
+      {
+        "id": "26a99a75-2636-4cc1-802a-c54016ca2ff5",
+        "title": "IREN Ltd 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "text_length": 4,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.478495+00:00"
+      },
+      {
+        "id": "4c14eba6-56fb-4ac9-a791-59044b707c1d",
+        "title": "IREN Ltd 8-K 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/iren-20261105.htm",
+        "text_length": 3,
+        "sample": false,
+        "available_at": "2026-11-18T19:03:38.478495+00:00"
+      }
+    ],
+    "connection_enabled": false,
+    "second_sync": {
+      "run_id": "cefaf3e8-5c23-449a-ac04-6be1e502f479",
+      "status": "succeeded",
+      "batches": 3,
+      "fetched": 0,
+      "new": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "dead_lettered": 0,
+      "requests": 3,
+      "streams": {
+        "filings": {
+          "fetched": 0,
+          "new": 0,
+          "updated": 0,
+          "errors": 0,
+          "coverage_gap": "edgar/filings: no records for the requested window"
+        }
+      },
+      "errors": []
+    }
+  },
+  "documents": {
+    "workspace_id": "ws_72496b45594b4099",
+    "connection_id": "conn_6f38e8acc2cb46c3",
+    "source_url": "https://data.sec.gov/submissions/",
+    "config": {
+      "user_agent": "Fundthesia Research <user-supplied contact configured>",
+      "ciks": [
+        "AMZN:1018724",
+        "MSFT:789019",
+        "IREN:1878848"
+      ],
+      "form_types": [
+        "10-Q"
+      ],
+      "fetch_documents": true,
+      "max_documents_per_run": 3,
+      "backfill_days": 60
+    },
+    "model_calls": 0,
+    "scheduled": false,
+    "check": {
+      "ok": true,
+      "message": "Read 1 record(s)"
+    },
+    "first_sync": {
+      "run_id": "d90d9cc9-feac-49d8-bdb8-f910b185f0d3",
+      "status": "succeeded",
+      "batches": 3,
+      "fetched": 3,
+      "new": 3,
+      "updated": 0,
+      "unchanged": 0,
+      "dead_lettered": 0,
+      "requests": 6,
+      "streams": {
+        "filings": {
+          "fetched": 3,
+          "new": 3,
+          "updated": 0,
+          "errors": 0
+        }
+      },
+      "errors": []
+    },
+    "items": [
+      {
+        "id": "5f35b2aa-5ba6-4f2a-961e-e1fc429b6942",
+        "title": "AMAZON COM INC 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "text_length": 242193,
+        "sample": false,
+        "available_at": "2026-11-18T19:06:52.379169+00:00"
+      },
+      {
+        "id": "ec7cac70-a964-4a06-9e90-4d747a0cb2b8",
+        "title": "MICROSOFT CORP 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "text_length": 246173,
+        "sample": false,
+        "available_at": "2026-11-18T19:06:53.573640+00:00"
+      },
+      {
+        "id": "d2782fa5-2742-40d2-b489-d3f61cdf23b9",
+        "title": "IREN Ltd 10-Q 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+        "text_length": 199952,
+        "sample": false,
+        "available_at": "2026-11-18T19:06:54.497963+00:00"
+      }
+    ],
+    "connection_enabled": false,
+    "second_sync": {
+      "run_id": "118eed8d-4cca-49b5-aae8-78bfe0afd41b",
+      "status": "succeeded",
+      "batches": 3,
+      "fetched": 0,
+      "new": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "dead_lettered": 0,
+      "requests": 3,
+      "streams": {
+        "filings": {
+          "fetched": 0,
+          "new": 0,
+          "updated": 0,
+          "errors": 0,
+          "coverage_gap": "edgar/filings: no records for the requested window"
+        }
+      },
+      "errors": []
+    }
+  },
+  "visible_text_replay": {
+    "new": 0,
+    "updated": 3,
+    "unchanged": 0,
+    "items": [
+      {
+        "id": "5f35b2aa-5ba6-4f2a-961e-e1fc429b6942",
+        "title": "AMAZON COM INC 10-Q 10-Q",
+        "chars": 213045,
+        "sha256": "f0f2dd95692c8d88d073a9d90b83e806b4d073d047007a8860d30cbb5863f273",
+        "raw_blob_hash_verified": true,
+        "start": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n____________________________________\nFORM 10-Q\n____________________________________\n(Mark One)\n| | | | | | |\n| \u2612 | QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\nFor the quarterly period ended September 30, 2026\nor\n| | | | | | |\n| \u2610 | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\nFor the transition period from to .\nCommission File No. 001-43202\n____________________________________\nAMAZON.COM, INC.\n(Exact name of registrant as specified in its charter)\n____________________________________\n| | | | | | | | | |\n| Delaware | | 91-1646860 |"
+      },
+      {
+        "id": "ec7cac70-a964-4a06-9e90-4d747a0cb2b8",
+        "title": "MICROSOFT CORP 10-Q 10-Q",
+        "chars": 223725,
+        "sha256": "b0a6acbf5de340588e12f990b56ece4e5d67de2922bf5aa9a6ab379c742e92a8",
+        "raw_blob_hash_verified": true,
+        "start": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 10-Q\n| | |\n| \u2612 | QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\n| | |\n| | For the Quarterly Period Ended September 30, 2026 |\n| | |\n| OR |\n| | |\n| \u2610 | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\n| | |\n| | For the Transition Period From to |\nCommission File Number 001-37845\nMICROSOFT CORPORATION\n| | | |\n| Washington | | 91-1144442 |\n| (STATE OF INCORPORATION) | | (I.R.S. ID) |\nONE MICROSOFT WAY, REDMOND, Washington 98052-6399\n(425) 882-8080\nwww.microsoft.com/investor\n| | | | | |\n| | | | | |\n| Securities registered pursuant to Se"
+      },
+      {
+        "id": "d2782fa5-2742-40d2-b489-d3f61cdf23b9",
+        "title": "IREN Ltd 10-Q 10-Q",
+        "chars": 178607,
+        "sha256": "8fa2f51e392c3338c1c0f5b904f7c813dfbaa5b18d2dfafc524dba7bb2b8cb24",
+        "raw_blob_hash_verified": true,
+        "start": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\n________________________\nFORM 10-Q\n________________________\n(Mark One)\n| | | | | | |\n| x | QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\nFor the quarterly period ended September 30, 2026\nor\n| | | | | | |\n| o | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\nFor the transition period from ___________________ to ___________________\nCommission File Number: 001-41072\n________________________\nIREN Limited\n(Exact name of registrant as specified in its charter)\n________________________\n| | | | | | |\n| Australia | [Not Applicable] |\n| (State o"
+      }
+    ]
+  },
+  "fundamentals": {
+    "issuers": 3,
+    "facts": 3294,
+    "new": 2497,
+    "errors": {}
+  },
+  "fundamentals_used_for_review": false,
+  "fundamentals_remaining": [
+    "Ticker mapping",
+    "Fiscal duration and statement-context validation",
+    "Provider/source lineage for typed portfolio observations"
+  ],
+  "first_review": {
+    "chat_id": "chat_a1bb8f47bf5c4099913729bb0edb1b74",
+    "result": "partial: loop guard at 12 rounds",
+    "cause": "Oversized results offloaded to unresolved file paths; hidden XBRL noise in excerpt",
+    "counts_as_completed_review": false
+  },
+  "fresh_review": {
+    "workspace_id": "ws_72496b45594b4099",
+    "chat_id": "chat_fc8ae2e3a17f48499799d545cadbc89b",
+    "turn_id": "turn_fd9992f7d9fd462eacdccf1f7a18881e",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "public_issuer_data_approved": true,
+    "cap_eur_minor": 1000,
+    "formatted_turn_id": "turn_630c5e86f1e44ccaadaad47d0e9cd947"
+  },
+  "source_access_failures": [
+    {
+      "source": "IREN issuer PDF host",
+      "status": 403,
+      "connection_id": "conn_2a61de8466734c67",
+      "scheduled": false
+    },
+    {
+      "source": "Amazon investor RSS",
+      "status": 403,
+      "scheduled": false
+    },
+    {
+      "source": "IREN news index",
+      "result": "No usable article links in native HTML extraction",
+      "scheduled": false
+    }
+  ],
+  "unit_tests_run": false,
+  "recurring_sources_enabled": false,
+  "new_subscriptions": false,
+  "shared_publication": false,
+  "trades": false,
+  "final_audit": {
+    "accepted_answer": "**BIT Global Technology Leaders R-I (EUR) \u2014 actual-data review, PM restatement**\n\nHoldings date 30 October 2026 (snapshot psn_078a4e89d9814bf0). Partial disclosure: known weight 0.561, undisclosed 0.439, NAV null, flagged stale [ev-bdd9f23e0ea680c3a85af7f53fbaeb2b4eff8887634b64bb20f4aab8d66ea598]. Filings retrieved 18 November 2026 from SEC EDGAR as filed; all quarter ended 30 September 2026.\n\n**Amazon (0.094).** Q3 2026 vs Q3 2025: total net sales $201,944M vs $180,169M; operating income $28,076M vs $17,422M; net income $20,685M vs $21,187M; diluted EPS $1.89 vs $1.95; other income (expense), net \u2212$703M vs +$10,186M. Balance sheet 30 Sep 2026 vs 31 Dec 2025: long-term debt $173,125M vs $65,648M; other assets $358,775M vs $122,607M; PP&E net $508,862M vs $357,025M [ev-606a6a3488d66dc6601d8418a2e4deda175cf5002e696ed3627fd510c5684bda]. The net income decline sits below the operating line; use of proceeds is not in the excerpt.\n\n**Microsoft (0.048).** Q3 2026 vs Q3 2025: total revenue $92,279M vs $77,673M; service and other $77,648M vs $61,751M; product $14,631M vs $15,922M; operating income $45,915M vs $37,961M; net income $36,629M vs $27,747M. Balances 30 Sep 2026 vs 30 Jun 2026: cash plus short-term investments $64,509M vs $76,843M; PP&E net $346,844M vs $313,076M; short-term unearned revenue $66,866M vs $72,965M [ev-16f1b41c2c62c9c38e4f08280fd57131895f9df855e4ccac8ebe6b0c90f38726]. Cash fell while PP&E rose; that co-movement does not by itself establish capex caused the decline \u2014 an open question.\n\n**IREN (0.087).** Q3 2026 vs Q3 2025: total revenue $228M vs $240M; AI Cloud $200M vs $7M; Bitcoin Mining $28M vs $233M; SG&A $217M vs $138M; net loss $263M vs net income $385M, the prior year including a $665M unrealized gain versus a $28M unrealized loss now. Shares 406,865,943 vs 380,193,608, including 12,265,474 at-the-market shares for $541M [ev-9d3cc215a3fa09c308c9cff038cc53c58cccfc7eb6b58b06930ac8d03255e342]. Whether non-cash items dominate the loss requires a reconciliation not in the excerpt.\n\n**Specialists.** The fundamentals structured check returned findings; the skeptical thesis specialist hit its output limit and remained incomplete.\n\n**Missing inputs.** Undisclosed 0.439 of the book, NAV, normalized weights, reconciled price/FX, segment and capex detail, IREN debt and contract terms.\n\n**Qualified no-action.** No change proposed; the disclosed slice cannot be tied to fund-level risk or return.",
+    "accepted_answer_ev_ids": [
+      "ev-bdd9f23e0ea680c3a85af7f53fbaeb2b4eff8887634b64bb20f4aab8d66ea598",
+      "ev-606a6a3488d66dc6601d8418a2e4deda175cf5002e696ed3627fd510c5684bda",
+      "ev-16f1b41c2c62c9c38e4f08280fd57131895f9df855e4ccac8ebe6b0c90f38726",
+      "ev-9d3cc215a3fa09c308c9cff038cc53c58cccfc7eb6b58b06930ac8d03255e342"
+    ],
+    "stopped": null,
+    "abstained": false,
+    "figure_checks": [
+      {
+        "issuer": "Amazon",
+        "currency_figures_matched": [
+          "201,944",
+          "180,169",
+          "28,076",
+          "17,422",
+          "20,685",
+          "21,187",
+          "1.89",
+          "1.95",
+          "703",
+          "10,186",
+          "173,125",
+          "65,648",
+          "358,775",
+          "122,607",
+          "508,862",
+          "357,025"
+        ],
+        "source_evidence": "ev-606a6a3488d66dc6601d8418a2e4deda175cf5002e696ed3627fd510c5684bda"
+      },
+      {
+        "issuer": "Microsoft",
+        "currency_figures_matched": [
+          "92,279",
+          "77,673",
+          "77,648",
+          "61,751",
+          "14,631",
+          "15,922",
+          "45,915",
+          "37,961",
+          "36,629",
+          "27,747",
+          "64,509",
+          "76,843",
+          "346,844",
+          "313,076",
+          "66,866",
+          "72,965"
+        ],
+        "source_evidence": "ev-16f1b41c2c62c9c38e4f08280fd57131895f9df855e4ccac8ebe6b0c90f38726"
+      },
+      {
+        "issuer": "IREN",
+        "currency_figures_matched": [
+          "228",
+          "240",
+          "200",
+          "7",
+          "28",
+          "233",
+          "217",
+          "138",
+          "263",
+          "385",
+          "665",
+          "28",
+          "541"
+        ],
+        "source_evidence": "ev-9d3cc215a3fa09c308c9cff038cc53c58cccfc7eb6b58b06930ac8d03255e342"
+      }
+    ],
+    "models": [
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "pilot_model_calls": 35,
+    "pilot_recorded_provider_cost_usd": 0.06242871272,
+    "pilot_input_tokens": 868027,
+    "pilot_output_tokens": 39456,
+    "quality_issues": [
+      "Thesis specialist repeatedly truncated at 4000 output tokens; critical review incomplete",
+      "First broad answer used unlinked numeric footnotes; final restatement has four inline evidence IDs",
+      "Final restatement still says normalized weights are missing: full holdings are missing; renormalizing partial holdings is not required or appropriate",
+      "Causal cash-flow and non-cash-loss claims were softened; no reconciled causal conclusion accepted",
+      "Final response exceeded the requested concise length; output brevity needs improvement"
+    ],
+    "unit_tests_run": false,
+    "global_provider_liability_eur_minor": 385,
+    "global_liability_source": "Verified aggregate reconciliation after the final model turn; no subsequent model requests"
+  },
+  "browser_evidence_drawer": {
+    "verified": true,
+    "source": "Amazon actual 10-Q",
+    "opened_exact_source_link": true,
+    "normalized_to_raw_lineage_visible": true
+  },
+  "main_invariants_after_reload": "passed: original revision and frozen report hashes unchanged",
+  "all_release_gates_passed": false
+}

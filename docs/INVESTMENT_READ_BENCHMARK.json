@@ -1,0 +1,317 @@
+{
+  "schema": "investment-read-benchmark/v1",
+  "measured_at": "2026-11-17T11:48:23.216313+00:00",
+  "scope": "local development; one account/workspace; existing labelled sample corpus; not production or complete pilot-load acceptance",
+  "data": {
+    "accepted_portfolio_positions": 5000,
+    "monitor_page_limit": 25,
+    "caller": "demo-user",
+    "workspace": "frontier",
+    "database": "fundthesia_investments_dev_20261116"
+  },
+  "workload": {
+    "scope": "local development; one account/workspace; existing labelled sample corpus; not production or complete pilot-load acceptance",
+    "concurrency": 4,
+    "requests_per_endpoint": 24,
+    "warmup_per_endpoint": 3,
+    "endpoints": {
+      "portfolio_summary_5000_positions": {
+        "path": "/intel/portfolio/summary?fund_id=fund%3Asample_async_import_f9ae0d6c",
+        "samples_ms": [
+          52.72,
+          50.45,
+          49.97,
+          50.01,
+          47.99,
+          48.0,
+          57.34,
+          50.19,
+          60.76,
+          60.92,
+          58.5,
+          68.67,
+          59.67,
+          58.31,
+          58.54,
+          60.55,
+          50.89,
+          55.26,
+          56.6,
+          54.32,
+          86.11,
+          91.84,
+          87.37,
+          90.58
+        ],
+        "median_ms": 57.83,
+        "p95_ms_nearest_rank": 90.58,
+        "max_ms": 91.84,
+        "response_bytes": 1528,
+        "errors": 0
+      },
+      "portfolio_positions_page_50": {
+        "path": "/intel/portfolio/snapshots/psn_609fa6cd25864317/positions?fund_id=fund%3Asample_async_import_f9ae0d6c&limit=50",
+        "samples_ms": [
+          75.85,
+          72.08,
+          77.44,
+          68.72,
+          74.16,
+          69.97,
+          63.72,
+          62.28,
+          70.95,
+          69.39,
+          71.84,
+          66.57,
+          69.17,
+          69.18,
+          69.12,
+          70.56,
+          71.59,
+          66.53,
+          74.24,
+          74.7,
+          103.46,
+          100.99,
+          103.3,
+          104.48
+        ],
+        "median_ms": 71.27,
+        "p95_ms_nearest_rank": 103.46,
+        "max_ms": 104.48,
+        "response_bytes": 13959,
+        "errors": 0
+      },
+      "monitor_page_25": {
+        "path": "/intel/investments/monitors?paged=true&current_only=true&include_history=false&limit=25",
+        "samples_ms": [
+          99.93,
+          90.69,
+          107.9,
+          98.08,
+          118.66,
+          114.37,
+          103.65,
+          121.35,
+          133.0,
+          140.71,
+          134.64,
+          134.93,
+          119.29,
+          111.98,
+          112.13,
+          111.0,
+          115.86,
+          95.62,
+          107.76,
+          101.87,
+          105.74,
+          92.29,
+          96.54,
+          99.34
+        ],
+        "median_ms": 109.45,
+        "p95_ms_nearest_rank": 134.93,
+        "max_ms": 140.71,
+        "response_bytes": 55337,
+        "errors": 0
+      },
+      "overview_large_portfolio": {
+        "path": "/intel/feed?audience=investment&fund=fund%3Asample_async_import_f9ae0d6c",
+        "samples_ms": [
+          685.23,
+          684.74,
+          699.14,
+          726.79,
+          694.81,
+          691.21,
+          693.76,
+          989.78,
+          593.84,
+          603.36,
+          673.65,
+          693.8,
+          652.86,
+          628.54,
+          782.18,
+          722.17,
+          782.52,
+          782.56,
+          929.37,
+          876.79,
+          677.43,
+          674.59,
+          453.0,
+          325.35
+        ],
+        "median_ms": 692.49,
+        "p95_ms_nearest_rank": 929.37,
+        "max_ms": 989.78,
+        "response_bytes": 2823,
+        "returned_insights": 2,
+        "errors": 0
+      },
+      "overview_pilot_fund": {
+        "path": "/intel/feed?audience=investment&fund=fund%3Asample_pilot_a_8262fc47",
+        "samples_ms": [
+          659.62,
+          656.48,
+          657.37,
+          657.02,
+          398.16,
+          393.8,
+          403.49,
+          394.97,
+          517.38,
+          519.64,
+          390.38,
+          522.1,
+          521.79,
+          400.03,
+          398.61,
+          395.04,
+          401.36,
+          418.76,
+          407.8,
+          413.0,
+          544.47,
+          528.13,
+          534.61,
+          533.86
+        ],
+        "median_ms": 468.07,
+        "p95_ms_nearest_rank": 657.37,
+        "max_ms": 659.62,
+        "response_bytes": 7730,
+        "returned_insights": 5,
+        "errors": 0
+      }
+    }
+  },
+  "monitor_projection": {
+    "before": {
+      "rows": 9,
+      "queries": 101,
+      "table_queries": {
+        "investment_monitor_lifecycle": 36,
+        "investment_monitor_definitions": 18,
+        "investment_monitor_evaluations": 9,
+        "workspace_members": 9,
+        "kg_nodes": 9,
+        "investment_metric_definitions": 7,
+        "investment_publications": 0
+      },
+      "elapsed_ms": 193.04,
+      "ids": [
+        "mon_101063de285840fe",
+        "mon_b31416659b93432c",
+        "mon_86708234be0b49ae",
+        "mon_39d64a102e0f4e8d",
+        "mon_d15cfa84be344766",
+        "mon_f334e211b15e4cc5",
+        "mon_c61c867bf05e414b",
+        "mon_5cf77b319a034720",
+        "mon_071ed1d89fdc4e17"
+      ]
+    },
+    "after": {
+      "rows": 9,
+      "queries": 15,
+      "table_queries": {
+        "investment_monitor_lifecycle": 4,
+        "investment_monitor_definitions": 2,
+        "investment_monitor_evaluations": 1,
+        "workspace_members": 1,
+        "kg_nodes": 1,
+        "investment_metric_definitions": 1,
+        "investment_publications": 0
+      },
+      "elapsed_ms": 157.29,
+      "ids": [
+        "mon_101063de285840fe",
+        "mon_b31416659b93432c",
+        "mon_86708234be0b49ae",
+        "mon_39d64a102e0f4e8d",
+        "mon_d15cfa84be344766",
+        "mon_f334e211b15e4cc5",
+        "mon_c61c867bf05e414b",
+        "mon_5cf77b319a034720",
+        "mon_071ed1d89fdc4e17"
+      ]
+    },
+    "field_and_permission_parity": {
+      "compact_fields_tokens_latest_and_schedules_match_individual_reads": true,
+      "readonly_private_isolation": true,
+      "selected_historical_state_and_current_state_distinct": true,
+      "queries": [
+        {
+          "workspace_id": "frontier",
+          "actor": "demo-user",
+          "historical": false,
+          "rows": 25,
+          "queries": 16,
+          "lifecycle_queries": 4,
+          "evaluation_queries": 1
+        },
+        {
+          "workspace_id": "frontier",
+          "actor": "admin",
+          "historical": false,
+          "rows": 25,
+          "queries": 15,
+          "lifecycle_queries": 4,
+          "evaluation_queries": 1
+        },
+        {
+          "workspace_id": "frontier",
+          "actor": "reviewer",
+          "historical": false,
+          "rows": 25,
+          "queries": 15,
+          "lifecycle_queries": 4,
+          "evaluation_queries": 1
+        },
+        {
+          "workspace_id": "ws_3a66e876ba1f4873",
+          "actor": "admin",
+          "historical": false,
+          "rows": 6,
+          "queries": 14,
+          "lifecycle_queries": 4,
+          "evaluation_queries": 1
+        },
+        {
+          "workspace_id": "ws_3a66e876ba1f4873",
+          "actor": "admin",
+          "historical": true,
+          "rows": 4,
+          "queries": 14,
+          "lifecycle_queries": 4,
+          "evaluation_queries": 1
+        }
+      ]
+    },
+    "api_transition_checks": {
+      "monitor_id": "mon_edc6fd3eb81c4eef",
+      "batched_token_accepted": true,
+      "stale_token_rejected": true,
+      "legacy_full_history_token_accepted": true,
+      "historical_and_current_state_distinct": true,
+      "read_only_private_isolation": true
+    }
+  },
+  "source_fingerprints": {
+    "backend/services/investments/monitoring.py": "bb3ba448844165218c25a264d2c8965244e26a4dd0b9df9ffca8d687f654143b",
+    "backend/api/intel/investment_monitoring.py": "974217453199f921a72b5bb3729fe778726c9d2612c435339f950e85c5a623b6"
+  },
+  "limitations": [
+    "One local development machine/account/workspace, not deployed performance or a production SLO",
+    "24 timed requests and three warmups per endpoint with four concurrent readers; nearest-rank p95",
+    "The source corpus and member/history volumes are not a representative complete PM pilot load",
+    "One small labelled monitor lifecycle smoke operation overlapped the initial read probe",
+    "Core lifecycle/evaluation queries are batched; missing-reference fallbacks and legacy full-history consumers remain outside this query-count claim",
+    "Latency before/after cold single traces is noisy; the principal before/after claim is 101 to 15 SQL queries for the same nine private rows",
+    "No unit tests, migration or deployment performed"
+  ]
+}

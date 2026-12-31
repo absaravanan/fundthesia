@@ -1,0 +1,73 @@
+{
+  "schema": "investment-financial-retention-acceptance/v1",
+  "status": "passed_local_api_tools_and_browser",
+  "verified_at": "2026-11-17T12:14:05.584227+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "frontier",
+    "sample_tag": "740a1508",
+    "deployment_performed": false
+  },
+  "records": {
+    "fund": "fund:sample_financial_retention_740a1508",
+    "entity": "org:sample_financial_retention_740a1508",
+    "observation": "obs_5263dffbd7244fcb",
+    "expectation": "exp_9a4f5e2d105b4281",
+    "comparison": "cmp_633ddf5f50824c65",
+    "linked_assumption": "asm_af39186596f54c4f",
+    "approved_publication": "ipr_4dffef18da794b5d",
+    "withdrawn_source": "smp_financial_retention_withdraw_740a1508",
+    "retained_tools": {
+      "list": "ev-b735836e156baf82bb099d3282b45babf08ff4a3b9e321ec26735de83fbe852d",
+      "compare": "ev-bf4297c96b30d5b5152bec86f919a9289cdc43420e4cde8e42b5d5f6d809db67"
+    }
+  },
+  "checks": [
+    "source refresh preserves retained exact inputs",
+    "exact and historical observation, expectation and linked private assumption blocked",
+    "write retries do not release withdrawn inputs",
+    "all three legacy/page/replay catalogues omit withdrawn rows and advance raw cursors to eligible next rows",
+    "eligible inputs, source-free and manual-note expectations, legacy comparison retry and explicit publication lifecycle preserved; private isolation retained",
+    "tool catalogues, retained tool outputs and comparison previews block withdrawn sources; linked-assumption list stays readable",
+    "stored observation, expectation and comparison unchanged"
+  ],
+  "stored_fingerprints_unchanged": {
+    "observation": "b5237ffe5916c9f033465572b1843cc2c1f66c3399cd960f2305a679c332e8e6",
+    "expectation": "ec156a51b19afc8d7d702c462a04480fc984e064d1795f3900f0f2ed79a10b3c",
+    "comparison": "6f12a096da222ddb7720e9a3e6ebd77b3c6a0fe71c9bcc2d03187a8d25bcdeae"
+  },
+  "browser": {
+    "url": "http://127.0.0.1:5186/w/frontier/intel/book/NVDA?fund=fund%3Abit_global_technology_leaders&financial_kind=expectation&financial_input=exp_9699ef43d86947d6",
+    "filtered_metric": "sample_fin_retention_ui_740a1508",
+    "exact_unavailable": true,
+    "catalogue_qualification_visible": true,
+    "eligible_inputs_visible": true,
+    "screenshots": [
+      "/private/tmp/fundthesia-financial-retention-exact.jpg",
+      "/private/tmp/fundthesia-financial-retention.jpg"
+    ]
+  },
+  "validation": [
+    "Targeted Ruff passed",
+    "Python compile passed",
+    "Production UI build passed",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Specific local financial input/comparison surfaces; full P2 retention and authority audit remains open",
+    "Private original and approved shared selection intentionally have different lifecycles",
+    "No large-history/member performance or deployment acceptance claim"
+  ],
+  "source_fingerprints": {
+    "backend/services/evidence/access.py": "de6d795eca8eb594440440a913af991f50a6abd710ded33478763d12d377971a",
+    "backend/services/investments/access.py": "ca053e259b7c9fec4bc921a4021a9f4016669b7a332724eda67c9792b9eb6d5a",
+    "backend/services/investments/metrics.py": "2e196aa77e51460a52b010df1b9f639b05e254ba97291740a281deb48c091be9",
+    "backend/services/investments/reviews.py": "fc2a2669f0d2e93ed321a545ec1281ac5cafaf062c6f874b5f0731009ec82c6e",
+    "backend/services/investments/finding_comparisons.py": "e39915b0769b9cc2e740a9aa0505a4fe54fb2e4eafba6f1c0c74aeef2f6cdf7d",
+    "backend/api/intel/investment_metrics.py": "bfe588e3506446f1e1192d66093bc1f5a3929bbae6d14a8ba5956856c9687d9c",
+    "backend/api/intel/investment_reviews.py": "3daa0e89a6e6572f2bc3b527c3537546e1296448781d480e86ce2eea0812bd59",
+    "backend/services/agents_v2/tools/investments.py": "7d8a318ebaf6a7900e80516c8f1e8a6779550fe6471705aa407c5210e83eec0b",
+    "ui/src/components/investments/FinancialMetrics.tsx": "fca2ce5a279a129ee8b66a05c60b34e73d8873b08d9fb0bac7dd7a31f15c162b",
+    "ui/src/components/investments/monitorTypes.ts": "af5de3dd1a3c0ad67d57af024423bf992b11b5eeba83995fa9660dd5d6d4a7b2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "tag": "9e305332",
+  "queue": "investment-crash-proof-9e305332",
+  "checks": [
+    "Native worker killed before reconciliation stage committed",
+    "Human cancellation remains pending until actual deadline plus grace",
+    "Early, historical, unauthorized and actively locked finalization deny",
+    "Expired cancelled work cannot be recovered into a new reconciliation",
+    "Finalization rotates attempt fence and preserves cancel request/history",
+    "Repeated API finalization returns same terminal cancellation",
+    "No staged import, accepted snapshot, replacement task or added queue job",
+    "Confirmed-dead dedicated queue record marked failed without deletion",
+    "Previously recovered task remains idempotent after shared authority/lock refactor",
+    "Successful reconciliation refuses cancellation finalization"
+  ],
+  "original_task_id": "bg_8049341b848c4324",
+  "request_key": "c81a15ce-ede5-4730-9777-26b733ab90cc",
+  "blob_key": "workspaces/c7575274a20d035b5a72baa8/portfolio/sha256/f6/f661e7f75f61281b5c7980d91b6d4a023adc535e05873af54862d8f6bbef3095.csv",
+  "original_job_id": 8,
+  "started_at": "2026-11-17 13:59:58.615594+00:00",
+  "original_attempt": "attempt_8817b94a543a49cd",
+  "crashed_worker_pid": 5921,
+  "worker_exit_code": -9,
+  "cancel_requested_at": "2026-11-17 13:59:59.010730+00:00",
+  "deadline": "2026-11-17 14:00:59.615594+00:00",
+  "status": "passed",
+  "final_status": "cancelled",
+  "no_stage": true,
+  "no_replacement_task": true,
+  "no_additional_queue_job": true,
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "production_ui_build": "passed",
+    "operator_button_browser_check": "Not independently exercised; available browser account is an analyst.",
+    "unit_tests": "not run per user instruction"
+  },
+  "limits": [
+    "Portfolio reconciliation cancellation only; investment preview workflow crash/cancellation recovery remains separate.",
+    "Operator initiated after actual timeout plus 60 seconds; does not infer worker death or change the queue runtime\u2019s own stalled-worker policy.",
+    "No migration, deployment, real holdings mutation or generic workspace configuration change."
+  ]
+}

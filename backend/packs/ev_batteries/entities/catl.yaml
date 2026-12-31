@@ -1,0 +1,6 @@
+id: ev:catl
+type: cell_maker
+name: CATL
+aliases: [Contemporary Amperex Technology]
+tier: 1
+tickers: ["300750.SZ"]

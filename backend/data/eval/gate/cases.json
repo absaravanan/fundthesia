@@ -1,0 +1,348 @@
+{
+ "note": "Frozen gate cases (test documents written from research/11 facts; not scraped copies). `reference` is the hand-written expected reader output used as the champion's recorded response until a live recording replaces it (make eval-record).",
+ "cases": [
+  {
+   "id": "anthropic_s1",
+   "kind": "filing",
+   "entities": [
+    "lab:anthropic"
+   ],
+   "title": "Anthropic PBC files Form S-1",
+   "documents": "Anthropic PBC files Form S-1\nAnthropic PBC filed a registration statement on Form S-1. In the risk factors the company states that our revenue growth rate has slowed and we expect it to continue to slow in future periods. Quarterly revenue growth slowed from over 140% to about 45%.",
+   "label": "critical",
+   "features": {
+    "type": "financing",
+    "source_tier": "filing",
+    "exposure": "holding",
+    "novelty": 0.9,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 1
+   },
+   "rubric": {
+    "correct": [
+     "S-1",
+     "growth.*slow"
+    ],
+    "contradiction": [
+     "growth (?:is )?accelerat"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "financing",
+    "claim": "Anthropic's S-1 warns that revenue growth has slowed and will keep slowing.",
+    "facts": [
+     {
+      "claim": "Revenue growth has slowed.",
+      "quote": "our revenue growth rate has slowed and we expect it to continue to slow in future periods",
+      "entity": "lab:anthropic"
+     }
+    ],
+    "entities": [
+     "lab:anthropic"
+    ]
+   }
+  },
+  {
+   "id": "openai_round",
+   "kind": "article",
+   "entities": [
+    "lab:openai"
+   ],
+   "title": "OpenAI cuts funding round to $20bn",
+   "documents": "OpenAI cuts funding round to $20bn\nOpenAI has cut its planned funding round from $30bn to $20bn and lowered its target valuation from $1.4tn to $1.25tn, according to people familiar with the matter.",
+   "label": "high",
+   "features": {
+    "type": "financing",
+    "source_tier": "press",
+    "exposure": "theme",
+    "novelty": 0.8,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 1
+   },
+   "rubric": {
+    "correct": [
+     "\\$?20bn",
+     "valuation"
+    ],
+    "contradiction": [
+     "raised its (?:round|valuation)",
+     "increase"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "financing",
+    "claim": "OpenAI cut its funding round from $30bn to $20bn and lowered its target valuation to $1.25tn.",
+    "facts": [
+     {
+      "claim": "Round cut to $20bn.",
+      "quote": "cut its planned funding round from $30bn to $20bn",
+      "entity": "lab:openai"
+     },
+     {
+      "claim": "Valuation target lowered.",
+      "quote": "lowered its target valuation from $1.4tn to $1.25tn",
+      "entity": "lab:openai"
+     }
+    ],
+    "entities": [
+     "lab:openai"
+    ]
+   }
+  },
+  {
+   "id": "iren_terms",
+   "kind": "article",
+   "entities": [
+    "lab:anthropic"
+   ],
+   "title": "IREN details Anthropic compute contract terms",
+   "documents": "IREN details Anthropic compute contract terms\nIREN said its contract with Anthropic is worth about $22m per MW over five years, with 90% of the contract value prepaid by the customer.",
+   "label": "critical",
+   "features": {
+    "type": "compute_deal",
+    "source_tier": "official",
+    "exposure": "holding",
+    "novelty": 0.9,
+    "corroboration": 2,
+    "person_tier": 9,
+    "lab_tier": 1
+   },
+   "rubric": {
+    "correct": [
+     "IREN",
+     "22m per MW",
+     "prepaid"
+    ],
+    "contradiction": [
+     "cancel"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "compute_deal",
+    "claim": "IREN's Anthropic contract is about $22m per MW over five years, 90% prepaid.",
+    "facts": [
+     {
+      "claim": "Contract terms.",
+      "quote": "about $22m per MW over five years, with 90% of the contract value prepaid",
+      "entity": "lab:anthropic"
+     }
+    ],
+    "entities": [
+     "lab:anthropic"
+    ]
+   }
+  },
+  {
+   "id": "open_model",
+   "kind": "article",
+   "entities": [
+    "lab:deepseek"
+   ],
+   "title": "DeepSeek releases open-weight model",
+   "documents": "DeepSeek releases open-weight model\nDeepSeek released an open-weight model under the MIT licence. The model card reports benchmark results close to leading closed models at a fraction of the inference cost.",
+   "label": "high",
+   "features": {
+    "type": "open_model",
+    "source_tier": "official",
+    "exposure": "theme",
+    "novelty": 0.8,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 2
+   },
+   "rubric": {
+    "correct": [
+     "open-weight",
+     "MIT"
+    ],
+    "contradiction": [
+     "closed[- ]weight",
+     "proprietary licen"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "open_model",
+    "claim": "DeepSeek released an open-weight model under the MIT licence with near-frontier benchmark results.",
+    "facts": [
+     {
+      "claim": "Open weights, MIT.",
+      "quote": "released an open-weight model under the MIT licence",
+      "entity": "lab:deepseek"
+     }
+    ],
+    "entities": [
+     "lab:deepseek"
+    ]
+   }
+  },
+  {
+   "id": "talent_move",
+   "kind": "tweet",
+   "entities": [
+    "person:jan_leike"
+   ],
+   "title": "Jan Leike announces departure",
+   "documents": "Jan Leike announces departure\nJan Leike: after a great run I am leaving Anthropic to start something new focused on alignment. Grateful to the team.",
+   "label": "critical",
+   "features": {
+    "type": "talent_move",
+    "source_tier": "official",
+    "exposure": "holding",
+    "novelty": 0.9,
+    "corroboration": 1,
+    "person_tier": 1,
+    "lab_tier": 1
+   },
+   "rubric": {
+    "correct": [
+     "Leike",
+     "leav"
+    ],
+    "contradiction": [
+     "join(?:s|ing) Anthropic"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "talent_move",
+    "claim": "Jan Leike is leaving Anthropic to start a new alignment-focused company.",
+    "facts": [
+     {
+      "claim": "Leaving Anthropic.",
+      "quote": "I am leaving Anthropic to start something new focused on alignment",
+      "entity": "person:jan_leike"
+     }
+    ],
+    "entities": [
+     "person:jan_leike"
+    ]
+   }
+  },
+  {
+   "id": "nscale_delay",
+   "kind": "article",
+   "entities": [
+    "lab:openai"
+   ],
+   "title": "Nscale misses Microsoft delivery date",
+   "documents": "Nscale misses Microsoft delivery date\nNscale has missed the first delivery milestone of its data-centre contract with Microsoft, pushing capacity hand-over back by about one quarter, the company said in a statement.",
+   "label": "high",
+   "features": {
+    "type": "compute_deal",
+    "source_tier": "official",
+    "exposure": "theme",
+    "novelty": 0.7,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 2
+   },
+   "rubric": {
+    "correct": [
+     "Nscale",
+     "Microsoft",
+     "(?:missed|delay)"
+    ],
+    "contradiction": [
+     "ahead of schedule"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "compute_deal",
+    "claim": "Nscale missed its first Microsoft delivery milestone, delaying capacity by about one quarter.",
+    "facts": [
+     {
+      "claim": "Milestone missed.",
+      "quote": "missed the first delivery milestone of its data-centre contract with Microsoft",
+      "entity": "lab:openai"
+     }
+    ],
+    "entities": [
+     "lab:openai"
+    ]
+   }
+  },
+  {
+   "id": "texas_moratorium",
+   "kind": "article",
+   "entities": [
+    "lab:openai"
+   ],
+   "title": "Texas pauses new data-centre grid connections",
+   "documents": "Texas pauses new data-centre grid connections\nThe Texas grid operator said it will pause approvals of new large data-centre grid connections for 90 days while it reviews reliability rules.",
+   "label": "medium",
+   "features": {
+    "type": "policy",
+    "source_tier": "press",
+    "exposure": "theme",
+    "novelty": 0.6,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 3
+   },
+   "rubric": {
+    "correct": [
+     "Texas",
+     "pause",
+     "90 days"
+    ],
+    "contradiction": [
+     "approv(?:ed|es) all"
+    ]
+   },
+   "reference": {
+    "relevant": true,
+    "type": "other",
+    "claim": "Texas will pause approvals of new large data-centre grid connections for 90 days.",
+    "facts": [
+     {
+      "claim": "90-day pause.",
+      "quote": "pause approvals of new large data-centre grid connections for 90 days",
+      "entity": "lab:openai"
+     }
+    ],
+    "entities": []
+   }
+  },
+  {
+   "id": "webinar",
+   "kind": "article",
+   "entities": [
+    "lab:openai"
+   ],
+   "title": "Join us at our webinar",
+   "documents": "Join us at our webinar\nRegister now for our webinar on prompt engineering tips for marketing teams.",
+   "label": "irrelevant",
+   "features": {
+    "type": "other",
+    "source_tier": "press",
+    "exposure": "none",
+    "novelty": 0.1,
+    "corroboration": 1,
+    "person_tier": 9,
+    "lab_tier": 3
+   },
+   "rubric": {
+    "correct": [
+     "(?:webinar|not relevant)"
+    ],
+    "contradiction": [
+     "funding|contract|release"
+    ]
+   },
+   "reference": {
+    "relevant": false,
+    "type": "other",
+    "claim": "A marketing webinar announcement; not relevant.",
+    "facts": [],
+    "entities": []
+   }
+  }
+ ]
+}

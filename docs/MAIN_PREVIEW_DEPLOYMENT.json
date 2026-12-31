@@ -1,0 +1,117 @@
+{
+  "release": "fundthesia-backend:access-release-20261116t204324z",
+  "image_id": "sha256:56ee2cc8a90e23f218e0cb0fdc2d79d9503439aeb9b4635a12f4febd0d1edfb6",
+  "schema": "0038_usage_cost",
+  "tables_checked": 120,
+  "changed_tables_after_worker": [],
+  "files_checked": 51,
+  "files_unchanged": true,
+  "probes": {
+    "configuration": 200,
+    "intel/feed": 200,
+    "intel/book": 200,
+    "intel/reports": 200,
+    "system/runs": 200,
+    "conversations": 200,
+    "members": 403,
+    "admin/usage": 403
+  },
+  "backend_tests_passed": 32,
+  "ui_tests_passed": 150,
+  "served_ui_matches_release": true,
+  "saved_records": {
+    "insights": 74,
+    "conversations": 2,
+    "chat_messages": 6,
+    "evidence": 86,
+    "config_objects": 246
+  },
+  "backup": "data/backups/access-deploy-20261116T204324Z",
+  "ui_release": "/Users/abs/Documents/abs/projects/fundthesia/data/preview-ui/access-20261116t204324z",
+  "previous_image": "sha256:e5e5568c61dca6d81eff5b29db30dd148fdd8f32b3f16db6c434f218207d8d5a",
+  "previous_ui_link": "usage-20261116t202554z",
+  "browser_verification": "New Users & access screen loads in main browser; existing analyst session sees required administrator notice",
+  "candidate_http": {
+    "/health": 200,
+    "/api/workspaces/frontier/configuration": 200,
+    "/api/workspaces/frontier/members": 200,
+    "/api/workspaces/frontier/admin/users": 200,
+    "/api/workspaces/frontier/admin/usage": 200,
+    "/api/workspaces/frontier/admin/usage/settings": 200,
+    "/api/workspaces/frontier/intel/feed": 200,
+    "/api/workspaces/frontier/intel/reports": 200,
+    "/api/workspaces/frontier/system/runs": 200
+  },
+  "newer_source_excluded": [
+    "ui/src/App.tsx",
+    "ui/src/workspace.css",
+    "ui/src/test/inbox.test.tsx",
+    "ui/src/test/navigation.test.tsx",
+    "ui/src/test/components.test.tsx",
+    "ui/src/test/deepdive.test.tsx",
+    "ui/src/layout/Shell.tsx",
+    "ui/src/layout/WorkspaceControls.tsx",
+    "ui/src/components/intel/NotificationLinks.tsx",
+    "ui/src/components/intel/NothingMaterial.tsx",
+    "ui/src/components/intel/FeedbackBar.tsx",
+    "ui/src/components/intel/DebatePanel.tsx",
+    "ui/src/components/chat/ChatScreen.tsx",
+    "ui/src/pages/WorkspaceSettings.tsx",
+    "ui/src/pages/intel/Today.tsx",
+    "ui/src/pages/intel/Book.tsx",
+    "ui/src/pages/intel/Report.tsx",
+    "ui/src/pages/system/Tasks.tsx",
+    "ui/src/pages/system/Run.tsx",
+    "ui/src/pages/system/Runs.tsx"
+  ],
+  "final_changed_tables": [
+    "procrastinate_workers"
+  ],
+  "final_files_unchanged": true,
+  "only_main_stack_running": true,
+  "preferences_fix": {
+    "release": "fundthesia-backend:preferences-fix-20261116",
+    "image_id": "sha256:6c8684e14ad3fa192d8c356a3763dfb07a95cf7e1e3cded4552e25927f0eec53",
+    "base_image": "sha256:56ee2cc8a90e23f218e0cb0fdc2d79d9503439aeb9b4635a12f4febd0d1edfb6",
+    "scope": [
+      "api/__init__.py: register api.intel.preferences",
+      "api/intel/preferences.py"
+    ],
+    "schema": "0038_usage_cost",
+    "backup": "data/backups/20261116T211145Z",
+    "ui_release": "data/preview-ui/preferences-fix-20261116t211145z",
+    "ui_assets": "Unchanged from access release; backend marker updated",
+    "previous_ui_link": "access-20261116t204324z",
+    "rollback_image": "fundthesia-backend:before-preferences-20261116",
+    "tests": "5 isolated unittest checks passed; no tests ran against application database",
+    "probes": {
+      "preferences_before": 404,
+      "preferences_after": 200,
+      "health": 200,
+      "feed": 200
+    },
+    "browser": "Verified signed-in preferences form on 127.0.0.1:5178 with language, research preferences and save controls",
+    "startup": "start-preview.sh verified matched image marker and reused pinned preview"
+  },
+  "directory_fix": {
+    "release": "fundthesia-backend:directory-fix-20261116",
+    "image_id": "sha256:33ac4adbc51d2b2d9f691a1f8194db4a0ed7825d895fad4fb5d8aceb151c9919",
+    "base": "fundthesia-backend:preferences-fix-20261116",
+    "scope": [
+      "services/workspaces/capabilities.py"
+    ],
+    "schema": "0038_usage_cost",
+    "backup": "data/backups/20261116T211754Z",
+    "ui_release": "data/preview-ui/directory-fix-20261116",
+    "ui_assets": "Unchanged; backend marker updated",
+    "previous_ui_link": "preferences-fix-20261116t211145z",
+    "rollback_image": "fundthesia-backend:before-directory-20261116",
+    "tests": "4 isolated directory capability regression tests passed",
+    "probes": {
+      "entities": 200,
+      "entity_detail": 200,
+      "preferences": 200
+    },
+    "startup": "Pinned preview image validation passed"
+  }
+}

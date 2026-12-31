@@ -1,0 +1,291 @@
+{
+  "version": "public-disclosure-refresh/v1",
+  "status": "needs_review",
+  "connection_id": "disclosure_6d5eb7334848dedc7680",
+  "connector_run_id": "7e932ad1-8f25-4f42-ab65-2ecdbca3d50c",
+  "fund_id": "fund:bit_global_technology_leaders",
+  "url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+  "captured_at": "2026-11-28T12:22:32.386757+00:00",
+  "capture_origin": "retained_pinned_pdf",
+  "network_fetch": false,
+  "acceptance_performed": false,
+  "calls": [
+    {
+      "role": "extract",
+      "call_id": "llm_a68f7c5c6b484247",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_extract@1"
+    },
+    {
+      "role": "review",
+      "call_id": "llm_ebf280544c9d4e92",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_review@1"
+    },
+    {
+      "role": "extract",
+      "call_id": "llm_88229314139d414b",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_extract@1"
+    },
+    {
+      "role": "review",
+      "call_id": "llm_109afb85b806427d",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "prompt_ref": "disclosure_review@1"
+    }
+  ],
+  "cost_usd": 0.0066919214,
+  "catalogue_captured_at": "2026-11-15",
+  "observation_note": "New review of retained public PDF bytes; not a fresh network fetch or newly dated holdings disclosure.",
+  "document_sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "document_blob_key": "workspaces/c7575274a20d035b5a72baa8/public_disclosures/sha256/77/775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7.pdf",
+  "source_item_id": "105b427b-7171-416a-939c-7233ba39a87f",
+  "source_revision_id": "snapshot_3d26de38838a4db5",
+  "source_revision_digest": "3dce12257f0b9e77a9ced918a77ecc5006fa4b1607074577c73a79ce14793954",
+  "extraction": {
+    "ready": true,
+    "fund_matches": true,
+    "effective_at": "2026-10-30",
+    "base_currency": "EUR",
+    "scope": "partial_disclosure",
+    "header_evidence": [
+      {
+        "line_id": "p2-l116",
+        "quote": "BIT Global"
+      },
+      {
+        "line_id": "p2-l117",
+        "quote": "Technology Leaders R-I (EUR)"
+      },
+      {
+        "line_id": "p2-l121",
+        "quote": "ISIN: DE000A2N8127"
+      },
+      {
+        "line_id": "p2-l118",
+        "quote": "Statements as of 30.10.2026"
+      },
+      {
+        "line_id": "p2-l202",
+        "quote": "2The values shown are subject to change and refer to 30.10.2026"
+      },
+      {
+        "line_id": "p2-l124",
+        "quote": "Top 102"
+      },
+      {
+        "line_id": "p2-l199",
+        "quote": "Number of positions2"
+      },
+      {
+        "line_id": "p2-l200",
+        "quote": "28"
+      },
+      {
+        "line_id": "p1-l22",
+        "quote": "1,468.6 M EUR"
+      }
+    ],
+    "positions": [
+      {
+        "name": "Amazon",
+        "instrument_id": "instrument:AMZN",
+        "asset_class": "Equity",
+        "weight_percent": 9.4,
+        "evidence": [
+          {
+            "line_id": "p2-l125",
+            "quote": "Amazon"
+          },
+          {
+            "line_id": "p2-l142",
+            "quote": "9.4%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "IREN",
+        "instrument_id": "instrument:IREN",
+        "asset_class": "Equity",
+        "weight_percent": 8.7,
+        "evidence": [
+          {
+            "line_id": "p2-l126",
+            "quote": "IREN"
+          },
+          {
+            "line_id": "p2-l143",
+            "quote": "8.7%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Micron",
+        "instrument_id": "instrument:MU",
+        "asset_class": "Equity",
+        "weight_percent": 6.1,
+        "evidence": [
+          {
+            "line_id": "p2-l127",
+            "quote": "Micron"
+          },
+          {
+            "line_id": "p2-l144",
+            "quote": "6.1%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Hinge Health",
+        "instrument_id": "instrument:HNGE",
+        "asset_class": "Equity",
+        "weight_percent": 5.2,
+        "evidence": [
+          {
+            "line_id": "p2-l128",
+            "quote": "Hinge Health"
+          },
+          {
+            "line_id": "p2-l145",
+            "quote": "5.2%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "TSMC",
+        "instrument_id": "instrument:TSM",
+        "asset_class": "Equity",
+        "weight_percent": 4.8,
+        "evidence": [
+          {
+            "line_id": "p2-l129",
+            "quote": "TSMC"
+          },
+          {
+            "line_id": "p2-l146",
+            "quote": "4.8%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Microsoft",
+        "instrument_id": "instrument:MSFT",
+        "asset_class": "Equity",
+        "weight_percent": 4.8,
+        "evidence": [
+          {
+            "line_id": "p2-l130",
+            "quote": "Microsoft"
+          },
+          {
+            "line_id": "p2-l147",
+            "quote": "4.8%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Navan",
+        "instrument_id": "instrument:NAVN",
+        "asset_class": "Equity",
+        "weight_percent": 4.6,
+        "evidence": [
+          {
+            "line_id": "p2-l131",
+            "quote": "Navan"
+          },
+          {
+            "line_id": "p2-l148",
+            "quote": "4.6%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Lumentum",
+        "instrument_id": "instrument:LITE",
+        "asset_class": "Equity",
+        "weight_percent": 4.5,
+        "evidence": [
+          {
+            "line_id": "p2-l132",
+            "quote": "Lumentum"
+          },
+          {
+            "line_id": "p2-l149",
+            "quote": "4.5%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Silicon Motion",
+        "instrument_id": "instrument:SIMO",
+        "asset_class": "Equity",
+        "weight_percent": 4.3,
+        "evidence": [
+          {
+            "line_id": "p2-l133",
+            "quote": "Silicon Motion"
+          },
+          {
+            "line_id": "p2-l150",
+            "quote": "4.3%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      },
+      {
+        "name": "Freeport",
+        "instrument_id": "instrument:BITCAP:EQUITY_FREEPORT",
+        "asset_class": "Equity",
+        "weight_percent": 3.7,
+        "evidence": [
+          {
+            "line_id": "p2-l134",
+            "quote": "Freeport"
+          },
+          {
+            "line_id": "p2-l151",
+            "quote": "3.7%"
+          }
+        ],
+        "limitation": "Row-level asset class not disclosed; Equity inferred from portfolio asset-class allocation, not a per-row classification."
+      }
+    ],
+    "limitations": [
+      "Holdings are a top-10 partial disclosure; the fund reports 28 positions, so this is not a complete snapshot.",
+      "Row-level asset class is not disclosed for individual positions; asset_class values are inferred from the portfolio asset-class allocation and are not per-row classifications.",
+      "The commentary header states 'as of 31.10.2026' while the page header and footnote 2 state 30.10.2026; effective_at uses 2026-10-30 as the holdings date.",
+      "Weights are percentages of total fund NAV as shown in the top-10 table; they are not rescaled.",
+      "The total-NAV denominator is implied by the top-10 table and the asset-class allocation (90.7% Equity + 2.0% Crypto Assets + 7.3% Cash & Derivatives = 100%), not stated explicitly in a single line."
+    ]
+  },
+  "disclosed_weight_sum_percent": 56.1,
+  "review": {
+    "verdict": "revise",
+    "reason": "Header identity, ISIN, currency and holdings date are supported (p2-l116/117/121/118, p1-l22 EUR, p2-l202 30.10.2026), and the top-10 name/weight pairings match the original layout row-by-row (p2-l125\u2013l134 names aligned with p2-l142\u2013l151 weights). Scope is correctly partial (Top 10 of 28 positions). However, the extraction asserts a row-level asset_class of 'Equity' for every position while its own limitations admit row-level classification is not disclosed; the asset-class allocation chart (p2-l136/l152) is a portfolio-level aggregate and cannot classify individual rows. Per review rules, an unspecified row-level asset class is valid when the source does not supply it, so these asserted classes are unsupported and must be nulled. Also, the total-NAV denominator is only implied, not stated; the header should not claim a supported total-NAV denominator beyond what the source shows.",
+    "issues": [
+      "Row-level asset_class 'Equity' is asserted for all 10 positions but the source provides no per-row classification; the 90.7% Equity figure (p2-l136/l152) is a portfolio allocation aggregate, not evidence for individual holdings. Set asset_class to null (unspecified) for each row or remove the field.",
+      "The limitations text itself concedes asset_class values are inferred from the allocation chart, which contradicts the review requirement that allocation charts do not classify individual positions.",
+      "Total-NAV denominator is described as 'implied' rather than stated; the header should not present a supported total-NAV denominator. Either cite an explicit NAV/total line or mark the denominator as not explicitly disclosed.",
+      "Commentary header 'as of 31.10.2026' (p2-l123) conflicts with page header/footnote 30.10.2026; effective_at 2026-10-30 is acceptable but the discrepancy should be flagged as a data-quality note rather than silently resolved.",
+      "Instrument IDs for rows are candidate matches (e.g., AMZN, IREN, MU, HNGE, TSM, MSFT, NAVN, LITE, SIMO, FREEPORT); these are identity disambiguations only and should not be treated as evidence of current holdings beyond the name/weight pairing already cited."
+    ]
+  },
+  "reason": "Bounded extraction/review did not pass",
+  "issues": [
+    "Row-level asset_class 'Equity' is asserted for all 10 positions but the source provides no per-row classification; the 90.7% Equity figure (p2-l136/l152) is a portfolio allocation aggregate, not evidence for individual holdings. Set asset_class to null (unspecified) for each row or remove the field.",
+    "The limitations text itself concedes asset_class values are inferred from the allocation chart, which contradicts the review requirement that allocation charts do not classify individual positions.",
+    "Total-NAV denominator is described as 'implied' rather than stated; the header should not present a supported total-NAV denominator. Either cite an explicit NAV/total line or mark the denominator as not explicitly disclosed.",
+    "Commentary header 'as of 31.10.2026' (p2-l123) conflicts with page header/footnote 30.10.2026; effective_at 2026-10-30 is acceptable but the discrepancy should be flagged as a data-quality note rather than silently resolved.",
+    "Instrument IDs for rows are candidate matches (e.g., AMZN, IREN, MU, HNGE, TSM, MSFT, NAVN, LITE, SIMO, FREEPORT); these are identity disambiguations only and should not be treated as evidence of current holdings beyond the name/weight pairing already cited."
+  ]
+}

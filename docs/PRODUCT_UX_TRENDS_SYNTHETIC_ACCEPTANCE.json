@@ -1,0 +1,14 @@
+{
+  "workspace_id": "ws_5d91ed4f0be14650",
+  "focus_checks": [
+    {
+      "audience": "general",
+      "trend_count": 0,
+      "scope_applied_before_counts": true
+    }
+  ],
+  "current_visible_findings_only": true,
+  "periodic_default_grid_behavior_unchanged": true,
+  "unrelated_subject_produces_no_trends": true,
+  "selected_fund_snapshot_and_coverage_preserved": true
+}

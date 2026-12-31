@@ -1,0 +1,1480 @@
+{
+  "schema": "investment-async-performance/v1",
+  "measured_at": "2026-11-17T13:10:44.689629+00:00",
+  "scope": "Local API with four concurrent clients, one account/workspace, existing two-position labelled pilot; observed jobs have no PostgreSQL job IDs; no native-worker or production SLO claim",
+  "before": {
+    "schema": "investment-async-benchmark/v1",
+    "tag": "63453c63",
+    "started_at": "2026-11-17T12:56:35.904703+00:00",
+    "workload": {
+      "caller": "demo-user",
+      "workspace": "frontier",
+      "database": "fundthesia_investments_dev_20261116",
+      "concurrency": 4,
+      "timed_jobs_per_kind": 12,
+      "warmups_per_kind": 1,
+      "poll_interval_seconds": 0.1,
+      "data": "Existing labelled two-position integrated pilot; this is not maximum-envelope or production load"
+    },
+    "samples": {
+      "valuation": [
+        {
+          "number": 0,
+          "task_id": "bg_d0b86cd448e345c3",
+          "workflow_run_id": "run_a0361966b42a4b52",
+          "ack_ms": 341.15,
+          "observed_preview_ready_ms": 1953.2,
+          "last_nonterminal_ms": 1317.35,
+          "terminal_poll_ms": 533.14,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 3,
+          "task_id": "bg_b8904616b5da49fe",
+          "workflow_run_id": "run_fc23d3c1d7474d89",
+          "ack_ms": 264.94,
+          "observed_preview_ready_ms": 2148.03,
+          "last_nonterminal_ms": 1523.93,
+          "terminal_poll_ms": 521.39,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 2,
+          "task_id": "bg_cd68601045094bc5",
+          "workflow_run_id": "run_6b1976b981624d11",
+          "ack_ms": 588.03,
+          "observed_preview_ready_ms": 2148.55,
+          "last_nonterminal_ms": 1524.1,
+          "terminal_poll_ms": 523.04,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 1,
+          "task_id": "bg_e27bef41aaf04eb7",
+          "workflow_run_id": "run_e91f46233729473d",
+          "ack_ms": 125.48,
+          "observed_preview_ready_ms": 2747.76,
+          "last_nonterminal_ms": 1923.18,
+          "terminal_poll_ms": 721.37,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 4,
+          "task_id": "bg_6452de7cea6b4d97",
+          "workflow_run_id": "run_81997ac8f107478c",
+          "ack_ms": 114.16,
+          "observed_preview_ready_ms": 2044.84,
+          "last_nonterminal_ms": 1307.21,
+          "terminal_poll_ms": 634.63,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 5,
+          "task_id": "bg_c262c8ca6eb74a3a",
+          "workflow_run_id": "run_0c1d7ef8ea784619",
+          "ack_ms": 136.85,
+          "observed_preview_ready_ms": 2643.44,
+          "last_nonterminal_ms": 2302.19,
+          "terminal_poll_ms": 235.24,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 6,
+          "task_id": "bg_f5f554857bd24885",
+          "workflow_run_id": "run_b8c8ca8044a54269",
+          "ack_ms": 185.38,
+          "observed_preview_ready_ms": 2678.31,
+          "last_nonterminal_ms": 2342.45,
+          "terminal_poll_ms": 234.57,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 7,
+          "task_id": "bg_7c2c4a18582b4541",
+          "workflow_run_id": "run_4e4eef61e4dd4930",
+          "ack_ms": 350.04,
+          "observed_preview_ready_ms": 2305.79,
+          "last_nonterminal_ms": 1920.47,
+          "terminal_poll_ms": 283.71,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 8,
+          "task_id": "bg_52ebd2f3c29f4d41",
+          "workflow_run_id": "run_be5b4c3433654e07",
+          "ack_ms": 270.79,
+          "observed_preview_ready_ms": 2140.6,
+          "last_nonterminal_ms": 1568.49,
+          "terminal_poll_ms": 471.09,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 9,
+          "task_id": "bg_81e6728e1a084772",
+          "workflow_run_id": "run_4654d5fbf7764cf6",
+          "ack_ms": 190.37,
+          "observed_preview_ready_ms": 1701.2,
+          "last_nonterminal_ms": 1102.55,
+          "terminal_poll_ms": 494.37,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 11,
+          "task_id": "bg_2fb0d101659d4c36",
+          "workflow_run_id": "run_16d65437c88d44e1",
+          "ack_ms": 346.15,
+          "observed_preview_ready_ms": 1541.11,
+          "last_nonterminal_ms": 1257.42,
+          "terminal_poll_ms": 183.08,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 10,
+          "task_id": "bg_11aac831fb7645ba",
+          "workflow_run_id": "run_d48fc6dd81984a28",
+          "ack_ms": 350.21,
+          "observed_preview_ready_ms": 1801.54,
+          "last_nonterminal_ms": 1613.38,
+          "terminal_poll_ms": 87.43,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        }
+      ],
+      "scenarios": [
+        {
+          "number": 1,
+          "task_id": "bg_c9437d1729284d37",
+          "workflow_run_id": "run_ceac1053e89c46dc",
+          "ack_ms": 274.37,
+          "observed_preview_ready_ms": 2287.42,
+          "last_nonterminal_ms": 1654.32,
+          "terminal_poll_ms": 526.44,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 3,
+          "task_id": "bg_c62f337dbca540ca",
+          "workflow_run_id": "run_32e7f2dcbfd846d0",
+          "ack_ms": 120.54,
+          "observed_preview_ready_ms": 2287.59,
+          "last_nonterminal_ms": 1654.01,
+          "terminal_poll_ms": 526.59,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 2,
+          "task_id": "bg_90513897f0a4487c",
+          "workflow_run_id": "run_30e02cb74bab499e",
+          "ack_ms": 461.5,
+          "observed_preview_ready_ms": 2619.01,
+          "last_nonterminal_ms": 1820.56,
+          "terminal_poll_ms": 696.57,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 0,
+          "task_id": "bg_07df3eab812549c5",
+          "workflow_run_id": "run_2264fb1da0b04693",
+          "ack_ms": 563.1,
+          "observed_preview_ready_ms": 2619.73,
+          "last_nonterminal_ms": 1968.54,
+          "terminal_poll_ms": 551.02,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 5,
+          "task_id": "bg_fed478684e064e92",
+          "workflow_run_id": "run_5126b9721fe948a4",
+          "ack_ms": 130.87,
+          "observed_preview_ready_ms": 1739.67,
+          "last_nonterminal_ms": 1279.9,
+          "terminal_poll_ms": 359.27,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 4,
+          "task_id": "bg_528c3f5d23f941a8",
+          "workflow_run_id": "run_ef248be9aea04ff2",
+          "ack_ms": 185.45,
+          "observed_preview_ready_ms": 1740.61,
+          "last_nonterminal_ms": 1427.37,
+          "terminal_poll_ms": 212.07,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 7,
+          "task_id": "bg_9e5dddf7e64c4738",
+          "workflow_run_id": "run_da29a23b3d184e24",
+          "ack_ms": 275.2,
+          "observed_preview_ready_ms": 1638.77,
+          "last_nonterminal_ms": 1213.41,
+          "terminal_poll_ms": 323.42,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 6,
+          "task_id": "bg_6ccc33ad01e84aea",
+          "workflow_run_id": "run_e93fec32b5c84c6a",
+          "ack_ms": 224.23,
+          "observed_preview_ready_ms": 2047.96,
+          "last_nonterminal_ms": 1250.36,
+          "terminal_poll_ms": 695.21,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 8,
+          "task_id": "bg_85fc07efb43a40d5",
+          "workflow_run_id": "run_4c0380308fd24804",
+          "ack_ms": 325.4,
+          "observed_preview_ready_ms": 2026.01,
+          "last_nonterminal_ms": 1483.84,
+          "terminal_poll_ms": 439.26,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 9,
+          "task_id": "bg_3ea2c7764d5e44d9",
+          "workflow_run_id": "run_6dadae64c9a1483e",
+          "ack_ms": 135.53,
+          "observed_preview_ready_ms": 2174.73,
+          "last_nonterminal_ms": 1834.5,
+          "terminal_poll_ms": 240.06,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 10,
+          "task_id": "bg_a5fd0207487b4ffc",
+          "workflow_run_id": "run_2c9c35fcad8a4e0b",
+          "ack_ms": 523.6,
+          "observed_preview_ready_ms": 1961.33,
+          "last_nonterminal_ms": 1604.07,
+          "terminal_poll_ms": 251.56,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 11,
+          "task_id": "bg_444ca347defe4d20",
+          "workflow_run_id": "run_7bffc29b25414bdd",
+          "ack_ms": 674.46,
+          "observed_preview_ready_ms": 1869.95,
+          "last_nonterminal_ms": 1637.03,
+          "terminal_poll_ms": 122.9,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        }
+      ],
+      "reports": [
+        {
+          "number": 0,
+          "task_id": "bg_0b92c042b5f44414",
+          "workflow_run_id": "run_710526660b5547e7",
+          "ack_ms": 312.27,
+          "observed_preview_ready_ms": 5611.3,
+          "last_nonterminal_ms": 4620.97,
+          "terminal_poll_ms": 887.13,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 2,
+          "task_id": "bg_d0591774aaaa434c",
+          "workflow_run_id": "run_1de45e3be50b4800",
+          "ack_ms": 2668.02,
+          "observed_preview_ready_ms": 5623.99,
+          "last_nonterminal_ms": 4659.47,
+          "terminal_poll_ms": 863.16,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 3,
+          "task_id": "bg_78877346d9a04c05",
+          "workflow_run_id": "run_611dfc7a771e4554",
+          "ack_ms": 926.65,
+          "observed_preview_ready_ms": 5625.9,
+          "last_nonterminal_ms": 4677.98,
+          "terminal_poll_ms": 844.89,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 1,
+          "task_id": "bg_cd094e6c9948452e",
+          "workflow_run_id": "run_8cd2140eae3b4bc1",
+          "ack_ms": 1516.38,
+          "observed_preview_ready_ms": 5628.06,
+          "last_nonterminal_ms": 4694.19,
+          "terminal_poll_ms": 830.65,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 4,
+          "task_id": "bg_a8aa563e67e34c6a",
+          "workflow_run_id": "run_d409d63876b3445f",
+          "ack_ms": 237.23,
+          "observed_preview_ready_ms": 4494.26,
+          "last_nonterminal_ms": 3666.18,
+          "terminal_poll_ms": 727.92,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 7,
+          "task_id": "bg_c1cff7698bcd4c1b",
+          "workflow_run_id": "run_eb8478c0806e434f",
+          "ack_ms": 1224.33,
+          "observed_preview_ready_ms": 4508.31,
+          "last_nonterminal_ms": 3838.81,
+          "terminal_poll_ms": 568.79,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 6,
+          "task_id": "bg_cf5df674c88742bb",
+          "workflow_run_id": "run_f58312d6032a4591",
+          "ack_ms": 672.25,
+          "observed_preview_ready_ms": 4513.72,
+          "last_nonterminal_ms": 3840.6,
+          "terminal_poll_ms": 571.05,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 5,
+          "task_id": "bg_68eda941ef7d4d3b",
+          "workflow_run_id": "run_ba7a7f0d9f224c15",
+          "ack_ms": 974.68,
+          "observed_preview_ready_ms": 4522.64,
+          "last_nonterminal_ms": 3842.71,
+          "terminal_poll_ms": 577.77,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 8,
+          "task_id": "bg_7c98b94dfbe2485b",
+          "workflow_run_id": "run_2c89b635f867425d",
+          "ack_ms": 252.65,
+          "observed_preview_ready_ms": 4610.7,
+          "last_nonterminal_ms": 3985.18,
+          "terminal_poll_ms": 523.63,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 10,
+          "task_id": "bg_91d0bda3b52247fb",
+          "workflow_run_id": "run_a404712825ff45e3",
+          "ack_ms": 1303.78,
+          "observed_preview_ready_ms": 4961.45,
+          "last_nonterminal_ms": 4221.2,
+          "terminal_poll_ms": 639.09,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 11,
+          "task_id": "bg_c130800e7a1047a1",
+          "workflow_run_id": "run_ef620d8d07804b68",
+          "ack_ms": 1020.87,
+          "observed_preview_ready_ms": 4964.48,
+          "last_nonterminal_ms": 4214.5,
+          "terminal_poll_ms": 649.33,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 9,
+          "task_id": "bg_f9249e0286034c9b",
+          "workflow_run_id": "run_417eb92112ea467c",
+          "ack_ms": 770.86,
+          "observed_preview_ready_ms": 4994.95,
+          "last_nonterminal_ms": 4320.11,
+          "terminal_poll_ms": 574.28,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        }
+      ]
+    },
+    "warmups": {
+      "valuation": {
+        "number": -1,
+        "task_id": "bg_f5570a631e3d4c7e",
+        "workflow_run_id": "run_3bc0b3bd27a84fa5",
+        "ack_ms": 291.61,
+        "observed_preview_ready_ms": 1521.97,
+        "last_nonterminal_ms": 1303.38,
+        "terminal_poll_ms": 109.54,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 3
+      },
+      "scenarios": {
+        "number": -1,
+        "task_id": "bg_004c2111818c4e86",
+        "workflow_run_id": "run_ae580a1b811b4c71",
+        "ack_ms": 108.94,
+        "observed_preview_ready_ms": 799.01,
+        "last_nonterminal_ms": 605.09,
+        "terminal_poll_ms": 83.91,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 3
+      },
+      "reports": {
+        "number": -1,
+        "task_id": "bg_7e285e13b35f4e8a",
+        "workflow_run_id": "run_c320c72d8c064991",
+        "ack_ms": 486.71,
+        "observed_preview_ready_ms": 2066.23,
+        "last_nonterminal_ms": 1634.4,
+        "terminal_poll_ms": 330.54,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 2
+      }
+    },
+    "errors": [],
+    "financial_record_counts_before": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 20
+    },
+    "financial_record_counts_after": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 20
+    },
+    "retained_task_states": {
+      "succeeded": 39,
+      "with_postgres_job_id": 0
+    },
+    "summary": {
+      "valuation": {
+        "ack_ms": {
+          "median": 267.87,
+          "p95_nearest_rank": 588.03,
+          "max": 588.03
+        },
+        "observed_preview_ready_ms": {
+          "median": 2144.32,
+          "p95_nearest_rank": 2747.76,
+          "max": 2747.76
+        }
+      },
+      "scenarios": {
+        "ack_ms": {
+          "median": 274.78,
+          "p95_nearest_rank": 674.46,
+          "max": 674.46
+        },
+        "observed_preview_ready_ms": {
+          "median": 2036.99,
+          "p95_nearest_rank": 2619.73,
+          "max": 2619.73
+        }
+      },
+      "reports": {
+        "ack_ms": {
+          "median": 950.66,
+          "p95_nearest_rank": 2668.02,
+          "max": 2668.02
+        },
+        "observed_preview_ready_ms": {
+          "median": 4962.97,
+          "p95_nearest_rank": 5628.06,
+          "max": 5628.06
+        }
+      }
+    },
+    "status": "passed_local_measured_workload",
+    "completed_at": "2026-11-17T12:57:08.704932+00:00"
+  },
+  "after": {
+    "schema": "investment-async-benchmark/v1",
+    "tag": "059b1558",
+    "started_at": "2026-11-17T12:59:34.249740+00:00",
+    "workload": {
+      "caller": "demo-user",
+      "workspace": "frontier",
+      "database": "fundthesia_investments_dev_20261116",
+      "concurrency": 4,
+      "timed_jobs_per_kind": 12,
+      "warmups_per_kind": 1,
+      "poll_interval_seconds": 0.1,
+      "data": "Existing labelled two-position integrated pilot; this is not maximum-envelope or production load"
+    },
+    "samples": {
+      "valuation": [
+        {
+          "number": 2,
+          "task_id": "bg_3ccdb4a627134f7c",
+          "workflow_run_id": "run_63f3c5aba07e4853",
+          "ack_ms": 210.52,
+          "observed_preview_ready_ms": 1794.3,
+          "last_nonterminal_ms": 1115.1,
+          "terminal_poll_ms": 577.61,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 3,
+          "task_id": "bg_323f360dba7f447b",
+          "workflow_run_id": "run_acb2fd2f2db74f30",
+          "ack_ms": 234.25,
+          "observed_preview_ready_ms": 1796.17,
+          "last_nonterminal_ms": 1214.68,
+          "terminal_poll_ms": 478.22,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 0,
+          "task_id": "bg_095e8c028a45480b",
+          "workflow_run_id": "run_0557bc7ce2064466",
+          "ack_ms": 224.56,
+          "observed_preview_ready_ms": 1801.29,
+          "last_nonterminal_ms": 1215.55,
+          "terminal_poll_ms": 483.8,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 1,
+          "task_id": "bg_6f33579a55b84903",
+          "workflow_run_id": "run_3e3a2feb7860490b",
+          "ack_ms": 191.37,
+          "observed_preview_ready_ms": 1801.77,
+          "last_nonterminal_ms": 1115.46,
+          "terminal_poll_ms": 584.64,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 5,
+          "task_id": "bg_c80c24c37c4f4a54",
+          "workflow_run_id": "run_c4455e2ba00b429b",
+          "ack_ms": 160.05,
+          "observed_preview_ready_ms": 1621.16,
+          "last_nonterminal_ms": 1106.94,
+          "terminal_poll_ms": 413.93,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 6,
+          "task_id": "bg_d49ade80ead54d27",
+          "workflow_run_id": "run_24f3d1fcc15b43d4",
+          "ack_ms": 186.35,
+          "observed_preview_ready_ms": 1618.26,
+          "last_nonterminal_ms": 1102.73,
+          "terminal_poll_ms": 414.95,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 4,
+          "task_id": "bg_9f520b414ba6471b",
+          "workflow_run_id": "run_9dd232e7303343b8",
+          "ack_ms": 180.16,
+          "observed_preview_ready_ms": 1625.52,
+          "last_nonterminal_ms": 1108.9,
+          "terminal_poll_ms": 416.35,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 7,
+          "task_id": "bg_7900073837844d3d",
+          "workflow_run_id": "run_55449d89e7884475",
+          "ack_ms": 198.47,
+          "observed_preview_ready_ms": 1620.89,
+          "last_nonterminal_ms": 1101.76,
+          "terminal_poll_ms": 419.09,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 10,
+          "task_id": "bg_8981ce31143041bf",
+          "workflow_run_id": "run_e6b951f861fc4213",
+          "ack_ms": 152.17,
+          "observed_preview_ready_ms": 1787.31,
+          "last_nonterminal_ms": 1183.78,
+          "terminal_poll_ms": 503.08,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 8,
+          "task_id": "bg_3143e3e193634003",
+          "workflow_run_id": "run_7e2deeec31494dba",
+          "ack_ms": 184.96,
+          "observed_preview_ready_ms": 2019.47,
+          "last_nonterminal_ms": 1789.21,
+          "terminal_poll_ms": 128.76,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 9,
+          "task_id": "bg_b26a7369882a40b4",
+          "workflow_run_id": "run_ec7ea263f3fd4616",
+          "ack_ms": 170.9,
+          "observed_preview_ready_ms": 2018.96,
+          "last_nonterminal_ms": 1787.97,
+          "terminal_poll_ms": 129.69,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 11,
+          "task_id": "bg_84eefa221df84346",
+          "workflow_run_id": "run_de8245c9b6184d18",
+          "ack_ms": 190.9,
+          "observed_preview_ready_ms": 2018.65,
+          "last_nonterminal_ms": 1784.56,
+          "terminal_poll_ms": 132.61,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        }
+      ],
+      "scenarios": [
+        {
+          "number": 3,
+          "task_id": "bg_b3d2d329f4764c32",
+          "workflow_run_id": "run_a41b2756215e4b11",
+          "ack_ms": 228.58,
+          "observed_preview_ready_ms": 1744.25,
+          "last_nonterminal_ms": 995.16,
+          "terminal_poll_ms": 644.34,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 1,
+          "task_id": "bg_8a1f0c54e30248cd",
+          "workflow_run_id": "run_e3b8f446f5ed4afe",
+          "ack_ms": 187.31,
+          "observed_preview_ready_ms": 1745.19,
+          "last_nonterminal_ms": 995.6,
+          "terminal_poll_ms": 644.88,
+          "observed_states": [
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 0,
+          "task_id": "bg_6cd3e9d61b2f4810",
+          "workflow_run_id": "run_f915175dc84d4ab5",
+          "ack_ms": 205.42,
+          "observed_preview_ready_ms": 2124.66,
+          "last_nonterminal_ms": 1744.38,
+          "terminal_poll_ms": 274.01,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 2,
+          "task_id": "bg_f3982919664e44bd",
+          "workflow_run_id": "run_8ee2ff99338b448d",
+          "ack_ms": 217.75,
+          "observed_preview_ready_ms": 2128.4,
+          "last_nonterminal_ms": 1743.96,
+          "terminal_poll_ms": 278.45,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 4,
+          "task_id": "bg_cdf891ee06d84961",
+          "workflow_run_id": "run_d20eea2336a04a53",
+          "ack_ms": 87.56,
+          "observed_preview_ready_ms": 1630.99,
+          "last_nonterminal_ms": 1125.09,
+          "terminal_poll_ms": 405.45,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 5,
+          "task_id": "bg_60527ad7d13c4d7d",
+          "workflow_run_id": "run_d092bc49b8654ca9",
+          "ack_ms": 112.68,
+          "observed_preview_ready_ms": 1691.3,
+          "last_nonterminal_ms": 1352.51,
+          "terminal_poll_ms": 231.12,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 6,
+          "task_id": "bg_b378656abb494ce2",
+          "workflow_run_id": "run_2a30d43076444d05",
+          "ack_ms": 376.02,
+          "observed_preview_ready_ms": 1876.95,
+          "last_nonterminal_ms": 1443.92,
+          "terminal_poll_ms": 332.22,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 7,
+          "task_id": "bg_fb56461922104f1a",
+          "workflow_run_id": "run_10c84c438e69433a",
+          "ack_ms": 385.85,
+          "observed_preview_ready_ms": 1901.36,
+          "last_nonterminal_ms": 1439.82,
+          "terminal_poll_ms": 360.62,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 8,
+          "task_id": "bg_42bd2a2806fa4b1e",
+          "workflow_run_id": "run_8f5e50c0a61c44d0",
+          "ack_ms": 278.97,
+          "observed_preview_ready_ms": 1991.49,
+          "last_nonterminal_ms": 1661.12,
+          "terminal_poll_ms": 229.77,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 9,
+          "task_id": "bg_466112db5b554be8",
+          "workflow_run_id": "run_61d35fa9254e4b9a",
+          "ack_ms": 258.94,
+          "observed_preview_ready_ms": 2109.44,
+          "last_nonterminal_ms": 1711.33,
+          "terminal_poll_ms": 295.65,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 10,
+          "task_id": "bg_c844be93bd2e4bcc",
+          "workflow_run_id": "run_4efe342891fd4524",
+          "ack_ms": 229.67,
+          "observed_preview_ready_ms": 1719.26,
+          "last_nonterminal_ms": 1523.4,
+          "terminal_poll_ms": 95.29,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        },
+        {
+          "number": 11,
+          "task_id": "bg_a9d6ed0e2a674f2c",
+          "workflow_run_id": "run_8d06716e9cc34058",
+          "ack_ms": 233.44,
+          "observed_preview_ready_ms": 1694.1,
+          "last_nonterminal_ms": 1494.92,
+          "terminal_poll_ms": 98.39,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 3
+        }
+      ],
+      "reports": [
+        {
+          "number": 2,
+          "task_id": "bg_077c82b70e064a19",
+          "workflow_run_id": "run_e10e3f7acd014fb6",
+          "ack_ms": 631.17,
+          "observed_preview_ready_ms": 3692.78,
+          "last_nonterminal_ms": 2830.09,
+          "terminal_poll_ms": 761.31,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 1,
+          "task_id": "bg_696002f690c44ae6",
+          "workflow_run_id": "run_34cf9e80abad41c3",
+          "ack_ms": 618.53,
+          "observed_preview_ready_ms": 3712.93,
+          "last_nonterminal_ms": 2842.93,
+          "terminal_poll_ms": 769.79,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 3,
+          "task_id": "bg_482fa921864f47a3",
+          "workflow_run_id": "run_b6f458dca7e84153",
+          "ack_ms": 589.65,
+          "observed_preview_ready_ms": 3728.51,
+          "last_nonterminal_ms": 2826.95,
+          "terminal_poll_ms": 800.58,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 0,
+          "task_id": "bg_e5fcd4305202412d",
+          "workflow_run_id": "run_9ed9dcfafc844a68",
+          "ack_ms": 606.29,
+          "observed_preview_ready_ms": 3741.72,
+          "last_nonterminal_ms": 2870.41,
+          "terminal_poll_ms": 767.82,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 5,
+          "task_id": "bg_937f3619998d4658",
+          "workflow_run_id": "run_4b1f276844c144fe",
+          "ack_ms": 603.94,
+          "observed_preview_ready_ms": 3624.11,
+          "last_nonterminal_ms": 2822.63,
+          "terminal_poll_ms": 699.8,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 4,
+          "task_id": "bg_b804ae8cd2ce47f9",
+          "workflow_run_id": "run_1dbab5729d5b4250",
+          "ack_ms": 596.86,
+          "observed_preview_ready_ms": 3680.07,
+          "last_nonterminal_ms": 2842.32,
+          "terminal_poll_ms": 736.59,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 6,
+          "task_id": "bg_421fe71041e144b8",
+          "workflow_run_id": "run_c1fb34cd6c604e99",
+          "ack_ms": 615.45,
+          "observed_preview_ready_ms": 3667.47,
+          "last_nonterminal_ms": 2804.65,
+          "terminal_poll_ms": 759.1,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 7,
+          "task_id": "bg_ab5b92969f484762",
+          "workflow_run_id": "run_e068fdb65cca4ac2",
+          "ack_ms": 619.51,
+          "observed_preview_ready_ms": 3656.71,
+          "last_nonterminal_ms": 2759.74,
+          "terminal_poll_ms": 789.83,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 8,
+          "task_id": "bg_c3e7b8abdbcc4bd4",
+          "workflow_run_id": "run_96bc9552a6d34bab",
+          "ack_ms": 567.32,
+          "observed_preview_ready_ms": 3447.17,
+          "last_nonterminal_ms": 2826.45,
+          "terminal_poll_ms": 520.02,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 9,
+          "task_id": "bg_fc7d2d7be0654bec",
+          "workflow_run_id": "run_10d8644ea7464ca7",
+          "ack_ms": 604.3,
+          "observed_preview_ready_ms": 3777.78,
+          "last_nonterminal_ms": 3042.45,
+          "terminal_poll_ms": 635.17,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 10,
+          "task_id": "bg_2ef843d1d6764d69",
+          "workflow_run_id": "run_ece2b3b16b0a439d",
+          "ack_ms": 632.01,
+          "observed_preview_ready_ms": 3762.41,
+          "last_nonterminal_ms": 3015.49,
+          "terminal_poll_ms": 643.12,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        },
+        {
+          "number": 11,
+          "task_id": "bg_3fe81bab3a3d4317",
+          "workflow_run_id": "run_0213a2f54f6a4823",
+          "ack_ms": 648.38,
+          "observed_preview_ready_ms": 3765.88,
+          "last_nonterminal_ms": 3013.5,
+          "terminal_poll_ms": 648.66,
+          "observed_states": [
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "running",
+            "succeeded"
+          ],
+          "stages": 2
+        }
+      ]
+    },
+    "warmups": {
+      "valuation": {
+        "number": -1,
+        "task_id": "bg_316e247b1fd84e5c",
+        "workflow_run_id": "run_cee58a5e5e0b4065",
+        "ack_ms": 449.27,
+        "observed_preview_ready_ms": 1301.28,
+        "last_nonterminal_ms": 1065.62,
+        "terminal_poll_ms": 132.52,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 3
+      },
+      "scenarios": {
+        "number": -1,
+        "task_id": "bg_f3acffe3f5674c3d",
+        "workflow_run_id": "run_0383d999daea46c1",
+        "ack_ms": 94.54,
+        "observed_preview_ready_ms": 723.36,
+        "last_nonterminal_ms": 475.19,
+        "terminal_poll_ms": 147.98,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 3
+      },
+      "reports": {
+        "number": -1,
+        "task_id": "bg_cb876dd7888a432b",
+        "workflow_run_id": "run_854e610a385c44ed",
+        "ack_ms": 323.04,
+        "observed_preview_ready_ms": 1615.92,
+        "last_nonterminal_ms": 1193.27,
+        "terminal_poll_ms": 321.52,
+        "observed_states": [
+          "running",
+          "running",
+          "running",
+          "running",
+          "running",
+          "running",
+          "succeeded"
+        ],
+        "stages": 2
+      }
+    },
+    "errors": [],
+    "financial_record_counts_before": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 20
+    },
+    "financial_record_counts_after": {
+      "investment_valuation_runs": 13,
+      "investment_portfolio_scenario_runs": 16,
+      "investment_reports": 20
+    },
+    "retained_task_states": {
+      "succeeded": 39,
+      "with_postgres_job_id": 0
+    },
+    "summary": {
+      "valuation": {
+        "ack_ms": {
+          "median": 188.62,
+          "p95_nearest_rank": 234.25,
+          "max": 234.25
+        },
+        "observed_preview_ready_ms": {
+          "median": 1795.24,
+          "p95_nearest_rank": 2019.47,
+          "max": 2019.47
+        }
+      },
+      "scenarios": {
+        "ack_ms": {
+          "median": 229.12,
+          "p95_nearest_rank": 385.85,
+          "max": 385.85
+        },
+        "observed_preview_ready_ms": {
+          "median": 1811.07,
+          "p95_nearest_rank": 2128.4,
+          "max": 2128.4
+        }
+      },
+      "reports": {
+        "ack_ms": {
+          "median": 610.87,
+          "p95_nearest_rank": 648.38,
+          "max": 648.38
+        },
+        "observed_preview_ready_ms": {
+          "median": 3702.86,
+          "p95_nearest_rank": 3777.78,
+          "max": 3777.78
+        }
+      }
+    },
+    "status": "passed_local_measured_workload",
+    "completed_at": "2026-11-17T13:00:00.345582+00:00",
+    "guard_checks": {
+      "invalid_or_unauthorized_selections_rejected_before_new_tasks": true,
+      "other_member_cannot_read_private_output": true,
+      "threaded_validation_preserves_nondefault_workspace_actor_and_pinned_current_capability": true
+    }
+  },
+  "source_fingerprints": {
+    "backend/services/investments/workflow_previews.py": "c40281446beaba0d43a5a24552c458239d6ef1a1e1028dd9619e9ad0271e300b",
+    "backend/services/investments/workflow_steps.py": "b78c2431b6783aab553b35009e6511cd3cc69c4758bcc53dbe7ee98eaca36924",
+    "backend/services/workflow/step.py": "b414a36c6cd9ac9c3a7f6e1b16d25fe3ea724fb95d9e7a28bff834c43420780b"
+  },
+  "limits": [
+    "Twelve timed jobs per kind plus one warmup; nearest-rank p95 equals the maximum for this small sample",
+    "Completion includes client polling and result validation; it is not an exact server-stage duration",
+    "Does not measure accepted input to review projection latency or maximum supported portfolio/model envelope",
+    "No financial saves or approvals; no unit tests, frontend changes, migration or deployment"
+  ]
+}

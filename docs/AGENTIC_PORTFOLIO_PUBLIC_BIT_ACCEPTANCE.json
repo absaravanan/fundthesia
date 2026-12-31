@@ -1,0 +1,1024 @@
+{
+  "workspace_id": "ws_72496b45594b4099",
+  "conversation_id": "chat_6d02f00dc52c41c598c234486ab9a519",
+  "fund_id": "fund:bit_global_technology_leaders_r_i",
+  "snapshot_id": "psn_078a4e89d9814bf0",
+  "public_data_approved": true,
+  "source_preparation": "docs/AGENTIC_PORTFOLIO_PUBLIC_BIT_PREPARATION.json",
+  "report": {
+    "id": "ibr_8b86cdeff4a94b40",
+    "title": "BIT Global Technology Leaders R-I \u2014 public disclosure review",
+    "content_hash": "53e66367b1fddf56f8fa8527a2b63d7d393b225fdc5b720380dc49c5d355f3f2",
+    "visibility": "private",
+    "inputs": {
+      "fund": {
+        "id": "fund:bit_global_technology_leaders_r_i",
+        "name": "BIT Global Technology Leaders R-I (EUR)"
+      },
+      "title": "BIT Global Technology Leaders R-I \u2014 public disclosure review",
+      "actions": [
+        {
+          "kind": "review_item",
+          "rationale": "Open private review item rri_ad4f604d99ad47ff is the accountable action for this finding: it assigns demo-user to close the three coverage gaps (complete/current holdings, approved thesis inputs, price/FX/NAV) by 2026-11-19T21:47:34.411694+00:00 at medium priority, and it remains open with human review pending.",
+          "record_id": "rri_ad4f604d99ad47ff",
+          "finding_id": "ins_1a7c9e0c7c6c4819"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "rri_ad4f604d99ad47ff",
+          "title": "BIT Global Technology Leaders R-I \u2014 close public-disclosure coverage gaps (holdings, thesis inputs, price/FX/NAV)",
+          "due_at": "2026-11-19T21:47:34.411694+00:00",
+          "quotes": [],
+          "status": "open",
+          "fund_id": "fund:bit_global_technology_leaders_r_i",
+          "history": [],
+          "overdue": false,
+          "owner_id": "demo-user",
+          "priority": "medium",
+          "revision": "9f4dacfd7d627251423f372aae5344b38ee0a03b002ce194c8ba161d56f9e3d5",
+          "fund_name": "BIT Global Technology Leaders R-I (EUR)",
+          "finding_id": "ins_1a7c9e0c7c6c4819",
+          "monitor_id": null,
+          "resolution": null,
+          "visibility": "private",
+          "assignee_id": "demo-user",
+          "description": "Accountable follow-up on finding ins_1a7c9e0c7c6c4819 for fund:bit_global_technology_leaders_r_i, snapshot psn_078a4e89d9814bf0 (source: BIT public factsheet dated 2026-10-30; ten disclosed holdings only; scope partial_disclosure; freshness_status stale; base currency EUR; nav null; accepted_by demo-user; import pim_3ba74ac8c58c4e75).\n\nWHAT IS SUPPORTED TODAY (deterministic, from the accepted snapshot): known_weight_fraction 0.561000000000 and undisclosed_weight_fraction 0.439000000000; gross and net exposure both 0.561000000000 on a long_only basis; position_count 10. The ten published weights are Amazon 0.094, IREN 0.087, Micron 0.061, Hinge Health 0.052, Microsoft 0.048, TSMC 0.048, Navan 0.046, Lumentum 0.045, Silicon Motion 0.043, Freeport 0.037. These are published percentages of the fund and must NOT be normalized to 100 percent; the disclosed sleeve is a floor on known weight, not a portfolio total.\n\nGAPS THIS REVIEW MUST CLOSE:\n1. Complete/current holdings \u2014 0.439000000000 of the fund is undisclosed and unknown; identities, weights and currencies of the remaining holdings are unavailable, so no fund-level single-name, sector or theme concentration can be stated. Holdings are dated 2026-10-30 and flagged more than seven days old; publication time is unknown. A current full holdings record is required.\n2. Approved thesis inputs \u2014 the approved fund-specific assumptions projection for thesis:bit_public_coverage returns assumption_count 0 with empty funds and assumptions arrays; the thesis carries no stance, pillars, falsifiers, conviction, review or debates. No assumption-level support or falsification can be assessed until approved assumptions exist.\n3. Price/FX/NAV coverage \u2014 nav is null; priced_weight_fraction and unpriced_weight_fraction are null; all ten positions carry null quantity and null market_value; price and FX coverage has not been reconciled. All ten disclosed positions are USD while the fund base currency is EUR. Consequently no EUR NAV, no priced-weight coverage, no EUR-converted exposure and no valuation or scenario run is possible from this snapshot.\n\nSCOPE AND LIMITS: public-only review of a real dated public disclosure, not synthetic and not current full holdings. No trading, no publication, no recurring activation, no external sources, no configuration change. Missing inputs are recorded as qualifications, not as zero values. Both bounded specialist checks (exposure_analyst, thesis_analyst) returned status needs_input with no proposed actions; their cited findings are retained and are not to be re-run.",
+          "recorded_at": "2026-11-17T22:08:52.077830+00:00",
+          "source_kind": "finding",
+          "evidence_ids": [
+            "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+          ],
+          "assignee_name": "demo-user",
+          "occurrence_id": null,
+          "resolution_id": null,
+          "initial_due_at": "2026-11-19T21:47:34.411694+00:00",
+          "assignee_active": true,
+          "initial_priority": "medium",
+          "legacy_follow_up": null,
+          "resolution_reason": null,
+          "initial_assignee_id": "demo-user",
+          "published_review_id": null,
+          "observation_check_id": null
+        }
+      ],
+      "audience": "general",
+      "findings": [
+        {
+          "id": "ins_1a7c9e0c7c6c4819",
+          "claim": "The dated public BIT factsheet discloses ten largest positions. A full current holdings record is unavailable in this public-only review.",
+          "quotes": [],
+          "status": "verified",
+          "revision": 1,
+          "story_id": "sty_047d6b6007b64a53",
+          "relevance": {
+            "policy": {
+              "id": null,
+              "rationale": "Baseline review rules; thresholds have not been calibrated against pilot labels.",
+              "urgent_days": 30,
+              "rule_version": "fund-relevance/v1",
+              "material_weight": "0.03",
+              "significant_relative_change": "0.10"
+            },
+            "reason": "A known holding is connected to this development.",
+            "status": "known_exposure",
+            "finding": {
+              "id": "ins_1a7c9e0c7c6c4819",
+              "claim": "The dated public BIT factsheet discloses ten largest positions. A full current holdings record is unavailable in this public-only review.",
+              "status": "verified",
+              "revision": 1,
+              "story_id": "sty_047d6b6007b64a53",
+              "available_at": "2026-11-17T21:45:19.442377+00:00"
+            },
+            "fund_id": "fund:bit_global_technology_leaders_r_i",
+            "novelty": "unknown",
+            "coverage": {
+              "limitations": [
+                "Partial disclosure; undisclosed holdings are unknown and weights are not normalized",
+                "Price and FX coverage has not been reconciled for this snapshot",
+                "Holdings are more than seven days old"
+              ],
+              "net_exposure": "0.561000000000",
+              "sample_inputs": false,
+              "gross_exposure": "0.561000000000",
+              "holdings_scope": "partial_disclosure",
+              "freshness_status": "stale",
+              "known_weight_fraction": "0.561000000000",
+              "priced_weight_fraction": null,
+              "unpriced_weight_fraction": null,
+              "undisclosed_weight_fraction": "0.439000000000"
+            },
+            "direction": "unknown",
+            "exposures": [
+              {
+                "weight": "0.094000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:AMZN",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Amazon",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.037000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:FCX",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Freeport",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.052000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:HNGE",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Hinge Health",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.087000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:IREN",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "IREN",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.045000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:LITE",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Lumentum",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.061000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:MU",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Micron",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.048000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:MSFT",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Microsoft",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.046000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:NAVN",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Navan",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.043000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:SIMO",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "Silicon Motion",
+                "review_priority": "medium"
+              },
+              {
+                "weight": "0.048000000000",
+                "reasons": [
+                  "The finding names this instrument or declares an exposure path; the direction is retained as a finding classification.",
+                  "A known holding is connected to the development; no stronger validated review rule fired."
+                ],
+                "direction": "unknown",
+                "mechanisms": [],
+                "instrument_id": "instrument:TSM",
+                "assessment_ids": [],
+                "fund_direction": "unknown",
+                "holding_status": "held",
+                "instrument_name": "TSMC",
+                "review_priority": "medium"
+              }
+            ],
+            "fund_name": "BIT Global Technology Leaders R-I (EUR)",
+            "finding_id": "ins_1a7c9e0c7c6c4819",
+            "input_hash": "dd80dd6fb96056864eed543fb043d8ceacec72907a315d52013a67d9c216b6f3",
+            "visibility": "private",
+            "limitations": [
+              "Review priority is a deterministic workflow rule, separate from evidence verification and predictive confidence.",
+              "Economic links and assessments are attributable analyst judgments; numerical sensitivities are not converted into return forecasts.",
+              "Only named finding subjects and configured economic relationships are evaluated. Source counts do not increase review priority.",
+              "Holdings are a partial disclosure; absence from the known sleeve does not establish an off-portfolio exposure.",
+              "Holdings are stale; review their currency before relying on material position sizes."
+            ],
+            "snapshot_id": "psn_078a4e89d9814bf0",
+            "evidence_ids": [],
+            "rule_version": "fund-relevance/v1",
+            "sample_inputs": false,
+            "review_priority": "medium",
+            "knowledge_cutoff": "2026-11-17T22:08:52.077830+00:00",
+            "rule_contributions": [],
+            "affected_assumptions": [],
+            "snapshot_effective_at": "2026-10-30T00:00:00+00:00",
+            "private_sources_unavailable": false
+          },
+          "available_at": "2026-11-17T21:45:19.442377+00:00",
+          "outside_period": false
+        }
+      ],
+      "snapshot": {
+        "id": "psn_078a4e89d9814bf0",
+        "nav": null,
+        "fund_id": "fund:bit_global_technology_leaders_r_i",
+        "coverage": {
+          "limitations": [
+            "Partial disclosure; undisclosed holdings are unknown and weights are not normalized",
+            "Price and FX coverage has not been reconciled for this snapshot",
+            "Holdings are more than seven days old"
+          ],
+          "net_exposure": "0.561000000000",
+          "sample_inputs": false,
+          "gross_exposure": "0.561000000000",
+          "holdings_scope": "partial_disclosure",
+          "freshness_status": "stale",
+          "known_weight_fraction": "0.561000000000",
+          "priced_weight_fraction": null,
+          "unpriced_weight_fraction": null,
+          "undisclosed_weight_fraction": "0.439000000000"
+        },
+        "import_id": "pim_3ba74ac8c58c4e75",
+        "positions": [
+          {
+            "name": "Amazon",
+            "ticker": "AMZN",
+            "weight": "0.094000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:AMZN"
+          },
+          {
+            "name": "IREN",
+            "ticker": "IREN",
+            "weight": "0.087000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:IREN"
+          },
+          {
+            "name": "Micron",
+            "ticker": "MU",
+            "weight": "0.061000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:MU"
+          },
+          {
+            "name": "Hinge Health",
+            "ticker": "HNGE",
+            "weight": "0.052000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:HNGE"
+          },
+          {
+            "name": "Microsoft",
+            "ticker": "MSFT",
+            "weight": "0.048000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:MSFT"
+          },
+          {
+            "name": "TSMC",
+            "ticker": "TSM",
+            "weight": "0.048000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:TSM"
+          },
+          {
+            "name": "Navan",
+            "ticker": "NAVN",
+            "weight": "0.046000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:NAVN"
+          },
+          {
+            "name": "Lumentum",
+            "ticker": "LITE",
+            "weight": "0.045000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:LITE"
+          },
+          {
+            "name": "Silicon Motion",
+            "ticker": "SIMO",
+            "weight": "0.043000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:SIMO"
+          },
+          {
+            "name": "Freeport",
+            "ticker": "FCX",
+            "weight": "0.037000000000",
+            "currency": "USD",
+            "quantity": null,
+            "asset_class": "equity",
+            "market_value": null,
+            "instrument_id": "instrument:FCX"
+          }
+        ],
+        "recorded_at": "2026-11-17T21:45:19.275508Z",
+        "source_name": "BIT public factsheet dated 2026-10-30; ten disclosed holdings only",
+        "effective_at": "2026-10-30T00:00:00Z",
+        "base_currency": "EUR",
+        "exposure_basis": "long_only"
+      },
+      "decisions": [],
+      "visibility": "private",
+      "assumptions": [],
+      "limitations": [
+        "This report covers an explicit selection, not all workspace research or all fund risks.",
+        "Financial observations and source claims retain their recorded provenance and human-review limitations.",
+        "Approved selected quotations may lack a public source identifier; current source entitlement cannot be inferred from the frozen approved excerpt."
+      ],
+      "occurrences": [],
+      "dependencies": [
+        {
+          "id": "psn_078a4e89d9814bf0",
+          "kind": "snapshot"
+        },
+        {
+          "id": "ins_1a7c9e0c7c6c4819",
+          "kind": "finding",
+          "digest": "e2b2620c341fb3af0a495ade519fb6259b69f8f59a9958588dbe891222b55cbd",
+          "revision": 1,
+          "story_id": "sty_047d6b6007b64a53"
+        },
+        {
+          "id": "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7",
+          "kind": "evidence"
+        },
+        {
+          "id": "baseline",
+          "kind": "policy"
+        },
+        {
+          "id": "rri_ad4f604d99ad47ff",
+          "kind": "review_item",
+          "revision": "9f4dacfd7d627251423f372aae5344b38ee0a03b002ce194c8ba161d56f9e3d5"
+        }
+      ],
+      "period_start": "2026-10-30T00:00:00+00:00",
+      "sample_inputs": false,
+      "scenario_runs": [],
+      "valuation_runs": [],
+      "knowledge_cutoff": "2026-11-17T22:08:52.077830+00:00",
+      "observation_checks": [],
+      "performance_records": []
+    },
+    "verification": {
+      "ok": true,
+      "scope": "Deterministic rendering and numeric provenance; not investment validation or source fact checking",
+      "method": "investment-meeting-brief/v9",
+      "body_hash": "c39cc77b1dbdfd6c9d8a5d2ce39009613001aec809242ad215f7abcca7ebff67",
+      "inputs_hash": "8a617121bee7999af112df2b0b108d1d7bcf842318fc2781dcb93921a57e7991",
+      "numeric_claims": [
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[0].weight",
+          "input_value": "0.094000000000",
+          "rendered_value": "9.4%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[1].weight",
+          "input_value": "0.037000000000",
+          "rendered_value": "3.7%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[2].weight",
+          "input_value": "0.052000000000",
+          "rendered_value": "5.2%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[3].weight",
+          "input_value": "0.087000000000",
+          "rendered_value": "8.7%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[4].weight",
+          "input_value": "0.045000000000",
+          "rendered_value": "4.5%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[5].weight",
+          "input_value": "0.061000000000",
+          "rendered_value": "6.1%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[6].weight",
+          "input_value": "0.048000000000",
+          "rendered_value": "4.8%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[7].weight",
+          "input_value": "0.046000000000",
+          "rendered_value": "4.6%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[8].weight",
+          "input_value": "0.043000000000",
+          "rendered_value": "4.3%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "findings[0].relevance.exposures[9].weight",
+          "input_value": "0.048000000000",
+          "rendered_value": "4.8%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.coverage.known_weight_fraction",
+          "input_value": "0.561000000000",
+          "rendered_value": "56.1%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.coverage.undisclosed_weight_fraction",
+          "input_value": "0.439000000000",
+          "rendered_value": "43.9%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[0].weight",
+          "input_value": "0.094000000000",
+          "rendered_value": "9.4%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[1].weight",
+          "input_value": "0.087000000000",
+          "rendered_value": "8.7%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[2].weight",
+          "input_value": "0.061000000000",
+          "rendered_value": "6.1%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[3].weight",
+          "input_value": "0.052000000000",
+          "rendered_value": "5.2%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[4].weight",
+          "input_value": "0.048000000000",
+          "rendered_value": "4.8%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[5].weight",
+          "input_value": "0.048000000000",
+          "rendered_value": "4.8%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[6].weight",
+          "input_value": "0.046000000000",
+          "rendered_value": "4.6%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[7].weight",
+          "input_value": "0.045000000000",
+          "rendered_value": "4.5%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[8].weight",
+          "input_value": "0.043000000000",
+          "rendered_value": "4.3%"
+        },
+        {
+          "method": "fraction_times_100",
+          "input_path": "snapshot.positions[9].weight",
+          "input_value": "0.037000000000",
+          "rendered_value": "3.7%"
+        }
+      ]
+    }
+  },
+  "final_specialists": [
+    {
+      "agent": "thesis_analyst",
+      "run_id": "agr_c12135f46642:thesis_analyst:2aa9284b",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Public-only check of thesis:bit_public_coverage for fund:bit_global_technology_leaders_r_i. Both required reads were done once each: the approved-assumptions projection returned assumption_count 0 with empty funds and assumptions lists (ev-96c026cdb95b74aaa48b8b809c339eaf155d1701e0db27c64a0469f9ed0326fc), and the thesis record returned no stance, no pillars, no falsifiers, no conviction, no review, no debates, and empty supporting/disconfirming/unresolved evidence (ev-7d87d1b93894afaebc882692ff2c3e427f690807d0e968443bbb62073820e4a0; corroborated by the register view ev-5ae5aa54da31b76d87c9ed7667c15fd63d0b9932478e4afe80dd1b5ff2784467). The only stored public evidence is a dated factsheet table of ten published position weights (Amazon 9.4, IREN 8.7, Micron 6.1, Hinge Health 5.2, TSMC 4.8, Microsoft 4.8, Navan 4.6, Lumentum 4.5, Silicon Motion 4.3, Freeport 3.7 percent), explicitly flagged as 'Published percentages, not normalized to a full portfolio' (ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7). Those ten weights sum to 56.1 percent, leaving 43.9 percent of the published total unaccounted for by name (ev-08e0f29d9ea958946bb87d341b972a43ad99452a27a37ef282264e9a266e545a, ev-955edb6705b0b752bf4e7a7b0308f05496c4d54e466eb8b77b389bf0ba06b4ce). The stored insight on this factsheet states the same limitation: a full current holdings record is unavailable in this public-only review (ev-2f959089a79f36c8a6d75639c28a2bfe87dc12aec833ae47e6fbe343df9344c3). The fund's expectations catalogue and valuation-model catalogue are both empty (ev-1042d57dc72270e84b609484c0a9cd13d97805d113661e7099f90154eceab7d6, ev-956b755673e576da1514f9440d6199003605035a8299d66b639ad10cebd9433a). Net: the only defensible inference is a partial, dated, ten-name weight disclosure with its stated limitations. Nothing about thesis conviction, expectations, valuation, performance, or complete/current holdings can be inferred, and the 43.9 percent residual composition is undisclosed. No external browsing, no coverage re-inventory, no invented earnings/expectations/valuations/conviction.",
+        "findings": [
+          {
+            "claim": "The thesis record carries no stance, no pillars, no falsifiers, no conviction, no review, no debates, and empty supporting/disconfirming/unresolved evidence lists; the investment_review block has empty funds and assumptions.",
+            "relevance": "Establishes that there is no thesis content to support or challenge; any 'supports/challenges' mapping would be fabricated.",
+            "evidence_ids": [
+              "ev-7d87d1b93894afaebc882692ff2c3e427f690807d0e968443bbb62073820e4a0",
+              "ev-5ae5aa54da31b76d87c9ed7667c15fd63d0b9932478e4afe80dd1b5ff2784467"
+            ]
+          },
+          {
+            "claim": "The approved fund-specific assumptions projection for fund:bit_global_technology_leaders_r_i / thesis:bit_public_coverage returns assumption_count 0 with empty funds and assumptions arrays, under a shared scope at the tool-run cutoff.",
+            "relevance": "No approved assumptions exist, so no assumption-level support or falsification can be assessed.",
+            "evidence_ids": [
+              "ev-96c026cdb95b74aaa48b8b809c339eaf155d1701e0db27c64a0469f9ed0326fc"
+            ]
+          },
+          {
+            "claim": "The only stored public evidence is a factsheet table of ten published position weights: Amazon 9.4, IREN 8.7, Micron 6.1, Hinge Health 5.2, TSMC 4.8, Microsoft 4.8, Navan 4.6, Lumentum 4.5, Silicon Motion 4.3, Freeport 3.7 percent.",
+            "relevance": "This is the entire inferable public content: ten named weights, nothing more.",
+            "evidence_ids": [
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "The table is explicitly not normalized to a full portfolio ('Published percentages, not normalized to a full portfolio'), so the ten weights cannot be treated as a complete or renormalized holdings set.",
+            "relevance": "Bounds any weight-based inference; no portfolio-level exposure, concentration or cash figure follows.",
+            "evidence_ids": [
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "The ten published weights sum to 56.1 percent, leaving 43.9 percent of the published total unattributed to any named position.",
+            "relevance": "Quantifies the disclosure gap; the composition of the residual is unknown and must not be inferred.",
+            "evidence_ids": [
+              "ev-08e0f29d9ea958946bb87d341b972a43ad99452a27a37ef282264e9a266e545a",
+              "ev-955edb6705b0b752bf4e7a7b0308f05496c4d54e466eb8b77b389bf0ba06b4ce",
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "The stored insight on this factsheet states that the dated public BIT factsheet discloses ten largest positions and that a full current holdings record is unavailable in this public-only review.",
+            "relevance": "Confirms the completeness limitation independently of the table's own metadata.",
+            "evidence_ids": [
+              "ev-2f959089a79f36c8a6d75639c28a2bfe87dc12aec833ae47e6fbe343df9344c3"
+            ]
+          },
+          {
+            "claim": "The fund's expectations catalogue is empty (no items, unavailable_count 0) at the cutoff.",
+            "relevance": "No owner-private or reported expectations exist, so no reported-vs-expectation comparison is possible.",
+            "evidence_ids": [
+              "ev-1042d57dc72270e84b609484c0a9cd13d97805d113661e7099f90154eceab7d6"
+            ]
+          },
+          {
+            "claim": "The fund's valuation-model catalogue is empty (no items, unavailable_count 0) at the cutoff.",
+            "relevance": "No valuation model exists, so no valuation or price-target inference is possible.",
+            "evidence_ids": [
+              "ev-956b755673e576da1514f9440d6199003605035a8299d66b639ad10cebd9433a"
+            ]
+          },
+          {
+            "claim": "What cannot be inferred from the stored public evidence: approved thesis assumptions, thesis stance or conviction, expectations, valuation, fund performance/returns, complete or current holdings, and the composition of the undisclosed 43.9 percent.",
+            "relevance": "Defines the boundary of the review; these are gaps, not zero values.",
+            "evidence_ids": [
+              "ev-96c026cdb95b74aaa48b8b809c339eaf155d1701e0db27c64a0469f9ed0326fc",
+              "ev-7d87d1b93894afaebc882692ff2c3e427f690807d0e968443bbb62073820e4a0",
+              "ev-1042d57dc72270e84b609484c0a9cd13d97805d113661e7099f90154eceab7d6",
+              "ev-956b755673e576da1514f9440d6199003605035a8299d66b639ad10cebd9433a",
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          }
+        ],
+        "subjects": [
+          "fund:bit_global_technology_leaders_r_i",
+          "thesis:bit_public_coverage",
+          "instrument:AMZN",
+          "instrument:IREN",
+          "instrument:MU",
+          "instrument:HNGE",
+          "instrument:TSM",
+          "instrument:MSFT",
+          "instrument:NAVN",
+          "instrument:LITE",
+          "instrument:SIMO",
+          "instrument:FCX"
+        ],
+        "contradictions": [
+          {
+            "claim": "The retained analysis dates the holdings to 2026-10-30, but the cited evidence row for the weight table carries no publication timestamp (published_at null) and no holdings-as-of field, so the as-of date of the weights is not verifiable from the evidence actually read.",
+            "relevance": "The 'dated' character of the disclosure rests on retained analysis, not on the cited evidence; treat the date as unconfirmed.",
+            "evidence_ids": [
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "The stored insight describes the ten names as 'ten largest positions', while the table itself only lists ten published names with weights and makes no ranking or 'largest' claim.",
+            "relevance": "Ranking language is an interpretation added by the insight, not a fact in the table; do not cite it as a top-ten-by-construction finding.",
+            "evidence_ids": [
+              "ev-2f959089a79f36c8a6d75639c28a2bfe87dc12aec833ae47e6fbe343df9344c3",
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "approved_thesis_assumptions",
+            "blocks": [
+              "assumption-level support/challenge mapping",
+              "falsifier proximity assessment"
+            ],
+            "reason": "assumption_count is 0 with empty funds and assumptions arrays; no assumption can be supported or falsified."
+          },
+          {
+            "field": "thesis_stance_and_conviction",
+            "blocks": [
+              "conviction change assessment",
+              "thesis-level verdict"
+            ],
+            "reason": "stance, conviction, review and debates are all null/empty in the thesis record."
+          },
+          {
+            "field": "expectations",
+            "blocks": [
+              "reported-vs-expectation comparison",
+              "surprise/beat-miss inference"
+            ],
+            "reason": "expectations catalogue returns no items at the cutoff."
+          },
+          {
+            "field": "valuation_models",
+            "blocks": [
+              "valuation or price-target inference"
+            ],
+            "reason": "valuation_models catalogue returns no items at the cutoff."
+          },
+          {
+            "field": "complete_current_holdings",
+            "blocks": [
+              "portfolio-level exposure, concentration and cash analysis",
+              "current-holdings verification"
+            ],
+            "reason": "Only ten published weights exist, explicitly not normalized to a full portfolio; 43.9 percent of the published total is unattributed."
+          },
+          {
+            "field": "holdings_as_of_date_and_publication_time",
+            "blocks": [
+              "staleness assessment",
+              "event-dating of the disclosure"
+            ],
+            "reason": "The evidence row has published_at null and no holdings-date field; the 2026-10-30 date comes from retained analysis only."
+          },
+          {
+            "field": "fund_performance_and_returns",
+            "blocks": [
+              "performance attribution",
+              "abnormal-return or skill inference"
+            ],
+            "reason": "No NAV, return series or benchmark data was read or is present in the evidence pack."
+          },
+          {
+            "field": "share_class_and_currency_basis",
+            "blocks": [
+              "EUR-basis weight or return interpretation"
+            ],
+            "reason": "The fund is an R-I (EUR) share class but no currency, FX or share-class data appears in the evidence read."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": [
+          "ev-08e0f29d9ea958946bb87d341b972a43ad99452a27a37ef282264e9a266e545a",
+          "ev-955edb6705b0b752bf4e7a7b0308f05496c4d54e466eb8b77b389bf0ba06b4ce"
+        ]
+      }
+    },
+    {
+      "agent": "exposure_analyst",
+      "run_id": "agr_c12135f46642:exposure_analyst:d58bd47c",
+      "stopped": null,
+      "abstained": false,
+      "structured": {
+        "status": "needs_input",
+        "summary": "Single read of accepted snapshot psn_078a4e89d9814bf0 (fund:bit_global_technology_leaders_r_i) confirms a partial-disclosure, stale, EUR-base record sourced from a BIT public factsheet dated 2026-10-30, containing exactly ten disclosed equity positions and no NAV, market values or quantities [1]. The ten published weights sum to 56.1% of the fund, matching the snapshot's known_weight_fraction 0.561 and undisclosed_weight_fraction 0.439; gross and net exposure are both 0.561 on a long_only basis [1][4]. The published factsheet table independently lists the same ten names and percentages and is explicitly flagged as 'Published percentages, not normalized to a full portfolio' [2]. Because scope is partial_disclosure and freshness_status is stale (effective 2026-10-30, i.e. 18 days before the 2026-11-17 clock) [1][5], no concentration statement can be made about the fund as a whole: the disclosed 56.1% is a floor on known weight, not a portfolio total, and the ten weights must not be rescaled to 100%. priced_weight_fraction and unpriced_weight_fraction are null, nav is null, and every position has null quantity and market_value, so no EUR NAV, no priced-weight coverage, and no valuation or scenario run is possible from this snapshot [1]. No external browsing, market prices, earnings, expectations, valuations or conviction were used.",
+        "findings": [
+          {
+            "claim": "Snapshot identity and provenance: id psn_078a4e89d9814bf0, fund fund:bit_global_technology_leaders_r_i, source_name 'BIT public factsheet dated 2026-10-30; ten disclosed holdings only', scope partial_disclosure, effective_at 2026-10-30T00:00:00Z, recorded_at 2026-11-17T21:45:19Z, base_currency EUR, exposure_basis long_only, nav null, import_id pim_3ba74ac8c58c4e75, accepted_by demo-user, position_count 10.",
+            "relevance": "Establishes the record being mapped and its partial/stale character before any exposure statement.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "Disclosed exposure, ten positions with published weights exactly as stored (fraction of fund, not normalized): Amazon AMZN 0.094; IREN IREN 0.087; Micron MU 0.061; Hinge Health HNGE 0.052; Microsoft MSFT 0.048; TSMC TSM 0.048; Navan NAVN 0.046; Lumentum LITE 0.045; Silicon Motion SIMO 0.043; Freeport FCX 0.037. All are asset_class equity, currency USD, quantity null, market_value null.",
+            "relevance": "This is the entire disclosed exposure; each weight is a published percentage of the fund, not a share of the disclosed sleeve.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "The same ten names and percentages appear in the underlying public factsheet table (Amazon 9.4, IREN 8.7, Micron 6.1, Hinge Health 5.2, TSMC 4.8, Microsoft 4.8, Navan 4.6, Lumentum 4.5, Silicon Motion 4.3, Freeport 3.7 percent), with normalisation metadata 'Published percentages, not normalized to a full portfolio'.",
+            "relevance": "Independent confirmation that the stored weights are as-published and deliberately un-normalised.",
+            "evidence_ids": [
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "Deterministic coverage block as stored: known_weight_fraction 0.561000000000; undisclosed_weight_fraction 0.439000000000; gross_exposure 0.561000000000; net_exposure 0.561000000000; priced_weight_fraction null; unpriced_weight_fraction null; holdings_scope partial_disclosure; sample_inputs false; freshness_status stale.",
+            "relevance": "These are the only coverage figures available; they are read, not recomputed.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "The ten published weights sum to 56.1%, which reconciles exactly with known_weight_fraction 0.561 and leaves 43.9% undisclosed.",
+            "relevance": "Arithmetic check only; it confirms internal consistency, not completeness of the portfolio.",
+            "evidence_ids": [
+              "ev-fc2bda9b2f9f698294bd04d0653a8e39c526875e664d298b76609455e2f503b9",
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "Coverage limitations are stated verbatim in the snapshot: 'Partial disclosure; undisclosed holdings are unknown and weights are not normalized'; 'Price and FX coverage has not been reconciled for this snapshot'; 'Holdings are more than seven days old'.",
+            "relevance": "These three limitations are the operative constraints on any concentration or valuation statement.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "Staleness is quantified: effective_at 2026-10-30 versus the 2026-11-17 clock is 18 days, consistent with freshness_status 'stale' and the 'more than seven days old' limitation.",
+            "relevance": "Any weight cited is an as-of-2026-10-30 figure, not a current one.",
+            "evidence_ids": [
+              "ev-5b5a808d5c02801dad5762d715198201b142751bcf4da3ea2ab234a1e123ccb4",
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "A prior verified insight records the same limitation: 'The dated public BIT factsheet discloses ten largest positions. A full current holdings record is unavailable in this public-only review.'",
+            "relevance": "Corroborates that the ten-name view is a top-holdings disclosure, not a full holdings record.",
+            "evidence_ids": [
+              "ev-2f959089a79f36c8a6d75639c28a2bfe87dc12aec833ae47e6fbe343df9344c3"
+            ]
+          },
+          {
+            "claim": "Consequence for concentration statements: with 43.9% of the fund undisclosed and unknown, no single-name, sector or top-ten concentration figure can be stated for the fund as a whole. The largest disclosed name (AMZN, 0.094) is 9.4% of the fund and 16.8% of the disclosed 56.1% sleeve; the disclosed sleeve is a lower bound on known weight only.",
+            "relevance": "Prevents overstating concentration from a partial, stale disclosure.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471",
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          },
+          {
+            "claim": "Published weights must not be normalized to 100 percent: the source metadata states 'Published percentages, not normalized to a full portfolio' and the snapshot limitation states 'weights are not normalized'. Rescaling the ten names to sum to 1.0 would fabricate weights for a portfolio whose other 43.9% is unknown.",
+            "relevance": "Direct instruction-level constraint on how the weights may be used.",
+            "evidence_ids": [
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7",
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "No valuation or scenario run is possible from this snapshot: nav is null, priced_weight_fraction and unpriced_weight_fraction are null, and all ten positions carry null quantity and null market_value, so there is no EUR NAV, no priced-weight coverage and no market-value base to fund a valuation or scenario.",
+            "relevance": "Blocks run_valuation and run_portfolio_scenario; also blocks any EUR-denominated exposure figure.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          },
+          {
+            "claim": "All ten disclosed positions are USD-denominated while the fund base currency is EUR, and the snapshot states price and FX coverage has not been reconciled, so no EUR-converted weight or value can be derived here.",
+            "relevance": "Explains why the EUR base currency does not yield an EUR exposure number.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471"
+            ]
+          }
+        ],
+        "subjects": [
+          "fund:bit_global_technology_leaders_r_i",
+          "psn_078a4e89d9814bf0",
+          "instrument:AMZN",
+          "instrument:IREN",
+          "instrument:MU",
+          "instrument:HNGE",
+          "instrument:MSFT",
+          "instrument:TSM",
+          "instrument:NAVN",
+          "instrument:LITE",
+          "instrument:SIMO",
+          "instrument:FCX"
+        ],
+        "contradictions": [
+          {
+            "claim": "Minor labelling tension, not a data conflict: the snapshot source_name says 'ten disclosed holdings only' while the prior insight describes the same factsheet as disclosing 'ten largest positions'. Both are consistent with partial disclosure, but the record does not establish whether the ten are the ten largest or merely the ten disclosed, so no ranking claim should be made.",
+            "relevance": "Affects whether 'top ten' language is defensible.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471",
+              "ev-2f959089a79f36c8a6d75639c28a2bfe87dc12aec833ae47e6fbe343df9344c3"
+            ]
+          },
+          {
+            "claim": "Ordering differs between the stored snapshot and the factsheet table: the snapshot lists Microsoft (0.048) before TSMC (0.048), the factsheet table lists TSMC (4.8) before Microsoft (4.8). Weights are identical, so this is a tie-ordering difference only, not a weight discrepancy.",
+            "relevance": "Confirms no weight conflict between the two records of the same factsheet.",
+            "evidence_ids": [
+              "ev-141628940fd60a56042432ad321aeb016d5e09c5e465456aa20ad5480c3ac471",
+              "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          {
+            "field": "nav",
+            "blocks": [
+              "EUR NAV",
+              "value-based exposure",
+              "run_valuation",
+              "run_portfolio_scenario"
+            ],
+            "reason": "Snapshot nav is null, so there is no fund net asset value in EUR and no denominator for value-based exposure or any valuation run."
+          },
+          {
+            "field": "priced_weight_fraction / unpriced_weight_fraction",
+            "blocks": [
+              "priced-weight coverage",
+              "price-based attribution",
+              "scenario shock application"
+            ],
+            "reason": "Both are null; price and FX coverage has not been reconciled for this snapshot, so priced-weight coverage cannot be stated."
+          },
+          {
+            "field": "market_value and quantity per position",
+            "blocks": [
+              "position market values",
+              "quantity-based exposure",
+              "portfolio scenario funding"
+            ],
+            "reason": "All ten positions store null quantity and null market_value; only published weights exist, so no position-level value or share count can be derived."
+          },
+          {
+            "field": "FX rates (USD to EUR)",
+            "blocks": [
+              "EUR-converted weights",
+              "EUR exposure totals"
+            ],
+            "reason": "All ten disclosed positions are USD while base currency is EUR, and FX coverage is explicitly unreconciled; no period-matched FX evidence was read in this bounded check."
+          },
+          {
+            "field": "undisclosed holdings (43.9% of fund)",
+            "blocks": [
+              "fund-level concentration",
+              "sector/theme exposure",
+              "gross/net exposure for the whole fund"
+            ],
+            "reason": "Scope is partial_disclosure with undisclosed_weight_fraction 0.439; the identities, weights and currencies of the remaining holdings are unknown, so fund-level concentration cannot be computed."
+          },
+          {
+            "field": "current (non-stale) holdings as of 2026-11-17",
+            "blocks": [
+              "current exposure statements",
+              "rebalancing or drift analysis"
+            ],
+            "reason": "freshness_status is stale and the record is effective 2026-10-30, 18 days before the clock; no post-2026-10-30 holdings record was read or is claimed."
+          }
+        ],
+        "proposed_actions": [],
+        "calculation_result_ids": [
+          "ev-fc2bda9b2f9f698294bd04d0653a8e39c526875e664d298b76609455e2f503b9",
+          "ev-5b5a808d5c02801dad5762d715198201b142751bcf4da3ea2ab234a1e123ccb4"
+        ]
+      }
+    }
+  ],
+  "review_item": {
+    "id": "rri_ad4f604d99ad47ff",
+    "due_at": "2026-11-19 21:47:34.411694+00:00",
+    "evidence_ids": [
+      "ev-40a6728b42f0cf2d6e721196890f02319f26808da146108409e39efa2c9815f7"
+    ]
+  },
+  "declined_token_invalidated": true,
+  "request_changes_via_ather_form": true,
+  "final_answer": "Delivery complete. Both records now exist and are verified.\n\n## Report saved\n\n**BIT Global Technology Leaders R-I \u2014 public disclosure review**\n- Report ID: `ibr_8b86cdeff4a94b40` \u00b7 status **saved** \u00b7 visibility **private** \u00b7 audience `general`\n- Link: `/intel/reports/ibr_8b86cdeff4a94b40`\n- Period start 2026-10-30T00:00:00+00:00 \u00b7 knowledge cutoff 2026-11-17T22:08:52.077830+00:00 (set at the review item's record timestamp, so the operational record is inside the window) [4]\n- Preview hash `f9a04f89\u202665ff02` matched at save; preview returned **zero blockers** [3][4]\n\n## Accountable review item\n\n`rri_ad4f604d99ad47ff` \u2014 **open**, owner `demo-user`, due 2026-11-19T21:47:34.411694+00:00, priority medium, source_kind `finding`, linked to `ins_1a7c9e0c7c6c4819` [2][5]. It is the report's accountable action and its open human-review status is preserved \u2014 the save did not transition it [5].\n\nOne correction worth flagging: my first proposal carried six evidence IDs and was declined because the extra IDs were internal discovery/operational results rather than source-backed selections. The revised item carries only the factsheet evidence ID, with fund, owner, title, due date and coverage qualifications unchanged [2].\n\n## Supported deterministic coverage\n\nFrom the accepted snapshot `psn_078a4e89d9814bf0` [3][4]:\n- Known weight **56.1%**, undisclosed weight **43.9%**, 10 positions, gross = net = 56.1% on a long_only basis\n- Coverage `partial_disclosure` \u00b7 freshness `stale` \u00b7 base currency EUR\n- Disclosed weights: Amazon 9.4%, IREN 8.7%, Micron 6.1%, Hinge Health 5.2%, Microsoft 4.8%, TSMC 4.8%, Navan 4.6%, Lumentum 4.5%, Silicon Motion 4.3%, Freeport 3.7% [1]\n\nThese are published percentages of the fund and were **not** normalized to 100% \u2014 the disclosed sleeve is a floor on known weight, not a portfolio total.\n\n## Final specialist statuses\n\nBoth bounded structured checks returned **needs_input** with no proposed actions; their cited findings are retained and were not re-run. Neither is an executed action.\n\n## Unresolved limitations (carried into the report, not zeroed)\n\n1. **Complete/current holdings** \u2014 43.9% of the fund is undisclosed and unknown; no fund-level single-name, sector or theme concentration can be stated. Holdings dated 2026-10-30, flagged more than seven days old; publication time unknown.\n2. **Approved thesis inputs** \u2014 the approved assumptions projection for `thesis:bit_public_coverage` returns assumption_count 0; no stance, pillars, falsifiers or conviction exist, so no assumption-level support or falsification can be assessed.\n3. **Price/FX/NAV** \u2014 nav null, priced/unpriced weight fractions null, all ten positions null quantity and market_value; all ten are USD against an EUR base. No EUR NAV, priced-weight coverage, EUR-converted exposure, valuation or scenario run is possible from this snapshot.\n\nNo trading, publication, recurring activation, external sources, personal memories, other workspaces or configuration changes were performed.",
+  "human_user_message_count": 4,
+  "limitations": [
+    "Initial discovery and later due-date recovery required explicit continuation; this was not an unattended single-prompt success.",
+    "The active supervisor configuration stayed at 12 rounds; automatic approval review rejected the proposed 24-round activation and it was not applied.",
+    "The first review-item proposal was declined and corrected through the new request-changes form before execution.",
+    "Holdings are a dated public partial disclosure; full/current holdings, NAV, prices, FX, approved thesis assumptions and official performance remain unavailable.",
+    "No trading, shared publication or recurring activation was performed."
+  ],
+  "spend": {
+    "liability_eur_minor": 324,
+    "provider_cost_usd": 0.2633387942799999,
+    "calls": 316
+  },
+  "cap_eur_minor": 1000,
+  "browser_screenshot": "/private/tmp/fundthesia-agentic-public-bit-report.png",
+  "engineering_remaining": [],
+  "attachment_forwarding_acceptance": "docs/AGENTIC_PORTFOLIO_ATTACHMENT_FORWARDING_ACCEPTANCE.json",
+  "event_trigger_acceptance": "docs/AGENTIC_PORTFOLIO_EVENT_TRIGGER_ACCEPTANCE.json",
+  "final_engineering_status": "Implemented and verified locally; human PM acceptance and unattended production reliability remain unclaimed.",
+  "final_budget": {
+    "liability_eur_minor": 329,
+    "provider_cost_usd": 0.2690217690799999,
+    "cap_eur_minor": 1000,
+    "live_models": [
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "other_model_rows": "Three historical Sonnet cache-only misses; no provider dispatch."
+  },
+  "main_preview_verification": {
+    "original_report_hashes_preserved": true,
+    "configuration_revision": 7,
+    "provider_mode": "cache_only",
+    "local_changes_loaded": true
+  }
+}

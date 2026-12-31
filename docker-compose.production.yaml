@@ -1,0 +1,83 @@
+name: fundthesia-production
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: frontier
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      POSTGRES_DB: frontier
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+    mem_limit: 512m
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U frontier -d frontier"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  api:
+    build:
+      context: ./backend
+      args:
+        INSTALL_FULL: "0"
+        CODE_VERSION: ${CODE_VERSION:-production}
+    image: fundthesia-backend:production
+    env_file: .env
+    environment: &runtime
+      DATABASE_URL: postgresql+psycopg://frontier:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/frontier
+      DATA_ROOT: /data/files
+      BLOB_DIR: /data/files/blobs
+      EMBED_BACKEND: hash
+      LLM_MODE: ${LLM_MODE:-cache_only}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set a random JWT_SECRET_KEY}
+      AUTH_COOKIE_SECURE: "1"
+      AUTH_COOKIE_PATH: /fundthesia/
+      DEMO_USERS_ENABLED: "1"
+      DEMO_TOKEN: ${DEMO_TOKEN:?Set a random DEMO_TOKEN}
+      REVIEWER_TOKEN: ${REVIEWER_TOKEN:?Set a random REVIEWER_TOKEN}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?Set a random ADMIN_TOKEN}
+      CORS_ORIGINS: https://absaravanan.com
+    command: [sh, -c, "python -c 'import worker; worker.migrate()' && exec uvicorn main:app --host 0.0.0.0 --port 8000"]
+    volumes:
+      - ./data:/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    mem_limit: 1g
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+  worker:
+    image: fundthesia-backend:production
+    env_file: .env
+    environment:
+      <<: *runtime
+      WORKER_MIGRATE: "0"
+      WORKER_CONCURRENCY: "1"
+      WORKER_PERIODIC_ENABLED: "0"
+      WORKER_QUEUES: interactive,pipelines,agents,bg,default
+    command: [python, worker.py]
+    volumes:
+      - ./data:/data
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    mem_limit: 768m
+  ui:
+    build:
+      context: ./ui
+      args:
+        APP_BASE_PATH: /fundthesia/
+    image: fundthesia-ui:production
+    ports: ["127.0.0.1:5180:80"]
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    mem_limit: 64m
+volumes:
+  pgdata:

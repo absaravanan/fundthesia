@@ -1,0 +1,138 @@
+{
+  "schema": "investment-recovery-acceptance/v1",
+  "status": "passed_local_isolated_restore_and_service_reads",
+  "verified_at": "2026-11-17T12:04:29.699485+00:00",
+  "data_kind": "existing labelled development/sample corpus; no deployed or manager acceptance claim",
+  "backup": {
+    "directory": "/private/tmp/fundthesia-investment-recovery-20261117-r4",
+    "manifest_sha256": "1c0852bedd65c09e318c69e91b8a60ba078e0f3de43c832f3f043f030d60a10f",
+    "database_dump_sha256": "6cff0a466be4f35df1012cd7becfac21913b40aa200d4a45397e61c70392b8bc",
+    "server_version": "16.15 (Debian 16.15-1.pgdg12+2)",
+    "dump_tool_major": 16
+  },
+  "restore": {
+    "application_started": false,
+    "backup_manifest_sha256": "1c0852bedd65c09e318c69e91b8a60ba078e0f3de43c832f3f043f030d60a10f",
+    "migration_heads": [
+      "0056_expectation_ranges"
+    ],
+    "relations_checked": 174,
+    "rows_checked": 19518,
+    "schema": "investment-restore/v1",
+    "source_database": "fundthesia_investments_dev_20261116",
+    "status": "verified",
+    "stores": {
+      "blobs": {
+        "bytes": 259969,
+        "files": 30
+      },
+      "files": {
+        "bytes": 71140,
+        "files": 22
+      }
+    },
+    "target_database": "fundthesia_investment_restore_20261117_r2",
+    "verified_at": "2026-11-17T12:00:37.693779+00:00"
+  },
+  "restored_service_checks": {
+    "reports": [
+      {
+        "id": "ibr_3e7714d0661147c3",
+        "content_hash": "e2f858ec88d3311f14abfdb48a02cc3d0280e2c0791896f264a0ac9e2332a0f6",
+        "export_sha256": "b606c8be3ebbcdf322c45ade52344187a17cf1c0f1d056fc839222940325f705",
+        "numeric_provenance_valid": true
+      },
+      {
+        "id": "ibr_92ce42a8819f4d15",
+        "content_hash": "83ac31820ce783a2de9133bed4e8af691ddfd30ba6ea64566eae9fc2c7336edd",
+        "export_sha256": "92f545614168b42a10606e7b8b14f5edbe6a4a11fd1ff304125f5a077eec3414",
+        "numeric_provenance_valid": true
+      },
+      {
+        "id": "ibr_4c0b3c8fb6b543c0",
+        "content_hash": "476ddba573d652d6f67bff25c9e79600c93cf389616eb2aec0798acf0ee84952",
+        "export_sha256": "8b94718365d43859d4ab1be67a6aab5ddfd336ec6636aa455c0e2059b5548909",
+        "numeric_provenance_valid": true
+      }
+    ],
+    "imports_checked": 31,
+    "original_import_bytes": 744159,
+    "private_access_denied": true,
+    "valuation": {
+      "id": "vru_998daa61f62d4e07",
+      "content_hash": "4bb6c2c06355b14656396897602a2b7ecc041b229689757e90085804a7a0d58a",
+      "result_keys": [
+        "cases",
+        "price",
+        "method",
+        "status",
+        "currency",
+        "limitations",
+        "sensitivity",
+        "horizon_years",
+        "missing_inputs",
+        "calculation_version",
+        "weighted_terminal_wealth"
+      ]
+    },
+    "scenario": {
+      "id": "psu_5c6f1de91ee74b36",
+      "content_hash": "726e924df27c6e86d46edf099e1b87cfd58b27adb448e48294425e5f737cc923",
+      "current_return": "-0.160000000000",
+      "proposed_return": "-0.150000000000"
+    },
+    "partial_scenario": {
+      "id": "psu_a57b911cd5b34f71",
+      "content_hash": "f495e78cb100d47ef4ad51ff4e6e75eb4811fd20e6bffa0da877f7181d16da2c",
+      "current_return": null
+    },
+    "large_snapshot_positions": 5000
+  },
+  "safety_checks": {
+    "missing_explicit_database": {
+      "rejected": true,
+      "reason": "DATABASE_URL must explicitly"
+    },
+    "wrong_connected_database": {
+      "rejected": true,
+      "reason": "does not match"
+    },
+    "mismatched_dump_major": {
+      "rejected": true,
+      "reason": "same major version"
+    },
+    "nonempty_restore_target": {
+      "rejected": true,
+      "reason": "contains relations"
+    },
+    "restore_into_source": {
+      "rejected": true,
+      "reason": "different database name"
+    },
+    "corrupt_dump": {
+      "rejected": true,
+      "reason": "dump checksum mismatch"
+    },
+    "corrupt_asset_archive": {
+      "rejected": true,
+      "reason": "Archive checksum mismatch"
+    },
+    "target_unchanged_after_rejections": true
+  },
+  "limitations": [
+    "Local environment only; no deployment, traffic cutover or worker startup",
+    "Database snapshot is coordinated; file stores/sequences require writer and retention quiescence for a release recovery point",
+    "No S3/external provider or delivery recovery demonstrated",
+    "No measured recovery-time or recovery-point SLA",
+    "Sequence WAL log_cnt excluded intentionally; last_value/is_called compared",
+    "Failed earlier backup/restore attempts retained separately; final evidence uses r4 backup and r2 target",
+    "No unit tests added or run"
+  ],
+  "source_fingerprints": {
+    "scripts/investment-backup.py": "22c65fb8ec16725b9362e20cff98e6a47681f0894e4d4f1717072c685a29813f",
+    "docs/INVESTMENT_RECOVERY_RUNBOOK.md": "284504d9ecfd017facfee0cc813c1a90c4c5868bfe1423242abde372ecfd0fe7",
+    "backend/services/investments/reports.py": "4f7e5887448e00197078fefe69419bccf5e3fa462f9b077e7332f33598b16bad",
+    "backend/services/investments/valuation.py": "5b6df1445e2764a9c15e68107eaaef2bd3046c0c9110427e184938952c5b626e",
+    "backend/services/investments/scenarios.py": "1119302ee1d2d0e9098ff9e61aafa4b743190fc37c35f6a81115fcd92060d341"
+  }
+}

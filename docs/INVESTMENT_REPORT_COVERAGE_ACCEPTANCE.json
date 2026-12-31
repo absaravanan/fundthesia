@@ -1,0 +1,47 @@
+{
+  "report_id": "ibr_70e0d7e3a62b4085",
+  "report_content_hash": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+  "previous_report_id": "ibr_4e1d23fe24e94467",
+  "previous_report_content_hash": "1fd7888c51179d370a7d0559d43b74d39be02a7916c2635fee408847ae491983",
+  "renderer": "investment-meeting-brief/v8",
+  "snapshot_id": "psn_0a38c3e2ad21428d",
+  "coverage_claims": [
+    {
+      "input_path": "snapshot.coverage.known_weight_fraction",
+      "input_value": "0.561000000000",
+      "rendered_value": "56.1%",
+      "method": "fraction_times_100"
+    },
+    {
+      "input_path": "snapshot.coverage.undisclosed_weight_fraction",
+      "input_value": "0.439000000000",
+      "rendered_value": "43.9%",
+      "method": "fraction_times_100"
+    }
+  ],
+  "checks": [
+    "Real API preview and saved read show 56.1% known and 43.9% undisclosed",
+    "Saved numeric ledger binds both percentages to frozen coverage fields",
+    "Previous v7 body and content hash remain unchanged and readable",
+    "Other owner cannot read the private revised report",
+    "Actual Markdown export retains explicit coverage and non-normalization qualification",
+    "Complete sample snapshot API preview retains 100% known and explicit 0% undisclosed, with sample label",
+    "Existing v1 frozen report remains readable"
+  ],
+  "status": "passed",
+  "browser_verified": {
+    "explicit_coverage_in_rendered_article": true,
+    "previous_report_link_present": true,
+    "renderer_v8_visible": true,
+    "limitation_screenshot": "/private/tmp/fundthesia-bitcap-explicit-coverage.jpg",
+    "screenshot_note": "Image shows the limitations and renderer register; coverage percentages were verified in rendered article text."
+  },
+  "verification": {
+    "ruff": "passed",
+    "python_compile": "passed",
+    "api": "passed",
+    "markdown_export": "passed",
+    "unit_tests": "not run, per user instruction",
+    "frontend_build": "not required; renderer-only backend change"
+  }
+}

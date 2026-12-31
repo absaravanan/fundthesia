@@ -1,0 +1,11 @@
+{"id": "routing", "version": 2, "description": "Tier x audience lens -> alert / digest / suppress. Caps and quiet hours apply after, shrink-only.",
+ "table": {"hit": "first", "inputs": ["audience", "tier", "type", "exposure"], "outputs": ["decision"],
+  "rows": [
+   {"id": "r1", "when": {"audience": "\"investment\"", "tier": "\"critical\""}, "then": {"decision": "alert"}},
+   {"id": "r2", "when": {"audience": "\"investment\"", "tier": "\"high\"", "exposure": "\"holding\",\"theme\""}, "then": {"decision": "alert"}},
+   {"id": "r3", "when": {"audience": "\"investment\"", "type": "\"talent_move\",\"compute_deal\",\"financing\"", "tier": "\"high\",\"medium\""}, "then": {"decision": "alert"}},
+   {"id": "r3b", "when": {"audience": "\"investment\"", "type": "\"open_model\",\"research\"", "tier": "\"medium\",\"low\""}, "then": {"decision": "suppress"}},
+   {"id": "r4", "when": {"audience": "\"investment\"", "tier": "\"high\",\"medium\""}, "then": {"decision": "digest"}},
+   {"id": "r5", "when": {"audience": "\"ai_team\"", "tier": "\"critical\",\"high\"", "type": "\"open_model\",\"pricing\",\"capability\",\"release\""}, "then": {"decision": "alert"}},
+   {"id": "r6", "when": {"audience": "\"ai_team\"", "type": "\"open_model\",\"pricing\",\"capability\",\"release\",\"research\""}, "then": {"decision": "digest"}},
+   {"id": "r99", "when": {}, "then": {"decision": "suppress"}}]}}

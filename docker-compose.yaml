@@ -1,0 +1,152 @@
+# Profiles:
+#   core  postgres (pgvector) + api + worker + ui        (`make demo`: browse the demo data, no key needed)
+#   full  core + redis + mlflow + minio + browser-service + sandbox image
+name: fundthesia
+
+x-backend: &backend
+  build:
+    context: ./backend
+  image: fundthesia-backend:local
+  env_file:
+    - path: .env
+      required: false  # `make demo` works on a fresh clone with no .env (no key needed)
+  environment:
+    DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier
+    DATA_ROOT: /data/files
+    EMBED_BACKEND: ${EMBED_BACKEND:-hash}
+    LLM_MODE: ${LLM_MODE:-cache_only}
+    AUTH_COOKIE_SECURE: ${AUTH_COOKIE_SECURE:-0}
+    DEMO_USERS_ENABLED: ${DEMO_USERS_ENABLED:-1}
+    DEMO_TOKEN: ${DEMO_TOKEN:-demo}
+    REVIEWER_TOKEN: ${REVIEWER_TOKEN:-reviewer}
+    ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+    BLOB_DIR: /data/files/blobs
+  volumes:
+    - ./data:/data
+  depends_on:
+    postgres:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  postgres:
+    profiles: [core, full]
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: frontier
+      POSTGRES_PASSWORD: frontier
+      POSTGRES_DB: frontier
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    ports: ["${BIND_HOST:-0.0.0.0}:${PG_PORT:-5434}:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./data:/data:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U frontier -d frontier"]
+      interval: 3s
+      retries: 20
+
+  api:
+    <<: *backend
+    profiles: [core, full]
+    command: ["sh", "-c", "python -c 'import worker; worker.migrate()' && uvicorn main:app --host 0.0.0.0 --port 8000"]
+    ports: ["${BIND_HOST:-0.0.0.0}:${API_PORT:-8000}:8000"]
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')\""]
+      interval: 10s
+      retries: 10
+
+  worker:
+    <<: *backend
+    profiles: [core, full]
+    command: ["python", "worker.py"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier
+      DATA_ROOT: /data/files
+      EMBED_BACKEND: ${EMBED_BACKEND:-hash}
+      LLM_MODE: ${LLM_MODE:-cache_only}
+      BLOB_DIR: /data/files/blobs
+      WORKER_MIGRATE: "0"
+      # queues: scheduler, connectors, pipelines, agents, ml, evals, bg, default
+    depends_on:
+      api:
+        condition: service_healthy
+
+  ui:
+    profiles: [core, full]
+    build:
+      context: ./ui
+    image: fundthesia-ui:local
+    ports: ["${BIND_HOST:-0.0.0.0}:${UI_PORT:-5173}:80"]
+    depends_on: [api]
+
+  redis:
+    profiles: [full]
+    image: redis:7-alpine
+
+  mlflow:
+    profiles: [full]
+    image: ghcr.io/mlflow/mlflow:v3.1.0
+    command: ["mlflow", "server", "--host", "0.0.0.0", "--port", "5000"]
+    ports: ["${MLFLOW_PORT:-5000}:5000"]
+
+  minio:
+    profiles: [full]
+    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: frontier
+      MINIO_ROOT_PASSWORD: frontier-secret
+    ports: ["${MINIO_PORT:-9000}:9000", "9001:9001"]
+    volumes: [minio:/data]
+
+  browser-service:
+    profiles: [full]
+    build:
+      context: ./browser-service
+    image: fundthesia-browser:local
+    ports: ["127.0.0.1:${BROWSER_PORT:-3001}:3000"]
+    shm_size: 256mb
+    mem_limit: 1g
+    cpus: 1.0
+    pids_limit: 256
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  sandbox:
+    # Built only; `cmd` tasks start it with `docker run --network none ...` per task.
+    profiles: [full]
+    build:
+      context: ./sandbox
+    image: fundthesia-sandbox:local
+    entrypoint: ["true"]
+    restart: "no"
+
+  mcp:
+    # MCP out (backend/mcp_server.py): read-only operations over streamable HTTP at /mcp, bearer-token principal,
+    # envelope + cap_rows + deny-prefix + host guard.
+    <<: *backend
+    profiles: [full]
+    command: ["python", "mcp_server.py"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier
+      DATA_ROOT: /data/files
+      MCP_PORT: "8765"
+      MCP_ALLOWED_HOSTS: "localhost,127.0.0.1,mcp"
+    ports: ["${MCP_PORT:-8765}:8765"]
+
+# Keep existing physical resources during the product rename. A fresh install
+# uses these same explicit names; no database or object-store data is discarded.
+volumes:
+  pgdata:
+    name: ${PG_VOLUME_NAME:-frontier-intel_pgdata}
+  minio:
+    name: ${MINIO_VOLUME_NAME:-frontier-intel_minio}
+
+networks:
+  default:
+    name: ${APP_NETWORK_NAME:-frontier-intel_default}

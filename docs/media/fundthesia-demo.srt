@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:12,000
+Start with developments, research priority and evidence status.
+
+2
+00:00:12,000 --> 00:00:22,033
+Search the Directory for a person, company or other tracked record.
+
+3
+00:00:22,033 --> 00:00:42,067
+Open the record to inspect developments, identities and affiliations.
+
+4
+00:00:42,067 --> 00:00:52,067
+Open an IREN finding and separate the reported facts from interpretation.
+
+5
+00:00:52,067 --> 00:01:03,100
+Click a citation to read the exact source passage and its retained lineage.
+
+6
+00:01:03,100 --> 00:01:17,133
+Global Technology Leaders: dated holdings and partial disclosure are explicit.
+
+7
+00:01:17,133 --> 00:01:40,133
+Compare Global Multi Asset. An undisclosed holding is unknown, not zero.
+
+8
+00:01:40,133 --> 00:01:59,133
+Ask a concise research question about IREN revenue, financing and delivery timing.
+
+9
+00:01:59,133 --> 00:02:13,167
+The live response cites saved evidence. Check the source before accepting its interpretation.
+
+10
+00:02:13,167 --> 00:02:22,167
+Open a citation from the answer to inspect the exact delivery-timing passage.
+
+11
+00:02:22,167 --> 00:02:30,200
+The response identifies an unresolved funding question for further investigation.
+
+12
+00:02:30,200 --> 00:02:43,233
+Investment reports connect source facts to proposed tests and falsifiers.
+
+13
+00:02:43,233 --> 00:02:56,267
+AI reports turn research into adoption decisions and practical experiments.
+
+14
+00:02:56,267 --> 00:03:10,267
+Inspect source collection parameters. Connections remain disabled in this demo.
+
+15
+00:03:10,267 --> 00:03:21,300
+Configure the analyst’s instructions, tools and per-run spending limit.
+
+16
+00:03:21,300 --> 00:03:28,300
+Model profiles specify the model, fallbacks and maximum output tokens.
+
+17
+00:03:28,300 --> 00:03:35,333
+Instruction templates are versioned. Changes are saved as drafts.
+
+18
+00:03:35,333 --> 00:03:43,333
+The console supports recurring work; this deployment has no active schedules.
+
+19
+00:03:43,333 --> 00:04:09,367
+Click a workflow stage to inspect inputs, outputs, decisions and attempts.
+
+20
+00:04:09,367 --> 00:04:21,400
+Historical trace limits stay visible. Retained final output is labelled separately.
+
+21
+00:04:21,400 --> 00:04:31,433
+These are AI-only pilot judgments. Human validation remains pending.
+
+22
+00:04:31,433 --> 00:04:44,467
+Review measured model costs and budget controls. X cost is estimated separately at $25.
+
+23
+00:04:44,467 --> 00:04:56,500
+Coverage shows attribution gaps in collected material, not recall of the whole market.

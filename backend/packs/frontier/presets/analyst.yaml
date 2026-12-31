@@ -1,0 +1,10 @@
+name: frontier.analyst
+description: Analyst agent reads each active company's findings and set-aside stories together, with tools, and writes synthesis insights.
+clock: {mode: live, window_days: 14}
+schedule: "0 6 * * *"
+caps: {budget_usd: 2.0, max_rounds: 60}
+steps:
+  - {id: analyse, block: insights.analyse, params: {analyst_max_entities: 8, analyst_budget_usd: 1.5}}
+  - {id: publish_gate, block: insights.publish_gate, input_from: analyse}
+  - {id: post, block: insights.post, input_from: publish_gate}
+  - {id: route, block: insights.route, input_from: post}

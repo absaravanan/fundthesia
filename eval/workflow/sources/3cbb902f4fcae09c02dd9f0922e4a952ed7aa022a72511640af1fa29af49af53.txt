@@ -1,0 +1,5 @@
+Two new Gemini models are here to help scale your AI agents and secure code:
+
+🔘 3.8 Flash: our most intelligent model yet with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.
+
+🔘 3.8 Flash Cyber: our most capable https://t.co/EEJDIMhRwp

@@ -1,0 +1,216 @@
+{
+  "fund_id": "fund:bit_global_technology_leaders_r_i",
+  "fund_name": "BIT Global Technology Leaders R-I (EUR)",
+  "isin": "DE000A2N8127",
+  "disclosure_as_of": "2026-10-30",
+  "scope": "partial_disclosure",
+  "source_url": "https://documents.anevis-solutions.com/bitcap/BIT_Global_Technology_Leaders_R-I_EN_ultimo.pdf",
+  "source_pdf_sha256": "775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7",
+  "security_reference_url": "https://fondsapi.hansainvest.com/api/fund/DE000A2N8127/document/hjb/de/de",
+  "security_reference_sha256": "c6cca82c580096bb5d0e5f513a055bf50ba1f0d8a95033745a688ef8ed37bc47",
+  "mapping": [
+    {
+      "publisher_name": "Amazon",
+      "ticker": "AMZN",
+      "isin": "US0231351067",
+      "published_weight_percent": "9.4",
+      "instrument_id": "instrument:AMZN",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "IREN",
+      "ticker": "IREN",
+      "isin": "AU0000185993",
+      "published_weight_percent": "8.7",
+      "instrument_id": "instrument:IREN",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "Micron",
+      "ticker": "MU",
+      "isin": "US5951121038",
+      "published_weight_percent": "6.1",
+      "instrument_id": "instrument:MU",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "Hinge Health",
+      "ticker": "HNGE",
+      "isin": "US4333131039",
+      "published_weight_percent": "5.2",
+      "instrument_id": "instrument:HNGE",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "TSMC",
+      "ticker": "TSM",
+      "isin": "US8740391003",
+      "published_weight_percent": "4.8",
+      "instrument_id": "instrument:TSM",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "Microsoft",
+      "ticker": "MSFT",
+      "isin": "US5949181045",
+      "published_weight_percent": "4.8",
+      "instrument_id": "instrument:MSFT",
+      "currency": "USD",
+      "currency_reference_as_of": "2025-12-31"
+    },
+    {
+      "publisher_name": "Navan",
+      "ticker": "NAVN",
+      "isin": "US6391931010",
+      "published_weight_percent": "4.6",
+      "instrument_id": "instrument:NAVN",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "Lumentum",
+      "ticker": "LITE",
+      "isin": "US55024U1097",
+      "published_weight_percent": "4.5",
+      "instrument_id": "instrument:LITE",
+      "currency": "USD",
+      "currency_reference_as_of": "2025-12-31"
+    },
+    {
+      "publisher_name": "Silicon Motion",
+      "ticker": "SIMO",
+      "isin": "US82706C1080",
+      "published_weight_percent": "4.3",
+      "instrument_id": "instrument:SIMO",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    },
+    {
+      "publisher_name": "Freeport",
+      "ticker": "FCX",
+      "isin": "US35671D8570",
+      "published_weight_percent": "3.7",
+      "instrument_id": "instrument:FCX",
+      "currency": "USD",
+      "currency_reference_as_of": "2026-06-30"
+    }
+  ],
+  "unmapped_disclosed_names": [],
+  "limitations": [
+    "Only the published top ten are imported; the other 43.9% remains undisclosed in this partial snapshot.",
+    "Weights are rounded publisher percentages as of 30 October 2026, not live weights.",
+    "No current prices, quantities, market values or exact fund NAV are supplied.",
+    "Security identifiers/denominations use official June 2026 and December 2025 administrator reports; no older weights/prices/quantities are carried forward.",
+    "The factsheet also reports crypto and cash/derivatives aggregates; these are not treated as cash balances or modelled security rows."
+  ],
+  "source_id": "bitcap:DE000A2N8127:factsheet:2026-10-30",
+  "evidence_id": "ev-7c933350d8cf14ba4c60606bec8e6de988d05131674665f8390b9f9d4815d780",
+  "source_pdf_key": "workspaces/c7575274a20d035b5a72baa8/fund-disclosures/sha256/77/775f99ff828214db156d266081b321f444ad33be3a9c6939d4f88af5797dafa7.pdf",
+  "security_reference_key": "workspaces/c7575274a20d035b5a72baa8/fund-disclosures/sha256/c6/c6cca82c580096bb5d0e5f513a055bf50ba1f0d8a95033745a688ef8ed37bc47.pdf",
+  "import_id": "pim_bc83c57efb8647e5",
+  "snapshot_id": "psn_0a38c3e2ad21428d",
+  "coverage": {
+    "holdings_scope": "partial_disclosure",
+    "known_weight_fraction": "0.561000000000",
+    "priced_weight_fraction": null,
+    "unpriced_weight_fraction": null,
+    "undisclosed_weight_fraction": "0.439000000000",
+    "gross_exposure": "0.561000000000",
+    "net_exposure": "0.561000000000",
+    "sample_inputs": false,
+    "freshness_status": "stale",
+    "limitations": [
+      "Partial disclosure; undisclosed holdings are unknown and weights are not normalized",
+      "Price and FX coverage has not been reconciled for this snapshot",
+      "Holdings are more than seven days old"
+    ]
+  },
+  "configuration_revision": 7,
+  "report_id": "ibr_70e0d7e3a62b4085",
+  "report_content_hash": "42d0f274b28d78cc6b53a860f399a97dcd0a0c478b9f4780cfe406e213f9b846",
+  "status": "configured_official_partial_local_pilot",
+  "portfolio_url": "http://127.0.0.1:5186/w/frontier/intel/book?fund=fund%3Abit_global_technology_leaders_r_i",
+  "report_url": "http://127.0.0.1:5186/w/frontier/intel/reports/ibr_70e0d7e3a62b4085",
+  "verified_at": "2026-11-17T13:32:29.216369+00:00",
+  "user_selected_scope": {
+    "fund_family": "BIT Capital",
+    "environment": "local",
+    "generic_defaults_unchanged": true
+  },
+  "browser_verified": {
+    "selected_fund": true,
+    "known_weight_percent": "56.1",
+    "undisclosed_weight_percent": "43.9",
+    "all_ten_positions_visible": true,
+    "stale_holdings_visible": true,
+    "quantities_and_market_values_not_supplied": true,
+    "private_report_coverage_verified": true,
+    "previous_report_link_visible": true,
+    "portfolio_screenshot": "/private/tmp/fundthesia-bitcap-top-ten-portfolio.jpg",
+    "report_screenshot": "/private/tmp/fundthesia-bitcap-top-ten-report.jpg"
+  },
+  "source_precision_note": "The source supplies a reporting date, not an intraday valuation time; midnight UTC is the stored date representation. Publication time is unknown; source availability begins at retrieval.",
+  "fixture_note": "Setup resumed from the already accepted snapshot after correcting the sample flag lookup to coverage.sample_inputs; no duplicate import or deletion.",
+  "previous_revision": {
+    "import_id": "pim_88c07f651bf147c5",
+    "snapshot_id": "psn_887248be3ff74df5",
+    "report_id": "ibr_691f591311684497",
+    "report_content_hash": "1280eb8f8d5f6fcf9c751ce0f7712804320e393dfde5e4345787f697f6692acc",
+    "normalized_csv_sha256": "04fabd701b222947b655c91a36c2eb9320b001e37b96d1dfff3b347dc1f888f7",
+    "coverage": {
+      "holdings_scope": "partial_disclosure",
+      "known_weight_fraction": "0.468000000000",
+      "priced_weight_fraction": null,
+      "unpriced_weight_fraction": null,
+      "undisclosed_weight_fraction": "0.532000000000",
+      "gross_exposure": "0.468000000000",
+      "net_exposure": "0.468000000000",
+      "sample_inputs": false,
+      "freshness_status": "stale",
+      "limitations": [
+        "Partial disclosure; undisclosed holdings are unknown and weights are not normalized",
+        "Price and FX coverage has not been reconciled for this snapshot",
+        "Holdings are more than seven days old"
+      ]
+    },
+    "browser_verified": {
+      "selected_fund": true,
+      "known_weight_percent": "46.8",
+      "undisclosed_weight_percent": "53.2",
+      "stale_holdings_visible": true,
+      "quantities_and_market_values_not_supplied": true,
+      "private_report_coverage_verified": true,
+      "portfolio_screenshot": "/private/tmp/fundthesia-bitcap-local-pilot.jpg",
+      "report_screenshot": "/private/tmp/fundthesia-bitcap-disclosure-report.jpg"
+    }
+  },
+  "additional_security_reference_url": "https://fondswelt.hansainvest.com/uploads/documents/jahresbericht/JB_1806_BIT_Global_Technology_Leaders_2025-12-31.pdf",
+  "additional_security_reference_sha256": "c3e34e8263bb9c5d9f5307a80d3efa76d88323885d958c544f484d91572256fc",
+  "additional_security_reference_key": "workspaces/c7575274a20d035b5a72baa8/fund-disclosures/sha256/c3/c3e34e8263bb9c5d9f5307a80d3efa76d88323885d958c544f484d91572256fc.pdf",
+  "mapping_revision": 2,
+  "additional_evidence_ids": {
+    "MSFT": "ev-4886768ada6845f7f7004abe7cb24f5685b12108565467a31ffedc26593c8cee",
+    "LITE": "ev-b3fb5028b247bb5d02aa4cd2321dfca7f899508864a25eb60b49fdf4c42fde7c"
+  },
+  "revision_checks": [
+    "Two remaining security identifiers and USD denomination visually verified in administrator annual report",
+    "October rounded weights retained; no older financial values carried forward",
+    "New ten-row partial snapshot has known 56.1%, undisclosed 43.9%, no supplied NAV/quantity/market value",
+    "Earlier eight-row report body and fingerprint unchanged; new report links to it",
+    "Replay at earlier acceptance selects the original eight-row snapshot; current selects the ten-row revision"
+  ],
+  "report_revisions": [
+    {
+      "report_id": "ibr_4e1d23fe24e94467",
+      "report_content_hash": "1fd7888c51179d370a7d0559d43b74d39be02a7916c2635fee408847ae491983",
+      "renderer": "investment-meeting-brief/v7"
+    }
+  ],
+  "report_renderer": "investment-meeting-brief/v8",
+  "report_coverage_acceptance": "docs/INVESTMENT_REPORT_COVERAGE_ACCEPTANCE.json"
+}

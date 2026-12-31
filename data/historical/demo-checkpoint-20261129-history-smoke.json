@@ -1,0 +1,133 @@
+{
+  "checkpoint_only": true,
+  "model_calls": 0,
+  "feed": [
+    {
+      "audience": "investment",
+      "total": 1886,
+      "page_counts": [
+        100,
+        100
+      ],
+      "adjacent_overlap": 0,
+      "seconds": [
+        24.102,
+        11.213
+      ],
+      "row_keys": [
+        "id",
+        "sample",
+        "type",
+        "tier",
+        "priority_origin",
+        "claim",
+        "status",
+        "badges",
+        "entities",
+        "exposure",
+        "theses",
+        "take",
+        "verdict",
+        "forecast",
+        "why",
+        "sources",
+        "lead_days",
+        "revision",
+        "change_kind",
+        "available_at",
+        "debate"
+      ]
+    },
+    {
+      "audience": "ai_team",
+      "total": 1767,
+      "page_counts": [
+        100,
+        100
+      ],
+      "adjacent_overlap": 0,
+      "seconds": [
+        11.734,
+        11.077
+      ],
+      "row_keys": [
+        "id",
+        "sample",
+        "type",
+        "tier",
+        "priority_origin",
+        "claim",
+        "status",
+        "badges",
+        "entities",
+        "exposure",
+        "theses",
+        "take",
+        "verdict",
+        "forecast",
+        "why",
+        "sources",
+        "lead_days",
+        "revision",
+        "change_kind",
+        "available_at",
+        "debate"
+      ]
+    }
+  ],
+  "historical_findings": {
+    "caveated": 118,
+    "verified": 1818
+  },
+  "historical_reports": [
+    {
+      "id": "prd_13159a6f46fa4c03",
+      "status": "blocked",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_a1baef623c4c4223",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_3871c42ddaab4ef0",
+      "status": "blocked",
+      "audience": "investment",
+      "period": "2026-09-05",
+      "has_verification": true
+    },
+    {
+      "id": "prd_4b968b25ee044c92",
+      "status": "published",
+      "audience": "ai_team",
+      "period": "2026-09-05",
+      "has_verification": true
+    }
+  ],
+  "corrections": [
+    {
+      "id": "corr_5e6bcf2030994b28",
+      "citing_products": 40
+    },
+    {
+      "id": "corr_888011f4a4e44aac",
+      "citing_products": 0
+    },
+    {
+      "id": "corr_53e869e4f6fd4a9f",
+      "citing_products": 0
+    }
+  ],
+  "retained_provenance_counts": {
+    "source_snapshots": 11,
+    "source_revisions": 14529,
+    "item_stages": 18417,
+    "historical_workflows": 106
+  },
+  "performance_note": "First page24.1s; subsequent pages11.1\u201311.7s while other Docker builds/work were concurrent. Functional pagination passes; latency remains material."
+}

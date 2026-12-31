@@ -1,0 +1,56 @@
+.env
+backend/.venv/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+ui/node_modules/
+ui/dist/
+data/preview-ui/
+data/files/
+data/exports/
+*.dump
+# Public demo snapshot (90-day backfill, scrubbed of secrets and chats) restored by `make demo`.
+!data/demo.dump
+!data/llm_cache.dump
+
+data/backups/
+
+# Generated local acceptance output (not source fixtures).
+data/e2e/
+
+# Local execution logs and manifest locks; reviewed JSON receipts are committed explicitly.
+data/historical/*.log
+data/historical/*.lock
+
+*.tsbuildinfo
+
+# Local credentials and machine-specific settings (keep the public template).
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.DS_Store
+.claude/
+.codex/
+.idea/
+.vscode/
+
+# Scratch work and raw recordings.
+/tmp/
+/output/*
+!/output/pdf/
+/data/historical/*.stop
+*.pyc
+*.pyo
+*.log
+
+# Only the reviewed demo bundle belongs in Git; other database exports stay local.
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump.gz
+*.backup
+*.pem
+*.key

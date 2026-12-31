@@ -1,0 +1,4 @@
+# channels: inbox always; email / slack go through Apprise (APPRISE_URLS_<AUDIENCE>[_<CHANNEL>]); webhook is signed
+# HMAC-SHA256 (WEBHOOK_URL_<AUDIENCE>, WEBHOOK_SECRET[_<AUDIENCE>]). Unconfigured channels are skipped and recorded.
+- {id: investment_alerts, audience: investment, min_tier: 2, max_per_day: 8, channels: [inbox, email, webhook], quiet_hours: {start: "22:00", end: "07:00", tz: Europe/Berlin}}
+- {id: ai_team_alerts, audience: ai_team, min_tier: 2, max_per_day: 6, channels: [inbox, slack, webhook], quiet_hours: {start: "22:00", end: "07:00", tz: Europe/Berlin}}

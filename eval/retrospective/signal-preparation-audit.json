@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "signals": 20,
+  "seed_reproduced": true,
+  "unique_ticker_event_dates": 20,
+  "all_citations_match_full_sources": true,
+  "event_time_is_latest_cited_publication": true,
+  "input_sha256": "90c508d37cdb33c6f9ef87478e801c83cdaa4bb991a6d53c8cbcd813a7c55d0d",
+  "price_data_read": false,
+  "model_calls": 0,
+  "database_mutations": 0
+}

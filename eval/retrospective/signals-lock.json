@@ -1,0 +1,12 @@
+{
+  "signals_input_sha256": "90c508d37cdb33c6f9ef87478e801c83cdaa4bb991a6d53c8cbcd813a7c55d0d",
+  "labels_sha256": "4e707851207e82ceb53d0b4a97bdaede1befcc840a32dd9ca82167d8396c7b32",
+  "protocol_sha256": "9651c9001f39d280da166e424bf48393fbdbc448bf41f72571cf4a64edc1ee77",
+  "locked_at": "2026-11-29T12:36:56.236444+00:00",
+  "method": "Fresh-context AI reader, no price-data or outcome access; one pass; exact model snapshot unavailable",
+  "directions": {
+    "long": 0,
+    "short": 0,
+    "abstain": 20
+  }
+}

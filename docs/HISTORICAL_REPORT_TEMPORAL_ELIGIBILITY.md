@@ -1,0 +1,7 @@
+# Historical report temporal eligibility
+
+Week-one investment and AI reports were correctly blocked because their dossier contained three September 17 quotes at a September 12 cutoff. The entire finding also had September 19 assessment, review and routing decisions. Those quotes were not cited in the final body, but the writer still saw future context. Removing only uncited citations would not repair that lookahead.
+
+The report evidence pack now checks whole current finding revisions before selecting the bounded writer dossier. Assessment, support review and the selected audience routing decision must exist at or before the report cutoff. Every primary quote must be accessible, available by that cutoff, and match the frozen eligible source version under the original capture cutoff. Ineligible findings are excluded with explicit reasons; remaining model-selected findings retain their order and can fill the presentation limit. No partial citation salvage, date reassignment or model-ranking override occurs. An excluded current revision is not a claim that its source or every older version was unavailable. Reliable older-version reconstruction is not added here.
+
+The downstream checker also fails closed when a quote has no matching eligible source snapshot, even if its evidence timestamp alone precedes the cutoff. Both accepted live example reports retain accessible matching snapshots under this stricter check.

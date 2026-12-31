@@ -1,0 +1,32 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: job_board
+auth: none
+endpoints:
+  greenhouse: https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=false
+  ashby: https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=false
+  lever: https://api.lever.co/v0/postings/{board}?mode=json
+rate_limits:
+  - scope: Greenhouse Job Board API
+    limit: "no published limit for GET endpoints"
+    tag: S
+    note: Public, cached board API; one request per board per day.
+  - scope: Ashby posting API
+    limit: "no published limit"
+    tag: U
+  - scope: Lever postings API
+    limit: "no published limit"
+    tag: U
+  - scope: per connection
+    limit: "1 req/s"
+    tag: A
+    note: Polite default.
+cursor: Snapshot per board (key provider:board) of {job_id -> posting}; cursor keeps open_roles per board
+backfill: none (boards show only currently open roles)
+first_run: job_posted for every open role with meta.baseline = true (downstream may skip them)
+cost: free
+terms: Public job board APIs intended for embedding job listings.
+failure_modes:
+  - wrong board token -> 404 (NOT_FOUND)
+  - board migrates provider (e.g. Lever -> Ashby) -> 404 on the old provider; reconfigure
+  - mass re-post (ids change) -> burst of removed + posted events

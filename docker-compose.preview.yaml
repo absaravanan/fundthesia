@@ -1,0 +1,62 @@
+# Uses the existing PostgreSQL service and its durable frontier-intel_pgdata volume.
+# Start postgres first: docker compose --profile core up -d postgres
+name: fundthesia-preview
+services:
+  api:
+    image: fundthesia-backend:ui-preview
+    build:
+      context: ./backend
+    pull_policy: never
+    container_name: fundthesia-ui-api
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn main:app --host 0.0.0.0 --port 8000"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier
+      INTERACTIVE_QUEUE: interactive
+      WATCH_MAINTENANCE_QUEUE: interactive
+      OPS_WATCHDOG_QUEUE: interactive
+      LLM_MODE: cache_only
+      EMBED_BACKEND: hash
+      BOOTSTRAP_ON_START: "0"
+      AUTH_COOKIE_SECURE: "0"
+      DATA_ROOT: /data/files
+    ports: ["127.0.0.1:8001:8000"]
+    volumes:
+      - ./data:/data
+      - ./docs:/app/docs
+    restart: unless-stopped
+    networks: [database]
+  worker:
+    image: fundthesia-backend:ui-preview
+    pull_policy: never
+    container_name: fundthesia-preview-worker
+    command: ["python", "worker.py"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://frontier:frontier@postgres:5432/frontier
+      INTERACTIVE_QUEUE: interactive
+      WATCH_MAINTENANCE_QUEUE: interactive
+      OPS_WATCHDOG_QUEUE: interactive
+      LLM_MODE: cache_only
+      EMBED_BACKEND: hash
+      BOOTSTRAP_ON_START: "0"
+      AUTH_COOKIE_SECURE: "0"
+      DATA_ROOT: /data/files
+      WORKER_QUEUES: interactive,pipelines
+      WORKER_CONCURRENCY: "2"
+      WORKER_MIGRATE: "0"
+    volumes:
+      - ./data:/data
+      - ./docs:/app/docs
+    networks: [database]
+    restart: unless-stopped
+    depends_on: [api]
+
+networks:
+  database:
+    external: true
+    name: ${APP_NETWORK_NAME:-frontier-intel_default}

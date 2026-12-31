@@ -1,0 +1,16 @@
+F..................................................                      [100%]
+=================================== FAILURES ===================================
+__ test_queue_envelope_pins_configuration_and_preserves_scope_on_worker_reuse __
+tests/test_workspace_execution.py:41: in test_queue_envelope_pins_configuration_and_preserves_scope_on_worker_reuse
+    assert store.ConfigView(db, "research").body("prompt", "summary")["text"] == text
+E   AssertionError: assert '# system\nA ...r\nResearch\n' == 'A original'
+E
+E     + # system
+E     - A original
+E     + A original
+E     ?           +
+E     + # user
+E     + Research
+=========================== short test summary info ============================
+FAILED tests/test_workspace_execution.py::test_queue_envelope_pins_configuration_and_preserves_scope_on_worker_reuse
+1 failed, 50 passed in 33.61s

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "workspace": "frontier",
+  "run_id": "evpilot_e3b47b62db403f7a37c2274e",
+  "unique_items": 94,
+  "ai_only_labels": true,
+  "retained_results_match": true,
+  "reimport_created": false,
+  "http_statuses": {
+    "unauthenticated": 401,
+    "unknown": 404
+  },
+  "runtime_base": "5b9fcde plus five evaluation integration files",
+  "backend_tests": 7,
+  "ui_tests": 3,
+  "clean_runtime_build": "passed",
+  "worker_started": false,
+  "code_commit": "3433d37",
+  "admin_ui_verified": true,
+  "sample_review_verified": "R0005: filtered result, AI labels, finding link and full retained source",
+  "responsive_check": {
+    "viewport_width": 1026,
+    "shell_width": 786,
+    "content_width": 786,
+    "horizontal_overflow": false
+  }
+}

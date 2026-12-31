@@ -1,0 +1,3215 @@
+{
+ "run_id": "idd_iren_20261118211302",
+ "ticker": "IREN",
+ "workspace": "ws_72496b45594b4099",
+ "started_at": "2026-11-18T21:13:02.420964+00:00",
+ "stages": {
+  "register": {
+   "identity": {
+    "ticker": "IREN",
+    "cik": 1878848,
+    "legal_name": "IREN Ltd",
+    "former_names": [
+     "Iris Energy Ltd",
+     "Iris Energy Pty Ltd"
+    ],
+    "fiscal_year_end": "0630",
+    "sic": "6199",
+    "sic_description": "Finance Services",
+    "exchanges": [
+     "Nasdaq"
+    ],
+    "collision_names": [],
+    "filer_category": "Large accelerated filer"
+   },
+   "node_id": "instrument:IREN",
+   "connection_id": "conn_d09c42c05af04c92",
+   "config": {
+    "ciks": [
+     "IREN:1878848"
+    ],
+    "form_types": [
+     "10-K",
+     "10-Q",
+     "20-F",
+     "40-F",
+     "8-K",
+     "6-K",
+     "424B2",
+     "424B3",
+     "424B4",
+     "424B5",
+     "424B7",
+     "S-3",
+     "S-3ASR",
+     "F-3",
+     "S-1"
+    ],
+    "lookback_days": 365,
+    "fetch_documents": true,
+    "fetch_exhibits": true,
+    "exhibit_types": [
+     "EX-99",
+     "EX-10",
+     "EX-4",
+     "EX-1"
+    ],
+    "max_exhibits_per_filing": 3,
+    "max_documents_per_run": 60
+   },
+   "seconds": 0.7
+  },
+  "ingest": {
+   "skipped": true,
+   "seconds": 0.0
+  },
+  "extract": {
+   "documents": 45,
+   "facts_kept": 595,
+   "facts_rejected": 79,
+   "rejection_reasons": {
+    "dollar quote": 46,
+    "amount quote": 11,
+    "quote source": 6,
+    "quote short": 6,
+    "rate quote": 5,
+    "capacity quote": 4,
+    "amount_scale prepayment": 1
+   },
+   "skipped_documents": [],
+   "per_document": [
+    {
+     "item_id": "d2782fa5-2742-40d2-b489-d3f61cdf23b9",
+     "title": "IREN Ltd 10-Q 10-Q",
+     "form": "10-Q",
+     "exhibit_type": null,
+     "filing_date": "2026-11-05",
+     "chars": 178607,
+     "sent_chars": 70117,
+     "calls": 7,
+     "kept": 66,
+     "rejected": [
+      {
+       "calc_role": "restricted_cash",
+       "subject": "Restricted cash \u2014 current",
+       "quote": "Restricted cash \u2014 current | 2,208 | | | 1,670",
+       "amount": 2208.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role restricted_cash without a currency in quote"
+      },
+      {
+       "calc_role": "restricted_cash",
+       "subject": "Restricted cash \u2014 non-current",
+       "quote": "Restricted cash \u2014 non-current | 48 | | | 54",
+       "amount": 48.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role restricted_cash without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Non-current security deposits",
+       "quote": "Security deposits | 527 | | | 159",
+       "amount": 527.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Current prepayments",
+       "quote": "Prepayments | 87 | | | 106",
+       "amount": 87.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Non-current computer hardware prepayments",
+       "quote": "Computer hardware prepayments | 2 | | | 107",
+       "amount": 2.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      },
+      {
+       "calc_role": "equity_raised",
+       "subject": "Share issuance proceeds receivable",
+       "quote": "Proceeds from the issuance of Ordinary shares were received after September 30, 2026, but before these unaudited condensed consolidated financial statements were issued.",
+       "amount": 50.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 50.0 not in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Construction in progress",
+       "quote": "Construction in progress | 4,608 | | | 3,657",
+       "amount": 4608.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "DDTL Facility",
+       "quote": "DDTL Facility | | December 31, 2031 | | 7.22% | | 409 | | | 413",
+       "amount": 409.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": "2031-12-31",
+       "rate": 7.22,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "USPP Senior Notes",
+       "quote": "USPP Senior Notes | | December 31, 2031 | | 7.09% | | 1,571 | | | 525",
+       "amount": 1571.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": "2031-12-31",
+       "rate": 7.09,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Total non-recourse debt",
+       "quote": "Total non-recourse debt | | | | | | 1,980 | | | 938",
+       "amount": 1980.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Total principal of debt",
+       "quote": "Total principal of debt | | | | | | 10,041 | | | 7,706",
+       "amount": 10041.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      },
+      {
+       "calc_role": "undrawn_financing",
+       "subject": "DDTL Facility",
+       "quote": "$413 million of the DDTL Facility and $1,575 million of the U.S. private placement senior notes",
+       "amount": 1132.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "available",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 1132.0 not in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "GPU Financing 2.0",
+       "quote": "note purchase agreement providing for up to $2.4 billion of senior secured term loans and notes",
+       "amount": 2.4,
+       "amount_scale": "billions",
+       "currency": "USD",
+       "as_of": "2026-08-25",
+       "target_date": "2026-12-31",
+       "rate": 9.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "committed",
+       "is_total": false,
+       "note": null,
+       "reason": "rate 9.0 not in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "GPU Financing 3.0",
+       "quote": "As of September 30, 2026, $363 million had been funded and the Group was in compliance with all terms of the agreements.",
+       "amount": 363.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": 9.51,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "rate 9.51 not in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "GPU Financing 2.0",
+       "quote": "The GPU 2.0 Financing Agreements provide up to $2,447 million of secured term loans under the MFSA and the Notes under the Note Purchase Agreement",
+       "amount": 2447.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-09-30",
+       "target_date": null,
+       "rate": 9.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "committed",
+       "is_total": false,
+       "note": null,
+       "reason": "rate 9.0 not in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "GPU Financing 3.0",
+       "quote": "In August 2026, our wholly owned subsidiary, IE CA Leasing Ltd. entered into equipment finance agreements totaling approximately $363 million for GPUs and related equipment",
+       "amount": 363.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-08",
+       "target_date": null,
+       "rate": 9.51,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "rate 9.51 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "4d4a7625-2553-42f9-9c0d-a14e23eda664",
+     "title": "IREN Ltd 10-Q 10-Q",
+     "form": "10-Q",
+     "exhibit_type": null,
+     "filing_date": "2026-05-08",
+     "chars": 217970,
+     "sent_chars": 69987,
+     "calls": 6,
+     "kept": 71,
+     "rejected": [
+      {
+       "calc_role": "cash",
+       "subject": "Cash and cash equivalents",
+       "quote": "Cash and cash equivalents at the beginning of the period | 564,526 | | | 404,601 |",
+       "amount": 564526.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-07-01",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "2030 and 2029 convertible notes",
+       "quote": "Repurchase of the 2030 Convertible Notes and 2029 Convertible Notes | \u2014 | | | \u2014 | | | (981,018) |",
+       "amount": 981018.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role convertible_repurchased without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "Convertible notes induced conversion",
+       "quote": "Payment for induced conversion of convertible notes | (1,623,484) | | | \u2014 |",
+       "amount": 1623484.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_repurchased without a currency in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "Convertible notes",
+       "quote": "Proceeds from convertible notes | 3,299,555 | | | 311,646 |",
+       "amount": 3299555.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role new_financing without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Property, plant and equipment",
+       "quote": "Payments for property, plant and equipment, net of computer hardware | (1,669,157) | | | (389,342) |",
+       "amount": 1669157.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Computer hardware",
+       "quote": "Payments for computer hardware | (685,777) | | | (625,413) |",
+       "amount": 685777.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Intangible assets",
+       "quote": "Payments for intangible assets | (107,573) | | | \u2014 |",
+       "amount": 107573.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Other prepayments and deposits",
+       "quote": "Payments for other prepayments and deposits | (159,059) | | | (5,996) |",
+       "amount": 159059.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      },
+      {
+       "calc_role": "shares_issuable",
+       "subject": "2029 Prepaid Forward Contract",
+       "quote": "Aggregate number of Ordinary shares underlying the contract | | 8,818,000",
+       "amount": 8818000.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2025-06-10",
+       "target_date": "2030-02-15",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      },
+      {
+       "calc_role": "other",
+       "subject": "2029 Prepaid Forward Contract",
+       "quote": "Net proceeds used to purchase the contract (in thousands) | | $ | 92,500",
+       "amount": 92500.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-06-10",
+       "target_date": "2030-02-15",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      },
+      {
+       "calc_role": "shares_issuable",
+       "subject": "NVIDIA investment rights",
+       "quote": "the Company agreed to sell investment rights to purchase an aggregate 30 million Ordinary shares (the \u201cInvestment Rights\u201d)",
+       "amount": 30000000.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2026-05-07",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 30000000.0 not in quote"
+      },
+      {
+       "calc_role": "other",
+       "subject": "Childress site",
+       "quote": "Childress (750MW)",
+       "amount": 750.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 750.0,
+       "capacity_unit": "MW",
+       "status": null,
+       "is_total": false,
+       "note": null,
+       "reason": "quote too short"
+      },
+      {
+       "calc_role": "milestone",
+       "subject": "NVIDIA GPU services tranches",
+       "quote": "The GPU services will be made available to NVIDIA Corporation in three tranches targeted for deployment during 2027",
+       "amount": 3.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2026-05-07",
+       "target_date": "2027",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "guided",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 3.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "3bba1423-1cb6-4b95-bb0a-a84e86af6e8b",
+     "title": "IREN Ltd exhibit EX-10.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.1",
+     "filing_date": "2026-11-05",
+     "chars": 238951,
+     "sent_chars": 18083,
+     "calls": 2,
+     "kept": 13,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "b6a324a7-f99a-414a-89bc-ed0051ebd759",
+     "title": "IREN Ltd exhibit EX-10.2",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.2",
+     "filing_date": "2026-11-05",
+     "chars": 96408,
+     "sent_chars": 18075,
+     "calls": 2,
+     "kept": 9,
+     "rejected": [
+      {
+       "calc_role": "new_financing",
+       "subject": "9.00% Senior Notes",
+       "quote": "IE Mackenzie Compute Ltd.$1,223,592,067.509.00% Senior Notes",
+       "amount": 1223592067.5,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": "2026-08-25",
+       "target_date": null,
+       "rate": 9.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": true,
+       "note": "Principal amount of 9.00% Senior Notes under Note Purchase Agreement dated August 25, 2026",
+       "reason": "rate 9.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "2f248f82-eaac-4358-a215-2e06ada4fd73",
+     "title": "IREN Ltd exhibit EX-10.3",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.3",
+     "filing_date": "2026-11-05",
+     "chars": 23247,
+     "sent_chars": 17494,
+     "calls": 2,
+     "kept": 5,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "97e20420-d422-419a-a5de-72805bf14617",
+     "title": "IREN Ltd exhibit EX-4.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-4.1",
+     "filing_date": "2026-08-27",
+     "chars": 37904,
+     "sent_chars": 17764,
+     "calls": 2,
+     "kept": 12,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "5123b295-7c0b-45e1-80be-5b11ee226d46",
+     "title": "IREN Ltd exhibit EX-10.14",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.14",
+     "filing_date": "2026-08-27",
+     "chars": 53766,
+     "sent_chars": 18078,
+     "calls": 2,
+     "kept": 4,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "96a7b51f-c007-4e71-adbd-3835512aa9d1",
+     "title": "IREN Ltd exhibit EX-10.15",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.15",
+     "filing_date": "2026-08-27",
+     "chars": 10571,
+     "sent_chars": 10583,
+     "calls": 1,
+     "kept": 10,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "dd260e28-d062-42d8-a96d-7a3bfff298e4",
+     "title": "IREN Ltd 424B7 424B7",
+     "form": "424B7",
+     "exhibit_type": null,
+     "filing_date": "2026-08-04",
+     "chars": 209171,
+     "sent_chars": 18072,
+     "calls": 2,
+     "kept": 12,
+     "rejected": [
+      {
+       "calc_role": "other",
+       "subject": "at-the-market offerings",
+       "quote": "In \u201cat the market offerings,\u201d within the meaning of Rule 415(a)(4) of the Securities Act, into an existing trading market on an exchange or otherwise;",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": null,
+       "is_total": null,
+       "note": "Generic plan of distribution language; no issuer-specific amount or date.",
+       "reason": "quote not verbatim in source"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "537fe84b-1766-4a8e-ad99-d844b5a2cd83",
+     "title": "IREN Ltd exhibit EXHIBIT 4.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-4.1",
+     "filing_date": "2026-05-14",
+     "chars": 307470,
+     "sent_chars": 18075,
+     "calls": 2,
+     "kept": 6,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "bcd76315-67bc-4359-a4da-5106e3e879ea",
+     "title": "IREN Ltd exhibit EXHIBIT 10.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.1",
+     "filing_date": "2026-05-14",
+     "chars": 111606,
+     "sent_chars": 18018,
+     "calls": 2,
+     "kept": 7,
+     "rejected": [
+      {
+       "calc_role": "convertible_principal",
+       "subject": "1.00% Convertible Senior Notes due 2033",
+       "quote": "1.00% Convertible Senior Notes due 2033 (the \u201cConvertible Notes\u201d) issued pursuant to Counterparty\u2019s indenture (the \u201cIndenture\u201d)",
+       "amount": 1000.0,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": null,
+       "target_date": "2033",
+       "rate": 1.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": "USD 1,000 principal amount per note referenced in repurchase notification mechanics",
+       "reason": "amount 1000.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "6e988534-3972-4933-a917-c563eef7d224",
+     "title": "IREN Ltd exhibit EX-10.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.1",
+     "filing_date": "2026-05-08",
+     "chars": 45969,
+     "sent_chars": 18079,
+     "calls": 2,
+     "kept": 7,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "83c5a33d-8277-489c-b397-8f4849c1a3a7",
+     "title": "IREN Ltd exhibit EX-10.2",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.2",
+     "filing_date": "2026-05-08",
+     "chars": 14200,
+     "sent_chars": 14212,
+     "calls": 1,
+     "kept": 9,
+     "rejected": [
+      {
+       "calc_role": "milestone",
+       "subject": "B300 GPU server delivery phase 2",
+       "quote": "Phase 2 \u2013 [***]",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "guided",
+       "is_total": false,
+       "note": "Delivery date redacted",
+       "reason": "quote too short"
+      },
+      {
+       "calc_role": "milestone",
+       "subject": "B300 GPU server delivery phase 3",
+       "quote": "Phase 3 \u2013 [***]",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "guided",
+       "is_total": false,
+       "note": "Delivery date redacted",
+       "reason": "quote too short"
+      },
+      {
+       "calc_role": "milestone",
+       "subject": "B300 GPU server delivery phase 4",
+       "quote": "Phase 4 \u2013 [***]",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "guided",
+       "is_total": false,
+       "note": "Delivery date redacted",
+       "reason": "quote too short"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "2e1816c8-a81b-4e0d-a5c3-4f77cf0a2e2e",
+     "title": "IREN Ltd exhibit EX-10.3",
+     "form": "exhibit",
+     "exhibit_type": "EX-10.3",
+     "filing_date": "2026-05-08",
+     "chars": 13455,
+     "sent_chars": 13467,
+     "calls": 1,
+     "kept": 4,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "a84b53dc-cf4f-4e94-9ba0-8d14e699ea58",
+     "title": "IREN Ltd exhibit EXHIBIT 1.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-1.1",
+     "filing_date": "2026-03-04",
+     "chars": 3347,
+     "sent_chars": 3359,
+     "calls": 1,
+     "kept": 2,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "34760b38-6841-4389-b8ad-8e82d1c0286e",
+     "title": "IREN Ltd 424B5 424B5",
+     "form": "424B5",
+     "exhibit_type": null,
+     "filing_date": "2026-03-04",
+     "chars": 213299,
+     "sent_chars": 18076,
+     "calls": 2,
+     "kept": 11,
+     "rejected": [
+      {
+       "calc_role": "basic_shares",
+       "subject": "ordinary shares outstanding",
+       "quote": "Ordinary shares outstanding as of January 30, 2026332,280,383 shares.",
+       "amount": 332280383.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2026-01-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 332280383.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "fb126897-e81e-4551-b590-77cf4e606247",
+     "title": "IREN Ltd exhibit EXHIBIT 1.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-1.1",
+     "filing_date": "2025-12-08",
+     "chars": 163148,
+     "sent_chars": 18079,
+     "calls": 2,
+     "kept": 19,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "0831d951-72b4-411b-a287-ac537be8e710",
+     "title": "IREN Ltd exhibit EXHIBIT 4.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-4.1",
+     "filing_date": "2025-12-08",
+     "chars": 306869,
+     "sent_chars": 18075,
+     "calls": 2,
+     "kept": 7,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "fadcbd94-8882-4dc3-9b10-a312b5eb2ab8",
+     "title": "IREN Ltd exhibit EXHIBIT 4.3",
+     "form": "exhibit",
+     "exhibit_type": "EX-4.3",
+     "filing_date": "2025-12-08",
+     "chars": 306962,
+     "sent_chars": 18075,
+     "calls": 2,
+     "kept": 7,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "d7e94973-cfb3-491f-933a-bca27be6d4ab",
+     "title": "IREN Ltd 424B5 424B5",
+     "form": "424B5",
+     "exhibit_type": null,
+     "filing_date": "2025-12-04",
+     "chars": 258826,
+     "sent_chars": 18082,
+     "calls": 2,
+     "kept": 16,
+     "rejected": [
+      {
+       "calc_role": "atm_capacity",
+       "subject": "ATM programme",
+       "quote": "with no further amounts remaining available for sale under our prospectus supplement relating to the Sales Agreement and related registration statement",
+       "amount": 0.0,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": "2025-11-15",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "available",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 0.0 not in quote"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2031 convertible notes",
+       "quote": "$1 billion aggregate principal amount of 0.00% convertible senior notes due 2031 in October 2025",
+       "amount": 1.0,
+       "amount_scale": "billions",
+       "currency": "USD",
+       "as_of": "2025-10",
+       "target_date": "2031",
+       "rate": 0.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2029 convertible notes",
+       "quote": "Principal amount of 3.50% Convertible Senior Notes due 2029(3)\u200e 550,000 550,000 233,400",
+       "amount": 550000.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": "2029",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_principal without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2031 convertible notes",
+       "quote": "Principal amount of 0.00% Convertible Senior Notes due 2031(4)\u200e \u2014 1,000,000 1,000,000",
+       "amount": 1000000.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": "2031",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_principal without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2032 convertible notes",
+       "quote": "Principal amount of 0.25% Convertible Senior Notes due 2032 we are offering(9) \u2014 \u2014 1,000,000",
+       "amount": 1000000.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": "2032",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_principal without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2033 convertible notes",
+       "quote": "Principal amount of 1.00% Convertible Senior Notes due 2033 we are offering(9) \u2014 \u2014 1,000,000",
+       "amount": 1000000.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": "2033",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_principal without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Total debt",
+       "quote": "Total debt 990,000 1,990,000 3,445,700",
+       "amount": 990000.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "2030 convertible notes repurchase",
+       "quote": "Principal amount of 3.25% Convertible Senior Notes due 2030(2)\u200e $440,000 $440,000 $212,300",
+       "amount": 227700.0,
+       "amount_scale": "thousands",
+       "currency": "USD",
+       "as_of": "2025-09-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": false,
+       "note": "As-further-adjusted balance 212,300 vs actual 440,000; repurchase amount derived by difference, not stated verbatim.",
+       "reason": "amount 227700.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "87da98e6-4f8e-47c8-8b09-43bbbb91e49c",
+     "title": "IREN Ltd 424B5 424B5",
+     "form": "424B5",
+     "exhibit_type": null,
+     "filing_date": "2025-12-01",
+     "chars": 257797,
+     "sent_chars": 18081,
+     "calls": 2,
+     "kept": 22,
+     "rejected": [
+      {
+       "calc_role": "convertible_principal",
+       "subject": "2031 convertible notes",
+       "quote": "$1 billion aggregate principal amount of 0.00% convertible senior notes due 2031 in October 2025",
+       "amount": 1.0,
+       "amount_scale": "billions",
+       "currency": "USD",
+       "as_of": "2025-10",
+       "target_date": "2031",
+       "rate": 0.0,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "ffd1865e-dcf3-4297-922b-044c17ef1864",
+     "title": "IREN Ltd exhibit EX-99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-08-27",
+     "chars": 38977,
+     "sent_chars": 18074,
+     "calls": 2,
+     "kept": 30,
+     "rejected": [
+      {
+       "calc_role": "milestone",
+       "subject": "cumulative delivery 2026",
+       "quote": "2026: 0.3GW (IT)",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": "2026-08-27",
+       "target_date": "2026",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 0.3,
+       "capacity_unit": "GW",
+       "status": "guided",
+       "is_total": false,
+       "note": "IT capacity",
+       "reason": "quote too short"
+      },
+      {
+       "calc_role": "milestone",
+       "subject": "cumulative delivery 2027",
+       "quote": "2027: 0.8GW (IT)",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": "2026-08-27",
+       "target_date": "2027",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 0.8,
+       "capacity_unit": "GW",
+       "status": "guided",
+       "is_total": false,
+       "note": "IT capacity",
+       "reason": "quote too short"
+      },
+      {
+       "calc_role": "cash",
+       "subject": "Cash, cash equivalents and restricted cash",
+       "quote": "Cash, cash equivalents and restricted cash - end of period 7,619.5 564.5",
+       "amount": 7619.5,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Payments for property, plant and equipment net of computer hardware",
+       "quote": "Payments for property, plant and equipment net of computer hardware (2,998.0) (573.5)",
+       "amount": 2998.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Payments for computer hardware",
+       "quote": "Payments for computer hardware (1,335.1) (799.2)",
+       "amount": 1335.1,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Payments for prepayments and deposits",
+       "quote": "Payments for prepayments and deposits (203.4) (19.5)",
+       "amount": 203.4,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "Convertible notes induced conversion",
+       "quote": "Payment for induced conversion of convertible notes (1,623.5) -",
+       "amount": 1623.5,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_repurchased without a currency in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "Convertible notes",
+       "quote": "Proceeds from convertible notes 6,299.6 701.2",
+       "amount": 6299.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role new_financing without a currency in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "Financing facility",
+       "quote": "Proceeds from financing facility 938.0 -",
+       "amount": 938.0,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role new_financing without a currency in quote"
+      },
+      {
+       "calc_role": "debt_principal",
+       "subject": "Debt repayment",
+       "quote": "Repayment of debt (9.2) -",
+       "amount": 9.2,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role debt_principal without a currency in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "6dead2b9-ac64-4c25-817d-d9d3416c9f82",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-08-13",
+     "chars": 4810,
+     "sent_chars": 4822,
+     "calls": 1,
+     "kept": 4,
+     "rejected": [
+      {
+       "calc_role": "milestone",
+       "subject": "Horizon 1 Microsoft delivery",
+       "quote": "today announced that Horizon 1 has been delivered to\nand accepted by Microsoft",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": "2026-08-13",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 50.0,
+       "capacity_unit": "MW",
+       "status": "completed",
+       "is_total": false,
+       "note": "IT load",
+       "reason": "capacity 50.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "d4ea51aa-50f4-4b3a-bcdc-ca8e5bfd931c",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-08-04",
+     "chars": 6110,
+     "sent_chars": 6122,
+     "calls": 1,
+     "kept": 3,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "914238e0-d42e-406c-b2b4-a35f9ee9bc7c",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-07-20",
+     "chars": 6980,
+     "sent_chars": 6992,
+     "calls": 1,
+     "kept": 10,
+     "rejected": [
+      {
+       "calc_role": "prepayment",
+       "subject": "customer prepayments for GPU capex",
+       "quote": "customer prepayments representing approximately 45% of\nthe associated GPU capital expenditure",
+       "amount": 45.0,
+       "amount_scale": "percent",
+       "currency": null,
+       "as_of": "2026-07-20",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "committed",
+       "is_total": false,
+       "note": "Prepayments as percentage of associated GPU capex",
+       "reason": "amount_scale 'percent' invalid for prepayment"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "a34e463e-91f6-4a78-a506-8e37578e9bd4",
+     "title": "IREN Ltd exhibit EX-99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-26",
+     "chars": 5532,
+     "sent_chars": 5544,
+     "calls": 1,
+     "kept": 8,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "ea3569cf-e0e0-4eb7-bfd9-81bdbe6ea180",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-14",
+     "chars": 7196,
+     "sent_chars": 7208,
+     "calls": 1,
+     "kept": 9,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "b2d5a47e-3237-4b57-ba69-62fca4aefe2a",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-12",
+     "chars": 11141,
+     "sent_chars": 11153,
+     "calls": 1,
+     "kept": 9,
+     "rejected": [
+      {
+       "calc_role": "capped_call",
+       "subject": "capped call transactions",
+       "quote": "the cap price of the capped call transactions is initially $110.30 per share",
+       "amount": 110.3,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": "2026-05-12",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": null,
+       "is_total": false,
+       "note": null,
+       "reason": "quote not verbatim in source"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "c3b85564-b9dd-425c-9ee8-54daf802f193",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-11",
+     "chars": 12182,
+     "sent_chars": 12194,
+     "calls": 1,
+     "kept": 9,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "d66b68fd-cf09-4c2e-9f18-79946b4351cd",
+     "title": "IREN Ltd exhibit EX-99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-11",
+     "chars": 50400,
+     "sent_chars": 18078,
+     "calls": 2,
+     "kept": 38,
+     "rejected": [
+      {
+       "calc_role": "milestone",
+       "subject": "secured power portfolio",
+       "quote": "we increased secured power to five gigawatts",
+       "amount": 5.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": null,
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 5.0,
+       "capacity_unit": "GW",
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 5.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "96d7e73e-d4f9-44f8-881e-4d299e70ca31",
+     "title": "IREN Ltd exhibit EX-99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-05-08",
+     "chars": 30392,
+     "sent_chars": 18074,
+     "calls": 2,
+     "kept": 18,
+     "rejected": [
+      {
+       "calc_role": "shares_issuable",
+       "subject": "NVIDIA investment rights",
+       "quote": "IREN issued to NVIDIA a 5-year right to purchase up to 30 million shares of ordinary stock at an exercise price of $70 per share",
+       "amount": 30000000.0,
+       "amount_scale": "units",
+       "currency": null,
+       "as_of": "2026-05-07",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 30000000.0 not in quote"
+      },
+      {
+       "calc_role": "milestone",
+       "subject": "NVIDIA GPU deployment",
+       "quote": "Targeting ramp from early 2027",
+       "amount": null,
+       "amount_scale": null,
+       "currency": null,
+       "as_of": "2026-05-07",
+       "target_date": "2027-Q1",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 60.0,
+       "capacity_unit": "MW",
+       "status": "guided",
+       "is_total": false,
+       "note": "Deploying within 60MW of existing data centers at Childress",
+       "reason": "capacity 60.0 not in quote"
+      },
+      {
+       "calc_role": "cash",
+       "subject": "cash and cash equivalents",
+       "quote": "Cash and cash equivalents at the end of the financial year 2,213.3 3,260.6",
+       "amount": 2213.3,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "cash",
+       "subject": "cash and cash equivalents",
+       "quote": "Cash and cash equivalents at the beginning of the financial year 3,260.6 1,032.3",
+       "amount": 3260.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-07-01",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "2030 and 2029 convertible notes induced conversion",
+       "quote": "Payment for induced conversion of convertible notes - (1623.5)",
+       "amount": 1623.5,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role convertible_repurchased without a currency in quote"
+      },
+      {
+       "calc_role": "new_financing",
+       "subject": "convertible notes",
+       "quote": "Proceeds from convertible notes - 3,299.6",
+       "amount": 3299.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role new_financing without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "property, plant and equipment net of hardware",
+       "quote": "Payments for property, plant and equipment net of hardware (949.2) (539.7)",
+       "amount": 949.2,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "computer hardware",
+       "quote": "Payments for computer hardware (406.1) (179.4)",
+       "amount": 406.1,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "prepayments and deposits",
+       "quote": "Payments for prepayments and deposits (144.7) (14.1)",
+       "amount": 144.7,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2026-03-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "8f79e2e5-8ea1-48b3-80d4-e812c70a8d4e",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-03-04",
+     "chars": 5749,
+     "sent_chars": 5761,
+     "calls": 1,
+     "kept": 8,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "2e66c976-5e83-4253-889a-c25e849ac019",
+     "title": "IREN Ltd exhibit EX-99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2026-02-05",
+     "chars": 28428,
+     "sent_chars": 18074,
+     "calls": 2,
+     "kept": 21,
+     "rejected": [
+      {
+       "calc_role": "contract_value",
+       "subject": "ARR target from 140k GPU expansion",
+       "quote": "Targeted 140k GPU expansion on track to deliver $3.4bn ARR by end of CY262",
+       "amount": 3.4,
+       "amount_scale": "billions",
+       "currency": "USD",
+       "as_of": "2026-02-05",
+       "target_date": "2026-Q4",
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 140000.0,
+       "capacity_unit": "GPUs",
+       "status": "guided",
+       "is_total": false,
+       "note": null,
+       "reason": "capacity 140000.0 not in quote"
+      },
+      {
+       "calc_role": "contract_value",
+       "subject": "British Columbia ~63k GPU deployment ARR",
+       "quote": "estimated $1.5bn ARR from ~63k GPU deployment at British Columbia sites",
+       "amount": 1.5,
+       "amount_scale": "billions",
+       "currency": "USD",
+       "as_of": "2026-02-05",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": 63000.0,
+       "capacity_unit": "GPUs",
+       "status": "guided",
+       "is_total": false,
+       "note": null,
+       "reason": "capacity 63000.0 not in quote"
+      },
+      {
+       "calc_role": "cash",
+       "subject": "Cash and cash equivalents",
+       "quote": "Cash and cash equivalents at the end of the financial year 3,260.6 1,032.3",
+       "amount": 3260.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "cash",
+       "subject": "Cash and cash equivalents",
+       "quote": "Cash and cash equivalents at the beginning of the financial year 1,032.3 564.5",
+       "amount": 1032.3,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-06-30",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "outstanding",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role cash without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_repurchased",
+       "subject": "2030 and 2029 convertible notes induced conversion",
+       "quote": "Payment for induced conversion of convertible notes (1623.5) -",
+       "amount": 1623.5,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "completed",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role convertible_repurchased without a currency in quote"
+      },
+      {
+       "calc_role": "convertible_principal",
+       "subject": "Convertible notes issued",
+       "quote": "Proceeds from convertible notes 3,299.6 -",
+       "amount": 3299.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "issued",
+       "is_total": true,
+       "note": null,
+       "reason": "dollar role convertible_principal without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Property, plant and equipment",
+       "quote": "Payments for property, plant and equipment net of hardware (539.7) (180.3)",
+       "amount": 539.7,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Computer hardware",
+       "quote": "Payments for computer hardware (179.4) (100.3)",
+       "amount": 179.4,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "capex_paid",
+       "subject": "Intangible assets",
+       "quote": "Payments for Intangible Assets (107.6) -",
+       "amount": 107.6,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role capex_paid without a currency in quote"
+      },
+      {
+       "calc_role": "prepayment",
+       "subject": "Prepayments and deposits paid",
+       "quote": "Payments for prepayments and deposits (14.1) (0.3)",
+       "amount": 14.1,
+       "amount_scale": "millions",
+       "currency": "USD",
+       "as_of": "2025-12-31",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "used",
+       "is_total": false,
+       "note": null,
+       "reason": "dollar role prepayment without a currency in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "71709399-40ec-4924-86ce-92975a4cd791",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2025-12-03",
+     "chars": 18133,
+     "sent_chars": 18074,
+     "calls": 2,
+     "kept": 22,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "46ba9c7d-2c43-4159-9160-ee50bb4455fd",
+     "title": "IREN Ltd exhibit EXHIBIT 99.2",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.2",
+     "filing_date": "2025-12-03",
+     "chars": 8744,
+     "sent_chars": 8756,
+     "calls": 1,
+     "kept": 14,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "d8e018fa-503e-4af5-9d25-140414b15a8b",
+     "title": "IREN Ltd exhibit EXHIBIT 99.1",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.1",
+     "filing_date": "2025-12-01",
+     "chars": 15337,
+     "sent_chars": 15349,
+     "calls": 1,
+     "kept": 12,
+     "rejected": [
+      {
+       "calc_role": "new_financing",
+       "subject": "2032 notes purchase option",
+       "quote": "up to an additional $150 million principal amount of 2032 notes and $150 million principal amount of 2033 notes",
+       "amount": 150000000.0,
+       "amount_scale": "units",
+       "currency": "USD",
+       "as_of": "2025-12-01",
+       "target_date": null,
+       "rate": null,
+       "conversion_rate": null,
+       "conversion_price": null,
+       "capacity": null,
+       "capacity_unit": null,
+       "status": "proposed",
+       "is_total": false,
+       "note": null,
+       "reason": "amount 150000000.0 not in quote"
+      }
+     ],
+     "abstained": []
+    },
+    {
+     "item_id": "caf04bb4-c6af-419c-90c2-b45b04b19c96",
+     "title": "IREN Ltd exhibit EXHIBIT 99.2",
+     "form": "exhibit",
+     "exhibit_type": "EX-99.2",
+     "filing_date": "2025-12-01",
+     "chars": 9090,
+     "sent_chars": 9102,
+     "calls": 1,
+     "kept": 9,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "83d3619e-6a4f-4d64-83ab-31dea8ae8d75",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-11-05",
+     "chars": 2016,
+     "sent_chars": 2028,
+     "calls": 1,
+     "kept": 1,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "01f3d207-7fd0-4111-bbc5-09f839b70f31",
+     "title": "IREN Limited exhibit irenreportsq1-fy27result.htm",
+     "form": "exhibit",
+     "exhibit_type": null,
+     "filing_date": "2026-11-05",
+     "chars": 34819,
+     "sent_chars": 18078,
+     "calls": 2,
+     "kept": 12,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "bca7838c-da75-48c2-b9e6-baa58419406d",
+     "title": "IREN Limited exhibit iren-20260630.htm",
+     "form": "exhibit",
+     "exhibit_type": null,
+     "filing_date": "2026-08-28",
+     "chars": 804435,
+     "sent_chars": 18085,
+     "calls": 2,
+     "kept": 28,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "f2028d88-9840-446c-8c62-c5ebab0f6975",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-08-27",
+     "chars": 2025,
+     "sent_chars": 2037,
+     "calls": 1,
+     "kept": 1,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "45ed3d51-7433-433a-980d-88841c58e6da",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-08-13",
+     "chars": 3523,
+     "sent_chars": 3535,
+     "calls": 1,
+     "kept": 2,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "731f560d-001d-43af-8e02-e7eca255393a",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-08-04",
+     "chars": 4591,
+     "sent_chars": 4603,
+     "calls": 1,
+     "kept": 2,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "50e33613-aa93-4512-ac98-e4e7d559d18b",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-07-20",
+     "chars": 1038,
+     "sent_chars": 1050,
+     "calls": 1,
+     "kept": 0,
+     "rejected": [],
+     "abstained": []
+    },
+    {
+     "item_id": "a9cb7651-cd91-4c44-b624-1a9eeb57c19a",
+     "title": "IREN Ltd 8-K 8-K",
+     "form": "8-K",
+     "exhibit_type": null,
+     "filing_date": "2026-07-01",
+     "chars": 5880,
+     "sent_chars": 5892,
+     "calls": 1,
+     "kept": 6,
+     "rejected": [],
+     "abstained": []
+    }
+   ],
+   "seconds": 18.4
+  },
+  "score": {
+   "facts_after_dedupe": 592,
+   "calculation_evidence": {
+    "funding": "ev-b04f198ac80ced3959c4dfb2ea61d093b0f792462c35c34087bc47495c9d654b",
+    "dilution": "ev-eb54a91e5b75e1f3f0d93f9eecbc24bf9a9a3d1181989c934dc2f8991d210c7c",
+    "delay": "ev-baeccd209f040eab9dcb6d5f148206d9d7f51220016cd74884150aaf104986e6"
+   },
+   "levels": {
+    "funding": "high",
+    "dilution": "high",
+    "delay": "medium"
+   }
+  },
+  "agent": {
+   "stopped": null,
+   "abstained": false,
+   "parsed": true,
+   "tool_calls": 10,
+   "cited_evidence": 44,
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "thread_id": "thr_8f0d006c917449b9",
+   "seconds": 20.0,
+   "raw_answer": null
+  },
+  "brief": {
+   "model": "anthropic/claude-sonnet-5.5",
+   "lint": {
+    "cited_ids": 32,
+    "unknown_ids": [],
+    "unsupported_numbers": [],
+    "numbers_checked_against_citations": 36,
+    "misattributed_numbers": [],
+    "before_repair": {
+     "misattributed_numbers": [
+      "$1.606",
+      "$2.3",
+      "$5.14",
+      "116.2"
+     ],
+     "numbers_checked_against_citations": 36
+    },
+    "repair": {
+     "citations_added": 2,
+     "marked_unverified": 0
+    }
+   },
+   "seconds": 68.9
+  },
+  "usefulness_proxy": {
+   "label": "proxy, not a PM rating",
+   "release_item": "992ffa48-a1f9-45d5-a2fd-f2bc200d6eac",
+   "figures_in_brief": 60,
+   "figures_not_in_release": 49,
+   "share_beyond_release": 0.82,
+   "judge": {
+    "scores": {
+     "position_implication": {
+      "score": 2,
+      "reason": "The 'What it means for the position' section explicitly says to underwrite the $12.268B gap rather than the company's $6B and treats the dilution grid as a floor, telling the PM how to size the risk."
+     },
+     "quantified": {
+      "score": 2,
+      "reason": "Funding ($12.268B gap vs $6.679B sources, $18.947B uses), dilution (grid with share counts and percentages) and delay (2026-12-31 to 2027-Q1, ARR to 2027-01-31/February) all carry numbers and dates."
+     },
+     "actionable": {
+      "score": 2,
+      "reason": "Triggers such as '2026-12-31, GPU 2.0 $1.5B availability expiry: a lapse raises funding risk' and questions like the DDTL/USPP conditions precedent are each tied to a direction of risk."
+     },
+     "epistemics": {
+      "score": 2,
+      "reason": "It labels 'All of this section is analyst judgement', separates filing facts in tables from calculator outputs, and the Coverage section states what is missing (no price feed, 2031 convert terms, funding timing)."
+     },
+     "beyond_headline": {
+      "score": 2,
+      "reason": "It surfaces the $1.606B of unexplained convert principal and the 127.2M conversion reserve vs 116.2M in the calculator, neither of which the release states."
+     },
+     "concise": {
+      "score": 1,
+      "reason": "The bottom line is three bullets, but the brief runs several pages with dense tables, so a busy PM does not get everything in under a minute."
+     }
+    },
+    "total": 11,
+    "weaknesses": [
+     "The $12.268B gap uses 'larger of commitments and guided capex' ($18.947B) against $15B guided FY27 capex, so the headline gap may overstate the shortfall and a PM will challenge the basis.",
+     "The dilution grid is priced at $6.82-$109.60 with no current share price, so the 43-91% dilution range is not decision-useful without a mark.",
+     "The brief asserts the company's $9B includes prepayments and conditional facilities 'not yet received' but does not quantify how much of the $9B is conditional, leaving the central funding judgement partly unsupported."
+    ]
+   },
+   "judge_model": "deepseek/deepseek-v4.1-flash-1017"
+  }
+ },
+ "cost": {
+  "by_model": [
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "calls": 1,
+    "input_tokens": 48726,
+    "output_tokens": 4431,
+    "cost_usd": 0.16612
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "calls": 86,
+    "input_tokens": 104961,
+    "output_tokens": 5133,
+    "cost_usd": 0.00441
+   }
+  ],
+  "cost_usd": 0.17053,
+  "eur_at_rate": 0.162
+ },
+ "risk": {
+  "funding": {
+   "sources": {
+    "cash": [
+     {
+      "subject": "Cash and cash equivalents",
+      "amount": 3522000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-642e92cde604ef8221330679351ab78a98b9732724ff6b51a12cc58f8d77eb15"
+     }
+    ],
+    "undrawn_financing": [
+     {
+      "subject": "GPU Financing 1.0 DDTL Facility",
+      "amount": 1132000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-6244d4f9e1aff4a811812c2c643a8b534ada3130a1aee091639651e2da1f5037"
+     },
+     {
+      "subject": "GPU Financing 2.0",
+      "amount": 1500000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-8d71efd3951e73a03a6543771c9bf125bc4f3aed7fbbaee0f960fc79f729b4f5"
+     },
+     {
+      "subject": "USPP Senior Notes",
+      "amount": 525000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-7d0a4f9b3e449da47a65d4a1cd7d2201835abdfb5c89b87448337b6415710325"
+     }
+    ],
+    "prepayments": [],
+    "total": 6679000000.0,
+    "stale_undrawn_not_counted": [
+     {
+      "subject": "USPP Senior Notes",
+      "amount": 1575000000.0,
+      "as_of": "2026-06-30",
+      "filing_date": "2026-08-28",
+      "evidence_id": "ev-e29ef06e90503f2477dca470cebd1c5c3a5fe83e3e47e1f9c542950b0e2f379c"
+     }
+    ]
+   },
+   "uses": {
+    "capex_committed": 18947000000.0,
+    "capex_committed_basis": "stated total",
+    "capex_committed_facts": [
+     {
+      "subject": "capital commitments",
+      "amount": 18947000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-e7c2e2c8f501310222d511bb8019e09e6fd7a46d7afa3e3e4adb7f0d3e19502e"
+     }
+    ],
+    "capex_committed_other_items": [
+     {
+      "subject": "total commitments",
+      "amount": 13810000000.0,
+      "as_of": "2026-06-30",
+      "filing_date": "2026-08-28",
+      "evidence_id": "ev-2db1227026d2bd022857cc60edf7c08f4b8d00aa50952155f049e6c885e8608b"
+     },
+     {
+      "subject": "Total future principal payments",
+      "amount": 10041000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-761d087e1f2fe5017b7565324351410d697c1d1085686d120842956bfb5007db"
+     },
+     {
+      "subject": "Dell GPU purchase orders",
+      "amount": 6700000000.0,
+      "as_of": "2026-09-28",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-518f64623669b682d326b6cbec8036669f34bd589a28872a5d286cc0d29d293b"
+     },
+     {
+      "subject": "finance leases",
+      "amount": 341000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-dff716713f3d3ece2dc1acc71ff3eb7dcda41fe6f3ba8b652e85e72eb530bc89"
+     }
+    ],
+    "capex_guided": 15000000000.0,
+    "capex_guided_facts": [
+     {
+      "subject": "remaining planned FY27 capex",
+      "amount": 15000000000.0,
+      "as_of": "2026-09-30",
+      "filing_date": "2026-11-05",
+      "evidence_id": "ev-bc6d37112bb9f467f56c6708373b93ec2ec78845378e5ccce47ce88b78e56dbf"
+     }
+    ],
+    "uses_used": 18947000000.0
+   },
+   "gap": 12268000000.0,
+   "gap_ratio": 1.836801916454559,
+   "company_view": {
+    "stated_funded": 9000000000.0,
+    "as_of": "2026-09-30",
+    "evidence_id": "ev-e9c63ada5fcea96ccfa7b31d4b48bf397d56131fb9a8f5c4769f7a8e84ea3ef1",
+    "gap_vs_guided": 6000000000.0
+   },
+   "level": "high",
+   "missing_inputs": [],
+   "rule": "gap \u00f7 (cash + undrawn committed financing): \u22640 \u2192 low (funded); \u22640.5 \u2192 medium; >0.5 \u2192 high; unknown when no capex figure was extracted",
+   "evidence_ids": [
+    "ev-642e92cde604ef8221330679351ab78a98b9732724ff6b51a12cc58f8d77eb15",
+    "ev-6244d4f9e1aff4a811812c2c643a8b534ada3130a1aee091639651e2da1f5037",
+    "ev-8d71efd3951e73a03a6543771c9bf125bc4f3aed7fbbaee0f960fc79f729b4f5",
+    "ev-7d0a4f9b3e449da47a65d4a1cd7d2201835abdfb5c89b87448337b6415710325",
+    "ev-e7c2e2c8f501310222d511bb8019e09e6fd7a46d7afa3e3e4adb7f0d3e19502e",
+    "ev-bc6d37112bb9f467f56c6708373b93ec2ec78845378e5ccce47ce88b78e56dbf",
+    "ev-e9c63ada5fcea96ccfa7b31d4b48bf397d56131fb9a8f5c4769f7a8e84ea3ef1"
+   ],
+   "caveat": "Point-in-time: only facts dated within ~one quarter of the newest are used. Committed obligations and guided capex overlap, so uses = the larger, never the sum. Operating cash flow and future customer prepayments are not netted in; the company's own funded-position figure is shown separately when stated.",
+   "calculation_evidence_id": "ev-b04f198ac80ced3959c4dfb2ea61d093b0f792462c35c34087bc47495c9d654b"
+  },
+  "dilution": {
+   "basic_shares": 424357381.0,
+   "basic_shares_as_of": "2026-10-30",
+   "convertible_reconciliation": {
+    "stated_total": 6746000000.0,
+    "stated_as_of": "2026-09-30",
+    "sum_of_series_found": 5140000000.0,
+    "unexplained": 1606000000.0,
+    "series_dates": {
+     "2031": "2026-03-31",
+     "2032": "2026-03-31",
+     "2033": "2026-05-12",
+     "2029": "2025-12-04",
+     "2030": "2025-12-04"
+    },
+    "note": "A non-zero difference means some series are missing or stated at an older date (repurchases, exchanges, add-on issues); convert shares are then not reliable."
+   },
+   "basic_evidence": "ev-af8db4ecb74f81e971bcfae3e2c99dea3859e39632b159d28be7aa407f574483",
+   "converts": [
+    {
+     "series": "2029",
+     "subject": "2029 convertible notes",
+     "principal": 550000000.0,
+     "principal_as_of": "2025-12-04",
+     "shares": 40322580.645161286,
+     "conversion_price": 13.64,
+     "capped_call": false,
+     "evidence_ids": [
+      "ev-f2c626b6edbb759056180b74d63410b8566fe578b55081ea845a77836f3b5faa",
+      "ev-9e56e57a377cd7232325c04e3add7e29695944648137d7327aed424426102193"
+     ]
+    },
+    {
+     "series": "2030",
+     "subject": "2030 convertible notes",
+     "principal": 440000000.0,
+     "principal_as_of": "2025-12-04",
+     "shares": 26174895.89530042,
+     "conversion_price": 16.81,
+     "capped_call": false,
+     "evidence_ids": [
+      "ev-8b49f0301e2b206c305683f13cf7561119521656158560c45aff1a5bcf8c31b5",
+      "ev-4794a20649a751afc75223e18ae850e814db8cbc45db769ed1b303b118dcc6ff"
+     ]
+    },
+    {
+     "series": "2032",
+     "subject": "2032 convertible notes",
+     "principal": 1150000000.0,
+     "principal_as_of": "2026-03-31",
+     "shares": 22373595.0,
+     "conversion_price": 51.4,
+     "capped_call": true,
+     "evidence_ids": [
+      "ev-46eb7204b27c61e4cc98f2aa2201d7fd2e62d582c325db7ba20b32bdcbcfadc4",
+      "ev-71cd9ac44351752e5aefedd407ca1a713404d4d0f62f1029d5e20669d0213299",
+      "ev-b285a810d7aafb08b99c8f452cce19e0bbc565b1ea5f7299e99fd05aec8d78ea"
+     ]
+    },
+    {
+     "series": "2033",
+     "subject": "2033 convertible notes upsized offering",
+     "principal": 2000000000.0,
+     "principal_as_of": "2026-05-12",
+     "shares": 27369600.0,
+     "conversion_price": 73.07,
+     "capped_call": true,
+     "evidence_ids": [
+      "ev-5c0ea1706e86454355de54d250337cebffd66ce7d5bc331b73a718288e0b4f5d",
+      "ev-1ad6d78f1bc6dd36673b5848517f7171cf35498f1154b28f7ad471336940d498",
+      "ev-3052c1d1d402ddfec311cf570ec27ff3b8c5b56d91b6412646d795d0a95a44bd"
+     ]
+    }
+   ],
+   "converts_missing_terms": [
+    {
+     "subject": "2031 convertible notes",
+     "amount": 1000000000.0,
+     "as_of": "2026-03-31",
+     "filing_date": "2026-05-08",
+     "evidence_id": "ev-de72f19615ba3a4ce43b05aa7fdd07889ba9220229bc7887941a0b7b58fa686f"
+    }
+   ],
+   "convertible_total_stated": [
+    {
+     "subject": "convertible notes",
+     "amount": 6746000000.0,
+     "as_of": "2026-09-30",
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-f43b83bb3824033445e3a21e1b450e0bc435dee390928ae59774e8edf3e366c1"
+    }
+   ],
+   "conversion_share_reserve_stated": [
+    {
+     "subject": "Convertible notes",
+     "amount": 127225107.0,
+     "as_of": "2026-09-30",
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-b5d6ef67d5c747e88f06c82a98c2fc84f65eafbd35091af22d83191fa1e188f8"
+    }
+   ],
+   "convert_shares_if_all_convert": 116240671.5404617,
+   "atm": [
+    {
+     "subject": "ATM programme",
+     "capacity": 6000000000.0,
+     "programme_filed": "2026-05-08",
+     "used": 3700000000.0,
+     "used_as_of": "2026-10-30",
+     "remaining": 2300000000.0,
+     "usage_known": true,
+     "evidence_ids": [
+      "ev-91bd18110a5ca80b220db3fee221559b1abd053c01fe36b5a0304c6f628f1c71",
+      "ev-0aeb0ecf56384a670d79ac852c03ae3da3df49a2920bc385e2fd44744ccaa334"
+     ]
+    }
+   ],
+   "awards": [
+    {
+     "subject": "Co-CEO RSU grants",
+     "amount": 9099328.0,
+     "as_of": "2026-06-30",
+     "filing_date": "2026-07-01",
+     "evidence_id": "ev-1769c386b016c9df33771f2d0cf80aaefefc725c4944a6354e565eae92aee545"
+    },
+    {
+     "subject": "Market condition RSUs",
+     "amount": 6000440.0,
+     "as_of": "2026-09-30",
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-902d3dbd08d541ef770e34477420728d1db6f20533ebc231ca7e03d4e2a669a1"
+    },
+    {
+     "subject": "Stock options",
+     "amount": 5050763.0,
+     "as_of": "2026-09-30",
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-4c20a067cdade26d76e2746a296790c0a6a4a7559831ad62253806217e1952cd"
+    }
+   ],
+   "other_issuable": [
+    {
+     "subject": "Investment Rights",
+     "amount": 30000000.0,
+     "as_of": "2026-09-30",
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-fa5827e730d479cddc47335000105437151c2dc68b22c1291e810cb32df2f24c"
+    }
+   ],
+   "grid": [
+    {
+     "price": 6.82,
+     "convert_shares": 0,
+     "atm_shares": 337243401.7595308,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 387393932.7595308,
+     "dilution_pct": 91.28954746742835
+    },
+    {
+     "price": 13.64,
+     "convert_shares": 40322580.645161286,
+     "atm_shares": 168621700.8797654,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 259094812.52492666,
+     "dilution_pct": 61.05580440579792
+    },
+    {
+     "price": 16.81,
+     "convert_shares": 66497476.540461704,
+     "atm_shares": 136823319.45270672,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 253471326.9931684,
+     "dilution_pct": 59.73062761294787
+    },
+    {
+     "price": 51.4,
+     "convert_shares": 88871071.5404617,
+     "atm_shares": 44747081.712062255,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 183768684.25252396,
+     "dilution_pct": 43.30516976503914
+    },
+    {
+     "price": 73.07,
+     "convert_shares": 116240671.5404617,
+     "atm_shares": 31476666.2104831,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 197867868.7509448,
+     "dilution_pct": 46.62764867778859
+    },
+    {
+     "price": 109.6,
+     "convert_shares": 116240671.5404617,
+     "atm_shares": 20985401.459854014,
+     "award_shares": 20150531.0,
+     "other_issuable": 30000000.0,
+     "new_shares": 187376604.00031573,
+     "dilution_pct": 44.155377610909454
+    }
+   ],
+   "level": "high",
+   "rule": "potential new shares \u00f7 basic shares at the middle price of the grid: <5% low; 5\u201315% medium; >15% high",
+   "caveat": "Converts count only at or above their conversion price; capped calls (flagged) and net-share settlement would reduce this. ATM shares assume the whole remaining programme is sold at each grid price. Compare convert shares with the stated conversion share reserve as a check.",
+   "calculation_evidence_id": "ev-eb54a91e5b75e1f3f0d93f9eecbc24bf9a9a3d1181989c934dc2f8991d210c7c"
+  },
+  "delay": {
+   "projects": [
+    {
+     "subject": "Blackwell deployment at Childress, Texas campus",
+     "first_target": "2027-Q1",
+     "first_seen": "2026-05-26",
+     "latest_target": "2027-Q1",
+     "latest_seen": "2026-05-26",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-236ec75eba4c244945a9ac40817aa9911b606e8c89e3a299840ed020b5c3e295"
+     ]
+    },
+    {
+     "subject": "Horizons 2-4 Microsoft delivery",
+     "first_target": "2026-Q4",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026",
+     "latest_seen": "2026-08-13",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 2,
+     "evidence_ids": [
+      "ev-0700e07dcbce4bb75dd96a0f4ca35f719651d99eb6c41ec22c70c2afc77254c0",
+      "ev-a21fbec8721c43c7cb1edd8e566860ca3346c0bdc0404f65d6dcff3d2685dfb3"
+     ]
+    },
+    {
+     "subject": "contracted AI Cloud capacity",
+     "first_target": "2026-Q4",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-12-31",
+     "latest_seen": "2026-11-05",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 4,
+     "evidence_ids": [
+      "ev-a6079c0e6937fa7c067416e2121808fe1e1262d5813e17063fca8354d701f987",
+      "ev-6eeece539b7b27a8369319decebb93e0f410bf3ff3f9afadb3552064263fea2a",
+      "ev-4991946cdc819ed7bfb3883f1c7c6a8bd10da80d0009c73859af4637305ed67a",
+      "ev-5065a4f1ca24e77b0b638381c5841bd9a8235b48d98629b225502e2b69026d33"
+     ]
+    },
+    {
+     "subject": "AI Cloud capacity 2027",
+     "first_target": "2027",
+     "first_seen": "2026-07-20",
+     "latest_target": "2027",
+     "latest_seen": "2026-08-13",
+     "drift_days": 0,
+     "capacity": 1.2,
+     "capacity_unit": "GW",
+     "observations": 2,
+     "evidence_ids": [
+      "ev-99ec63279b52dc88edc75f496f4aba1653800b51b66506d182a4761fbf093011",
+      "ev-1fb4d3091aa101701832fce08f55364f4b2e61f9dc9ff969bef24de1c7435c1c"
+     ]
+    },
+    {
+     "subject": "Horizon 3-4 delivery",
+     "first_target": "2026-Q4",
+     "first_seen": "2026-08-27",
+     "latest_target": "2026-Q4",
+     "latest_seen": "2026-08-27",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-20bcd7529dbbbf7d9deb650b60cad17ece9a08b0c812fdd30cc741680ece4880"
+     ]
+    },
+    {
+     "subject": "AI Cloud capacity planned by year-end 2026",
+     "first_target": "2026-Q4",
+     "first_seen": "2026-07-20",
+     "latest_target": "2026-Q4",
+     "latest_seen": "2026-07-20",
+     "drift_days": 0,
+     "capacity": 480.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-07b56914fb7af4ecac39bf4b5f7c65e6ecdddcfacd5a3db830c8a7f93bed32db"
+     ]
+    },
+    {
+     "subject": "additional GPU deployment",
+     "first_target": "2026-H2",
+     "first_seen": "2026-03-04",
+     "latest_target": "2026-H2",
+     "latest_seen": "2026-03-04",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-c689ceabcb73426cd6779feb1bb7b90a7726b91bd05df0673d7fe65b8cea901a"
+     ]
+    },
+    {
+     "subject": "2027 AI Cloud capacity target",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 1210.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-6c6e201f30dc5f8d032193f10277e417acb1fa8297b5aadd677030a20d610aa6"
+     ]
+    },
+    {
+     "subject": "Horizon 1 Microsoft handoff",
+     "first_target": "2026-Q3",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-Q3",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-03c1e8fae706e15eda75671de2b1ff54b2b2e7c1e955264bd0eafc0831f68c85"
+     ]
+    },
+    {
+     "subject": "Mackenzie GPU installations",
+     "first_target": "2026-H2",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-H2",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 80.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-230f2458ba550a6418a2935181b85e7258004fc27fcdcddeaed031e25525fadf"
+     ]
+    },
+    {
+     "subject": "Childress air-cooled retrofits",
+     "first_target": "2026-H2",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-H2",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 50.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-7ab49a481c6be67c7afd49488eab106019bc4ddddd8b8a8e8ad188ebf764d392"
+     ]
+    },
+    {
+     "subject": "2026 uncontracted air-cooled GPUs",
+     "first_target": "2026-H2",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-H2",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 50000.0,
+     "capacity_unit": "GPUs",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-a9cd070d7056ad0515b7ef3b237285555e87bff5c92a4b87c3bf0fe8696fd1da"
+     ]
+    },
+    {
+     "subject": "Canal Flats retrofit",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 30.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-89ebb53ad6a7fb2bcf0cd67168362992c1b9100e2e272b2ab5607507cf7be252"
+     ]
+    },
+    {
+     "subject": "Childress 2027 gross capacity",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 400.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-57de7065d7b3140078bae8d501d4d42c985bd7d324e1f931830b12d331f29a57"
+     ]
+    },
+    {
+     "subject": "Childress Horizons 5 and 6 liquid-cooled IT load",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 100.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-1240859baf9a866fb5c4024baae20580038c8c2781ad12b719a476e9e764aa89"
+     ]
+    },
+    {
+     "subject": "Childress additional air-cooled retrofit",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 250.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-1b8c691372eccae3f54c90237efa57b7b588220338a1f4184413c32872aa7d0b"
+     ]
+    },
+    {
+     "subject": "Oklahoma campus power ramp",
+     "first_target": "2028",
+     "first_seen": "2026-02-05",
+     "latest_target": "2028",
+     "latest_seen": "2026-02-05",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-0d42a978c8d0944bbb3b8c407df4eced88e4099f092b377b1ffa4c54771d6a87"
+     ]
+    },
+    {
+     "subject": "additional 50,000 GPUs revenue ramp",
+     "first_target": "2026-Q3",
+     "first_seen": "2026-05-11",
+     "latest_target": "2026-Q3",
+     "latest_seen": "2026-05-11",
+     "drift_days": 0,
+     "capacity": 50000.0,
+     "capacity_unit": "GPUs",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-99a14f373fe8e829d7f338c97955e59c05a82665723f3300217aa42922f444ea"
+     ]
+    },
+    {
+     "subject": "0.8GW data center capacity",
+     "first_target": "2027",
+     "first_seen": "2026-05-11",
+     "latest_target": "2027-Q4",
+     "latest_seen": "2026-11-05",
+     "drift_days": 0,
+     "capacity": 0.8,
+     "capacity_unit": "GW",
+     "observations": 2,
+     "evidence_ids": [
+      "ev-a4c849c58d8cac799d199929abc8fbe6d1f3dc2198ba78a19b65800b05dbc744",
+      "ev-3a34a1664ddafacc597c1f3ea51af5aeeb9b0984bb9fdfc8e35d68e4903124a6"
+     ]
+    },
+    {
+     "subject": "2026 expansion to 480MW",
+     "first_target": "2026",
+     "first_seen": "2026-05-08",
+     "latest_target": "2026",
+     "latest_seen": "2026-05-08",
+     "drift_days": 0,
+     "capacity": 480.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-a0ca7012265916c4c4d05bbef074414e271c0e9f3bc150cfbe18123f6149d506"
+     ]
+    },
+    {
+     "subject": "2027 expansion to 1,210MW",
+     "first_target": "2027",
+     "first_seen": "2026-05-08",
+     "latest_target": "2027",
+     "latest_seen": "2026-05-08",
+     "drift_days": 0,
+     "capacity": 1210.0,
+     "capacity_unit": "MW",
+     "observations": 1,
+     "evidence_ids": [
+      "ev-78391676d073b644096e19ec7a1dd28eafcb87faaa6145f4ffe2276e9f5667b9"
+     ]
+    },
+    {
+     "subject": "ARR target",
+     "first_target": "2027-01-31",
+     "first_seen": "2026-11-05",
+     "latest_target": "2027-01-31",
+     "latest_seen": "2026-11-05",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 1,
+     "evidence_ids": [
+      "ev-048e925b1ccbc631e28cf1fb97a7faba18a5adbb4ffe4b6a5e7874ed964f2d6f"
+     ]
+    },
+    {
+     "subject": "Dell GPU purchase order deliveries",
+     "first_target": "2027-H2",
+     "first_seen": "2026-11-05",
+     "latest_target": "2027-H2",
+     "latest_seen": "2026-11-05",
+     "drift_days": 0,
+     "capacity": null,
+     "capacity_unit": null,
+     "observations": 2,
+     "evidence_ids": [
+      "ev-0da10c812cae81ce8d65e5f176c46c35be2c7a112865038c03f48258817ba72c",
+      "ev-a6829dc1ae6a5728766e179bd61ef3f55699332f30422e46a91369085cdb426b"
+     ]
+    }
+   ],
+   "stated_delays": [
+    {
+     "subject": "contracted AI Cloud capacity",
+     "amount": null,
+     "as_of": null,
+     "filing_date": "2026-11-05",
+     "evidence_id": "ev-fb4256e7802d17c08c877147459cb79351100b8192b54e1e8825ba09139f8e0b"
+    }
+   ],
+   "max_drift_days": 0,
+   "level": "medium",
+   "rule": "largest target-date slip for one project across filings: none \u2192 low; \u226490 days \u2192 medium; >90 days \u2192 high; an explicit delay statement raises low to medium",
+   "caveat": "Drift needs the same project in at least two filings; single observations show the current target only. Subjects are matched by name tokens and years.",
+   "calculation_evidence_id": "ev-baeccd209f040eab9dcb6d5f148206d9d7f51220016cd74884150aaf104986e6"
+  },
+  "fact_count": 592
+ },
+ "findings": {
+  "ticker": "IREN",
+  "as_of_filing": "10-Q filed 2026-11-05 for quarter ended 2026-09-30 (ev-447ebffed5c5b03e09c95172ca1fb94c1cfb5bd83c5740dd7552858a915fef81)",
+  "funding": {
+   "level": "high",
+   "summary": "Filing: $3,522M cash plus $2,256M restricted cash (ev-642e92cde604ef8221330679351ab78a98b9732724ff6b51a12cc58f8d77eb15, ev-445df6efc18d5e611fb048548d80825cf715bcd60251bc46d081ff46b3a8441b); $1,132M DDTL and $525M USPP undrawn, both conditional (ev-6244d4f9e1aff4a811812c2c643a8b534ada3130a1aee091639651e2da1f5037, ev-2392ea86c1335521a1a7b0682e1f536c21df3a43529ae11d90b4758369473942); $1,500M GPU 2.0 available only to 2026-12-31 (ev-5ceab4e875682dbdbdb61fc95ec0b6d684d8f4e93aa20ddce9d0b6ed12f5edce). Calculator: gap $12.268B, ratio 1.84x, high. Company claims $9B funded (ev-e9c63ada5fcea96ccfa7b31d4b48bf397d56131fb9a8f5c4769f7a8e84ea3ef1).",
+   "numbers": [
+    {
+     "label": "Cash and equivalents",
+     "value": "$3.522B",
+     "evidence_ids": [
+      "ev-642e92cde604ef8221330679351ab78a98b9732724ff6b51a12cc58f8d77eb15"
+     ]
+    },
+    {
+     "label": "Restricted cash (incl. $1.05B USPP escrow)",
+     "value": "$2.256B",
+     "evidence_ids": [
+      "ev-445df6efc18d5e611fb048548d80825cf715bcd60251bc46d081ff46b3a8441b",
+      "ev-c6826ba0ac4427e582d61c6312f9b380bc6315eb1a2775600d27581bc584e8ca"
+     ]
+    },
+    {
+     "label": "Undrawn committed financing (conditional)",
+     "value": "$3.157B",
+     "evidence_ids": [
+      "ev-6244d4f9e1aff4a811812c2c643a8b534ada3130a1aee091639651e2da1f5037",
+      "ev-2392ea86c1335521a1a7b0682e1f536c21df3a43529ae11d90b4758369473942",
+      "ev-5ceab4e875682dbdbdb61fc95ec0b6d684d8f4e93aa20ddce9d0b6ed12f5edce"
+     ]
+    },
+    {
+     "label": "Commitments (capex, stated total)",
+     "value": "$18.947B",
+     "evidence_ids": [
+      "ev-e7c2e2c8f501310222d511bb8019e09e6fd7a46d7afa3e3e4adb7f0d3e19502e"
+     ]
+    },
+    {
+     "label": "Remaining planned FY27 capex (guided)",
+     "value": "$15B",
+     "evidence_ids": [
+      "ev-bc6d37112bb9f467f56c6708373b93ec2ec78845378e5ccce47ce88b78e56dbf"
+     ]
+    },
+    {
+     "label": "Calculator funding gap / ratio",
+     "value": "$12.268B / 1.84x",
+     "evidence_ids": [
+      "ev-e7c2e2c8f501310222d511bb8019e09e6fd7a46d7afa3e3e4adb7f0d3e19502e",
+      "ev-642e92cde604ef8221330679351ab78a98b9732724ff6b51a12cc58f8d77eb15"
+     ]
+    }
+   ],
+   "watch": [
+    "Company's $9B 'funded' includes conditional facilities and prepayments not yet received (ev-e9c63ada5fcea96ccfa7b31d4b48bf397d56131fb9a8f5c4769f7a8e84ea3ef1, ev-e7af83299bf446a29455cb8b6aaf7e8d6a0637f8231d05e2af0bd1b77422bd9e)",
+    "GPU 2.0 $1.5B availability expires 2026-12-31 (ev-5ceab4e875682dbdbdb61fc95ec0b6d684d8f4e93aa20ddce9d0b6ed12f5edce)",
+    "New debt is expensive: GPU 2.0 9.00%, GPU 3.0 9.51%, 9.00% notes (ev-f5a9e4e028513bf9bacdd0528db410236e1313365e3a29e7220af296b4b2a7d6, ev-1a529a30f995ec71b18d36520bded119148af528b67327f5470431abd560042b, ev-c7d1a3280e5a63315e1bd3ff7d0d0fa0b438397fdbfe314b135a30905849641b)",
+    "Dell $6.7B payable within 30 days of each tranche from 2027-H2 (ev-518f64623669b682d326b6cbec8036669f34bd589a28872a5d286cc0d29d293b)"
+   ]
+  },
+  "dilution": {
+   "level": "high",
+   "summary": "Calculator: 424,357,381 shares at 2026-10-30 (ev-af8db4ecb74f81e971bcfae3e2c99dea3859e39632b159d28be7aa407f574483); $2.3B ATM remaining of $6B (ev-91bd18110a5ca80b220db3fee221559b1abd053c01fe36b5a0304c6f628f1c71, ev-0aeb0ecf56384a670d79ac852c03ae3da3df49a2920bc385e2fd44744ccaa334); $6.746B converts in six series (ev-501c68da2366b382e82ba88f46368c62707f8cb7c545d7e8c780ca3830d352c1). Mid-grid dilution 65.3% (calculator). Convert reconciliation short by $1.606B because 2031 terms are missing.",
+   "numbers": [
+    {
+     "label": "Basic shares (2026-10-30)",
+     "value": "424,357,381 shares",
+     "evidence_ids": [
+      "ev-af8db4ecb74f81e971bcfae3e2c99dea3859e39632b159d28be7aa407f574483"
+     ]
+    },
+    {
+     "label": "ATM remaining capacity",
+     "value": "$2.3B",
+     "evidence_ids": [
+      "ev-91bd18110a5ca80b220db3fee221559b1abd053c01fe36b5a0304c6f628f1c71",
+      "ev-0aeb0ecf56384a670d79ac852c03ae3da3df49a2920bc385e2fd44744ccaa334"
+     ]
+    },
+    {
+     "label": "Convertible principal outstanding",
+     "value": "$6.746B",
+     "evidence_ids": [
+      "ev-501c68da2366b382e82ba88f46368c62707f8cb7c545d7e8c780ca3830d352c1"
+     ]
+    },
+    {
+     "label": "Conversion share reserve (stated)",
+     "value": "127,225,107 shares",
+     "evidence_ids": [
+      "ev-b5d6ef67d5c747e88f06c82a98c2fc84f65eafbd35091af22d83191fa1e188f8"
+     ]
+    },
+    {
+     "label": "Calculator dilution at mid-grid price",
+     "value": "65.3%",
+     "evidence_ids": [
+      "ev-af8db4ecb74f81e971bcfae3e2c99dea3859e39632b159d28be7aa407f574483"
+     ]
+    },
+    {
+     "label": "RSUs + options outstanding (2026-04-30)",
+     "value": "43,632,749 shares",
+     "evidence_ids": [
+      "ev-19c093e0113157a3228aea99aa4e307aee0668c5bad02e7df252037a1a4f3ef6",
+      "ev-b121ce9e3e610b1bcb3a081f19267302cad475fb855de9f7c58027046cf5df64"
+     ]
+    }
+   ],
+   "watch": [
+    "ATM already used $3.7B / 76.8M shares in ~6 months (ev-0aeb0ecf56384a670d79ac852c03ae3da3df49a2920bc385e2fd44744ccaa334)",
+    "2031 converts ($1.0B) have no conversion terms in verified facts; calculator convert shares understate (ev-de72f19615ba3a4ce43b05aa7fdd07889ba9220229bc7887941a0b7b58fa686f)",
+    "NVIDIA 30M share purchase rights at $70 (ev-4dde3f32ac4707a0ee79aa2c93fe25105347ce6601775bec1a29d4fba5c218eb)",
+    "Capped calls only $384M carrying value vs $3.15B of 2032/2033 converts (ev-730a4b0c8baa284d81881301115df3f65c02d0ac50cf8bd424739413162f97d5)"
+   ]
+  },
+  "delay": {
+   "level": "medium",
+   "summary": "Filing: contracted capacity targeted for 2026-12-31 now slips to the following quarter, attributed to a Microsoft-requested network design change (ev-5065a4f1ca24e77b0b638381c5841bd9a8235b48d98629b225502e2b69026d33, ev-fb4256e7802d17c08c877147459cb79351100b8192b54e1e8825ba09139f8e0b). Calculator drift is 0 days on all projects because targets were restated, not moved. ARR target >$4B by 2027-01-31 with a February extension (ev-048e925b1ccbc631e28cf1fb97a7faba18a5adbb4ffe4b6a5e7874ed964f2d6f).",
+   "numbers": [
+    {
+     "label": "Contracted capacity slip",
+     "value": "2026-12-31 \u2192 2027-Q1",
+     "evidence_ids": [
+      "ev-5065a4f1ca24e77b0b638381c5841bd9a8235b48d98629b225502e2b69026d33"
+     ]
+    },
+    {
+     "label": "ARR target",
+     "value": ">$4B by 2027-01-31 (may extend to Feb 2027)",
+     "evidence_ids": [
+      "ev-048e925b1ccbc631e28cf1fb97a7faba18a5adbb4ffe4b6a5e7874ed964f2d6f"
+     ]
+    },
+    {
+     "label": "Contracted ARR for 2026 capacity",
+     "value": "$4B",
+     "evidence_ids": [
+      "ev-50bfe8b133b4746420f867432377ad595d11b8b61dd9dcac769805ffda8850b9"
+     ]
+    },
+    {
+     "label": "Operating ARR today",
+     "value": "$1B",
+     "evidence_ids": [
+      "ev-3d2aaa8bb1f5a6d8d5c4456d384d0d5241ad9d08159d23cfa403114225c9b980"
+     ]
+    },
+    {
+     "label": "Microsoft contract",
+     "value": "$9.7B, five years",
+     "evidence_ids": [
+      "ev-1d93095aef50555c1f6e93a457672348cca572a7ed56b9183e8aa173f1343246"
+     ]
+    },
+    {
+     "label": "Dell deliveries start",
+     "value": "2027-H2",
+     "evidence_ids": [
+      "ev-0da10c812cae81ce8d65e5f176c46c35be2c7a112865038c03f48258817ba72c"
+     ]
+    }
+   ],
+   "watch": [
+    "Microsoft design change: delivery dates extended without delay credits, but fees/credits still under discussion (ev-87a0080fe8c2efe8f8784531cdb629761c591e3c1310cc506ecdd0b821e464df)",
+    "Dell delivery dates are objectives only, no liquidated damages (ev-15b684fff02784c57cad048a613e7247ce4031856fa0ca176364226a2edb828d)",
+    "Grid interconnection / permitting risk (ev-02940b1816334e726d764f1a557cb2f66f2a34c90c292c3f0af64e881a33934a)",
+    "Commissioning and acceptance timing drives revenue start and delay credits (ev-bd749894a09fa26dac8b389e437916aaf3bd6060a49a6e1cf8d08a2307690c96)"
+   ]
+  },
+  "excluded_facts": [
+   {
+    "evidence_id": "ev-7d0a4f9b3e449da47a65d4a1cd7d2201835abdfb5c89b87448337b6415710325",
+    "reason": "Duplicate of ev-2392ea86c1335521a1a7b0682e1f536c21df3a43529ae11d90b4758369473942 (same $525M USPP unfunded commitment)"
+   },
+   {
+    "evidence_id": "ev-8d71efd3951e73a03a6543771c9bf125bc4f3aed7fbbaee0f960fc79f729b4f5",
+    "reason": "Duplicate of ev-5ceab4e875682dbdbdb61fc95ec0b6d684d8f4e93aa20ddce9d0b6ed12f5edce (same $1,500M GPU 2.0 availability)"
+   },
+   {
+    "evidence_id": "ev-761d087e1f2fe5017b7565324351410d697c1d1085686d120842956bfb5007db",
+    "reason": "Debt principal repayment schedule, not capex commitment; misclassified as capex_committed"
+   },
+   {
+    "evidence_id": "ev-518f64623669b682d326b6cbec8036669f34bd589a28872a5d286cc0d29d293b",
+    "reason": "Dell $6.7B purchase orders are a component of the $18.947B commitments total; counting both double-counts"
+   },
+   {
+    "evidence_id": "ev-dff716713f3d3ece2dc1acc71ff3eb7dcda41fe6f3ba8b652e85e72eb530bc89",
+    "reason": "Finance leases $341M are a component of total commitments; double-count"
+   },
+   {
+    "evidence_id": "ev-1769c386b016c9df33771f2d0cf80aaefefc725c4944a6354e565eae92aee545",
+    "reason": "Co-CEO RSU grant (9.1M each) is a subset of the 38.6M RSUs outstanding; double-count"
+   },
+   {
+    "evidence_id": "ev-902d3dbd08d541ef770e34477420728d1db6f20533ebc231ca7e03d4e2a669a1",
+    "reason": "Market-condition RSUs are a subset of RSUs outstanding; double-count"
+   },
+   {
+    "evidence_id": "ev-4c20a067cdade26d76e2746a296790c0a6a4a7559831ad62253806217e1952cd",
+    "reason": "Options at 2026-09-30 superseded by the 2026-04-30 plan table used for the award total; near-duplicate"
+   },
+   {
+    "evidence_id": "ev-f43b83bb3824033445e3a21e1b450e0bc435dee390928ae59774e8edf3e366c1",
+    "reason": "Duplicate of ev-501c68da2366b382e82ba88f46368c62707f8cb7c545d7e8c780ca3830d352c1 (same $6,746M convert total)"
+   }
+  ],
+  "missing_inputs": [
+   "2031 convertible notes conversion rate / price and capped-call status ($1.0B, ev-de72f19615ba3a4ce43b05aa7fdd07889ba9220229bc7887941a0b7b58fa686f)",
+   "Timing profile of the $18.947B commitments and $15B FY27 capex (no quarterly phasing in verified facts)",
+   "Operating cash flow / EBITDA and expected customer prepayment receipts",
+   "Conditions precedent to drawing the $1,132M DDTL and $525M USPP tranches",
+   "Amount of the $2,256M restricted cash that is truly unavailable (escrow release conditions)"
+  ],
+  "questions_for_management": [
+   "What are the conditions precedent to the $1,132M DDTL and $525M USPP draws, and when do they clear?",
+   "What is the conversion price and capped-call coverage on the $1.0B 2031 converts?",
+   "How much of the $2,256M restricted cash is escrowed and when is it released?",
+   "What is the quarterly capex phasing behind the $15B FY27 plan, and how much is already contracted?",
+   "How much of the $4B contracted ARR depends on capacity slipping into Q1 2027, and are delay credits accruing?",
+   "Will the remaining $2.3B ATM be used, or is GPU/data-center debt the preferred funding source?"
+  ],
+  "pm_takeaways": [
+   "Funding is the binding constraint: calculator gap $12.268B (1.84x of cash plus undrawn), high, even after excluding double-counted commitments.",
+   "The company's $9B 'funded' figure leans on conditional facilities and prepayments not yet received; treat it as a ceiling, not cash.",
+   "Dilution is already running: $3.7B ATM used in ~6 months, 65% mid-grid potential dilution, and 2031 convert terms missing so the true number is higher.",
+   "Delay risk is real but attributed to a Microsoft-requested design change; the >$4B ARR target now has a February 2027 escape hatch.",
+   "For an 8.7% fund position: the equity story is levered to continued ATM issuance and 9%+ debt; watch the 2026-12-31 GPU 2.0 expiry and Q1 2027 delivery confirmation."
+  ]
+ },
+ "finished_at": "2026-11-18T21:14:54.853901+00:00",
+ "brief_path": "/Users/abs/Documents/abs/projects/fundthesia/docs/briefs/IREN_risk_brief_2026-11-18.md"
+}

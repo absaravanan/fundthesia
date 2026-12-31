@@ -1,0 +1,107 @@
+{
+  "observed_at": "2026-11-29T03:53:59.347379+00:00",
+  "database": "isolated demo frontier on localhost5435",
+  "read_only": true,
+  "model_calls": 0,
+  "reports": [
+    {
+      "id": "prd_49a4cca08e1545b0",
+      "status": "published",
+      "body_digest": "3685a4b054a4d16021f7eaba52640807a70bc76427e34ea9be55c2085a28ec27",
+      "attestation_digest": "aff91934e78d6530d5898f2c02d50b4679d4daeba2b3dd66dcdfcdee81ad4c5d",
+      "evidence_values_digest": "24e92d43352146a09af27110993f75a838ff1161628a36473a0d1f5576ce2495",
+      "attestation": "valid and unchanged",
+      "actor_spans": "verbatim-only verified",
+      "source_access": "current",
+      "prompt": "t3_research_report@6"
+    },
+    {
+      "id": "prd_c1ce8860bb3f4b52",
+      "status": "published",
+      "body_digest": "e8756f4d84a66ba8536117f97faa9299fedeec42fa49716f8241c1c9d65ff60e",
+      "attestation_digest": "feaf266a4b85c99806a51e48b6d9d68e82305e6317060363e97d355a86ccfdbb",
+      "evidence_values_digest": "16b63fff47396f2bacb773edddc083b0e94c6fb21a3a8bffe1eca9999b0f8fcc",
+      "attestation": "valid and unchanged",
+      "actor_spans": "verbatim-only verified",
+      "source_access": "current",
+      "prompt": "t3_research_report@7"
+    }
+  ],
+  "funds": [
+    {
+      "fund": "fund:bit_global_technology_leaders",
+      "impact_id": "ffi_3f282e2d7fc54d1b",
+      "input_hash": "555384b64b02d41e673eca2e1eece95d469221793cab662155396bfc387f3396",
+      "snapshot_id": "psn_bac3fa9aaad943cd",
+      "status": "assessed",
+      "priority": "medium",
+      "direction": "mixed",
+      "exposure_count": 1
+    },
+    {
+      "fund": "fund:bit_global_multi_asset",
+      "impact_id": "ffi_9f3ab7bda7eb4c60",
+      "input_hash": "e9a91a81c87af88002752b5a5726868df1be0588ac167a2ab5e7bfac3703ec35",
+      "snapshot_id": "psn_525d580fe3e14673",
+      "status": "assessed",
+      "priority": "low",
+      "direction": "unknown",
+      "exposure_count": 0
+    }
+  ],
+  "findings": [
+    {
+      "id": "ins_9bf1875167a44a1a",
+      "status": "verified",
+      "claim_status": "publishable",
+      "revision": 3,
+      "entities": [
+        "lab:sakana",
+        "person:robert_tjarko_lange"
+      ],
+      "supersedes_id": "ins_cc39fcfb1d7e49b7",
+      "ledger_payload_digest": "4fba372ec661f3c09b56a9557c3168344e27acb50a149fb58a9b010a26cbf1ee",
+      "evidence_values_digest": "5961f25f9f8a255290d25e39b401fb04b82aa3b95a0b3ed72f01f40b81c62d10",
+      "source_hashes": {
+        "b9563c61-c169-4325-a76e-fe0277cec609": "ad67cb0a2bb0bd0cfc7decb12f556ef2d19173d8389aee38888f7cd8dc1409d7"
+      },
+      "ledger_matches": true
+    },
+    {
+      "id": "ins_df7c9a22606143b1",
+      "status": "caveated",
+      "claim_status": "caveated",
+      "revision": 2,
+      "entities": [
+        "lab:mistral"
+      ],
+      "supersedes_id": "ins_abda2df8e0184b89",
+      "ledger_payload_digest": "c50d761b66117c2d1fb8e9df0874fe6db17913f7de877f6f4e2344901d206f1e",
+      "evidence_values_digest": "74758141f048e2f075138c90255797c2ebd27edeeff467094e13bdcf4d2d2c2b",
+      "source_hashes": {
+        "40eb4396-bd5c-4e6c-8058-9e09afdfc3e2": "e13b43d1c7162093b7c2a5f8f7fec6a7c5188127ff5287079355755b30e1e8ce"
+      },
+      "ledger_matches": true,
+      "correction_id": "corr_5e6bcf2030994b28"
+    },
+    {
+      "id": "ins_abda2df8e0184b89",
+      "status": "draft",
+      "claim_status": "blocked",
+      "revision": 1,
+      "entities": [
+        "lab:mistral"
+      ],
+      "supersedes_id": null,
+      "ledger_payload_digest": "cefdb0f4af99a8d6ca910b3491359b5c1a1654d0058186eefd70a3efb7ae8189",
+      "evidence_values_digest": "5b689f08a0c863b5f5a7438e8ccecc1c4d737e8f5d9fbf600b198cf0b38517de",
+      "source_hashes": {
+        "40eb4396-bd5c-4e6c-8058-9e09afdfc3e2": "e13b43d1c7162093b7c2a5f8f7fec6a7c5188127ff5287079355755b30e1e8ce"
+      },
+      "ledger_matches": true
+    }
+  ],
+  "fortran_exact_quote_parity": true,
+  "case_fingerprint": "2cb9e5856994487d0eebd30bc49ef5a07d3ebcea9661c0543f5a19b7d21ef9c0",
+  "status": "passed"
+}

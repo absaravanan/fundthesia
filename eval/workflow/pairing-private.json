@@ -1,0 +1,35 @@
+{
+  "key": {
+    "W0001": {
+      "A": "evidence_digest",
+      "B": "report"
+    },
+    "W0002": {
+      "A": "report",
+      "B": "evidence_digest"
+    },
+    "W0003": {
+      "A": "evidence_digest",
+      "B": "report"
+    },
+    "W0004": {
+      "A": "report",
+      "B": "evidence_digest"
+    },
+    "W0005": {
+      "A": "evidence_digest",
+      "B": "report"
+    },
+    "W0006": {
+      "A": "report",
+      "B": "evidence_digest"
+    }
+  },
+  "seed": 20261130,
+  "report_position_counts": {
+    "A": 3,
+    "B": 3
+  },
+  "frozen_sha256": "6a2bd1aba869a2565cc9c6a842d8fb89e88dee1f4107ec3e0de5e57fe7087c23",
+  "judge_packet_sha256": "76b93f59c3fb22a20e70e1089de5d98165210632ffaffd6a7faa2d3cf2280f35"
+}

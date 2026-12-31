@@ -1,0 +1,6 @@
+id: ev_investment
+audience: investment
+min_tier: 2
+insight_types: [supply_deal, capacity_change, price_move]
+channels: [inbox]
+max_per_day: 5

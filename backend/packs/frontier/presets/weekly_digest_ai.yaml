@@ -1,0 +1,7 @@
+name: frontier.weekly_digest_ai
+description: AI-team weekly digest (Friday) — what shipped, adopt / trial / ignore, price-performance, techniques.
+clock: {mode: live, window_days: 7}
+schedule: "0 15 * * 5"
+caps: {budget_usd: 0.4}
+steps:
+  - {id: ai_team, block: products.digest, params: {audience: ai_team, days: 7, language: en}}

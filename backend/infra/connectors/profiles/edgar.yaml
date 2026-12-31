@@ -1,0 +1,28 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: edgar
+auth: none (declared User-Agent required)
+rate_limits:
+  - scope: per client (all sec.gov hosts)
+    limit: "10 req/s"
+    tag: C
+    note: SEC fair access policy; exceeding it gets the IP blocked for ~10 minutes.
+  - scope: every request
+    limit: "User-Agent: <company> <contact email>"
+    tag: C
+    note: Requests without a declared User-Agent are refused (403).
+  - scope: full-text search (efts.sec.gov)
+    limit: "100 hits per page, ~10000 hits per query window"
+    tag: O
+    note: Undocumented JSON endpoint behind the EDGAR FTS UI; covers filings since 2001.
+cursor: per CIK last filing date + accessions seen; per query last file date + seen accessions
+backfill: yes via `since` / backfill_days, within filings.recent (latest ~1000 filings or >= 1 year)
+cost: free
+terms: >
+  SEC EDGAR is public-domain US government data. Fair-access policy: declared User-Agent (company + contact
+  email) on every request, max 10 requests/second, no unattended scraping outside the APIs. Filings are public,
+  so there is no MNPI path.
+failure_modes:
+  - missing User-Agent -> connector raises INVALID before any request
+  - submissions JSON is updated with ~1 min delay after acceptance
+  - full-text search JSON shape is not a stable public contract (tag O)

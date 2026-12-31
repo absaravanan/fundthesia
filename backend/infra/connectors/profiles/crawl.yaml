@@ -1,0 +1,28 @@
+# Capability profile. Every limit carries an evidence tag:
+# C confirmed (docs) / O observed / S secondary / U unverified / A assumption.
+type: crawl
+auth: none
+rate_limits:
+  - scope: per connection
+    limit: "1 req/s"
+    tag: A
+    note: Polite crawl default; publisher sites publish no limit. Each run = index pages + new articles only.
+  - scope: per index page per run
+    limit: "max_new_pages_per_run (default 20) article fetches"
+    tag: A
+    note: Backfill guard; on the first run all current links are marked seen, only the newest N are fetched.
+cursor: Snapshot per index URL with the seen link set (bounded to 2000); cursor keeps per-index counters only
+backfill: >
+  none beyond what the index page currently lists (first run capped at max_new_pages_per_run; on the
+  first run every link on the index is marked seen, so links over the cap are not fetched later).
+  With a backfill window (since), fetched articles dated before since are dropped (marked seen), and an
+  index page with new links left unfetched whose fetched articles are all newer than since (or undated)
+  is reported as window_covered: false (window_uncovered lists the index URL) in connector_runs.stats.
+cost: free
+extraction: trafilatura (default); crawl4ai optional (headless browser, not a declared dependency) with fallback
+terms: Respect robots.txt and the publisher's terms; store full text only where allowed.
+failure_modes:
+  - index redesign changes link structure -> no new links or a burst of "new" links; tighten link_pattern
+  - JS-rendered index (links not in HTML) -> nothing found; enable use_crawl4ai
+  - article 404 / 4xx -> skipped and marked seen
+  - over the per-run cap -> remaining new links stay unseen and are fetched next run

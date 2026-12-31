@@ -1,0 +1,40 @@
+{
+  "deployed_at": "2026-11-16T21:47:32.896434+00:00",
+  "preview_url": "http://localhost:4173",
+  "ui_release": "data/preview-ui/management-20261116",
+  "backend_image": "sha256:150b0d796bc62fa1e45678986ca92672242121956d7961bb51b4d4cbafc44627",
+  "rollback_image": "fundthesia-backend:before-management-20261116",
+  "rollback_ui": "product-review-20261116",
+  "database_backup": "data/backups/management-20261116/frontier-before.dump",
+  "management_resources": [
+    "entities",
+    "theses",
+    "holdings",
+    "reports",
+    "monitoring",
+    "personal chats",
+    "personal drafts",
+    "knowledge library",
+    "connectors",
+    "schedules",
+    "experiments",
+    "agents",
+    "model-settings",
+    "instructions",
+    "skills",
+    "workflows",
+    "rules",
+    "insight-types"
+  ],
+  "permissions": "Shared management requires Operator/Admin; report revisions allow eligible authors; personal work is owner-scoped. Read-only accounts and historical UI views disable edits. Existing account roles retained.",
+  "lifecycle": "Shared referenced records archive/restore. Unpublished personal drafts and library items support confirmed deletion. Configuration edits create drafts and retain checked activation. New sources and schedules start disabled. Execution and decided evaluation history retained.",
+  "validation": {
+    "frontend_production_build": "passed",
+    "backend_source_compilation": "passed",
+    "preview_serves_selected_index": "passed",
+    "api_health": "ok",
+    "api_worker_startup": "running",
+    "tests": "deferred at user request",
+    "browser_testing": "deferred at user request"
+  }
+}

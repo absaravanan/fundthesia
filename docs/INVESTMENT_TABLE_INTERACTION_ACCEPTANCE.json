@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-17",
+  "scope": "Named keyboard-focusable native table scroll regions across investment and report tables",
+  "observations": [
+    {
+      "clientWidth": 274,
+      "documentWidth": 390,
+      "focusedLabel": "DCF valuation cases table",
+      "scrollLeft": 80,
+      "scrollWidth": 958,
+      "view": "DCF keyboard scroll",
+      "viewport": 390
+    },
+    {
+      "documentWidth": 390,
+      "tables": [
+        {
+          "label": "Financial observations and expectations table",
+          "overflow": "auto",
+          "regionWidth": 316,
+          "tabIndex": 0
+        },
+        {
+          "label": "DCF valuation cases table",
+          "overflow": "auto",
+          "regionWidth": 274,
+          "tabIndex": 0
+        },
+        {
+          "label": "DCF cash flow schedule table",
+          "overflow": "auto",
+          "regionWidth": 274,
+          "tabIndex": 0
+        },
+        {
+          "label": "DCF sensitivities table",
+          "overflow": "auto",
+          "regionWidth": 274,
+          "tabIndex": 0
+        }
+      ],
+      "view": "Expanded DCF details",
+      "viewport": 390
+    },
+    {
+      "documentWidth": 390,
+      "tables": [
+        {
+          "client": 316,
+          "label": "Scenario holdings and funding table",
+          "role": "region",
+          "scroll": 615,
+          "tabIndex": 0
+        },
+        {
+          "client": 274,
+          "label": "Scenario stress contributions table",
+          "role": "region",
+          "scroll": 767,
+          "tabIndex": 0
+        },
+        {
+          "client": 316,
+          "label": "Scenario constraints table",
+          "role": "region",
+          "scroll": 486,
+          "tabIndex": 0
+        },
+        {
+          "client": 316,
+          "label": "Hypothetical position units table",
+          "role": "region",
+          "scroll": 494,
+          "tabIndex": 0
+        }
+      ],
+      "view": "saved scenario mobile",
+      "viewport": 390
+    },
+    {
+      "documentWidth": 390,
+      "tables": [
+        {
+          "client": 316,
+          "label": "Accepted holdings table",
+          "role": "region",
+          "scroll": 976,
+          "tabIndex": 0
+        }
+      ],
+      "view": "BIT official partial holdings mobile",
+      "viewport": 390
+    }
+  ],
+  "verification": "Actual Tab entry and ArrowRight scroll on DCF results; 390px document width retained for DCF, saved scenario and BIT partial holdings. No investment writes or unit tests.",
+  "screenshots": [
+    "/private/tmp/fundthesia-mobile-dcf-keyboard.png",
+    "/private/tmp/fundthesia-mobile-bit-holdings.png"
+  ]
+}

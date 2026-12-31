@@ -1,0 +1,154 @@
+........................................................................ [ 12%]
+............................................F........................... [ 24%]
+........................................................................ [ 37%]
+........................................................................ [ 49%]
+...........F..............................FF.F................F......... [ 62%]
+................................F................F.................F.... [ 74%]
+.......................................F..........................F..... [ 87%]
+...............FF..FFF.................................................. [ 99%]
+...                                                                      [100%]
+=================================== FAILURES ===================================
+_____________ test_one_operation_three_surfaces_one_audit_row_each _____________
+services/agents_v2/tests/test_agents.py:108: in test_one_operation_three_surfaces_one_audit_row_each
+    await call_as("route", "action_mute", {"scope": "lab", "value": "lab:x", "audience": "investment"},
+services/agents_v2/operations.py:150: in call_as
+    return await invoke(name, args, ctx, approved=approved, approval_token=approval_token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+infra/workspace.py:62: in wrapped
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+services/agents_v2/policy.py:167: in invoke
+    check_scope(ctx, args)
+services/agents_v2/scope.py:32: in check
+    deny("audience outside principal scope")
+services/agents_v2/scope.py:27: in deny
+    raise ToolError(message, code="denied", retry="never")
+E   services.agents_v2.tools.base.ToolError: audience outside principal scope
+_______________________ test_footnotes_strip_unknown_ids _______________________
+services/evidence/tests/test_evidence.py:54: in test_footnotes_strip_unknown_ids
+    assert "(2026-10-01)" in out["footnotes"][0]
+                             ^^^^^^^^^^^^^^^^^^^
+E   IndexError: list index out of range
+____________________ test_reference_stories_alert_in_replay ____________________
+packs/frontier/tests/test_pipeline.py:72: in test_reference_stories_alert_in_replay
+    assert db.query(Insight).count() == 5 and db.query(Alert).count() == len(alerts)
+E   assert (10 == 5)
+E    +  where 10 = count()
+E    +    where count = <sqlalchemy.orm.query.Query object at 0x114802990>.count
+E    +      where <sqlalchemy.orm.query.Query object at 0x114802990> = query(Insight)
+E    +        where query = <sqlalchemy.orm.session.WorkspaceSession object at 0x12a292ff0>.query
+_______________________ test_fabricated_quote_is_struck ________________________
+packs/frontier/tests/test_pipeline.py:84: in test_fabricated_quote_is_struck
+    assert "t2_quote_not_verbatim" in rules and "t1_no_citation" in rules
+E   AssertionError: assert ('t2_quote_not_verbatim' in {'t1_no_citation', 't2_number_drift'})
+________________ test_revision_supersedes_and_correction_logged ________________
+packs/frontier/tests/test_pipeline.py:113: in test_revision_supersedes_and_correction_logged
+    assert [r.revision for r in revs] == [1, 2] and revs[1].supersedes_id == revs[0].id
+E   assert ([1] == [1, 2]
+E
+E     Right contains one more item: 2
+E     Use -v to get more diff)
+____________________ test_number_badges_quoted_and_computed ____________________
+packs/frontier/tests/test_pipeline_gaps.py:413: in test_number_badges_quoted_and_computed
+    assert [b["badge"] for b in out] == ["computed", "quoted", "unsupported"]
+E   AssertionError: assert ['unsupported...'unsupported'] == ['computed', ...'unsupported']
+E
+E     At index 0 diff: 'unsupported' != 'computed'
+E     Use -v to get more diff
+________________ test_citations_strip_unknown_and_refuse_empty _________________
+tests/test_guardrails.py:82: in test_citations_strip_unknown_and_refuse_empty
+    assert r.ok and r.stripped == ["ev-deadbeef"]
+E   AssertionError: assert (False)
+E    +  where False = CitationResult(ok=False, claims=[{'text': 'x [ev-deadbeef]', 'ev': ['ev-12345678'], 'status': 'struck', 'reason': None}], stripped=['ev-deadbeef'], refused=False, reason='no claim has a verified citation').ok
+___ test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change ____
+tests/test_m7_gaps.py:131: in test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change
+    assert tested and all(d.eval_result["dry_run"]["ok"] for d in tested if d.kind == "source")
+E   assert ([])
+________________________ test_decide_non_inferior_mode _________________________
+tests/test_m8_m10_gaps.py:107: in test_decide_non_inferior_mode
+    assert trials.decide(db, t, metric="m", champion=[0.5] * 5, challenger=[0.5] * 5).decision == "rejected"
+E   AssertionError: assert 'inconclusive' == 'rejected'
+E
+E     - rejected
+E     + inconclusive
+_____________________ test_outbox_handlers_and_subscribers _____________________
+tests/test_planes_1_3_gaps.py:623: in test_outbox_handlers_and_subscribers
+    assert db.query(Notification).count() == 2  # channel_broken (ops) + task_done (owner)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 1 == 2
+E    +  where 1 = count()
+E    +    where count = <sqlalchemy.orm.query.Query object at 0x131c566c0>.count
+E    +      where <sqlalchemy.orm.query.Query object at 0x131c566c0> = query(<class 'db.platform_models.Notification'>)
+E    +        where query = <sqlalchemy.orm.session.WorkspaceSession object at 0x110174170>.query
+__________ test_total_spend_includes_uncertain_and_fixed_liabilities ___________
+tests/test_review_v5.py:91: in test_total_spend_includes_uncertain_and_fixed_liabilities
+    pending = reserve(db, estimate_usd=0.40, ref={"workflow": "wf"})
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/llm/budget.py:237: in reserve
+    raise BudgetError("total take-home EUR budget reached")
+E   services.llm.budget.BudgetError: total take-home EUR budget reached
+________________ test_trend_radar_persists_trend_insight_as_of _________________
+tests/test_signals_products.py:126: in test_trend_radar_persists_trend_insight_as_of
+    res = trends.run(db, T)
+          ^^^^^^^^^^^^^^^^^
+services/insights/products/trends.py:96: in run
+    ev = put_evidence(db, producer="code:trend_radar", available_at=as_of, inputs=ev_in,
+services/insights/products/_common.py:47: in put_evidence
+    return evidence.put(db, kind="tool_result", value=value, producer=producer, available_at=available_at,
+services/evidence/store.py:95: in put
+    raise EvidenceError("all parent evidence must have an availability timestamp")
+E   services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+__________________ test_kpis_from_financing_and_daily_series ___________________
+tests/test_signals_products.py:144: in test_kpis_from_financing_and_daily_series
+    assert signals.update_kpis(db, fin) == 3
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/signals.py:43: in update_kpis
+    return kpis.from_financing(db, insight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/kpis.py:91: in from_financing
+    record(db, lab=lab, metric=metric_name, value=value, as_of=at, available_at=at, basis=basis,
+services/insights/products/kpis.py:39: in record
+    feat = fstore.put(db, entity=lab, name=metric, value=value, as_of=as_of, available_at=available_at, unit=unit,
+services/features/store.py:27: in put
+    ev = evidence.put(db, kind="feature", value={"entity": entity, "name": name, "value": value,
+services/evidence/store.py:95: in put
+    raise EvidenceError("all parent evidence must have an availability timestamp")
+E   services.evidence.store.EvidenceError: all parent evidence must have an availability timestamp
+___________________ test_silence_entity_baseline_and_events ____________________
+tests/test_signals_products.py:252: in test_silence_entity_baseline_and_events
+    assert [s["key"] for s in quiet] == ["person:quiet"] and quiet[0]["median_gap_days"] == 3
+E   AssertionError: assert ([] == ['person:quiet']
+E
+E     Right contains one more item: 'person:quiet'
+E     Use -v to get more diff)
+__________________ test_hiring_intent_maps_themes_to_tickers ___________________
+tests/test_signals_products.py:277: in test_hiring_intent_maps_themes_to_tickers
+    ids = hiring.run(db, T, ["lab:a"])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+services/insights/products/hiring.py:82: in run
+    evs = [evidence.put(db, kind="quote", value=db.get(SourceItem, i).title or "job posting", source_item_id=i,
+services/evidence/store.py:81: in put
+    raise EvidenceError("quote does not match the pinned source text")
+E   services.evidence.store.EvidenceError: quote does not match the pinned source text
+______________________ test_frontier_snapshot_and_alerts _______________________
+tests/test_signals_products.py:301: in test_frontier_snapshot_and_alerts
+    assert "x/model-x" in snap["frontier"] and "anthropic/claude-sonnet-5-5" not in snap["frontier"]
+E   AssertionError: assert ('x/model-x' in [])
+=========================== short test summary info ============================
+FAILED services/agents_v2/tests/test_agents.py::test_one_operation_three_surfaces_one_audit_row_each
+FAILED services/evidence/tests/test_evidence.py::test_footnotes_strip_unknown_ids
+FAILED packs/frontier/tests/test_pipeline.py::test_reference_stories_alert_in_replay
+FAILED packs/frontier/tests/test_pipeline.py::test_fabricated_quote_is_struck
+FAILED packs/frontier/tests/test_pipeline.py::test_revision_supersedes_and_correction_logged
+FAILED packs/frontier/tests/test_pipeline_gaps.py::test_number_badges_quoted_and_computed
+FAILED tests/test_guardrails.py::test_citations_strip_unknown_and_refuse_empty
+FAILED tests/test_m7_gaps.py::test_pack_builder_creates_ev_battery_pack_in_shadow_without_code_change
+FAILED tests/test_m8_m10_gaps.py::test_decide_non_inferior_mode - AssertionEr...
+FAILED tests/test_planes_1_3_gaps.py::test_outbox_handlers_and_subscribers - ...
+FAILED tests/test_review_v5.py::test_total_spend_includes_uncertain_and_fixed_liabilities
+FAILED tests/test_signals_products.py::test_trend_radar_persists_trend_insight_as_of
+FAILED tests/test_signals_products.py::test_kpis_from_financing_and_daily_series
+FAILED tests/test_signals_products.py::test_silence_entity_baseline_and_events
+FAILED tests/test_signals_products.py::test_hiring_intent_maps_themes_to_tickers
+FAILED tests/test_signals_products.py::test_frontier_snapshot_and_alerts - As...
+16 failed, 563 passed in 1000.73s (0:16:40)

@@ -1,0 +1,35 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001, baseline: platform, llm, workflow, config, data, kg, insights, evals, background, 13f
+INFO  [alembic.runtime.migration] Running upgrade 0001 -> 0002, procrastinate: job-queue schema (tables, types, functions, triggers)
+INFO  [alembic.runtime.migration] Running upgrade 0002 -> 0006, signals: lab_kpis, lab_compute_contracts, model_benchmarks, read_cursors, experiment_cards
+INFO  [alembic.runtime.migration] Running upgrade 0006 -> 0005_pipeline, pipeline governance: alerts.as_of + delivery, corrections.cited_by + detail, products.approved_by
+INFO  [alembic.runtime.migration] Running upgrade 0005_pipeline -> 0007, evals/ops: ops_heartbeats (local dead-man), compliance_tombstones (GDPR purge)
+INFO  [alembic.runtime.migration] Running upgrade 0007 -> 0008_dataplane, dataplane gaps: held-call replay columns, block cache, resolution queue, repair requests
+INFO  [alembic.runtime.migration] Running upgrade 0008_dataplane -> 0009_review, review v5 execution invariants
+INFO  [alembic.runtime.migration] Running upgrade 0009_review -> 0010_ather_chat, Ather port: 0010_ather_chat. Frozen schema for reproducible upgrades.
+INFO  [alembic.runtime.migration] Running upgrade 0010_ather_chat -> 0011_ather_knowledge, Ather port: 0011_ather_knowledge. Frozen schema for reproducible upgrades.
+INFO  [alembic.runtime.migration] Running upgrade 0011_ather_knowledge -> 0012_ather_sessions, Ather port: 0012_ather_sessions. Frozen schema for reproducible upgrades.
+INFO  [alembic.runtime.migration] Running upgrade 0012_ather_sessions -> 0013_workspaces, First-class workspaces, scoped memberships, private conversations and settings.
+INFO  [alembic.runtime.migration] Running upgrade 0013_workspaces -> 0014_private_threads, Bind persisted graph checkpoints to their original workspace and user.
+INFO  [alembic.runtime.migration] Running upgrade 0014_private_threads -> 0015_member_grants, Make readonly restrictions and audience grants workspace-specific.
+INFO  [alembic.runtime.migration] Running upgrade 0015_member_grants -> 0016_config_knowledge, Workspace-owned domain configuration and shared/private document storage.
+INFO  [alembic.runtime.migration] Running upgrade 0016_config_knowledge -> 0017_source_insights, Workspace-owned source history, shared intelligence and private tool evidence.
+INFO  [alembic.runtime.migration] Running upgrade 0017_source_insights -> 0018_publication, Private insight drafts, selected review snapshots and shared attribution.
+INFO  [alembic.runtime.migration] Running upgrade 0018_publication -> 0019_publication_revisions, Bind private correction drafts to an expected shared insight revision.
+INFO  [alembic.runtime.migration] Running upgrade 0019_publication_revisions -> 0020_register_features, Scope register, graph, market panels and signal stores by workspace.
+INFO  [alembic.runtime.migration] Running upgrade 0020_register_features -> 0021_execution_records, Scope workflow, scheduler, evaluation and operational records by workspace.
+INFO  [alembic.runtime.migration] Running upgrade 0021_execution_records -> 0022_llm_ownership, Scope LLM calls, budgets, response caches and audience delivery settings.
+INFO  [alembic.runtime.migration] Running upgrade 0022_llm_ownership -> 0023_notifications, Scope notification feeds and per-user receipts.
+INFO  [alembic.runtime.migration] Running upgrade 0023_notifications -> 0024_chat_approvals, Enforce private chat parent relationships and workspace-local approval tokens.
+INFO  [alembic.runtime.migration] Running upgrade 0024_chat_approvals -> 0025_private_background, Scope private background tasks, notifications and durable thread inboxes.
+INFO  [alembic.runtime.migration] Running upgrade 0025_private_background -> 0026_audit_ownership, Workspace audit chains and private working-record ownership; preserve historical hashes.
+INFO  [alembic.runtime.migration] Running upgrade 0026_audit_ownership -> 0027_private_debates, Keep personal deep-dive arguments out of shared insight views.
+INFO  [alembic.runtime.migration] Running upgrade 0027_private_debates -> 0028_thread_configuration, Persist resumable agent configuration without guessing legacy snapshots.
+INFO  [alembic.runtime.migration] Running upgrade 0028_thread_configuration -> 0029_watch_rearm, Reopened watches wait for new evidence instead of repeating the old match.
+INFO  [alembic.runtime.migration] Running upgrade 0029_watch_rearm -> 0030_story_workflow, Keep private workflow story metadata within its parent boundary.
+INFO  [alembic.runtime.migration] Running upgrade 0030_story_workflow -> 0031_job_payload_privacy, Preserve job payloads/results without sharing personal working material.
+INFO  [alembic.runtime.migration] Running upgrade 0031_job_payload_privacy -> 0032_private_billing, Keep call details and receipts private; preserve unattributed historical bytes.
+INFO  [alembic.runtime.migration] Running upgrade 0032_private_billing -> 0033_delivery_bindings, Bind external delivery to published revisions, actors and encrypted destinations.
+INFO  [alembic.runtime.migration] Running upgrade 0033_delivery_bindings -> 0034_private_measurements, Separate personal calculated measurements from shared workspace panels.
+INFO  [alembic.runtime.migration] Running upgrade 0034_private_measurements -> 0035_watch_history, Preserve watch state for replay without inventing missing legacy history.

@@ -1,0 +1,299 @@
+# Frontier labs register seed. Channels are typed; the reconciler turns them into connections.
+# tier 1 = core (graded alerts), 2 = watch. Tickers are the listed names graded for this lab (exposure/).
+- id: lab:openai
+  type: lab
+  name: OpenAI
+  aliases: [Open AI]
+  tier: 1
+  region: US
+  listed: false
+  identities: {x: OpenAI, github: openai, hf: openai}
+  channels:
+    - {type: blog, connector_type: rss, config: {feeds: ["https://openai.com/news/rss.xml"]}}
+    - {type: github, connector_type: github, config: {orgs: [openai]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [openai]}}
+    - {type: x, connector_type: x, config: {usernames: [OpenAI]}, reliability: A}
+    - {type: pricing, connector_type: page_diff, config: {pages: [{url: "https://openai.com/api/pricing/", label: "OpenAI API pricing", ignore: ["^Last updated"]}]}}
+    - {type: jobs, connector_type: job_board, config: {boards: [{provider: ashby, board: openai, label: OpenAI}]}}
+- id: lab:anthropic
+  type: lab
+  name: Anthropic
+  tier: 1
+  region: US
+  listed: false
+  cik: "2130357"
+  identities: {x: AnthropicAI, github: anthropics, hf: Anthropic}
+  channels:
+    - {type: blog, connector_type: crawl, config: {index_urls: ["https://www.anthropic.com/news"], link_pattern: "/news/[^/]+$", max_new_pages_per_run: 20}}
+    - {type: github, connector_type: github, config: {orgs: [anthropics]}}
+    - {type: x, connector_type: x, config: {usernames: [AnthropicAI]}}
+    - {type: edgar, connector_type: edgar, config: {ciks: ["2130357"], form_types: ["S-1", "S-1/A", "D", "8-K", "10-Q", "424B4"]}}
+    - {type: pricing, connector_type: page_diff, config: {pages: [{url: "https://www.anthropic.com/pricing", label: "Anthropic pricing"}]}}
+    - {type: jobs, connector_type: job_board, config: {boards: [{provider: greenhouse, board: anthropic, label: Anthropic}]}}
+- id: lab:google_deepmind
+  type: lab
+  name: Google DeepMind
+  aliases: [DeepMind, Google Brain]
+  tier: 1
+  region: US/UK
+  listed: true
+  parent: GOOGL
+  identities: {x: GoogleDeepMind, github: google-deepmind, hf: google}
+  channels:
+    - {type: blog, connector_type: rss, config: {feeds: ["https://deepmind.google/blog/rss.xml"]}}
+    - {type: github, connector_type: github, config: {orgs: [google-deepmind]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [google]}}
+    - {type: x, connector_type: x, config: {usernames: [GoogleDeepMind]}}
+- id: lab:meta_ai
+  type: lab
+  name: Meta AI
+  aliases: [FAIR, Meta Superintelligence Labs, MSL]
+  tier: 1
+  region: US
+  listed: true
+  parent: META
+  identities: {x: AIatMeta, github: facebookresearch, hf: meta-llama}
+  channels:
+    - {type: blog, connector_type: crawl, config: {index_urls: ["https://ai.meta.com/blog/"], link_pattern: "/blog/[^/]+/?$", max_new_pages_per_run: 15}}
+    - {type: github, connector_type: github, config: {orgs: [facebookresearch, meta-llama]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [meta-llama, facebook]}}
+- id: lab:xai
+  type: lab
+  name: xAI
+  tier: 1
+  region: US
+  listed: false
+  identities: {x: xai, github: xai-org}
+  channels:
+    - {type: blog, connector_type: crawl, config: {index_urls: ["https://x.ai/news"], link_pattern: "/news/[^/]+$", max_new_pages_per_run: 10}}
+    - {type: github, connector_type: github, config: {orgs: [xai-org]}}
+    - {type: x, connector_type: x, config: {usernames: [xai]}}
+- id: lab:mistral
+  type: lab
+  name: Mistral AI
+  aliases: [Mistral]
+  tier: 1
+  region: EU
+  listed: false
+  identities: {x: MistralAI, github: mistralai, hf: mistralai}
+  channels:
+    - {type: blog, connector_type: crawl, config: {index_urls: ["https://mistral.ai/news"], link_pattern: "^https://mistral\\.ai/news/[^/]+/?$", max_new_pages_per_run: 10}}
+    - {type: github, connector_type: github, config: {orgs: [mistralai]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [mistralai]}}
+- id: lab:microsoft_ai
+  type: lab
+  name: Microsoft AI
+  aliases: [MAI]
+  tier: 2
+  region: US
+  listed: true
+  parent: MSFT
+  identities: {hf: microsoft, github: microsoft}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [microsoft]}}
+- id: lab:amazon_agi
+  type: lab
+  name: Amazon AGI
+  aliases: [Amazon Nova]
+  tier: 2
+  region: US
+  listed: true
+  parent: AMZN
+  identities: {hf: amazon}
+  channels: []
+- id: lab:nvidia_research
+  type: lab
+  name: NVIDIA Research
+  aliases: [Nemotron]
+  tier: 2
+  region: US
+  listed: true
+  parent: NVDA
+  identities: {hf: nvidia, github: NVIDIA}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [nvidia]}}
+- id: lab:deepseek
+  type: lab
+  name: DeepSeek
+  tier: 1
+  region: CN
+  listed: false
+  identities: {x: deepseek_ai, github: deepseek-ai, hf: deepseek-ai}
+  channels:
+    - {type: github, connector_type: github, config: {orgs: [deepseek-ai]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [deepseek-ai]}}
+    - {type: x, connector_type: x, config: {usernames: [deepseek_ai]}}
+- id: lab:qwen
+  type: lab
+  name: Qwen (Alibaba)
+  aliases: [Qwen, Tongyi]
+  tier: 1
+  region: CN
+  listed: true
+  parent: BABA
+  identities: {x: Alibaba_Qwen, github: QwenLM, hf: Qwen}
+  channels:
+    - {type: github, connector_type: github, config: {orgs: [QwenLM]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [Qwen]}}
+- id: lab:moonshot
+  type: lab
+  name: Moonshot AI
+  aliases: [Kimi]
+  tier: 2
+  region: CN
+  listed: false
+  identities: {x: Kimi_Moonshot, github: MoonshotAI, hf: moonshotai}
+  channels:
+    - {type: github, connector_type: github, config: {orgs: [MoonshotAI]}}
+    - {type: hf, connector_type: huggingface, config: {authors: [moonshotai]}}
+- id: lab:zhipu
+  type: lab
+  name: Zhipu AI
+  aliases: [Z.ai, GLM]
+  tier: 2
+  region: CN
+  identities: {github: zai-org, hf: zai-org}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [zai-org]}}
+- id: lab:minimax
+  type: lab
+  name: MiniMax
+  tier: 2
+  region: CN
+  identities: {github: MiniMax-AI, hf: MiniMaxAI}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [MiniMaxAI]}}
+- id: lab:tencent_hunyuan
+  type: lab
+  name: Tencent Hunyuan
+  tier: 2
+  region: CN
+  listed: true
+  parent: 0700.HK
+  identities: {hf: tencent}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [tencent]}}
+- id: lab:baidu_ernie
+  type: lab
+  name: Baidu ERNIE
+  tier: 2
+  region: CN
+  listed: true
+  parent: BIDU
+  identities: {hf: baidu}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [baidu]}}
+- id: lab:bytedance_seed
+  type: lab
+  name: ByteDance Seed
+  tier: 2
+  region: CN
+  identities: {hf: ByteDance-Seed, github: ByteDance-Seed}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [ByteDance-Seed]}}
+- id: lab:hugging_face
+  type: lab
+  name: Hugging Face
+  tier: 2
+  region: EU/US
+  identities: {hf: huggingface, github: huggingface}
+  channels:
+    - {type: blog, connector_type: rss, config: {feeds: ["https://huggingface.co/blog/feed.xml"]}}
+    # The one workspace-wide Daily Papers feed (per-lab hf channels skip it; papers link to labs by text).
+    - {type: hf, connector_type: huggingface, config: {authors: [huggingface], include_daily_papers: true}}
+- id: lab:black_forest_labs
+  type: lab
+  name: Black Forest Labs
+  tier: 2
+  region: EU
+  identities: {hf: black-forest-labs, github: black-forest-labs}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [black-forest-labs]}}
+- id: lab:aleph_alpha
+  type: lab
+  name: Aleph Alpha
+  tier: 2
+  region: EU
+  identities: {hf: Aleph-Alpha, github: Aleph-Alpha}
+  channels: []
+- id: lab:poolside
+  type: lab
+  name: Poolside
+  tier: 2
+  region: EU/US
+  channels: []
+- id: lab:h_company
+  type: lab
+  name: H Company
+  tier: 2
+  region: EU
+  identities: {hf: Hcompany}
+  channels: []
+- id: lab:sakana
+  type: lab
+  name: Sakana AI
+  tier: 2
+  region: JP
+  identities: {hf: SakanaAI, github: SakanaAI}
+  channels:
+    - {type: github, connector_type: github, config: {orgs: [SakanaAI]}}
+- id: lab:lg_exaone
+  type: lab
+  name: LG AI Research (EXAONE)
+  tier: 2
+  region: KR
+  listed: true
+  parent: 003550.KS
+  identities: {hf: LGAI-EXAONE}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [LGAI-EXAONE]}}
+- id: lab:naver_hyperclova
+  type: lab
+  name: Naver HyperCLOVA
+  tier: 2
+  region: KR
+  listed: true
+  parent: 035420.KS
+  identities: {hf: naver-hyperclovax}
+  channels: []
+- id: lab:tii_falcon
+  type: lab
+  name: TII (Falcon)
+  tier: 2
+  region: AE
+  identities: {hf: tiiuae}
+  channels:
+    - {type: hf, connector_type: huggingface, config: {authors: [tiiuae]}}
+- id: lab:ssi
+  type: lab
+  name: Safe Superintelligence (SSI)
+  aliases: [SSI]
+  tier: 2
+  region: US/IL
+  channels: []
+- id: lab:thinking_machines
+  type: lab
+  name: Thinking Machines Lab
+  tier: 2
+  region: US
+  identities: {github: thinking-machines-lab}
+  channels: []
+- id: lab:reflection_ai
+  type: lab
+  name: Reflection AI
+  tier: 2
+  region: US
+  channels: []
+- id: lab:periodic_labs
+  type: lab
+  name: Periodic Labs
+  tier: 2
+  region: US
+  channels: []
+- id: lab:ami_labs
+  type: lab
+  name: AMI Labs
+  aliases: [Advanced Machine Intelligence]
+  tier: 2
+  region: EU/US
+  channels: []

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "commit": "1b5e2ddac1a515c6d4dca565b6dfb83556ac4920",
+  "method": "Clean git archive; standard-library scorers; no database/network/models",
+  "byte_identical_outputs_and_unchanged_human_files": {
+    "eval/results-ai.json": "49c6fe3ccf8d5d8ad9b13b87ee4efc6d1bde9c4a1a0f17b97e6189084c8c73ce",
+    "eval/holdout/results.json": "153710579f77fedd1512ad3d55b19a275cd039f8edbf335555d25b2211276e66",
+    "eval/labels.csv": "17e4c21128a626fac30b98243f89eb5c06b4e1390571c6efa58be9917158869f",
+    "eval/results.json": "6f7bfe04f405e8e85a9a83400d370a8c10f0ab7a49ccf7c45fc4d2633e705477"
+  },
+  "main_pilot_items": 94,
+  "fresh_holdout_items": 10,
+  "provider_calls": 0
+}

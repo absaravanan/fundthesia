@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-17",
+  "scope": "Manual stale-revision merge preserving unsaved assumption/decision form state",
+  "environment": "Isolated restored fundthesia_investment_launcher_20261117 database, ports 8012/5188",
+  "implementation": [
+    "A 409 on an existing revision keeps all local fields and blocks another save until an explicit conflict review.",
+    "Current-only record/fund/kind-scoped authorized read supplies the latest permitted revision. Named keyboard-scrollable comparison shows latest saved versus live draft fields.",
+    "User can edit fields, reload the latest revision and explicitly choose it as base while keeping edits. This resets the request idempotency key but creates nothing until Save.",
+    "Further competing changes are rejected again by the existing immutable predecessor check; no automatic merge or replacement of retained records."
+  ],
+  "verified_flow": [
+    "Browser edited sample original while a separate API client saved a competing revision.",
+    "Browser Save received 409 and rendered both the competing title and unchanged unsaved title/rationale.",
+    "Explicit Use latest revision as base kept all inspected draft fields.",
+    "Browser Save created one revision linked to the competing revision, with the original unsaved title and rationale.",
+    "Exact API reads confirm both original and competing revisions unchanged.",
+    "Browser closed editor and displayed saved draft in private revisions.",
+    "Production TypeScript/Vite build passed."
+  ],
+  "ids": {
+    "initial": "asm_2c918101085f461b",
+    "competing": "asm_384fc40ae36c478e",
+    "rebased": "asm_1284ab63fbe24359"
+  },
+  "record_id": "assumption_75bc5c55921e434b",
+  "screenshots": [
+    "/private/tmp/fundthesia-conflict-comparison.png",
+    "/private/tmp/fundthesia-conflict-saved.png"
+  ],
+  "limitations": [
+    "Shared editor supports assumptions and decisions; browser conflict flow exercised assumptions only.",
+    "A same-base 409 without a newer permitted revision remains blocked with the original server message and preserved draft."
+  ],
+  "unit_tests": false,
+  "main_bit_modified": false,
+  "sample_new_revisions": 3
+}

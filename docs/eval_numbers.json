@@ -1,0 +1,18 @@
+{
+  "fingerprint": "9b7948cd1b9a02a4",
+  "metrics": {
+    "n_insights": 5,
+    "n_gold": 0,
+    "quote_verification_rate": 1.0,
+    "er_f1": 1.0,
+    "settlement": {
+      "settled": 0,
+      "pending": 0
+    },
+    "scorecards": [],
+    "trial_count": 0
+  },
+  "gate": {
+    "passed": null
+  }
+}

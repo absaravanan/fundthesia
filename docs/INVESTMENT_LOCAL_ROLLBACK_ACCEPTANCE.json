@@ -1,0 +1,83 @@
+{
+  "workspace": "ws_23b50239a0cd4ad4",
+  "tag": "42441b75",
+  "original_revision": 7,
+  "revisions": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "checks": [
+    "Configuration rollback denies new portfolio reads, historical Portfolio entry points and decision/report write retries",
+    "Already saved report remains readable under the separate Reports capability and current private owner/source checks",
+    "Actual delayed background tool invocation under the previously enabled pin is denied by current rollback",
+    "Automatic tasks and valuation templates are disabled; actual trusted maintenance sweep creates no evaluation",
+    "Re-enable restores the exact accepted snapshot, original decision and frozen report response",
+    "Acceptance and decision/report retries return the original IDs without duplication",
+    "All retained configuration hashes and snapshot/decision fingerprints remain unchanged"
+  ],
+  "enabled_revision": 9,
+  "fixture_corrections": [
+    "The generic General focus correctly denied an investment report; resumed existing sample records after explicitly configuring that focus for fund research.",
+    "Saved Reports intentionally remain accessible under their independently enabled capability; corrected the fixture expectation instead of removing historical access. Compare frozen content fingerprints, not dependency-check timestamps."
+  ],
+  "fund": "fund:sample_rollback_42441b75",
+  "instrument": "instrument:sample_rollback_42441b75",
+  "snapshot": "psn_630a1b31c9c947af",
+  "import_id": "pim_4a22fea5d0314a2d",
+  "decision": "idr_3d68cf88dedc4eab",
+  "report": "ibr_526aefdf50ba490e",
+  "report_body": {
+    "title": "[Sample data] Retained rollback report 42441b75",
+    "fund_id": "fund:sample_rollback_42441b75",
+    "snapshot_id": "psn_630a1b31c9c947af",
+    "audience": "general",
+    "period_start": "2026-11-17T15:18:06.335339Z",
+    "knowledge_cutoff": "2026-11-17T15:19:19.442337+00:00",
+    "private_decision_ids": [
+      "idr_3d68cf88dedc4eab"
+    ],
+    "expected_preview_hash": "591517b7a0f8b93644e1994e8b4e5cb55f92db794e3a743065ee38e6906e3be4",
+    "idempotency_key": "df07d598-22cc-443c-af4e-466df51c6a81"
+  },
+  "fingerprints_before": {
+    "snapshot": "95471fcedbc19f0003b3f094d81c2953e5922c5d5bb2e0d13384296c612891c9",
+    "decision": "c32105010adf772777c4f1c4970e5246060ef2d71382a90158105a3d1dc2577a",
+    "report_content_hash": "eff80239b45632e95e89bcc666454973fdfcbb621774bbcd5ce6c5fdd1e49f8d"
+  },
+  "disabled_revision": 10,
+  "reenabled_revision": 11,
+  "restored_revision": 12,
+  "main_revision": 7,
+  "main_configuration_unchanged": true,
+  "status": "passed",
+  "schema": "investment-local-rollback-acceptance/v1",
+  "verified_at": "2026-11-17T15:21:34.391108+00:00",
+  "environment": {
+    "database": "fundthesia_investments_dev_20261116",
+    "workspace": "ws_23b50239a0cd4ad4",
+    "data_kind": "labelled_fictional_sample",
+    "external_deployment": false
+  },
+  "validation": [
+    "Actual configuration draft/activation APIs exercised",
+    "Accepted partial snapshot, private decision and frozen report retained across disable/re-enable",
+    "Actual delayed tool invocation denied; trusted disabled maintenance sweep did no evaluation work",
+    "Native database identity asserted before native writes",
+    "No unit tests added or run"
+  ],
+  "limits": [
+    "Workspace configuration rollback only; does not stop or certify an already executing process",
+    "No continuously deployed supervisor, queue restart, external delivery or recovery-point-loss claim",
+    "No main BIT Capital workspace changes; no migration or data deletion"
+  ],
+  "source_fingerprints": {
+    "backend/services/workspaces/capabilities.py": "bb47e5d04da71c42ee5d2f202cdca687c46167392bd9336069d24cd3236bf7c6",
+    "backend/services/workspaces/settings.py": "6abe78097c10773d064c22f02a5b1be4a07d978048d831f178193753c35d834c",
+    "backend/services/investments/reports.py": "4f7e5887448e00197078fefe69419bccf5e3fa462f9b077e7332f33598b16bad",
+    "backend/services/investments/maintenance.py": "096cad7a434e4d4d7af7fda51743384f61816d580dd84a42c05d0aae50996c09",
+    "backend/api/workspaces.py": "50b6d72b9fe0e356d3a8dff6b27398f8559217b4f483a8c78e20d9c5815cb0c1"
+  }
+}

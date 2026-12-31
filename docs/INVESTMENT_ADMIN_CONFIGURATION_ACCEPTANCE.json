@@ -1,0 +1,55 @@
+{
+  "schema": "investment-admin-configuration-authority/v1",
+  "database": "fundthesia_investment_launcher_20261117",
+  "tag": "00841ba3",
+  "checks": [
+    "Real writable operator with existing console permissions is denied all three configuration writes; no rows added",
+    "Administrator saves each labelled configuration and retries return original revision; operator still cannot reuse the request to change settings",
+    "Same authorized operator still stages and explicitly accepts sample performance using administrator-approved source and conventions",
+    "Only the restored rehearsal membership was temporarily narrowed/widened for the role check; original role and readonly state restored in finally"
+  ],
+  "original_membership": {
+    "id": "member_d4e66aa8e354439e",
+    "role": "analyst",
+    "read_only": false
+  },
+  "operator_import": {
+    "import_id": "pfi_32e7dcd28b3841d0",
+    "record_id": "pfr_223d169f9bee41eb"
+  },
+  "configuration_ids": [
+    "fmr_6229225aebdb4e07",
+    "fbr_b4bceb2e4e074521",
+    "ppr_260fafaa9c1a4530"
+  ],
+  "status": "passed",
+  "verified_at": "2026-11-17T17:16:01.541467+00:00",
+  "source_fingerprints": {
+    "backend/services/investments/performance.py": "3116d41295f873a368a01e66534ca89b4f7dd4697e0d9ca80a6b7154a7765bea",
+    "backend/services/investments/scenarios.py": "812703415bbc97bc5b8cd88b6ba56a2aca4d14b93c52cbbf1400a0890b306851",
+    "ui/src/components/admin/PerformanceConfiguration.tsx": "187f69e916fc3c614ab6789cfb5537e8fb24880ca1ce11e5fe17870a0e226703",
+    "ui/src/components/admin/FundMandateSettings.tsx": "fd394f89f1118b55f3649940621626ec4959accdc4b5646d266287c56ddb4403"
+  },
+  "validation": [
+    "Actual writable operator role resolved from restored database membership",
+    "Actual API operator configuration denial and administrator success/retry",
+    "Same operator successful staged/accepted performance import through approved policy",
+    "Temporary rehearsal membership restored in finally",
+    "Ruff/Python compilation and production UI build passed",
+    "No unit tests added or run"
+  ],
+  "live_pilot": {
+    "database": "fundthesia_investments_dev_20261116",
+    "migration_head": "0059_event_receipts",
+    "launcher_session": 79644,
+    "workspace_revision": 7,
+    "original_holdings_reports_and_financial_counts_unchanged": true,
+    "main_membership_not_changed": true
+  },
+  "limits": [
+    "Mandate/benchmark/provider policy changes require administrator plus the relevant console permission",
+    "Operator portfolio/performance import rights remain distinct and source-scoped",
+    "Only labelled rehearsal configurations/imports were saved; main financial/settings data unchanged",
+    "No schema migration, new role type, source grant or optimization"
+  ]
+}
